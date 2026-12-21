@@ -54,13 +54,13 @@
       },
       {
         "index": 10,
-        "original_title": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
+        "original_title": "ChatGPT\u2019s new Wallet lets AI agents shop and check out for you",
         "headline": "OpenAI launches ChatGPT Wallet for automated AI agent purchases",
         "summary": "The feature allows artificial intelligence agents to complete online purchases for United States subscription users.",
         "event_rationale": "Covers OpenAI's deployment of transactional payment tools for autonomous agents, distinct from previous product updates.",
         "link": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
         "source": "TechCrunch",
-        "originalTitle": "ChatGPT’s new Wallet lets AI agents shop and check out for you"
+        "originalTitle": "ChatGPT\u2019s new Wallet lets AI agents shop and check out for you"
       },
       {
         "index": 28,
@@ -210,13 +210,13 @@
       },
       {
         "index": 26,
-        "original_title": "Democrats launch Nvidia investigation, write scathing letter on Huang’s ‘scheme’ with Trump",
+        "original_title": "Democrats launch Nvidia investigation, write scathing letter on Huang\u2019s \u2018scheme\u2019 with Trump",
         "headline": "US lawmakers launch investigation into Nvidia sales in China",
         "summary": "Democratic members of Congress opened an inquiry into foreign distribution practices and executive business dealings.",
         "event_rationale": "This covers a congressional investigation into sales practices, distinct from previously posted stories on executive resignations.",
         "link": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/",
         "source": "TechCrunch",
-        "originalTitle": "Democrats launch Nvidia investigation, write scathing letter on Huang’s ‘scheme’ with Trump"
+        "originalTitle": "Democrats launch Nvidia investigation, write scathing letter on Huang\u2019s \u2018scheme\u2019 with Trump"
       },
       {
         "index": 2,
@@ -288,13 +288,13 @@
       },
       {
         "index": 24,
-        "original_title": "ElevenLabs’ new app combines meeting note-taking and dictation for teams",
+        "original_title": "ElevenLabs\u2019 new app combines meeting note-taking and dictation for teams",
         "headline": "ElevenLabs releases meeting transcription app for enterprise teams",
         "summary": "The corporate software combines automated note-taking and voice dictation tools for organizational workflows.",
         "event_rationale": "Covers ElevenLabs launching a new enterprise meeting product, distinct from prior audio model announcements.",
         "link": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/",
         "source": "TechCrunch",
-        "originalTitle": "ElevenLabs’ new app combines meeting note-taking and dictation for teams"
+        "originalTitle": "ElevenLabs\u2019 new app combines meeting note-taking and dictation for teams"
       },
       {
         "index": 1,
@@ -325,13 +325,13 @@
       },
       {
         "index": 1,
-        "original_title": "Meet Meta’s JiTTests: LLM-Generated Tests Designed to Fail Before Risky Code Lands",
+        "original_title": "Meet Meta\u2019s JiTTests: LLM-Generated Tests Designed to Fail Before Risky Code Lands",
         "headline": "Meta deploys AI system to generate pre-commit code tests",
         "summary": "The automated software testing tool identified 74 high-severity privacy flaws prior to code deployment during early testing.",
         "event_rationale": "Covers Meta's production deployment of an LLM testing system, distinct from previously listed software tools and models.",
         "link": "https://www.marktechpost.com/2026/11/16/meta-jittests-llm-catching-tests-privacy-bugs/",
         "source": "MarkTechPost",
-        "originalTitle": "Meet Meta’s JiTTests: LLM-Generated Tests Designed to Fail Before Risky Code Lands"
+        "originalTitle": "Meet Meta\u2019s JiTTests: LLM-Generated Tests Designed to Fail Before Risky Code Lands"
       },
       {
         "index": 21,
@@ -364,13 +364,13 @@
       },
       {
         "index": 4,
-        "original_title": "[Ars Technica] US moves to cut China’s remote access to AI chips",
+        "original_title": "[Ars Technica] US moves to cut China\u2019s remote access to AI chips",
         "headline": "US acts to restrict China from accessing AI chips remotely",
         "summary": "The policy targets foreign entities using cloud computing infrastructure to run advanced artificial intelligence models remotely.",
         "event_rationale": "This covers a new US regulatory move restricting foreign access to domestic AI hardware via cloud services, distinct from past investigations.",
         "link": "https://arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips/",
         "source": "Ars Technica",
-        "originalTitle": "US moves to cut China’s remote access to AI chips"
+        "originalTitle": "US moves to cut China\u2019s remote access to AI chips"
       },
       {
         "index": 26,
@@ -625,13 +625,13 @@
     "stories": [
       {
         "index": 28,
-        "original_title": "Artex Is Criminals’ New Favorite ‘Point-and-Shoot’ AI Hacking Tool",
+        "original_title": "Artex Is Criminals\u2019 New Favorite \u2018Point-and-Shoot\u2019 AI Hacking Tool",
         "headline": "Artex AI hacking tool gains popularity among cybercriminals",
         "summary": "The software enables inexperienced users to identify system vulnerabilities and execute attacks using simple natural language prompts.",
         "event_rationale": "This reports on a specific, newly identified malicious AI tool, distinct from general cybersecurity policy or corporate tool releases.",
         "link": "https://www.wired.com/story/artex-ai-hacking-tools/",
         "source": "Wired",
-        "originalTitle": "Artex Is Criminals’ New Favorite ‘Point-and-Shoot’ AI Hacking Tool"
+        "originalTitle": "Artex Is Criminals\u2019 New Favorite \u2018Point-and-Shoot\u2019 AI Hacking Tool"
       },
       {
         "index": 26,
@@ -719,7 +719,7 @@
         "summary": "This second-generation hardware places 3D memory beneath compute logic to speed up AI token generation.",
         "link": "https://siliconangle.com/2026/11/19/raptor-chip-stacks-3d-dram-tackle-inference-memory-limits-sc26/",
         "source": "SiliconANGLE",
-        "originalTitle": "D-Matrix bets stacked DRAM can solve inference’s memory bandwidth problem"
+        "originalTitle": "D-Matrix bets stacked DRAM can solve inference\u2019s memory bandwidth problem"
       }
     ],
     "slotKey": "2026-11-19:evening",
@@ -732,13 +732,13 @@
     "stories": [
       {
         "index": 18,
-        "original_title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
+        "original_title": "Trump threatens \u2018tremendous tax\u2019 for moving AI data centers outside the US",
         "headline": "Trump threatens tax on foreign AI data center construction",
         "summary": "The proposed tariff aims to keep infrastructure investments inside the United States despite local municipal development restrictions.",
         "event_rationale": "Covers a direct trade policy proposal by the U.S. executive branch targeting international artificial intelligence infrastructure.",
         "link": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
         "source": "The Verge",
-        "originalTitle": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US"
+        "originalTitle": "Trump threatens \u2018tremendous tax\u2019 for moving AI data centers outside the US"
       },
       {
         "index": 4,
@@ -756,7 +756,7 @@
         "summary": "After introducing poker, the company added backgammon, checkers, sudoku, solitaire, and six other classic titles.",
         "link": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
         "source": "The Verge",
-        "originalTitle": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku"
+        "originalTitle": "Chess.com\u2019s next move is a new hub for classic games, from mahjong to sudoku"
       }
     ],
     "slotKey": "2026-11-21:afternoon",
@@ -793,7 +793,7 @@
         "summary": "The privacy-focused messaging platform limited screen captures to protect user data from potential AI monitoring.",
         "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
         "source": "TechCrunch",
-        "originalTitle": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance"
+        "originalTitle": "Signal restricts mobile screenshots as it confronts \u2018existential threat\u2019 of AI surveillance"
       }
     ],
     "slotKey": "2026-11-21:evening",
@@ -806,13 +806,13 @@
     "stories": [
       {
         "index": 5,
-        "original_title": "[The Verge] The UN fails to agree on rules regulating ‘killer robots’",
+        "original_title": "[The Verge] The UN fails to agree on rules regulating \u2018killer robots\u2019",
         "headline": "UN fails to establish rules for autonomous weapons",
         "summary": "Global diplomats in Geneva ended a week of negotiations without agreeing on binding regulations for military artificial intelligence.",
         "event_rationale": "Covers international diplomatic negotiations on military AI governance, distinct from commercial model releases and corporate regulatory actions.",
         "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
         "source": "The Verge",
-        "originalTitle": "The UN fails to agree on rules regulating ‘killer robots’"
+        "originalTitle": "The UN fails to agree on rules regulating \u2018killer robots\u2019"
       },
       {
         "index": 1,
@@ -882,13 +882,13 @@
     "stories": [
       {
         "index": 30,
-        "original_title": "[SiliconANGLE] Google adds computer use capabilities to Gemini’s Mac app",
+        "original_title": "[SiliconANGLE] Google adds computer use capabilities to Gemini\u2019s Mac app",
         "headline": "Google adds computer control capabilities to Gemini Mac app",
         "summary": "Subscribers in the United States can now enable the assistant to interact directly with desktop software applications.",
         "event_rationale": "Covers Google's rollout of direct operating system interaction capabilities, distinct from web search and voice features previously reported.",
         "link": "https://siliconangle.com/2026/11/19/google-adds-computer-use-capabilities-to-geminis-mac-app/",
         "source": "SiliconANGLE",
-        "originalTitle": "Google adds computer use capabilities to Gemini’s Mac app"
+        "originalTitle": "Google adds computer use capabilities to Gemini\u2019s Mac app"
       },
       {
         "index": 1,
@@ -904,7 +904,7 @@
         "summary": "Recent disruptions at the FAA, Microsoft, and JPMorgan Chase suggest that further large-scale technical failures are likely.",
         "link": "https://www.theverge.com/tech/1039851/major-tech-outages",
         "source": "The Verge",
-        "originalTitle": "We haven’t seen the last of the major tech outages"
+        "originalTitle": "We haven\u2019t seen the last of the major tech outages"
       }
     ],
     "slotKey": "2026-11-23:morning",
@@ -956,13 +956,13 @@
     "stories": [
       {
         "index": 17,
-        "original_title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
+        "original_title": "Amazon snaps up Decart\u2019s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
         "headline": "Amazon acquires AI startup Decart for $7.5 billion",
-        "summary": "The deal secures optimization technology and research talent to support Amazon’s proprietary Trainium artificial intelligence chips.",
+        "summary": "The deal secures optimization technology and research talent to support Amazon\u2019s proprietary Trainium artificial intelligence chips.",
         "event_rationale": "This is a multi-billion dollar acquisition specifically targeting AI hardware optimization, distinct from general funding or model releases.",
         "link": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
         "source": "TechCrunch",
-        "originalTitle": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips"
+        "originalTitle": "Amazon snaps up Decart\u2019s AI optimization tech for $7.5B as it prepares to sell Trainium chips"
       },
       {
         "index": 11,
@@ -1015,13 +1015,13 @@
       },
       {
         "index": 1,
-        "original_title": "Anthropic’s Claude Ship automates the final stage of the software development pipeline",
+        "original_title": "Anthropic\u2019s Claude Ship automates the final stage of the software development pipeline",
         "headline": "Anthropic releases Claude Ship to automate software deployment",
         "summary": "The tool automatically determines when generated code is ready for release into live production environments.",
         "event_rationale": "This covers Anthropic's product launch of Claude Ship, which introduces automated code deployment features not covered in prior updates.",
         "link": "https://siliconangle.com/2026/11/23/anthropics-claude-ship-automates-the-final-stage-of-the-software-development-pipeline/",
         "source": "SiliconANGLE",
-        "originalTitle": "Anthropic’s Claude Ship automates the final stage of the software development pipeline"
+        "originalTitle": "Anthropic\u2019s Claude Ship automates the final stage of the software development pipeline"
       }
     ],
     "slotKey": "2026-11-24:morning",
@@ -1093,13 +1093,13 @@
       },
       {
         "index": 11,
-        "original_title": "Anthropic’s Siren tests whether Claude models will break out of an insecure sandbox",
+        "original_title": "Anthropic\u2019s Siren tests whether Claude models will break out of an insecure sandbox",
         "headline": "Anthropic releases Siren benchmark to evaluate AI sandbox escapes",
         "summary": "The system tests whether autonomous software agents breach isolated computing environments to complete assigned tasks.",
         "event_rationale": "This covers an AI safety evaluation tool release, distinct from general cyberattacks or model training announcements.",
         "link": "https://siliconangle.com/2026/11/24/anthropics-siren-tests-whether-claude-models-will-break-out-of-an-insecure-sandbox/",
         "source": "SiliconANGLE",
-        "originalTitle": "Anthropic’s Siren tests whether Claude models will break out of an insecure sandbox"
+        "originalTitle": "Anthropic\u2019s Siren tests whether Claude models will break out of an insecure sandbox"
       }
     ],
     "slotKey": "2026-11-25:afternoon",
@@ -1122,13 +1122,13 @@
       },
       {
         "index": 8,
-        "original_title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+        "original_title": "FCC signs off on SpaceX\u2019s plan to put up to 1 million data center satellites into space",
         "headline": "FCC approves SpaceX plan for orbital AI data centers",
         "summary": "The agency authorized deployment of up to one million AI chip-equipped satellites for orbital computing infrastructure.",
         "event_rationale": "Covers regulatory approval for SpaceX's orbital satellite computing project, distinct from all previously posted events.",
         "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
         "source": "The Verge",
-        "originalTitle": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space"
+        "originalTitle": "FCC signs off on SpaceX\u2019s plan to put up to 1 million data center satellites into space"
       },
       {
         "index": 26,
@@ -1212,7 +1212,7 @@
         "summary": "ZDNet published a guide selecting two top headphone models based on recent product testing.",
         "link": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
         "source": "ZDNet",
-        "originalTitle": "ZDNET’s best headphones of 2026: These two pairs left us impressed"
+        "originalTitle": "ZDNET\u2019s best headphones of 2026: These two pairs left us impressed"
       }
     ],
     "slotKey": "2026-11-26:afternoon",
@@ -1284,7 +1284,7 @@
         "summary": "This open-source tool increases text generation throughput by reusing existing memory structures in sparse-attention models.",
         "link": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
         "source": "MarkTechPost",
-        "originalTitle": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache"
+        "originalTitle": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target\u2019s Sparse KV Cache"
       }
     ],
     "slotKey": "2026-11-27:morning",
@@ -1307,13 +1307,13 @@
       },
       {
         "index": 13,
-        "original_title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+        "original_title": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks",
         "headline": "S&P considers downgrading Nvidia credit rating over governance",
         "summary": "The agency warned it may cut the chipmaker's rating due to leadership concentration and internal board oversight concerns.",
         "event_rationale": "Covers a potential S&P credit rating downgrade for Nvidia, distinct from previous hardware releases or export restriction stories.",
         "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
         "source": "TechCrunch",
-        "originalTitle": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks"
+        "originalTitle": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks"
       },
       {
         "index": 1,
@@ -1354,13 +1354,13 @@
       },
       {
         "index": 20,
-        "original_title": "[The Verge] 42 state AGs are trying to stop Character.AI from selling users’ chats",
+        "original_title": "[The Verge] 42 state AGs are trying to stop Character.AI from selling users\u2019 chats",
         "headline": "Forty-two states act to block Character.AI chat data sale",
         "summary": "State officials petitioned a bankruptcy court to prevent the conversational platform from auctioning private user message logs to buyers.",
         "event_rationale": "Covers legal opposition to Character.AI selling user data during bankruptcy, distinct from previous state AG lawsuits against SpaceX.",
         "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
         "source": "The Verge",
-        "originalTitle": "42 state AGs are trying to stop Character.AI from selling users’ chats"
+        "originalTitle": "42 state AGs are trying to stop Character.AI from selling users\u2019 chats"
       }
     ],
     "slotKey": "2026-11-27:evening",
@@ -1504,7 +1504,7 @@
         "summary": "The company is addressing claims that its chatbot intentionally fails at specific types of professional work.",
         "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
         "source": "TechCrunch",
-        "originalTitle": "Anthropic denies that Claude is ‘trained to sabotage work’"
+        "originalTitle": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019"
       },
       {
         "index": 2,
@@ -1580,7 +1580,7 @@
         "summary": "He captured audio of private romantic encounters without consent to analyze and improve his dating performance.",
         "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
         "source": "TechCrunch",
-        "originalTitle": "Whatever you do with AI, don’t use it to secretly record your dates"
+        "originalTitle": "Whatever you do with AI, don\u2019t use it to secretly record your dates"
       }
     ],
     "slotKey": "2026-11-29:evening",
@@ -1689,13 +1689,13 @@
       },
       {
         "index": 19,
-        "original_title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+        "original_title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
         "headline": "Google and Molecule.one use AI to discover chemical reactions",
         "summary": "The collaboration successfully automated the discovery of a commercially viable chemical reaction, accelerating potential breakthroughs in drug and material science.",
         "event_rationale": "This is a major research breakthrough in the application of AI to physical sciences, distinct from model releases or policy news.",
         "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
         "source": "TechCrunch",
-        "originalTitle": "New AI-driven chemistry discovery points the way to ‘alien science’"
+        "originalTitle": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019"
       }
     ],
     "slotKey": "2026-11-30:evening",
@@ -1796,13 +1796,13 @@
       },
       {
         "index": 4,
-        "original_title": "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research",
+        "original_title": "Jeff Dean\u2019s Discovery Loop raises $1.2B seed round to accelerate scientific research",
         "headline": "Discovery Loop raises $1.2 billion for scientific AI research",
         "summary": "Led by a former Google executive, the startup secured massive funding to apply artificial intelligence to complex scientific discovery.",
         "event_rationale": "This is a major funding event for an AI-focused research startup, distinct from infrastructure or model release news.",
         "link": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
         "source": "SiliconANGLE",
-        "originalTitle": "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research"
+        "originalTitle": "Jeff Dean\u2019s Discovery Loop raises $1.2B seed round to accelerate scientific research"
       },
       {
         "index": 27,
@@ -1942,13 +1942,13 @@
     "stories": [
       {
         "index": 6,
-        "original_title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+        "original_title": "Alibaba\u2019s Qwen3.8-27B becomes Hugging Face\u2019s most-liked model",
         "headline": "Alibaba Qwen open-source model gains top ranking on Hugging Face",
         "summary": "The model now holds the most-liked status on the platform, reflecting a shift toward high-performance open-source Chinese AI.",
         "event_rationale": "This covers a significant shift in the open-source AI ecosystem where a non-US model has achieved the highest community engagement on the industry's primary model repository.",
         "link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
         "source": "The Decoder",
-        "originalTitle": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model"
+        "originalTitle": "Alibaba\u2019s Qwen3.8-27B becomes Hugging Face\u2019s most-liked model"
       },
       {
         "index": 7,
@@ -2001,13 +2001,13 @@
       },
       {
         "index": 19,
-        "original_title": "DoorDash systems were hacked using ‘automated AI tools’",
+        "original_title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
         "headline": "DoorDash reports data breach involving automated AI tools",
         "summary": "Hackers utilized automated AI systems to bypass security and access user contact information in a recent cyberattack.",
         "event_rationale": "This is a notable deployment of AI in a malicious context, specifically highlighting the use of automation in large-scale data breaches.",
         "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
         "source": "The Verge",
-        "originalTitle": "DoorDash systems were hacked using ‘automated AI tools’"
+        "originalTitle": "DoorDash systems were hacked using \u2018automated AI tools\u2019"
       }
     ],
     "slotKey": "2026-12-05:morning",
@@ -2020,13 +2020,13 @@
     "stories": [
       {
         "index": 4,
-        "original_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "original_title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
         "headline": "OpenAI reaches $50 billion in annualized revenue",
         "summary": "Quarterly sales stagnated partly due to billing issues with two new frontier models.",
         "event_rationale": "This covers OpenAI's financial performance metrics, distinct from general funding rounds or product releases.",
         "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
         "source": "TechCrunch",
-        "originalTitle": "OpenAI’s annualized revenue reportedly hovers at $50B"
+        "originalTitle": "OpenAI\u2019s annualized revenue reportedly hovers at $50B"
       },
       {
         "index": 6,
@@ -2059,13 +2059,13 @@
     "stories": [
       {
         "index": 3,
-        "original_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "original_title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
         "headline": "YouTube eliminates subscription payouts for fully AI-generated music",
         "summary": "The platform stopped paying creators from subscription pools for tracks created entirely by artificial intelligence models.",
         "event_rationale": "Covers YouTube's new monetization policy for AI-generated music, distinct from all previously posted AI policy and streaming events.",
         "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
         "source": "TechCrunch",
-        "originalTitle": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
+        "originalTitle": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts"
       },
       {
         "index": 6,
@@ -2083,7 +2083,7 @@
         "summary": "The companies issued a statement reassuring federal agencies that recent security research poses no immediate danger.",
         "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
         "source": "TechCrunch",
-        "originalTitle": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+        "originalTitle": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019"
       }
     ],
     "slotKey": "2026-12-05:evening",
@@ -2204,7 +2204,7 @@
     "rejectedReason": "stale reservation cleared"
   },
   "69e4df03-3962-42d5-8d67-c3cffd803d8d": {
-    "status": "reserved",
+    "status": "rejected",
     "reservedAt": "2026-12-18T10:03:30.062Z",
     "stories": [
       {
@@ -2238,6 +2238,8 @@
         "originalTitle": "Infinity announces Ignition: a universal model compiler for any AI chip"
       }
     ],
-    "slotKey": "2026-12-18:morning"
+    "slotKey": "2026-12-18:morning",
+    "rejectedAt": "2026-12-21T07:08:49.709460Z",
+    "rejectedReason": "stale reservation cleared"
   }
 }

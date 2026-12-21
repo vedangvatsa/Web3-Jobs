@@ -679,6 +679,7 @@ export async function postToFarcaster(
 // ── LinkedIn / Buffer ──
 
 const BUFFER_GRAPHQL_URL = 'https://api.buffer.com/graphql';
+const verifiedBufferChannels = new Map<string, boolean>();
 
 async function bufferGraphqlRequest(
   token: string,
@@ -696,7 +697,9 @@ async function bufferGraphqlRequest(
     });
     if (res.ok || (res.status !== 429 && res.status !== 503)) return res;
     last = res;
-    if (attempt + 1 < attempts) await new Promise((resolve) => setTimeout(resolve, sleepMs));
+    const retryAfterSec = Number(res.headers.get('retry-after') || 0);
+    const delayMs = Math.max(retryAfterSec * 1000, sleepMs * (attempt + 1));
+    if (attempt + 1 < attempts) await new Promise((resolve) => setTimeout(resolve, delayMs));
   }
   return last!;
 }
@@ -717,15 +720,19 @@ export async function postToLinkedInBuffer(
     throw new Error('Buffer LinkedIn Channel ID missing (BUFFER_LINKEDIN_CHANNEL_ID)');
   }
 
-  const channelResponse = await bufferGraphqlRequest(token, {
-    query: 'query LinkedInChannel($id: ChannelId!) { channel(input: {id: $id}) { id name service } }',
-    variables: { id: channelId },
-  });
-  if (!channelResponse.ok) throw new Error(`Buffer channel check failed: HTTP ${channelResponse.status}`);
-  const channelData = await channelResponse.json();
-  const channel = channelData.data?.channel;
-  if (channelData.errors?.length || channel?.id !== channelId || channel?.service !== 'linkedin' || channel?.name !== target.name) {
-    throw new Error(`Buffer channel does not match LinkedIn ${target.label}`);
+  const cacheKey = `${channelId}:${target.name}`;
+  if (!verifiedBufferChannels.has(cacheKey)) {
+    const channelResponse = await bufferGraphqlRequest(token, {
+      query: 'query LinkedInChannel($id: ChannelId!) { channel(input: {id: $id}) { id name service } }',
+      variables: { id: channelId },
+    });
+    if (!channelResponse.ok) throw new Error(`Buffer channel check failed: HTTP ${channelResponse.status}`);
+    const channelData = await channelResponse.json();
+    const channel = channelData.data?.channel;
+    if (channelData.errors?.length || channel?.id !== channelId || channel?.service !== 'linkedin' || channel?.name !== target.name) {
+      throw new Error(`Buffer channel does not match LinkedIn ${target.label}`);
+    }
+    verifiedBufferChannels.set(cacheKey, true);
   }
 
   // Pure link post: Buffer passes text containing the link to LinkedIn.
