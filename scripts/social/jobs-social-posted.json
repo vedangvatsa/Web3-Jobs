@@ -340759,6 +340759,47 @@
       "attemptId": "51196c4c-d621-4bcd-8244-c4997b809935",
       "verification": "creating",
       "error": "Employer application unverified: The operation was aborted due to timeout"
+    },
+    {
+      "slug": "sls689",
+      "company": "Akash Network",
+      "title": "Head of Sales",
+      "platform": "linkedin",
+      "postedAt": "2026-12-21T17:11:00.574Z",
+      "expectedText": "Akash Network is hiring Head of Sales: https://hashtagweb3.com/sls689/li",
+      "snapshot": {
+        "id": "1351de71-b38e-445d-b313-72d0dde326fd",
+        "title": "Head of Sales",
+        "company": "Akash Network",
+        "link": "https://jobs.lever.co/AkashNetwork/1351de71-b38e-445d-b313-72d0dde326fd",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Akash Network [AkashNetwork]",
+        "location": "Remote (San Francisco, CA)",
+        "workplaceType": "remote",
+        "department": "Business Development",
+        "active": true,
+        "slug": "sls689"
+      },
+      "payload": {
+        "text": "Akash Network is hiring Head of Sales: https://hashtagweb3.com/sls689/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sls689/li",
+          "title": "Head of Sales at Akash Network | Hashtag Web3",
+          "description": "Join Akash Network as Head of Sales. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sls689.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "c4916f9f-80f1-4f3a-8c60-c5337c13781d",
+      "verification": "creating"
     }
   ]
 }
