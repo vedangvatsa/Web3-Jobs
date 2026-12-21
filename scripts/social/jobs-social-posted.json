@@ -340046,6 +340046,47 @@
       "attemptId": "473f6234-5ca1-4805-9128-59ffcb31a842",
       "verification": "verified",
       "postId": "0xc576616c059062f8592463b4cf2c356a80de11e7"
+    },
+    {
+      "slug": "rec106",
+      "company": "Airtm",
+      "title": "Senior Recruiter",
+      "platform": "linkedin",
+      "postedAt": "2026-12-21T11:08:09.980Z",
+      "expectedText": "Airtm is hiring Senior Recruiter: https://hashtagweb3.com/rec106/li",
+      "snapshot": {
+        "id": "b453c57e-a25d-4e03-a553-3253e5fe96ce",
+        "title": "Senior Recruiter",
+        "company": "Airtm",
+        "link": "https://jobs.lever.co/airtm/b453c57e-a25d-4e03-a553-3253e5fe96ce",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Airtm [airtm]",
+        "location": "Remote (LATAM)",
+        "workplaceType": "remote",
+        "department": "Operations Team",
+        "active": true,
+        "slug": "rec106"
+      },
+      "payload": {
+        "text": "Airtm is hiring Senior Recruiter: https://hashtagweb3.com/rec106/li",
+        "link": {
+          "url": "https://hashtagweb3.com/rec106/li",
+          "title": "Senior Recruiter at Airtm | Hashtag Web3",
+          "description": "Join Airtm as Senior Recruiter. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/rec106.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "c94d8cef-43da-4939-8ed6-4fcb7254e7bb",
+      "verification": "creating"
     }
   ]
 }
