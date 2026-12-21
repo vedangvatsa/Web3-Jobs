@@ -1,21 +1,141 @@
 {
-  "generatedAt": "2026-12-21T11:06:46.254Z",
+  "generatedAt": "2026-12-21T17:09:03.728Z",
   "items": [
     {
-      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-      "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
-      "pubDate": "Mon, 21 Dec 2026 10:37:09 +0000",
+      "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
+      "link": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
+      "pubDate": "Mon, 21 Dec 2026 17:05:02 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.",
+      "source": "The Block"
+    },
+    {
+      "title": "Coinbase Cutting Ties With Third-Party Identity Platform After Vendor Data Breach Hits Customer Info",
+      "link": "https://dailyhodl.com/2026/12/21/coinbase-cutting-ties-with-third-party-identity-platform-after-vendor-data-breach-hits-customer-info/",
+      "pubDate": "Mon, 21 Dec 2026 17:03:21 +0000",
       "creator": "Agent",
-      "contentSnippet": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+      "contentSnippet": "Coinbase has terminated its relationship with third-party identity verification provider Au10tix following a security incident limited to the vendor's...",
+      "source": "Daily Hodl"
+    },
+    {
+      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+      "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 16:48:15 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+      "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+      "pubDate": "Mon, 21 Dec 2026 16:45:59 +0000",
+      "creator": "Krisztian Sandor",
+      "contentSnippet": "The Ethereum treasury's 76-week ether buying spree is over, Lee confirmed to CoinDesk.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Strategy Boosts Weekly Bitcoin Purchases, Accumulating 1,500 BTC for $68,300,000",
+      "link": "https://dailyhodl.com/2026/12/21/strategy-boosts-weekly-bitcoin-purchases-accumulating-1500-btc-for-68300000/",
+      "pubDate": "Mon, 21 Dec 2026 16:37:44 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Strategy Inc tripled its weekly Bitcoin buys to 1,500 coins for $68.3 million during December 14-20, 2026, using proceeds from MSTR stock sales while ...",
+      "source": "Daily Hodl"
+    },
+    {
+      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+      "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+      "pubDate": "Mon, 21 Dec 2026 16:30:54 +0000",
+      "creator": "Kyle Baird",
+      "contentSnippet": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.",
+      "source": "The Block"
+    },
+    {
+      "title": "Wintermute Analyzes Crypto and Macro Trends Amid Pre-Holiday Market Rally",
+      "link": "https://blockchain.news/news/wintermute-crypto-macro-trends-holiday-rally",
+      "pubDate": "Mon, 21 Dec 2026 15:31:46 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Wintermute's latest market update highlights Bitcoin's 2.5% drop and a 5.9% S & P 500 rally driven by AI recovery and macroeconomic shifts. (Read More...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
+      "link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+      "pubDate": "Mon, 21 Dec 2026 14:00:00 +0000",
+      "creator": "Yogita Khatri",
+      "contentSnippet": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+      "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+      "pubDate": "Mon, 21 Dec 2026 13:59:30 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "A new proposal would allow bitcoin holders to keep using today's cheaper digital signatures while keeping quantum-resistant methods in reserve, an app...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Aptos community approves post-quantum signatures with 100% support",
+      "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 13:51:00 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet ad...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+      "pubDate": "Mon, 21 Dec 2026 13:35:36 +0000",
+      "creator": "Tyler Warner",
+      "contentSnippet": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
       "source": "Decrypt"
     },
     {
-      "title": "US Senate confirms four new SEC, CFTC commissioners",
-      "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 21 Dec 2026 10:32:11 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting comm...",
+      "title": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging",
+      "link": "https://dailyhodl.com/2026/12/21/ricchezza-coin-ricz-announces-global-trading-debut-on-biconomy-with-privacy-and-encrypted-wallet-messaging/",
+      "pubDate": "Mon, 21 Dec 2026 13:08:32 +0000",
+      "creator": "Chainwire",
+      "contentSnippet": "Panama City, Panama, 21st December 2026, Chainwire\nThe post Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypte...",
+      "source": "Daily Hodl"
+    },
+    {
+      "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+      "pubDate": "Mon, 21 Dec 2026 13:01:10 +0000",
+      "creator": "Brian Danga",
+      "contentSnippet": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
+      "source": "The Block"
+    },
+    {
+      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+      "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+      "pubDate": "Mon, 21 Dec 2026 12:49:28 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+      "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+      "pubDate": "Mon, 21 Dec 2026 12:48:18 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 12:14:52 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
+      "link": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+      "pubDate": "Mon, 21 Dec 2026 12:02:08 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Crypto’s days of token launches and hype-driven trading may be winding down as biggest industry participants pivot toward real-world financial product...",
+      "source": "Coindesk"
     },
     {
       "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
@@ -24,6 +144,14 @@
       "creator": "Zoltan Vardai",
       "contentSnippet": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
       "source": "Cointelegraph"
+    },
+    {
+      "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+      "pubDate": "Mon, 21 Dec 2026 10:02:30 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Following a dramatic run higher in recent days, Anthropic fell sharply on Monday upon its official inclusion in the Nasdaq-100.",
+      "source": "Coindesk"
     },
     {
       "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
@@ -47,14 +175,6 @@
       "pubDate": "Mon, 21 Dec 2026 08:26:17 +0000",
       "creator": "Timmy Shen",
       "contentSnippet": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
-      "source": "The Block"
-    },
-    {
-      "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
-      "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
-      "pubDate": "Mon, 21 Dec 2026 06:59:40 +0000",
-      "creator": "Timmy Shen",
-      "contentSnippet": "The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access.",
       "source": "The Block"
     },
     {
@@ -154,14 +274,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-      "pubDate": "Sat, 19 Dec 2026 23:08:53 +0000",
-      "creator": "Zack Abrams",
-      "contentSnippet": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
-      "source": "The Block"
-    },
-    {
       "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
       "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
       "pubDate": "Sat, 19 Dec 2026 21:47:34 +0000",
@@ -207,14 +319,6 @@
       "pubDate": "Sat, 19 Dec 2026 12:39:00 +0000",
       "creator": "Francisco Rodrigues",
       "contentSnippet": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-      "pubDate": "Fri, 18 Dec 2026 23:42:28 +0000",
-      "creator": "Nikhilesh De",
-      "contentSnippet": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud.",
       "source": "Coindesk"
     },
     {
@@ -290,52 +394,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-      "pubDate": "Fri, 18 Dec 2026 19:02:37 +0000",
-      "creator": "Will Canny",
-      "contentSnippet": "Strijers will report directly to CEO Brian Armstrong as Coinbase moves the exchange out of its institutional division. Two senior executives have also...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
-      "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-      "pubDate": "Fri, 18 Dec 2026 18:06:12 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a \"serial liar.\" USD1 supply has fallen ~51% in two months.",
-      "source": "The Block"
-    },
-    {
-      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-      "pubDate": "Fri, 18 Dec 2026 17:52:03 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affe...",
-      "source": "Decrypt"
-    },
-    {
       "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
       "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 18 Dec 2026 17:40:44 +0000",
       "creator": "Jona Jaupi",
       "contentSnippet": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-      "pubDate": "Fri, 18 Dec 2026 16:53:55 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.",
-      "source": "The Block"
-    },
-    {
-      "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
-      "link": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
-      "pubDate": "Fri, 18 Dec 2026 14:00:00 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "Standard Chartered's Geoffrey Kendrick maintained his bullish view on Arbitrum despite recently slashing his bitcoin price forecasts.",
-      "source": "The Block"
     },
     {
       "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
@@ -354,14 +418,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Bitcoin’s year in summary: More pain, less gain",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-      "pubDate": "Fri, 18 Dec 2026 12:22:40 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Your day-ahead look for Dec. 18, 2026",
-      "source": "Coindesk"
-    },
-    {
       "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
       "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 18 Dec 2026 12:00:07 +0000",
@@ -370,28 +426,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
-      "pubDate": "Fri, 18 Dec 2026 11:17:06 +0000",
-      "creator": "Danny Park",
-      "contentSnippet": "Existing tax reporting requirements have hindered efforts to make trust-based yen stablecoins freely transferable between external wallets.",
-      "source": "The Block"
-    },
-    {
       "title": "OKX credits regulated derivatives for its European volume surge",
       "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 18 Dec 2026 11:03:17 +0000",
       "creator": "Helen Partz",
       "contentSnippet": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
-      "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
-      "pubDate": "Fri, 18 Dec 2026 10:42:08 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.",
-      "source": "The Block"
     },
     {
       "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
@@ -410,44 +450,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 18 Dec 2026 01:45:14 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 18 Dec 2026 00:18:02 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exp...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-      "pubDate": "Thu, 17 Dec 2026 22:59:41 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing wa...",
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "pubDate": "Thu, 17 Dec 2026 22:41:13 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows ...",
       "source": "Decrypt"
-    },
-    {
-      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 21:44:08 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical ...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Japan’s megabanks near stablecoin trading approval: Report",
-      "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 20:55:43 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2...",
-      "source": "Cointelegraph"
     },
     {
       "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -527,30 +535,6 @@
       "pubDate": "Wed, 16 Dec 2026 13:01:02 +0000",
       "creator": "Staff",
       "contentSnippet": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. ...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-      "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-      "pubDate": "Tue, 15 Dec 2026 18:46:03 +0000",
-      "creator": "Staff",
-      "contentSnippet": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-      "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
-      "pubDate": "Tue, 15 Dec 2026 18:16:03 +0000",
-      "creator": "Staff",
-      "contentSnippet": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admiss...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-      "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-      "pubDate": "Tue, 15 Dec 2026 17:29:27 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
       "source": "Decrypt"
     },
     {
