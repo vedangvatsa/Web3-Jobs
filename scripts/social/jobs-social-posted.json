@@ -341146,7 +341146,8 @@
       },
       "account": "channel:developers",
       "attemptId": "77d98a28-3096-4287-9cd3-04c38b49f316",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x982fad4b59f1f67aef2e45b40847990f657e412d"
     }
   ]
 }
