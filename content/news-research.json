@@ -311656,7 +311656,31 @@
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 0,
       "expiresAt": "2026-12-23T11:53:00.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "articleSlug": "msquantum",
+      "draftProgress": {
+        "id": "5b771ceff9610e58948b",
+        "day": "2026-12-21",
+        "articleSlug": "msquantum",
+        "note": "Read Microsoft Security Blog, CNBC and Cointelegraph. Primary source and two independent outlets verified; drafting and image pending.",
+        "sourceChecks": [
+          {
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-21T08:03:41.573Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "bde3854aabddc769b920": {
       "source": "The Defiant",
@@ -607911,7 +607935,9 @@
       },
       "validationErrors": [
         "Source link HTTP 403: https://farside.co.uk/btc/",
-        "Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/"
+        "Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+        "Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
+        "Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/"
       ]
     }
   }
