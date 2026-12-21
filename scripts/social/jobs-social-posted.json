@@ -337812,7 +337812,8 @@
         "link_attachment": "https://hashtagweb3.com/infra113/th"
       },
       "attemptId": "d7e079c4-d6fe-4291-8b9d-8b2681ce6350",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 20-Dec-26 17:43:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AUdKFEoifmKbfIuyrdV7q0B\"}"
     }
   ]
 }
