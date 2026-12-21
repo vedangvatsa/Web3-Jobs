@@ -338334,7 +338334,8 @@
       },
       "account": "channel:ai",
       "attemptId": "9a164081-067e-4f36-8429-01260b0ecd0c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x24b713a8f89ea272582ffbf0db44684fede12b7b"
     }
   ]
 }
