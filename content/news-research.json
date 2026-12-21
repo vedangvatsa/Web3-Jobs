@@ -308334,9 +308334,9 @@
         "Cointelegraph"
       ],
       "id": "58ae7ccf4c849d88f7be",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T19:09:13.000Z",
       "lastSeenAt": "2026-12-19T02:02:06.850Z",
       "articleSlug": "sharebridge",
@@ -308358,7 +308358,25 @@
         "updatedAt": "2026-12-21T08:14:22.450Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the SEC no-action letter dated Dec. 18, the Equiniti/Bullish press release and Cointelegraph reporting; figures, quotes and timing cross-checked. Article passes quality and formatting audits with a self-hosted Wikimedia image.",
+      "sourceChecks": [
+        {
+          "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826",
+          "outcome": "read"
+        },
+        {
+          "url": "https://equiniti.com/us/insights/news-releases/equiniti-and-bullish-announce-first-ever-facility-for-real-time-conversion-of-traditional-shares-to-digital-shares/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T08:27:20.351Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "6afb11d680f5cb1e57c3": {
       "source": "The Defiant",
@@ -607469,6 +607487,27 @@
           ],
           "reviewedAt": "2026-12-21T08:12:47.131Z",
           "articleSlug": "codexstudy"
+        },
+        "58ae7ccf4c849d88f7be": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the SEC no-action letter dated Dec. 18, the Equiniti/Bullish press release and Cointelegraph reporting; figures, quotes and timing cross-checked. Article passes quality and formatting audits with a self-hosted Wikimedia image.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826",
+              "outcome": "read"
+            },
+            {
+              "url": "https://equiniti.com/us/insights/news-releases/equiniti-and-bullish-announce-first-ever-facility-for-real-time-conversion-of-traditional-shares-to-digital-shares/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:27:20.351Z",
+          "articleSlug": "sharebridge"
         }
       },
       "baselineSlugs": [
