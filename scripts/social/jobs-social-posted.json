@@ -341290,7 +341290,8 @@
       },
       "account": "channel:ethereum",
       "attemptId": "6958ccf1-dd01-4455-83f8-f457888653d6",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: The operation was aborted due to timeout"
     }
   ]
 }
