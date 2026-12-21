@@ -2278,5 +2278,42 @@
     "slotKey": "2026-12-21:morning",
     "messageId": 193680,
     "sentAt": "2026-12-21T11:10:35.646Z"
+  },
+  "75f58bfb-1cbc-412a-b82e-7a97e8064086": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T17:10:38.665Z",
+    "stories": [
+      {
+        "index": 19,
+        "original_title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+        "headline": "Prime Intellect releases 284B parameter open-weight agent model",
+        "summary": "The INTELLECT-4 model uses a mixture-of-experts architecture designed specifically for recursive language tasks and autonomous agent workflows.",
+        "event_rationale": "This covers the release of a significant new open-weight model architecture, distinct from previous model releases mentioned.",
+        "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+        "source": "MarkTechPost",
+        "originalTitle": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model"
+      },
+      {
+        "index": 27,
+        "original_title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+        "headline": "Meta integrates AI chat data into advertising systems",
+        "summary": "Meta now uses conversations from its Muse AI agent to generate personalized ad targeting profiles across its social platforms.",
+        "event_rationale": "This describes a major industry shift in how AI-user interaction data is being monetized for advertising, distinct from other infrastructure or model news.",
+        "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+        "source": "The Decoder",
+        "originalTitle": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads"
+      },
+      {
+        "index": 30,
+        "original_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "headline": "FAA air traffic control AI system faces operational criticism",
+        "summary": "A whistleblower reports that the new SMART AI tool is causing confusion and operational friction for air traffic controllers.",
+        "event_rationale": "This covers a notable deployment of AI in critical infrastructure, distinct from the other selected stories regarding model releases and advertising data.",
+        "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "source": "TechCrunch",
+        "originalTitle": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
+      }
+    ],
+    "slotKey": "2026-12-21:afternoon"
   }
 }
