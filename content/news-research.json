@@ -311383,9 +311383,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "92edd903145ef5ecaca9",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-23T20:18:46.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
       "articleSlug": "benji",
@@ -311403,7 +311403,25 @@
         "updatedAt": "2026-12-21T07:54:47.665Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the tZERO Dec. 17 release, the fund prospectus and CryptoSlate's report. Verified the distributor role, token-to-share ratio, transfer rules, redemption timing and holiday schedule. Image reused from verified Wikimedia Franklin Templeton office photo.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1786958/000165558926000970/c485bpos.htm",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T08:01:19.329Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "a07f6d0f3d04d5188b44": {
       "source": "The Defiant",
@@ -607155,6 +607173,27 @@
             }
           ],
           "reviewedAt": "2026-12-21T07:54:32.453Z"
+        },
+        "92edd903145ef5ecaca9": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the tZERO Dec. 17 release, the fund prospectus and CryptoSlate's report. Verified the distributor role, token-to-share ratio, transfer rules, redemption timing and holiday schedule. Image reused from verified Wikimedia Franklin Templeton office photo.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1786958/000165558926000970/c485bpos.htm",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:01:19.329Z",
+          "articleSlug": "benji"
         }
       },
       "baselineSlugs": [
