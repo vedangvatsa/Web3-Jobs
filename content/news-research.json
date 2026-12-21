@@ -311019,11 +311019,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "21a0dce79cc7dbd4ed85",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-23T17:18:17.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate piece is labeled Analysis and compares simulated swap quotes from existing Uniswap Base and XRPL pools on Dec. 20; no launch, vote, filing or other concrete development.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:46:23.372Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "392490cc75e012df2786": {
       "source": "CryptoSlate",
@@ -606964,6 +606974,18 @@
             }
           ],
           "reviewedAt": "2026-12-21T07:46:12.421Z"
+        },
+        "21a0dce79cc7dbd4ed85": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate piece is labeled Analysis and compares simulated swap quotes from existing Uniswap Base and XRPL pools on Dec. 20; no launch, vote, filing or other concrete development.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:46:23.372Z"
         }
       },
       "baselineSlugs": [
