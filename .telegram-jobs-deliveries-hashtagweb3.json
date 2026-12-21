@@ -11829,5 +11829,129 @@
     "slotKey": "2026-12-20:evening",
     "messageId": 156825,
     "sentAt": "2026-12-20T22:41:54.237Z"
+  },
+  "34ca95aa-c6a4-4f4b-87b7-79e88da2752d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T11:07:09.315Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5077757101",
+          "title": "Compliance Manager",
+          "company": "StraitsX",
+          "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5077757101",
+          "date": "2026-12-13T22:53:10-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: StraitsX [straitsx]",
+          "location": "Singapore",
+          "department": "STX - Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp385"
+        },
+        "key": "5077757101",
+        "slug": "cmp385",
+        "url": "https://hashtagweb3.com/cmp385?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "StraitsX",
+        "title": "Compliance Manager"
+      },
+      {
+        "snapshot": {
+          "id": "98a9b4da265d",
+          "title": "Government Relations Associate Director",
+          "company": "Bitdeer",
+          "link": "https://bitdeer.breezy.hr/p/98a9b4da265d-government-relations-associate-director",
+          "date": "2026-12-09",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Bitdeer [bitdeer]",
+          "location": "Cyberjaya, MY",
+          "isRemote": false,
+          "department": "Comms & GR",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://bitdeer.breezy.hr/p/98a9b4da265d-government-relation-specialist-manager",
+            "checkedAt": "2026-12-17T01:05:15.273Z",
+            "bodySha256": "cde9b837afcfd25681cdd5e56da8c0034640b262167b9f6156d9978010ec27e7",
+            "provider": "breezy",
+            "datePosted": "2026-12-09"
+          },
+          "slug": "mgr531"
+        },
+        "key": "98a9b4da265d",
+        "slug": "mgr531",
+        "url": "https://hashtagweb3.com/mgr531?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitdeer",
+        "title": "Government Relations Associate Director"
+      },
+      {
+        "snapshot": {
+          "id": "dc9f0b66-0443-440d-8e21-0989025088b5",
+          "title": "Governance, Risk & Compliance Lead",
+          "company": "Tools for Humanity",
+          "link": "https://jobs.ashbyhq.com/Tools%20for%20Humanity/dc9f0b66-0443-440d-8e21-0989025088b5",
+          "date": "2026-12-03T16:50:39.167+00:00",
+          "source": "Ashby: Tools for Humanity [Tools for Humanity]",
+          "location": "Munich",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp232"
+        },
+        "key": "dc9f0b66-0443-440d-8e21-0989025088b5",
+        "slug": "cmp232",
+        "url": "https://hashtagweb3.com/cmp232?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Tools for Humanity",
+        "title": "Governance, Risk & Compliance Lead"
+      },
+      {
+        "snapshot": {
+          "id": "4761840005",
+          "title": "Accounting Intern - Summer 2027",
+          "company": "DV Trading",
+          "link": "https://job-boards.greenhouse.io/dvtrading/jobs/4761840005",
+          "date": "2026-12-08T13:52:42-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DV Trading [dvtrading]",
+          "location": "Chicago",
+          "department": "Accounting",
+          "active": true,
+          "salary": "$30 – $35/hr",
+          "dateVerified": true,
+          "slug": "sls598"
+        },
+        "key": "4761840005",
+        "slug": "sls598",
+        "url": "https://hashtagweb3.com/sls598?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DV Trading",
+        "title": "Accounting Intern"
+      },
+      {
+        "snapshot": {
+          "id": "8486956",
+          "title": "GTM Business Operations, Manager",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8486956",
+          "date": "2026-12-16T11:54:38-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Chicago, Remote",
+          "department": "1520 Sales Operations (SS&O)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops398"
+        },
+        "key": "8486956",
+        "slug": "ops398",
+        "url": "https://hashtagweb3.com/ops398?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "GTM Business Operations"
+      }
+    ],
+    "message": "- StraitsX is hiring <a href=\"https://hashtagweb3.com/cmp385?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Manager</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/mgr531?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Government Relations Associate Director</a>\n- Tools for Humanity is hiring <a href=\"https://hashtagweb3.com/cmp232?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Governance, Risk &amp; Compliance Lead</a>\n- DV Trading is hiring <a href=\"https://hashtagweb3.com/sls598?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Accounting Intern</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/ops398?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">GTM Business Operations, Manager</a>",
+    "slotKey": "2026-12-21:morning"
   }
 }
