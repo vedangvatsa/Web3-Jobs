@@ -306160,11 +306160,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "037baa6ad4f66f00a01e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 0,
       "expiresAt": "2026-12-21T04:43:46.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-21T07:27:48.598Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-21"
     },
     "319dbcd9c58272d03bd6": {
       "source": "The Defiant",
@@ -306547,11 +306553,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "071fe85d01cef4155bac",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 0,
       "expiresAt": "2026-12-21T03:13:29.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-21T07:27:48.598Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-21"
     },
     "722ec19869db1870cbbe": {
       "source": "CryptoSlate",
@@ -307354,11 +307366,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "56f4429fc6d2e2961a07",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 0,
       "expiresAt": "2026-12-21T07:24:15.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-21T07:27:48.598Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-21"
     },
     "03012768ef3cd4b81ac5": {
       "source": "The Defiant",
@@ -307375,11 +307393,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "03012768ef3cd4b81ac5",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 0,
       "expiresAt": "2026-12-21T07:17:31.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-21T07:27:48.598Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-21"
     },
     "abd04bd0462268c5f3d4": {
       "source": "CryptoSlate",
@@ -308811,11 +308835,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "a4d53b82ef24c0f67583",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 0,
       "expiresAt": "2026-12-21T06:23:41.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-21T07:27:48.598Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-21"
     },
     "9f41e0dd9966baa1e73f": {
       "source": "Bitcoin Magazine",
@@ -605950,6 +605980,46 @@
             "Find independent reporting confirming the event in: Could Marco Rubio Be a Better Crypto President Than Trump in 2029?",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "037baa6ad4f66f00a01e": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-21T07:27:48.598Z",
+          "automatic": true
+        },
+        "071fe85d01cef4155bac": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-21T07:27:48.598Z",
+          "automatic": true
+        },
+        "56f4429fc6d2e2961a07": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-21T07:27:48.598Z",
+          "automatic": true
+        },
+        "03012768ef3cd4b81ac5": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-21T07:27:48.598Z",
+          "automatic": true
+        },
+        "a4d53b82ef24c0f67583": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-21T07:27:48.598Z",
+          "automatic": true
         }
       },
       "baselineSlugs": [
@@ -606601,8 +606671,7 @@
         ],
         "total": 41,
         "checkedAt": "2026-12-21T01:57:34.725Z"
-      },
-      "validationErrors": []
+      }
     }
   }
 }
