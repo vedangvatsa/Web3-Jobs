@@ -11955,5 +11955,130 @@
     "slotKey": "2026-12-21:morning",
     "messageId": 156830,
     "sentAt": "2026-12-21T11:07:13.790Z"
+  },
+  "9d0694bb-639d-4cbb-a1f4-a6894a6ba325": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T17:09:19.847Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8219479003",
+          "title": "Senior Product Designer, Growth",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8219479003",
+          "date": "2026-11-30T11:42:25-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Hong Kong",
+          "department": "Product Design",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm482"
+        },
+        "key": "8219479003",
+        "slug": "pm482",
+        "url": "https://hashtagweb3.com/pm482?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Senior Product Designer"
+      },
+      {
+        "snapshot": {
+          "id": "4735159006",
+          "title": "Sales Engineer",
+          "company": "Fireblocks",
+          "link": "https://www.fireblocks.com/careers/position?gh_jid=4735159006",
+          "date": "2026-12-14T11:47:50-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Fireblocks [fireblocks]",
+          "location": "New York",
+          "department": "Sales",
+          "active": true,
+          "salary": "$141k – $194.5k/yr",
+          "dateVerified": true,
+          "slug": "eng1235"
+        },
+        "key": "4735159006",
+        "slug": "eng1235",
+        "url": "https://hashtagweb3.com/eng1235?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fireblocks",
+        "title": "Sales Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "daaa1d43f5f8",
+          "title": "AI Infrastructure Facility Director/Lead",
+          "company": "Bitdeer",
+          "link": "https://bitdeer.breezy.hr/p/daaa1d43f5f8-ai-infrastructure-facility-director-lead",
+          "date": "2026-11-30",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Bitdeer [bitdeer]",
+          "location": "Remote (Austin, TX)",
+          "isRemote": true,
+          "department": "AI Cloud",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://bitdeer.breezy.hr/p/daaa1d43f5f8-ai-infrastructure-facility-director-lead",
+            "checkedAt": "2026-12-01T00:18:00.816Z",
+            "bodySha256": "15ac8101f62ebc8dabb394c94b6843a0176cc100280aeceacc3457450af487cc",
+            "provider": "breezy",
+            "datePosted": "2026-11-30"
+          },
+          "slug": "infra104"
+        },
+        "key": "daaa1d43f5f8",
+        "slug": "infra104",
+        "url": "https://hashtagweb3.com/infra104?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitdeer",
+        "title": "AI Infrastructure Facility Director/Lead"
+      },
+      {
+        "snapshot": {
+          "id": "1e50965a-1edc-4b0a-b067-abda36650133",
+          "title": "Commercial Counsel",
+          "company": "Kalshi",
+          "link": "https://jobs.ashbyhq.com/kalshi/1e50965a-1edc-4b0a-b067-abda36650133",
+          "date": "2026-11-25T19:02:25.993+00:00",
+          "source": "Ashby: Kalshi [kalshi]",
+          "location": "New York Office",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Legal",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cc12"
+        },
+        "key": "1e50965a-1edc-4b0a-b067-abda36650133",
+        "slug": "cc12",
+        "url": "https://hashtagweb3.com/cc12?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kalshi",
+        "title": "Commercial Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "53378888-998f-4e23-9971-ac68a3a78c3e",
+          "title": "Payroll Specialist, USA & EMEA (12 month FTC)",
+          "company": "MoonPay",
+          "link": "https://jobs.lever.co/moonpay/53378888-998f-4e23-9971-ac68a3a78c3e",
+          "date": "2026-12-11",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: MoonPay [moonpay]",
+          "location": "Portugal - Remote",
+          "workplaceType": "remote",
+          "department": "People",
+          "active": true,
+          "slug": "ps1m"
+        },
+        "key": "53378888-998f-4e23-9971-ac68a3a78c3e",
+        "slug": "ps1m",
+        "url": "https://hashtagweb3.com/ps1m?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "MoonPay",
+        "title": "Payroll Specialist"
+      }
+    ],
+    "message": "- OKX is hiring <a href=\"https://hashtagweb3.com/pm482?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Designer, Growth</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/eng1235?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Engineer</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/infra104?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Infrastructure Facility Director</a>\n- Kalshi is hiring <a href=\"https://hashtagweb3.com/cc12?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Commercial Counsel</a>\n- MoonPay is hiring <a href=\"https://hashtagweb3.com/ps1m?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Payroll Specialist</a>",
+    "slotKey": "2026-12-21:afternoon"
   }
 }
