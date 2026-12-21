@@ -339188,6 +339188,41 @@
       "attemptId": "9533f581-ce7d-408b-85e5-23add1a38310",
       "verification": "verified",
       "postId": "0x7a7270c4b7b753baeaf920237508c5391e1ba7ae"
+    },
+    {
+      "slug": "cmp343",
+      "company": "Coins.ph",
+      "title": "Senior Legal Counsel",
+      "platform": "farcaster",
+      "postedAt": "2026-12-21T01:49:42.421Z",
+      "expectedText": "Coins​.ph is hiring Senior Legal Counsel\n\nhttps://hashtagweb3.com/cmp343/fc",
+      "snapshot": {
+        "id": "546bc467-66a5-466c-9e88-af5467305f70",
+        "title": "Senior Legal Counsel",
+        "company": "Coins.ph",
+        "link": "https://jobs.lever.co/coins/546bc467-66a5-466c-9e88-af5467305f70",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Coins.ph [coins]",
+        "location": "Hybrid (Taguig City, Metro Manila, Philippines)",
+        "workplaceType": "hybrid",
+        "department": "Legal",
+        "active": true,
+        "slug": "cmp343"
+      },
+      "payload": {
+        "text": "Coins​.ph is hiring Senior Legal Counsel\n\nhttps://hashtagweb3.com/cmp343/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/cmp343/fc"
+          }
+        ],
+        "channel_id": "design"
+      },
+      "account": "channel:design",
+      "attemptId": "03bf4629-b2a3-40ef-8686-01d07cf93702",
+      "verification": "creating"
     }
   ]
 }
