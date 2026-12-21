@@ -339224,6 +339224,47 @@
       "attemptId": "03bf4629-b2a3-40ef-8686-01d07cf93702",
       "verification": "verified",
       "postId": "0x101cf9a2a247a2fa7c14c424f4d1ef2dc305a2a5"
+    },
+    {
+      "slug": "cmp343",
+      "company": "Coins.ph",
+      "title": "Senior Legal Counsel",
+      "platform": "linkedin",
+      "postedAt": "2026-12-21T01:49:42.421Z",
+      "expectedText": "Coins​.ph is hiring Senior Legal Counsel: https://hashtagweb3.com/cmp343/li",
+      "snapshot": {
+        "id": "546bc467-66a5-466c-9e88-af5467305f70",
+        "title": "Senior Legal Counsel",
+        "company": "Coins.ph",
+        "link": "https://jobs.lever.co/coins/546bc467-66a5-466c-9e88-af5467305f70",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Coins.ph [coins]",
+        "location": "Hybrid (Taguig City, Metro Manila, Philippines)",
+        "workplaceType": "hybrid",
+        "department": "Legal",
+        "active": true,
+        "slug": "cmp343"
+      },
+      "payload": {
+        "text": "Coins​.ph is hiring Senior Legal Counsel: https://hashtagweb3.com/cmp343/li",
+        "link": {
+          "url": "https://hashtagweb3.com/cmp343/li",
+          "title": "Senior Legal Counsel at Coins.ph | Hashtag Web3",
+          "description": "Join Coins.ph as Senior Legal Counsel. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/cmp343.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "90fd5e12-1604-4184-b599-9543c520b6d1",
+      "verification": "creating"
     }
   ]
 }
