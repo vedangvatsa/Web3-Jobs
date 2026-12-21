@@ -307076,9 +307076,9 @@
         "Unchained"
       ],
       "id": "b5ed9bd7d911d614f312",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T16:55:00.000Z",
       "lastSeenAt": "2026-12-20T01:47:07.664Z",
       "articleSlug": "waystone",
@@ -307108,7 +307108,33 @@
         "updatedAt": "2026-12-21T08:09:58.130Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Waystone against the Delving Bitcoin proposal, Unchained, Decrypt and Bitcoin Magazine. Draft and hero image pass local quality and formatting audits. The Defiant link returned HTTP 403.",
+      "sourceChecks": [
+        {
+          "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/bitcoin-cryptography-upgrade-sheds-tripwire-in-waystone-rewrite/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/security/hashstone-challenges-waystone-on-bitcoin-wallet-choice",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-21T08:11:23.743Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "1253484a9aaab4bb1e0f": {
       "source": "The Block",
@@ -607324,6 +607350,35 @@
           ],
           "reviewedAt": "2026-12-21T08:09:38.913Z",
           "articleSlug": "msquantum"
+        },
+        "b5ed9bd7d911d614f312": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Waystone against the Delving Bitcoin proposal, Unchained, Decrypt and Bitcoin Magazine. Draft and hero image pass local quality and formatting audits. The Defiant link returned HTTP 403.",
+          "sourceChecks": [
+            {
+              "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/bitcoin-cryptography-upgrade-sheds-tripwire-in-waystone-rewrite/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/security/hashstone-challenges-waystone-on-bitcoin-wallet-choice",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:11:23.743Z",
+          "articleSlug": "waystone"
         }
       },
       "baselineSlugs": [
