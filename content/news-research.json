@@ -311050,11 +311050,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "392490cc75e012df2786",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-23T15:00:50.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "reason": "price-chatter",
+      "note": "CryptoSlate Price Watch item tracks Bitcoin falling below $47,000 and spot taker flows on Dec. 20; market price movement and flow analysis, no concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:46:33.757Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "3656e8fec1b3325de73a": {
       "source": "BeInCrypto",
@@ -606986,6 +606996,18 @@
             }
           ],
           "reviewedAt": "2026-12-21T07:46:23.372Z"
+        },
+        "392490cc75e012df2786": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "CryptoSlate Price Watch item tracks Bitcoin falling below $47,000 and spot taker flows on Dec. 20; market price movement and flow analysis, no concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:46:33.757Z"
         }
       },
       "baselineSlugs": [
