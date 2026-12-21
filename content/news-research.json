@@ -310988,11 +310988,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "0829b62e6f4314c80510",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-23T18:18:22.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate piece is an explainer of France's existing DAC8 implementing decree and its 60-day/reminder blocking mechanics, not a new dated development; no fresh event to report.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:46:12.421Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "21a0dce79cc7dbd4ed85": {
       "source": "CryptoSlate",
@@ -606942,6 +606952,18 @@
             }
           ],
           "reviewedAt": "2026-12-21T07:45:32.476Z"
+        },
+        "0829b62e6f4314c80510": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate piece is an explainer of France's existing DAC8 implementing decree and its 60-day/reminder blocking mechanics, not a new dated development; no fresh event to report.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:46:12.421Z"
         }
       },
       "baselineSlugs": [
