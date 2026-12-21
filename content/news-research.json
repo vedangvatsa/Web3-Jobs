@@ -309096,9 +309096,9 @@
         "The Defiant"
       ],
       "id": "d994a6fd70b8efebe59c",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T11:17:06.000Z",
       "lastSeenAt": "2026-12-19T02:02:06.850Z",
       "articleSlug": "japantaxtrust",
@@ -309124,7 +309124,33 @@
         "updatedAt": "2026-12-21T08:29:03.992Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the LDP FY2027 tax outline PDF, CoinShark and Cryptoeconomics coverage. Both independent outlets and the primary policy document match on the beneficiary reporting exemption, Jan. 1, 2027 trigger and pending Diet legislation.",
+      "sourceChecks": [
+        {
+          "url": "https://storage2.jimin.jp/pdf/news/policy/214884_1.pdf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thecoinshark.com/policy-and-regulation/japan-tax-outline-drops-trust-stablecoin-holder-reports",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoeconomics.com/news/japan-tax-outline-trust-type-stablecoins-holder-reports/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/converge/regulation/japan-proposes-dropping-a-tax-filing-for-stablecoin-trusts",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-21T08:42:19.340Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "0a0f40cd10b1d9100a73": {
       "source": "Cointelegraph",
@@ -309274,11 +309300,34 @@
         "Cointelegraph"
       ],
       "id": "07756ffcd658ee4010e6",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T07:52:10.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "verified-event",
+      "note": "Read Cointelegraph and BBC reports on the BOJ decision. Both confirm the 25 basis point hike to 1.5%, the 7-2 vote, third hike of 2026 and highest rate since 1995.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-21T08:42:19.341Z",
+      "articleSlug": "bojrate",
+      "lastReviewedDay": "2026-12-21"
     },
     "af74b624ed233571388c": {
       "source": "The Defiant",
@@ -607605,6 +607654,60 @@
           "retrySearches": [
             "Find a readable primary announcement from 3Jane or Re about USD3 weekly auction redemptions, plus independent reporting confirming the mechanism and dates"
           ]
+        },
+        "d994a6fd70b8efebe59c": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the LDP FY2027 tax outline PDF, CoinShark and Cryptoeconomics coverage. Both independent outlets and the primary policy document match on the beneficiary reporting exemption, Jan. 1, 2027 trigger and pending Diet legislation.",
+          "sourceChecks": [
+            {
+              "url": "https://storage2.jimin.jp/pdf/news/policy/214884_1.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thecoinshark.com/policy-and-regulation/japan-tax-outline-drops-trust-stablecoin-holder-reports",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoeconomics.com/news/japan-tax-outline-trust-type-stablecoins-holder-reports/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/converge/regulation/japan-proposes-dropping-a-tax-filing-for-stablecoin-trusts",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:42:19.340Z",
+          "articleSlug": "japantaxtrust"
+        },
+        "07756ffcd658ee4010e6": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph and BBC reports on the BOJ decision. Both confirm the 25 basis point hike to 1.5%, the 7-2 vote, third hike of 2026 and highest rate since 1995.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:42:19.341Z",
+          "articleSlug": "bojrate"
         }
       },
       "baselineSlugs": [
