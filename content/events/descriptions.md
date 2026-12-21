@@ -24347,18 +24347,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-e11e490a6c94c39f"></a>
-
-## Bitcoin Indonesia Community Meetup Jakarta 21 November 2026
-
-- Record: `luma-evt-WHx7rX6yOb8hK4S`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-21T06:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/of16ixug>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-0539eb8e7b976018"></a>
 
 ## LATIN PARTY • NOVEMBER 21 • EL CHIDO • SINGAPORE
@@ -34562,6 +34550,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-b16b50f082f28c75"></a>
+
+## New York Stands With Crypto \| Celebrating 2026
+
+- Record: `luma-evt-Io2AJEZilpytAdz`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-21T23:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/tekpdpzc>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-85d3367a6e54a358"></a>
 
 ## 友邦嘉年華 (非高峰時段) \| AIA Carnival (Off-Peak)
@@ -34646,13 +34646,25 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-6557f2d98f84d0c4"></a>
+
+## Bitcoin Meetup
+
+- Record: `luma-evt-hABO0EvDyXt1HP6`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-22T00:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/7dxwwijl>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-e86174fd64fe115c"></a>
 
-## Bitcoin Builders Club
+## Bitcoin Builders Club: ₿OSS Challenge Takeover
 
 - Record: `luma-evt-Lt6bJKPA48lfArP`
 - Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-12-22T00:30:00.000Z
+- Starts: 2026-12-22T00:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/1uniw2n0>
 
@@ -34970,6 +34982,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-5d7141d3fa60afb6"></a>
+
+## CryptoMondays NYC - The Quantum Threats & Solutions
+
+- Record: `luma-evt-PcPoVNZmCjAFNNk`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-28T22:30:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/4lyu4y38>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-71a99892d2badc04"></a>
 
 ## Bitcoin & Crypto: What It Is, How It Works & What Can Go Wrong
@@ -35090,6 +35114,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-43f33471f31778d8"></a>
+
+## Etobicoke - Dance with Selva
+
+- Record: `luma-evt-OzkslOo9WVVVCXR`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-03T19:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/taykjplh>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-80f52e3469b42012"></a>
 
 ## CryptoMondays Vegas • CES Week Kickoff
@@ -35147,6 +35183,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-05
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/silicon-valley-funding-summit-2027-for-tech-and-ai-global-startups-tickets-2001510719441>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-346fdacfce8a2bf1"></a>
+
+## Blood on the Clocktower @Portico Brewing
+
+- Record: `luma-evt-8O9Z8AtCk5VouHy`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-05T23:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/2qpd8k4n>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -35354,6 +35402,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-632200b44830188e"></a>
+
+## The Ripple Experience: A Word to Begin With
+
+- Record: `luma-evt-MxDuGOOlgewjdEO`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-08T18:30:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/3smx06fr>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-eda9df81738c87e5"></a>
 
 ## Der Unternehmer 2035 - BestPrime holt Zukunftsforscher Sven Gábor Janszky
@@ -35414,6 +35474,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-14fb871147b72ab9"></a>
+
+## CES 2027 Extended-The Silicon Valley Innovation Sessions
+
+- Record: `luma-evt-oN1V6lAOTPI6qfP`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-10T22:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/auaweuji>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-d8441daaab5145ad"></a>
 
 ## Bitcoin Beginner Workshops - Entdecke Bitcoin
@@ -35447,6 +35519,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-11T15:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/5vzdukh0>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-fc51ca53b14484f8"></a>
+
+## Lenovo Innovation Accelerator Summit - Silicon Valley
+
+- Record: `luma-evt-XKLFm64arfRnOGt`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-11T18:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/pnpsv-iji8>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -35543,6 +35627,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-13T08:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://cfc-stmoritz.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-3c83ad4bd74745c9"></a>
+
+## AI & Intelligent Testing - How AI is Redefining Test Automation and Execution
+
+- Record: `mu-317045834`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-13T16:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/innovate-qa-seattle-meetup-group/events/317045834/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -35855,6 +35951,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-20T00:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://davosweb3.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-3996c0f15a970240"></a>
+
+## Blockchain Privacy for Institutions
+
+- Record: `mu-317704568`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20T08:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-seattle-chapter/events/317704568/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -36212,6 +36320,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-ae5d25f6a8ae0912"></a>
+
+## BUILD YOUR 2027: NEW YEAR, NEW YOU — A Human Bloom Collective Buildathon × Game Lab × Community Social
+
+- Record: `luma-evt-wXmkfIpbv84pNoo`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-30T16:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/p4cmwq3t>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-03bb490c2d607af2"></a>
 
 ## Institutional Intelligence Summit, Hong Kong (during Consensus week)
@@ -36257,6 +36377,18 @@ Announced speakers include Sasha Mills (Bank of England) and leaders from instit
 
 Ticket tiers start at £699 (excl. 20% VAT), with a VIP option at £2,199 that adds access to the VIP Night Party with speakers, sponsors and media at the 5-star venue, and a team option at £9,999 - the best return is achieved by bringing a team.
 
+<a id="event-718f6a9dab51d8c8"></a>
+
+## Onchain Capital Breakfast · Consensus Hong Kong
+
+- Record: `w3v-onchain-capital-breakfast-2027-02-01`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-01T00:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/4rhk01rb>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-e33c87ca03d98f25"></a>
 
 ## Consensus Hong Kong 2027
@@ -36293,6 +36425,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-056403a222dd3f9b"></a>
+
+## REWIRE Hong Kong — Institutional Transformation: Tokenization Goes Live
+
+- Record: `w3v-rewire-hong-kong-2027-02-01`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-01T03:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/ibug0byd>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-83b80149d1aeebcd"></a>
 
 ## THE FUTURE OF FINANCE \| AI, RWA & Financial Infrastructure
@@ -36314,6 +36458,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-02-01T05:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/o8uemj3d>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-81cc71f7f9aae810"></a>
+
+## Consensus 2027: Web3 Global Counsel Roundtable & Networking
+
+- Record: `w3v-consensus-2027-web3-2027-02-01`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-01T09:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/gj6oggm9>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -36365,6 +36521,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-8b892465b86225cc"></a>
+
+## Executive Lunch with Codex
+
+- Record: `w3v-executive-lunch-with-2027-02-02`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-02T04:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/codexfx-mxlu>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-49f41cc8aa38b010"></a>
 
 ## KI-Agenten in der öffentlichen Verwaltung: Potenziale, Praxis und Grenzen von Agentic AI
@@ -36374,6 +36542,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-02-02T08:15:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/hqlultx5>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-601fab4befd9f46b"></a>
+
+## BNB Chain After Hours \| Consensus Hong Kong 2027
+
+- Record: `w3v-bnb-chain-after-2027-02-02`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-02T09:30:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/hjrej4vi>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-6258e3684a8681d9"></a>
+
+## AFTERHASH — Launch Party \| Consensus Hong Kong
+
+- Record: `w3v-afterhash-launch-party-2027-02-02`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-02T11:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/unkh35z4>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -36446,6 +36638,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-02-03T02:00:00.000Z
 - Description: Missing
 - Original page: <https://luma.com/rwasummit>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-7fb15eaa583d9c6b"></a>
+
+## Sentiment: THE TRADING HOUSE: Consensus Hong Kong Edition
+
+- Record: `w3v-sentiment-the-trading-2027-02-03`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-03T04:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/sdre7m8b>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -36869,6 +37073,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-70b77dad84d6356a"></a>
+
+## The Planner's Table: Spring Forward Without Burning Out
+
+- Record: `luma-evt-GHN0DO5ZLoGVsbQ`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-04T23:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/pokwdzt7>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-bff676f185c77c80"></a>
 
 ## W3N 2027: Emerging Tech Festival
@@ -36974,6 +37190,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-03-10T10:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://womenofbitcoin.io>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-d41123ebd11ae5ca"></a>
+
+## Vegan Bitcoin™ MdR #5
+
+- Record: `luma-evt-qjoK0h06zCpAFbe`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-03-12T02:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/lk638d25>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -37447,6 +37675,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-8f59c77d66dc497e"></a>
+
+## USC VanEck Digital Assets Conference 2027
+
+- Record: `luma-evt-f9qFyQ2s33V9Alx`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-01T16:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/yevjsdgd>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-5445cf3e035a53cd"></a>
 
 ## USC VanEck Digital Assets Conference 2027
@@ -37667,18 +37907,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-dd96223accea0c17"></a>
-
-## bitcoin++ Europe 2027: Cryptography Edition
-
-- Record: `w3v-bitcoin-plus-plus-europe-2027`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2027-04-08T07:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://btcpp.dev/euro27>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-6abb87a1397882dc"></a>
 
 ## Digital Assets Day by Bitcoin Poland
@@ -37712,6 +37940,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-04-09T00:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://www.bitcoin-poland.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-dd96223accea0c17"></a>
+
+## bitcoin++ Europe 2027: Cryptography Edition
+
+- Record: `w3v-bitcoin-plus-plus-europe-2027`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-09T07:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://btcpp.dev/euro27>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
