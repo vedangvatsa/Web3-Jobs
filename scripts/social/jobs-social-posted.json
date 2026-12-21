@@ -340615,6 +340615,41 @@
       "attemptId": "ef09a9ca-1da9-4651-b81c-8b4476bcf744",
       "verification": "verified",
       "postId": "0xee57ad0f04089022bbcfbd7f6123680f0f147cd6"
+    },
+    {
+      "slug": "sls689",
+      "company": "Akash Network",
+      "title": "Head of Sales",
+      "platform": "farcaster",
+      "postedAt": "2026-12-21T17:11:00.574Z",
+      "expectedText": "Akash Network is hiring Head of Sales\n\nhttps://hashtagweb3.com/sls689/fc",
+      "snapshot": {
+        "id": "1351de71-b38e-445d-b313-72d0dde326fd",
+        "title": "Head of Sales",
+        "company": "Akash Network",
+        "link": "https://jobs.lever.co/AkashNetwork/1351de71-b38e-445d-b313-72d0dde326fd",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Akash Network [AkashNetwork]",
+        "location": "Remote (San Francisco, CA)",
+        "workplaceType": "remote",
+        "department": "Business Development",
+        "active": true,
+        "slug": "sls689"
+      },
+      "payload": {
+        "text": "Akash Network is hiring Head of Sales\n\nhttps://hashtagweb3.com/sls689/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls689/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "95a50016-b918-45f6-9d68-d67cfd6410ad",
+      "verification": "creating"
     }
   ]
 }
