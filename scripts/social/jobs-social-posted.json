@@ -337914,7 +337914,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "0a15893b-5ff6-4d2f-ac9c-c7d9c859a2be",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x694dc63c9d421677aa0cfcd6693b82a36455deb0"
     }
   ]
 }
