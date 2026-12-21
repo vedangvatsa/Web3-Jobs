@@ -12082,5 +12082,120 @@
     "slotKey": "2026-12-21:afternoon",
     "messageId": 156832,
     "sentAt": "2026-12-21T17:09:22.661Z"
+  },
+  "b092be5f-6f4d-4777-b9d7-883e54b86e13": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T20:23:07.179Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8238347003",
+          "title": "Assistant Relationship Manager, LatAm",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8238347003",
+          "date": "2026-12-17T20:39:57-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "LATAM (Remote)",
+          "department": "Strategic Markets",
+          "active": true,
+          "dateVerified": true,
+          "slug": "aso587"
+        },
+        "key": "8238347003",
+        "slug": "aso587",
+        "url": "https://hashtagweb3.com/aso587?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Assistant Relationship Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5057294101",
+          "title": "Customer Service Representative (Arabic & English)",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5057294101",
+          "date": "2026-12-14T15:22:28-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Malaysia",
+          "department": "AR-MENA",
+          "active": true,
+          "dateVerified": true,
+          "slug": "csra3"
+        },
+        "key": "5057294101",
+        "slug": "csra3",
+        "url": "https://hashtagweb3.com/csra3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Customer Service Representative"
+      },
+      {
+        "snapshot": {
+          "id": "4520365009",
+          "title": "Data Scientist",
+          "company": "Ondo Finance",
+          "link": "https://job-boards.greenhouse.io/ondofinance/jobs/4520365009",
+          "date": "2026-11-24T11:15:06-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ondo Finance [ondofinance]",
+          "location": "Remote (US)",
+          "department": "Software Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ds23"
+        },
+        "key": "4520365009",
+        "slug": "ds23",
+        "url": "https://hashtagweb3.com/ds23?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ondo Finance",
+        "title": "Data Scientist"
+      },
+      {
+        "snapshot": {
+          "id": "f2d6c07a-d6dc-4537-b40e-8c3666c7864c",
+          "title": "Application Support Engineer (Weekend Coverage)",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/f2d6c07a-d6dc-4537-b40e-8c3666c7864c",
+          "date": "2026-12-16",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Bangalore)",
+          "workplaceType": "hybrid",
+          "department": "Engineering",
+          "active": true,
+          "slug": "eng1333"
+        },
+        "key": "f2d6c07a-d6dc-4537-b40e-8c3666c7864c",
+        "slug": "eng1333",
+        "url": "https://hashtagweb3.com/eng1333?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Application Support Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8417797",
+          "title": "Staff Software Engineer, Batch Compute",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8417797",
+          "date": "2026-11-25T13:51:00-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Seattle",
+          "department": "8134 Operations Platform",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng890"
+        },
+        "key": "8417797",
+        "slug": "eng890",
+        "url": "https://hashtagweb3.com/eng890?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Staff Software Engineer"
+      }
+    ],
+    "message": "- OKX is hiring <a href=\"https://hashtagweb3.com/aso587?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Assistant Relationship Manager</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/csra3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Service Representative</a>\n- Ondo Finance is hiring <a href=\"https://hashtagweb3.com/ds23?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Scientist</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/eng1333?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Application Support Engineer</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/eng890?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer, Batch Compute</a>",
+    "slotKey": "2026-12-21:evening"
   }
 }
