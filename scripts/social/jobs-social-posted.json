@@ -338615,6 +338615,39 @@
       "attemptId": "ebd7c787-6697-4e79-8830-92974e0d7665",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Sunday, 20-Dec-26 17:50:22 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AIDaL8Hbc5jeZ4bqaAY8p8D\"}"
+    },
+    {
+      "slug": "cmp343",
+      "company": "Coins.ph",
+      "title": "Senior Legal Counsel",
+      "platform": "bluesky",
+      "postedAt": "2026-12-21T01:49:42.421Z",
+      "expectedText": "Coins​.ph is hiring Senior Legal Counsel: https://hashtagweb3.com/cmp343/bsky",
+      "snapshot": {
+        "id": "546bc467-66a5-466c-9e88-af5467305f70",
+        "title": "Senior Legal Counsel",
+        "company": "Coins.ph",
+        "link": "https://jobs.lever.co/coins/546bc467-66a5-466c-9e88-af5467305f70",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Coins.ph [coins]",
+        "location": "Hybrid (Taguig City, Metro Manila, Philippines)",
+        "workplaceType": "hybrid",
+        "department": "Legal",
+        "active": true,
+        "slug": "cmp343"
+      },
+      "payload": {
+        "text": "Coins​.ph is hiring Senior Legal Counsel: https://hashtagweb3.com/cmp343/bsky",
+        "linkUrl": "https://hashtagweb3.com/cmp343/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/cmp343.png?v=8",
+        "company": "Coins.ph",
+        "title": "Senior Legal Counsel",
+        "description": "Join Coins.ph as Senior Legal Counsel. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "490c0065-a009-45a4-8d13-4fe958a83d7a",
+      "verification": "creating"
     }
   ]
 }
