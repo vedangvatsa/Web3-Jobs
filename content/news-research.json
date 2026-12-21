@@ -309100,7 +309100,31 @@
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 0,
       "expiresAt": "2026-12-21T11:17:06.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "articleSlug": "japantaxtrust",
+      "draftProgress": {
+        "id": "d994a6fd70b8efebe59c",
+        "day": "2026-12-21",
+        "articleSlug": "japantaxtrust",
+        "note": "Read LDP FY2027 outline PDF, CoinShark and Cryptoeconomics; The Block and The Defiant blocked 403. Draft and image pending.",
+        "sourceChecks": [
+          {
+            "url": "https://storage2.jimin.jp/pdf/news/policy/214884_1.pdf",
+            "outcome": "read"
+          },
+          {
+            "url": "https://thecoinshark.com/policy-and-regulation/japan-tax-outline-drops-trust-stablecoin-holder-reports",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptoeconomics.com/news/japan-tax-outline-trust-type-stablecoins-holder-reports/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-21T08:29:03.992Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "0a0f40cd10b1d9100a73": {
       "source": "Cointelegraph",
