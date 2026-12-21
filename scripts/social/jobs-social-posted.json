@@ -341110,7 +341110,8 @@
       },
       "account": "channel:dev",
       "attemptId": "f0054b1f-3933-46dc-b6a3-dcc6c8b1f35c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf42d00444d44ef178bc5f1d715a87303e8cb92fe"
     }
   ]
 }
