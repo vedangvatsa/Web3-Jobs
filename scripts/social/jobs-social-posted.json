@@ -341470,7 +341470,8 @@
       },
       "account": "channel:design",
       "attemptId": "e1fa4957-1852-4b76-903f-10ba78c00bcb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc4483da3fd3f124816d29446191ee4f4e4e6169c"
     }
   ]
 }
