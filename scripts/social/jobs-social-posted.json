@@ -340253,7 +340253,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "94b27836-d9b5-412c-ac97-86530c80692e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x20f774e73c8611e2c4c2f94ede1c236077d187b2"
     }
   ]
 }
