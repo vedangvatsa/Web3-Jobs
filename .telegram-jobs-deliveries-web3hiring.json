@@ -21911,5 +21911,122 @@
     "slotKey": "2026-12-21:afternoon",
     "messageId": 281,
     "sentAt": "2026-12-21T17:09:14.372Z"
+  },
+  "954acdb8-4568-4aa9-b555-dbf2fb3eb849": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T20:22:44.456Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8474484",
+          "title": "Senior Security Engineer, Custody & Identity",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8474484?gh_jid=8474484",
+          "date": "2026-12-14T18:19:53-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "London, UK",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec286"
+        },
+        "key": "8474484",
+        "slug": "sec286",
+        "url": "https://hashtagweb3.com/sec286?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Senior Security Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "6288888004",
+          "title": "VP, Brokerage Margin Risk Management",
+          "company": "Galaxy Digital",
+          "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6288888004",
+          "date": "2026-12-10T17:29:58-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+          "location": "New York, NY",
+          "department": "GalaxyOne",
+          "active": true,
+          "salary": "$200k – $250k/yr",
+          "dateVerified": true,
+          "slug": "vbmr"
+        },
+        "key": "6288888004",
+        "slug": "vbmr",
+        "url": "https://hashtagweb3.com/vbmr?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Galaxy Digital",
+        "title": "VP, Brokerage Margin Risk Management"
+      },
+      {
+        "snapshot": {
+          "id": "8499408",
+          "title": "AI Transformation Lead, Marketing",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8499408",
+          "date": "2026-12-17T14:58:09-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
+          "department": "2315 Marketing - Marketing Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt326"
+        },
+        "key": "8499408",
+        "slug": "mkt326",
+        "url": "https://hashtagweb3.com/mkt326?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "AI Transformation Lead"
+      },
+      {
+        "snapshot": {
+          "id": "8983509002",
+          "title": "Data Analytics Engineer - Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8983509002",
+          "date": "2026-12-14T11:52:32-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Data Governance, Engineering and Analytics",
+          "active": true,
+          "salary": "$160k – $200k/yr",
+          "dateVerified": true,
+          "slug": "eng1238"
+        },
+        "key": "8983509002",
+        "slug": "eng1238",
+        "url": "https://hashtagweb3.com/eng1238?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Data Analytics Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "c047baef-47b1-42ee-b7ac-ae5bc08da621",
+          "title": "Data Center Operations Engineer",
+          "company": "Kraken",
+          "link": "https://jobs.ashbyhq.com/kraken.com/c047baef-47b1-42ee-b7ac-ae5bc08da621",
+          "date": "2026-12-02T16:26:24.188+00:00",
+          "source": "Ashby: Kraken [kraken.com]",
+          "location": "Japan",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng841"
+        },
+        "key": "c047baef-47b1-42ee-b7ac-ae5bc08da621",
+        "slug": "eng841",
+        "url": "https://hashtagweb3.com/eng841?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kraken",
+        "title": "Data Center Operations Engineer"
+      }
+    ],
+    "message": "- Ripple is hiring <a href=\"https://hashtagweb3.com/sec286?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Security Engineer, Custody &amp; Identity</a>\n- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/vbmr?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VP, Brokerage Margin Risk Management</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/mkt326?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Transformation Lead</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/eng1238?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Analytics Engineer</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/eng841?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Center Operations Engineer</a>",
+    "slotKey": "2026-12-21:evening"
   }
 }
