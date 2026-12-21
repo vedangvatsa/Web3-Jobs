@@ -339720,7 +339720,8 @@
       },
       "account": "channel:build",
       "attemptId": "d637a7e6-acd2-400a-ae81-05247525c267",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2df3d5b50b3eabb112e4810168bdb046cce351e3"
     }
   ]
 }
