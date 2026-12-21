@@ -341292,6 +341292,41 @@
       "attemptId": "6958ccf1-dd01-4455-83f8-f457888653d6",
       "verification": "creating",
       "error": "Employer application unverified: The operation was aborted due to timeout"
+    },
+    {
+      "slug": "fts",
+      "company": "Midas",
+      "title": "FX Trading Specialist",
+      "platform": "farcaster",
+      "postedAt": "2026-12-21T23:10:48.081Z",
+      "expectedText": "Midas is hiring FX Trading Specialist\n\nhttps://hashtagweb3.com/fts/fc",
+      "snapshot": {
+        "id": "43d7a7b1-5d7f-4f57-a47b-2b7e957e75a1",
+        "title": "FX Trading Specialist",
+        "company": "Midas",
+        "link": "https://jobs.lever.co/getmidas/43d7a7b1-5d7f-4f57-a47b-2b7e957e75a1",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Midas [getmidas]",
+        "location": "Hybrid (İstanbul, Turkey)",
+        "workplaceType": "hybrid",
+        "department": "Brokerage Operations",
+        "active": true,
+        "slug": "fts"
+      },
+      "payload": {
+        "text": "Midas is hiring FX Trading Specialist\n\nhttps://hashtagweb3.com/fts/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/fts/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "8a454eda-153b-4a1e-84f2-4fe21c3420a5",
+      "verification": "creating"
     }
   ]
 }
