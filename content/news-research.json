@@ -311125,7 +311125,23 @@
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 0,
       "expiresAt": "2026-12-23T08:30:31.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "articleSlug": "backup",
+      "draftProgress": {
+        "id": "5393e1b00d8578686a60",
+        "day": "2026-12-21",
+        "articleSlug": "backup",
+        "note": "Read CryptoSlate report on Coinbase W-9 deadline and 24% backup withholding from Jan 1, 2027; verifying Coinbase help pages and independent coverage.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-21T07:46:44.980Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "b0cffee4843c57153e40": {
       "source": "Cointelegraph",
