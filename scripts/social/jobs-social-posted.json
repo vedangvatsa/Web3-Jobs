@@ -341434,7 +341434,8 @@
       },
       "account": "channel:product",
       "attemptId": "7d0972bb-3288-4d01-8397-9bdb61b582c5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xef9a321de8a05184120aa0fe874d0af2b5737584"
     }
   ]
 }
