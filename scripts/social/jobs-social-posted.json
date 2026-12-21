@@ -341326,7 +341326,8 @@
       },
       "account": "channel:solana",
       "attemptId": "8a454eda-153b-4a1e-84f2-4fe21c3420a5",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xc1ca544412a1b1a1ca73037231d6cd9511e0f8ef"
     }
   ]
 }
