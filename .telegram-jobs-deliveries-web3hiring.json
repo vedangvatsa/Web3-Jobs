@@ -21437,7 +21437,7 @@
     "sentAt": "2026-12-20T22:41:42.178Z"
   },
   "237a2217-f270-4460-aaf7-6c4f255d5c00": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-21T11:06:56.263Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -21552,6 +21552,8 @@
       }
     ],
     "message": "- Figure is hiring <a href=\"https://hashtagweb3.com/sls748?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Development Representative</a>\n- Airtm is hiring <a href=\"https://hashtagweb3.com/mgr331?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Enterprise KYB Manager</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/an288?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Fraud Surveillance Analyst II</a>\n- Parallel is hiring <a href=\"https://hashtagweb3.com/mkt201?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Marketing</a>\n- CoinMarketCap is hiring <a href=\"https://hashtagweb3.com/be186?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Smart Contracts &amp; Backend Engineer</a>",
-    "slotKey": "2026-12-21:morning"
+    "slotKey": "2026-12-21:morning",
+    "messageId": 16763,
+    "sentAt": "2026-12-21T11:06:59.166Z"
   }
 }
