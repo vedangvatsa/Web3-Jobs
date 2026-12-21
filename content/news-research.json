@@ -310467,9 +310467,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "e29d6b2cd93be38ab52b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-23T11:12:09.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
       "articleSlug": "ibitflows",
@@ -310495,7 +310495,25 @@
         "updatedAt": "2026-12-21T02:53:53.549Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Re-read CryptoSlate, Farside bitcoin flow table and Goodman Macro; cross-checked Dec 14-18 daily and weekly flows, IBIT/ETHA figures and in-kind settlement context. Restored draft expanded to 638 audited words; quality and formatting audits clean for ibitflows.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://farside.co.uk/btc/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.goodman-macro.com/en/articles/20261220-crypto-flows/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:40:36.982Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "7337d2065bc23cdd49b2": {
       "source": "CoinDesk",
@@ -606775,6 +606793,27 @@
             "Find independent reporting confirming the event in: NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "e29d6b2cd93be38ab52b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-read CryptoSlate, Farside bitcoin flow table and Goodman Macro; cross-checked Dec 14-18 daily and weekly flows, IBIT/ETHA figures and in-kind settlement context. Restored draft expanded to 638 audited words; quality and formatting audits clean for ibitflows.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://farside.co.uk/btc/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.goodman-macro.com/en/articles/20261220-crypto-flows/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:40:36.982Z",
+          "articleSlug": "ibitflows"
         }
       },
       "baselineSlugs": [
