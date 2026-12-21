@@ -340217,7 +340217,8 @@
       },
       "account": "profile",
       "attemptId": "532ee414-e826-42fa-b05c-2d1d50f35833",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfebaf69fd8f0a23838fae1a9848d2b63f68cf7e8"
     }
   ]
 }
