@@ -306328,11 +306328,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "3c82cd00bebf35c679cd",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T17:18:37.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Hydration Says It Cleared Bad Debt From Dec. 3 Exploit\": https://thedefiant.io/news/hacks/hydration-says-it-cleared-bad-debt-from-dec-3-exploit -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/hacks/hydration-says-it-cleared-bad-debt-from-dec-3-exploit",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.341Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Hydration Says It Cleared Bad Debt From Dec. 3 Exploit",
+        "Find independent reporting confirming the event in: Hydration Says It Cleared Bad Debt From Dec. 3 Exploit",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "6f53215d1b45dab4806c": {
       "source": "BeInCrypto",
@@ -306389,11 +306408,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "55e22cf4668df3970013",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T15:35:46.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"DWS Says Luxembourg Approved Its Tokenized Fund Structure\": https://thedefiant.io/converge/tradfi-and-fintech/dws-says-luxembourg-approved-its-tokenized-fund-structure -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/dws-says-luxembourg-approved-its-tokenized-fund-structure",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.385Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: DWS Says Luxembourg Approved Its Tokenized Fund Structure",
+        "Find independent reporting confirming the event in: DWS Says Luxembourg Approved Its Tokenized Fund Structure",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "196dd2a46e019a5df269": {
       "source": "The Defiant",
@@ -306410,11 +306448,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "196dd2a46e019a5df269",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T15:05:27.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Native USDC Goes Live on Canton for Private Settlement\": https://thedefiant.io/converge/tradfi-and-fintech/native-usdc-goes-live-on-canton-for-private-settlement -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/native-usdc-goes-live-on-canton-for-private-settlement",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.419Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Native USDC Goes Live on Canton for Private Settlement",
+        "Find independent reporting confirming the event in: Native USDC Goes Live on Canton for Private Settlement",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "a740df48284e5f85f323": {
       "source": "The Defiant",
@@ -306431,11 +306488,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "a740df48284e5f85f323",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T14:37:04.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"1Password to Retire Corporate Linux Devices After Breach\": https://thedefiant.io/news/security/1password-to-retire-corporate-linux-devices-after-breach -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/security/1password-to-retire-corporate-linux-devices-after-breach",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.455Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: 1Password to Retire Corporate Linux Devices After Breach",
+        "Find independent reporting confirming the event in: 1Password to Retire Corporate Linux Devices After Breach",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "b446c82254fa99810ba7": {
       "source": "BeInCrypto",
@@ -306943,11 +307019,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "632c59f4744b5684f641",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T17:02:25.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Ethereum Sets Jan. 26 for Glamsterdam in Released Specs\": https://thedefiant.io/news/blockchains/ethereum-sets-jan-26-for-glamsterdam-in-released-specs -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/blockchains/ethereum-sets-jan-26-for-glamsterdam-in-released-specs",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.491Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Ethereum Sets Jan. 26 for Glamsterdam in Released Specs",
+        "Find independent reporting confirming the event in: Ethereum Sets Jan. 26 for Glamsterdam in Released Specs",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "b5ed9bd7d911d614f312": {
       "source": "Bitcoin Magazine",
@@ -307033,11 +307128,37 @@
         "The Defiant"
       ],
       "id": "1253484a9aaab4bb1e0f",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T16:53:55.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security\": https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159 -> HTTP 403; https://thedefiant.io/news/blockchains/ethereum-schedules-post-quantum-account-migration-for-hegot -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:07.129Z"
+        },
+        {
+          "url": "https://thedefiant.io/news/blockchains/ethereum-schedules-post-quantum-account-migration-for-hegot",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.611Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+        "Find independent reporting confirming the event in: Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "1f2c5f6fee12114a3ab3": {
       "source": "CryptoSlate",
@@ -307441,11 +307562,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "09842ed9823775fba054",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-22T00:48:48.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks\": https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.645Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
+        "Find independent reporting confirming the event in: NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "bdf6c83e7e52247bfff8": {
       "source": "The Defiant",
@@ -307462,11 +307602,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "bdf6c83e7e52247bfff8",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T23:19:39.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"University of Toronto Tells Staff to Plan for Cyber Outages\": https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.679Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: University of Toronto Tells Staff to Plan for Cyber Outages",
+        "Find independent reporting confirming the event in: University of Toronto Tells Staff to Plan for Cyber Outages",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "6efe497c470cd3eb1f0d": {
       "source": "The Defiant",
@@ -307483,11 +307642,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "6efe497c470cd3eb1f0d",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T22:48:40.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Backpack Touts Stock Transfers for Crypto Margin\": https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.726Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Backpack Touts Stock Transfers for Crypto Margin",
+        "Find independent reporting confirming the event in: Backpack Touts Stock Transfers for Crypto Margin",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "76b3bbcacb338e21a62f": {
       "source": "The Defiant",
@@ -307504,11 +307682,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "76b3bbcacb338e21a62f",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T21:53:44.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Anthropic Shares Jump 12.78% to Close at Record $155.07\": https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.779Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Anthropic Shares Jump 12.78% to Close at Record $155.07",
+        "Find independent reporting confirming the event in: Anthropic Shares Jump 12.78% to Close at Record $155.07",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "b72a1ba2448b59901a77": {
       "source": "The Defiant",
@@ -307525,11 +307722,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "b72a1ba2448b59901a77",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T21:50:25.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted\": https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.810Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted",
+        "Find independent reporting confirming the event in: GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "61b2c3c811d880cb2123": {
       "source": "The Defiant",
@@ -307546,11 +307762,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "61b2c3c811d880cb2123",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T21:47:08.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"OpenAI Brings ChatGPT’s Skydive Desktop Agent to Windows\": https://thedefiant.io/frontier/ai/openai-brings-chatgpt-s-skydive-desktop-agent-to-windows -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/openai-brings-chatgpt-s-skydive-desktop-agent-to-windows",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.842Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: OpenAI Brings ChatGPT’s Skydive Desktop Agent to Windows",
+        "Find independent reporting confirming the event in: OpenAI Brings ChatGPT’s Skydive Desktop Agent to Windows",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "a727a799aec72e41b91d": {
       "source": "The Defiant",
@@ -307567,11 +307802,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "a727a799aec72e41b91d",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T21:44:43.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"EDX Markets to Add SoFiUSD for Trading and Collateral\": https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.875Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: EDX Markets to Add SoFiUSD for Trading and Collateral",
+        "Find independent reporting confirming the event in: EDX Markets to Add SoFiUSD for Trading and Collateral",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "4abf55cf3bf9713fe170": {
       "source": "The Defiant",
@@ -307588,11 +307842,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "4abf55cf3bf9713fe170",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T21:40:28.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Spiko Fund Approved for USDe Can Cap Ethena’s Withdrawals\": https://thedefiant.io/news/defi/spiko-fund-approved-for-usde-can-cap-ethena-s-withdrawals -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/defi/spiko-fund-approved-for-usde-can-cap-ethena-s-withdrawals",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.912Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Spiko Fund Approved for USDe Can Cap Ethena’s Withdrawals",
+        "Find independent reporting confirming the event in: Spiko Fund Approved for USDe Can Cap Ethena’s Withdrawals",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "c6ed26e839be9216e213": {
       "source": "Decrypt",
@@ -307630,11 +307903,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "bf5ec73facdde673ad6c",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T21:33:14.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Boston Dynamics Aims to Double Atlas’ Factory Speed\": https://thedefiant.io/frontier/technology/boston-dynamics-aims-to-double-atlas-factory-speed -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/technology/boston-dynamics-aims-to-double-atlas-factory-speed",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:02.958Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Boston Dynamics Aims to Double Atlas’ Factory Speed",
+        "Find independent reporting confirming the event in: Boston Dynamics Aims to Double Atlas’ Factory Speed",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "5d74a093d3119bd4105c": {
       "source": "Cointelegraph",
@@ -307679,11 +307971,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "0b7f6ab65c106176ffda",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T21:09:08.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Neel Nanda Quits Google DeepMind, Urges AI Slowdown\": https://thedefiant.io/frontier/ai/neel-nanda-quits-google-deepmind-urges-ai-slowdown -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/neel-nanda-quits-google-deepmind-urges-ai-slowdown",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:03.015Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Neel Nanda Quits Google DeepMind, Urges AI Slowdown",
+        "Find independent reporting confirming the event in: Neel Nanda Quits Google DeepMind, Urges AI Slowdown",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "7e5207fedae66f0cbbb0": {
       "source": "Bitcoin Magazine",
@@ -307721,11 +308032,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "e11e54140f9b82ebdc08",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T20:56:57.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Trezor Says Safe 7 Chip Flaw Alone Can’t Expose Funds\": https://thedefiant.io/news/security/trezor-says-safe-7-chip-flaw-alone-can-t-expose-funds -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/security/trezor-says-safe-7-chip-flaw-alone-can-t-expose-funds",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:03.060Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Trezor Says Safe 7 Chip Flaw Alone Can’t Expose Funds",
+        "Find independent reporting confirming the event in: Trezor Says Safe 7 Chip Flaw Alone Can’t Expose Funds",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "690ac317d9e97a9b5141": {
       "source": "Cointelegraph",
@@ -307763,11 +308093,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "ef10e4f4a1fe26c1de7d",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T20:47:25.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come\": https://thedefiant.io/frontier/ai/nvidia-unveils-supersonic-humanoid-ai-code-still-to-come -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/nvidia-unveils-supersonic-humanoid-ai-code-still-to-come",
+          "outcome": "blocked",
+          "status": 429,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:03.118Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come",
+        "Find independent reporting confirming the event in: NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "29cadfcc010cea6f8d9e": {
       "source": "The Defiant",
@@ -310461,11 +310810,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "fec29f02d7de4017e139",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T00:22:02.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Adam Back sparks speculation with comment about Satoshi moving bitcoin\": https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+          "outcome": "blocked",
+          "status": 429,
+          "method": "GET",
+          "checkedAt": "2026-12-21T07:28:04.519Z"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+        "Find independent reporting confirming the event in: Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "7040bf10b577f0a19cf3": {
       "source": "Cointelegraph",
@@ -606020,6 +606388,393 @@
           "sourceChecks": [],
           "reviewedAt": "2026-12-21T07:27:48.598Z",
           "automatic": true
+        },
+        "fec29f02d7de4017e139": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Adam Back sparks speculation with comment about Satoshi moving bitcoin\": https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+              "outcome": "blocked",
+              "status": 429,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:04.519Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+            "Find independent reporting confirming the event in: Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "3c82cd00bebf35c679cd": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Hydration Says It Cleared Bad Debt From Dec. 3 Exploit\": https://thedefiant.io/news/hacks/hydration-says-it-cleared-bad-debt-from-dec-3-exploit -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/hacks/hydration-says-it-cleared-bad-debt-from-dec-3-exploit",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.341Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Hydration Says It Cleared Bad Debt From Dec. 3 Exploit",
+            "Find independent reporting confirming the event in: Hydration Says It Cleared Bad Debt From Dec. 3 Exploit",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "55e22cf4668df3970013": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"DWS Says Luxembourg Approved Its Tokenized Fund Structure\": https://thedefiant.io/converge/tradfi-and-fintech/dws-says-luxembourg-approved-its-tokenized-fund-structure -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/dws-says-luxembourg-approved-its-tokenized-fund-structure",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.385Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: DWS Says Luxembourg Approved Its Tokenized Fund Structure",
+            "Find independent reporting confirming the event in: DWS Says Luxembourg Approved Its Tokenized Fund Structure",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "196dd2a46e019a5df269": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Native USDC Goes Live on Canton for Private Settlement\": https://thedefiant.io/converge/tradfi-and-fintech/native-usdc-goes-live-on-canton-for-private-settlement -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/native-usdc-goes-live-on-canton-for-private-settlement",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.419Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Native USDC Goes Live on Canton for Private Settlement",
+            "Find independent reporting confirming the event in: Native USDC Goes Live on Canton for Private Settlement",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "a740df48284e5f85f323": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"1Password to Retire Corporate Linux Devices After Breach\": https://thedefiant.io/news/security/1password-to-retire-corporate-linux-devices-after-breach -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/security/1password-to-retire-corporate-linux-devices-after-breach",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.455Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: 1Password to Retire Corporate Linux Devices After Breach",
+            "Find independent reporting confirming the event in: 1Password to Retire Corporate Linux Devices After Breach",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "632c59f4744b5684f641": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Ethereum Sets Jan. 26 for Glamsterdam in Released Specs\": https://thedefiant.io/news/blockchains/ethereum-sets-jan-26-for-glamsterdam-in-released-specs -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/ethereum-sets-jan-26-for-glamsterdam-in-released-specs",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.491Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Ethereum Sets Jan. 26 for Glamsterdam in Released Specs",
+            "Find independent reporting confirming the event in: Ethereum Sets Jan. 26 for Glamsterdam in Released Specs",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "1253484a9aaab4bb1e0f": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security\": https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159 -> HTTP 403; https://thedefiant.io/news/blockchains/ethereum-schedules-post-quantum-account-migration-for-hegot -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:07.129Z"
+            },
+            {
+              "url": "https://thedefiant.io/news/blockchains/ethereum-schedules-post-quantum-account-migration-for-hegot",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.611Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+            "Find independent reporting confirming the event in: Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "09842ed9823775fba054": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks\": https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.645Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
+            "Find independent reporting confirming the event in: NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "bdf6c83e7e52247bfff8": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"University of Toronto Tells Staff to Plan for Cyber Outages\": https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.679Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: University of Toronto Tells Staff to Plan for Cyber Outages",
+            "Find independent reporting confirming the event in: University of Toronto Tells Staff to Plan for Cyber Outages",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "6efe497c470cd3eb1f0d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Backpack Touts Stock Transfers for Crypto Margin\": https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.726Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Backpack Touts Stock Transfers for Crypto Margin",
+            "Find independent reporting confirming the event in: Backpack Touts Stock Transfers for Crypto Margin",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "76b3bbcacb338e21a62f": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Anthropic Shares Jump 12.78% to Close at Record $155.07\": https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.779Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Anthropic Shares Jump 12.78% to Close at Record $155.07",
+            "Find independent reporting confirming the event in: Anthropic Shares Jump 12.78% to Close at Record $155.07",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "b72a1ba2448b59901a77": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted\": https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.810Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted",
+            "Find independent reporting confirming the event in: GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "61b2c3c811d880cb2123": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"OpenAI Brings ChatGPT’s Skydive Desktop Agent to Windows\": https://thedefiant.io/frontier/ai/openai-brings-chatgpt-s-skydive-desktop-agent-to-windows -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/openai-brings-chatgpt-s-skydive-desktop-agent-to-windows",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.842Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: OpenAI Brings ChatGPT’s Skydive Desktop Agent to Windows",
+            "Find independent reporting confirming the event in: OpenAI Brings ChatGPT’s Skydive Desktop Agent to Windows",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "a727a799aec72e41b91d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"EDX Markets to Add SoFiUSD for Trading and Collateral\": https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.875Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: EDX Markets to Add SoFiUSD for Trading and Collateral",
+            "Find independent reporting confirming the event in: EDX Markets to Add SoFiUSD for Trading and Collateral",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "4abf55cf3bf9713fe170": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Spiko Fund Approved for USDe Can Cap Ethena’s Withdrawals\": https://thedefiant.io/news/defi/spiko-fund-approved-for-usde-can-cap-ethena-s-withdrawals -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/defi/spiko-fund-approved-for-usde-can-cap-ethena-s-withdrawals",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.912Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Spiko Fund Approved for USDe Can Cap Ethena’s Withdrawals",
+            "Find independent reporting confirming the event in: Spiko Fund Approved for USDe Can Cap Ethena’s Withdrawals",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "bf5ec73facdde673ad6c": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Boston Dynamics Aims to Double Atlas’ Factory Speed\": https://thedefiant.io/frontier/technology/boston-dynamics-aims-to-double-atlas-factory-speed -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/technology/boston-dynamics-aims-to-double-atlas-factory-speed",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:02.958Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Boston Dynamics Aims to Double Atlas’ Factory Speed",
+            "Find independent reporting confirming the event in: Boston Dynamics Aims to Double Atlas’ Factory Speed",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "0b7f6ab65c106176ffda": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Neel Nanda Quits Google DeepMind, Urges AI Slowdown\": https://thedefiant.io/frontier/ai/neel-nanda-quits-google-deepmind-urges-ai-slowdown -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/neel-nanda-quits-google-deepmind-urges-ai-slowdown",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:03.015Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Neel Nanda Quits Google DeepMind, Urges AI Slowdown",
+            "Find independent reporting confirming the event in: Neel Nanda Quits Google DeepMind, Urges AI Slowdown",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "e11e54140f9b82ebdc08": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Trezor Says Safe 7 Chip Flaw Alone Can’t Expose Funds\": https://thedefiant.io/news/security/trezor-says-safe-7-chip-flaw-alone-can-t-expose-funds -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/security/trezor-says-safe-7-chip-flaw-alone-can-t-expose-funds",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:03.060Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Trezor Says Safe 7 Chip Flaw Alone Can’t Expose Funds",
+            "Find independent reporting confirming the event in: Trezor Says Safe 7 Chip Flaw Alone Can’t Expose Funds",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "ef10e4f4a1fe26c1de7d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come\": https://thedefiant.io/frontier/ai/nvidia-unveils-supersonic-humanoid-ai-code-still-to-come -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/nvidia-unveils-supersonic-humanoid-ai-code-still-to-come",
+              "outcome": "blocked",
+              "status": 429,
+              "method": "GET",
+              "checkedAt": "2026-12-21T07:28:03.118Z"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:28:12.759Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come",
+            "Find independent reporting confirming the event in: NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
         }
       },
       "baselineSlugs": [
