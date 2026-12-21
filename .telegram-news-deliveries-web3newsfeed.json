@@ -2666,7 +2666,7 @@
     "sentAt": "2026-12-20T22:44:16.656Z"
   },
   "c95eddea-52fd-4a55-9f9b-75a5474de412": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-21T11:13:07.090Z",
     "stories": [
       {
@@ -2694,6 +2694,8 @@
         "originalTitle": "Osmosis Votes to End OSMO Inflation and Fund Staking From Revenue"
       }
     ],
-    "slotKey": "2026-12-21:morning"
+    "slotKey": "2026-12-21:morning",
+    "messageId": 65908,
+    "sentAt": "2026-12-21T11:13:22.875Z"
   }
 }
