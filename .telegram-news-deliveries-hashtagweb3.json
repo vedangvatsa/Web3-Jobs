@@ -3357,5 +3357,36 @@
     "slotKey": "2026-12-21:afternoon",
     "messageId": 156834,
     "sentAt": "2026-12-21T17:10:53.081Z"
+  },
+  "fa127653-8de1-4371-8269-66968bd119de": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T20:23:25.855Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Japan Proposes Removing Holder Filings for Trust-Type Stablecoins",
+        "summary": "Proposed tax changes in Japan would eliminate beneficiary filing requirements for trust-issued stablecoins, pending legislative approval.",
+        "link": "https://hashtagweb3.com/japantaxtrust?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Japan ruling parties propose ending holder reports for trust-type yen stablecoins"
+      },
+      {
+        "index": -1,
+        "headline": "Microsoft Moves Post-Quantum Encryption Target to 2027",
+        "summary": "Key products will adopt hybrid security two years earlier than planned to counter AI-driven cryptographic risks.",
+        "link": "https://hashtagweb3.com/msquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Microsoft moves post-quantum encryption deadline to end of 2027"
+      },
+      {
+        "index": -1,
+        "headline": "OpenAI researchers correctly identified half of Codex agent decisions",
+        "summary": "Staff were unsure of agent actions 43% of the time and correctly answered 51% of major decision questions.",
+        "link": "https://hashtagweb3.com/codexstudy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "OpenAI researchers scored 51% on key Codex decisions in internal study"
+      }
+    ],
+    "slotKey": "2026-12-21:evening"
   }
 }
