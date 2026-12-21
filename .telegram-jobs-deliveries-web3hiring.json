@@ -22032,7 +22032,7 @@
     "sentAt": "2026-12-21T20:22:46.790Z"
   },
   "2b4b90a4-4036-4899-b1a7-107c850dae25": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-21T20:22:48.719Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -22146,6 +22146,8 @@
       }
     ],
     "message": "- Ripple is hiring <a href=\"https://hashtagweb3.com/sec286?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Security Engineer, Custody &amp; Identity</a>\n- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/vbmr?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VP, Brokerage Margin Risk Management</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/mkt326?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Transformation Lead</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/eng1238?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Analytics Engineer</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/eng841?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Center Operations Engineer</a>",
-    "slotKey": "2026-12-21:evening"
+    "slotKey": "2026-12-21:evening",
+    "messageId": 282,
+    "sentAt": "2026-12-21T20:22:51.023Z"
   }
 }
