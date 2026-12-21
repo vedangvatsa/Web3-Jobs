@@ -3639,5 +3639,53 @@
     "slotKey": "2026-12-21:morning",
     "messageId": 156829,
     "sentAt": "2026-12-21T11:07:07.944Z"
+  },
+  "a835f549-0484-4c74-96e1-f24b0e9c6c7d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T17:09:30.693Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "luma-crypto-oGoTOLeRMNswBFe",
+        "slug": "new-years",
+        "name": "New Year's Eve - A Year in Review - Arizona Crypto & Emerging Tech",
+        "startDate": "2027-01-01T01:00:00.000Z",
+        "keys": [
+          "luma-crypto-ogotolermnswbfe",
+          "page:new-years:2026-12-31",
+          "luma:evt-ogotolermnswbfe",
+          "luma-url:/6pligiz2",
+          "event:newyearseveayearinreviewarizonacryptoemergingtech:2026-12-31:phoenix"
+        ]
+      },
+      {
+        "id": "luma-crypto-7TcC4oK6DkNw1oT",
+        "slug": "bitcoin-bi",
+        "name": "Bitcoin Birthday Party",
+        "startDate": "2027-01-03T21:00:00.000Z",
+        "keys": [
+          "luma-crypto-7tcc4ok6dknw1ot",
+          "page:bitcoin-bi:2027-01-03",
+          "luma:evt-7tcc4ok6dknw1ot",
+          "luma-url:/z2v67qzo",
+          "event:bitcoinbirthdayparty:2027-01-03:vancouver"
+        ]
+      },
+      {
+        "id": "luma-crypto-9xWo8OHU7rkDk9s",
+        "slug": "crypto-comaka",
+        "name": "Crypto Compliance and Legal drinks - Tokyo edition",
+        "startDate": "2027-01-13T09:00:00.000Z",
+        "keys": [
+          "luma-crypto-9xwo8ohu7rkdk9s",
+          "page:crypto-comaka:2027-01-13",
+          "luma:evt-9xwo8ohu7rkdk9s",
+          "luma-url:/akab3izh",
+          "event:cryptocomplianceandlegaldrinkstokyoedition:2027-01-13:chiyoda"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-21:afternoon"
   }
 }
