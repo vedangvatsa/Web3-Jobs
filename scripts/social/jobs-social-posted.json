@@ -339006,7 +339006,8 @@
       },
       "account": "channel:base",
       "attemptId": "c90d973d-fc81-49e5-9daf-660f88a2e78c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb85b7ea574a8e12a9f8b25b1d581465e46b58634"
     }
   ]
 }
