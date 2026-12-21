@@ -340150,6 +340150,39 @@
       "attemptId": "f0cfc1ba-f942-45a0-80a7-ac063060caa2",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Monday, 21-Dec-26 09:11:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ano7Fy1dw2AFzzhxxY_DVSf\"}"
+    },
+    {
+      "slug": "sls689",
+      "company": "Akash Network",
+      "title": "Head of Sales",
+      "platform": "bluesky",
+      "postedAt": "2026-12-21T17:11:00.574Z",
+      "expectedText": "Akash Network is hiring Head of Sales: https://hashtagweb3.com/sls689/bsky",
+      "snapshot": {
+        "id": "1351de71-b38e-445d-b313-72d0dde326fd",
+        "title": "Head of Sales",
+        "company": "Akash Network",
+        "link": "https://jobs.lever.co/AkashNetwork/1351de71-b38e-445d-b313-72d0dde326fd",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Akash Network [AkashNetwork]",
+        "location": "Remote (San Francisco, CA)",
+        "workplaceType": "remote",
+        "department": "Business Development",
+        "active": true,
+        "slug": "sls689"
+      },
+      "payload": {
+        "text": "Akash Network is hiring Head of Sales: https://hashtagweb3.com/sls689/bsky",
+        "linkUrl": "https://hashtagweb3.com/sls689/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sls689.png?v=8",
+        "company": "Akash Network",
+        "title": "Head of Sales",
+        "description": "Join Akash Network as Head of Sales. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "5765ac80-464f-4a05-87b1-2bf21714c4e0",
+      "verification": "creating"
     }
   ]
 }
