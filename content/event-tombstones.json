@@ -11659,7 +11659,6 @@
   "luma-crypto-tAYni9NdRQ3FZEt": {
     "until": "2027-12-03T11:03:22.394Z",
     "slugs": [
-      "bitcoin-in",
       "luma-crypto-tayni9ndrq3fzet"
     ]
   },
@@ -14704,6 +14703,42 @@
     "slugs": [
       "kriptocuma1yj",
       "luma-crypto-fjecladjkefmrar"
+    ]
+  },
+  "luma-crypto-n3LMjGCm8YPeQoJ": {
+    "until": "2027-12-21T07:13:51.933Z",
+    "slugs": [
+      "zycie-w-st",
+      "luma-crypto-n3lmjgcm8ypeqoj"
+    ]
+  },
+  "luma-crypto-2lKsciI0jmKOLjZ": {
+    "until": "2027-12-21T07:13:51.933Z",
+    "slugs": [
+      "ai-dao-uni",
+      "luma-crypto-2lkscii0jmkoljz"
+    ]
+  },
+  "luma-crypto-8PhG6XPoCyFtmkD": {
+    "until": "2027-12-21T07:13:51.933Z",
+    "slugs": [
+      "presentaci",
+      "presentacion-del-club-privado-de-inversion-en-rwa-tutellus-medellin",
+      "luma-crypto-8phg6xpocyftmkd"
+    ]
+  },
+  "luma-crypto-ESXy05DQOH5VLi7": {
+    "until": "2027-12-21T07:13:51.933Z",
+    "slugs": [
+      "marunouchi",
+      "luma-crypto-esxy05dqoh5vli7"
+    ]
+  },
+  "curated-global-bitcoin-circular-economies-summit-2026-11-19": {
+    "until": "2027-12-21T07:13:51.933Z",
+    "slugs": [
+      "global-bitcoin-circular-economies-summit",
+      "curated-global-bitcoin-circular-economies-summit-2026-11-19"
     ]
   }
 }

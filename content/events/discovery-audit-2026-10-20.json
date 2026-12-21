@@ -299,43 +299,6 @@
   ],
   "records": [
     {
-      "id": "curated-global-bitcoin-circular-economies-summit-2026-11-19",
-      "name": "Global Bitcoin Circular Economies Summit 2026",
-      "startDate": "2026-11-19",
-      "endDate": "2026-11-20",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://www.bitcoinbeach.com/summit-blog/bitcoin-circular-economies-summit-2026",
-      "lane": "global",
-      "reason": "No known identity match. Organizer explicitly says the 2026 edition is public for the first time, resolving the privacy concern attached to earlier editions.",
-      "evidence": [
-        {
-          "url": "https://www.bitcoinbeach.com/summit-blog/bitcoin-circular-economies-summit-2026",
-          "fetchedAt": "2026-10-20T08:08:56.450Z",
-          "excerpt": "On November 19-20, 2026, the Global Bitcoin Circular Economies Summit becomes a public conference for the first time, and it's happening in El Zonte. It's workshops, panels, and fireside chats. Bitcoin for merchants: practical adoption at the point of sale. Education: onboarding the next million users. Tools: the infrastructure powering real-world Bitcoin commerce. Seats are limited.",
-          "sha256": "e8c2083e3c8964c33fe012ca413ace6b0d16667e3ca49f0be6ea2d341b64d265",
-          "representation": "HTTP response HTML"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:29:42.644Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://cdn.prod.website-files.com/65ea6de6df18f0e85e1c8a6b/6893538fa7c33496df2b57d3_686ba1edbecdd10d159cb028_GvIeIQ5XcAAlCxi.jpeg",
-        "fetchedAt": "2026-10-20T09:48:57.995Z",
-        "status": 200,
-        "local": "/events/curated-global-bitcoin-circular-economies-summit-2-70610971.webp",
-        "sourceSha256": "94c621a3f994726cd87ab22b7e62afe1b95cd41c45f1fc8a4dcfe21d9ab74c4e",
-        "sha256": "ab632e293a669827b56caa40fff661a565736129814707abd5eca5e52099bc58",
-        "originalWidth": 1170,
-        "originalHeight": 772,
-        "width": 1170,
-        "height": 772,
-        "bytes": 183862
-      }
-    },
-    {
       "id": "curated-plan-forum-el-salvador-2027-01-29",
       "name": "Plan ₿ Forum El Salvador 2027",
       "startDate": "2027-01-29",
@@ -2290,12 +2253,6 @@
       "url": "https://www.bitcoinbeach.com/en/summit",
       "result": "checked",
       "note": "Links specific 2026 summit announcement.",
-      "lane": "global"
-    },
-    {
-      "url": "https://www.bitcoinbeach.com/summit-blog/bitcoin-circular-economies-summit-2026",
-      "result": "verified",
-      "note": "November 19-20, 2026, El Zonte. Explicitly opens previously closed event to the public for 2026.",
       "lane": "global"
     },
     {
