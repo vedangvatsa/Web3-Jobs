@@ -311652,9 +311652,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "5b771ceff9610e58948b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-23T11:53:00.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
       "articleSlug": "msquantum",
@@ -311680,7 +311680,25 @@
         "updatedAt": "2026-12-21T08:03:41.573Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Microsoft's Dec. 18 blog post, CNBC and Cointelegraph reporting on the accelerated post-quantum deadline, PQCA membership and early-2027 tools. Draft and hero image pass local audits.",
+      "sourceChecks": [
+        {
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T08:09:38.913Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "bde3854aabddc769b920": {
       "source": "The Defiant",
@@ -607281,6 +607299,27 @@
           ],
           "reviewedAt": "2026-12-21T08:02:51.718Z",
           "articleSlug": "quorum"
+        },
+        "5b771ceff9610e58948b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Microsoft's Dec. 18 blog post, CNBC and Cointelegraph reporting on the accelerated post-quantum deadline, PQCA membership and early-2027 tools. Draft and hero image pass local audits.",
+          "sourceChecks": [
+            {
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:09:38.913Z",
+          "articleSlug": "msquantum"
         }
       },
       "baselineSlugs": [
