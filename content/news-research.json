@@ -307994,11 +307994,26 @@
         "The Block"
       ],
       "id": "5d74a093d3119bd4105c",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T21:31:21.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "reason": "duplicate",
+      "note": "Same Dec. 17 v501 upgrade to post-quantum keys already covered by bittensorpq.md; the kill-switch mechanism is part of that same upgrade, not a new event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-21T08:27:28.495Z",
+      "duplicateOf": "bittensorpq",
+      "lastReviewedDay": "2026-12-21"
     },
     "0b7f6ab65c106176ffda": {
       "source": "The Defiant",
@@ -607508,6 +607523,23 @@
           ],
           "reviewedAt": "2026-12-21T08:27:20.351Z",
           "articleSlug": "sharebridge"
+        },
+        "5d74a093d3119bd4105c": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same Dec. 17 v501 upgrade to post-quantum keys already covered by bittensorpq.md; the kill-switch mechanism is part of that same upgrade, not a new event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:27:28.495Z",
+          "duplicateOf": "bittensorpq"
         }
       },
       "baselineSlugs": [
