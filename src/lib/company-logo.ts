@@ -100,6 +100,7 @@ const COMPANY_FAVICON_DOMAINS: Record<string, string> = {
   'mavryk-dynamics': 'mavrykdynamics.com',
   'sygnum-bank': 'www.sygnum.com',
   'sygnum': 'www.sygnum.com',
+  'mudrex': 'mudrex.com',
   'molecule': 'molecule.xyz',
   'stronghold': 'stronghold.co',
   'douro-labs': 'dourolabs.xyz',
