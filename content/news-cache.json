@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-21T07:27:50.586Z",
+  "generatedAt": "2026-12-21T11:06:46.254Z",
   "items": [
+    {
+      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+      "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+      "pubDate": "Mon, 21 Dec 2026 10:37:09 +0000",
+      "creator": "Agent",
+      "contentSnippet": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+      "source": "Decrypt"
+    },
+    {
+      "title": "US Senate confirms four new SEC, CFTC commissioners",
+      "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 10:32:11 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting comm...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 10:08:20 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+      "pubDate": "Mon, 21 Dec 2026 09:18:10 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "The Nasdaq 100 and S&P 500 indexes surged last week, yet bitcoin slipped 2%. Institutional withdrawals and options market mechanics explain the diverg...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+      "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 09:00:00 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regu...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+      "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+      "pubDate": "Mon, 21 Dec 2026 08:26:17 +0000",
+      "creator": "Timmy Shen",
+      "contentSnippet": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
+      "source": "The Block"
+    },
     {
       "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
       "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
@@ -47,14 +95,6 @@
       "pubDate": "Mon, 21 Dec 2026 00:22:02 +0000",
       "creator": "Stephen Alpher",
       "contentSnippet": "\"The idea that he's dead, or burned his keys, because lots of old coins didn’t move - pure speculation,\" said legendary cypherpunk Adam Back.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-      "pubDate": "Sun, 20 Dec 2026 22:21:27 +0000",
-      "creator": "Jesse Hamilton",
-      "contentSnippet": "The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and othe...",
       "source": "Coindesk"
     },
     {
@@ -170,44 +210,12 @@
       "source": "Coindesk"
     },
     {
-      "title": "Binance Expands to U.S. Stocks and ETFs, Enhancing Multi-Asset Access",
-      "link": "https://blockchain.news/news/binance-expands-us-stocks-etfs",
-      "pubDate": "Sat, 19 Dec 2026 03:56:26 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Binance now offers over 7,000 U.S. stocks and ETFs alongside crypto, settling trades in stablecoins and expanding access for global users. (Read More)",
-      "source": "Blockchain.News"
-    },
-    {
-      "title": "Qodo Accelerates Code Reviews with GPT-5.6 and GPT-6 Enhancements",
-      "link": "https://blockchain.news/news/qodo-accelerates-code-reviews-gpt5-6-gpt6",
-      "pubDate": "Sat, 19 Dec 2026 00:17:46 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Qodo uses GPT-5.6 to review code 1.5x faster with 50% fewer tokens, while GPT-6 boosts actionable bug findings by 20%. (Read More)",
-      "source": "Blockchain.News"
-    },
-    {
-      "title": "Tether to End USD₮ Support on Tezos and Kava by December 2027",
-      "link": "https://blockchain.news/news/tether-ends-usdt-support-tezos-kava",
-      "pubDate": "Sat, 19 Dec 2026 00:15:50 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Tether will cease USD₮ issuance on Tezos and Kava starting Dec. 18, 2026, with redemptions available until Dec. 18, 2027, following a strategic review...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
       "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
       "pubDate": "Fri, 18 Dec 2026 23:42:28 +0000",
       "creator": "Nikhilesh De",
       "contentSnippet": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud.",
       "source": "Coindesk"
-    },
-    {
-      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e) to Modernize Equity Markets",
-      "link": "https://blockchain.news/news/sec-rescinds-regulation-nms-rules-611-610e",
-      "pubDate": "Fri, 18 Dec 2026 23:30:55 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "The SEC has rescinded Regulation NMS Rules 611 and 610(e), citing reduced market efficiency and increased costs, to foster competition and innovation...",
-      "source": "Blockchain.News"
     },
     {
       "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
@@ -232,14 +240,6 @@
       "creator": "Staff",
       "contentSnippet": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunt...",
       "source": "Decrypt"
-    },
-    {
-      "title": "Micropayments and Nanopayments: Transforming Small-Scale Transactions",
-      "link": "https://blockchain.news/news/micropayments-nanopayments-digital-transactions",
-      "pubDate": "Fri, 18 Dec 2026 21:31:28 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Micropayments and nanopayments enable cost-effective transactions for digital goods and services, leveraging blockchain and stablecoins to reduce fees...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
@@ -322,28 +322,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-      "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-      "pubDate": "Fri, 18 Dec 2026 17:08:44 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the wha...",
-      "source": "Decrypt"
-    },
-    {
       "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
       "pubDate": "Fri, 18 Dec 2026 16:53:55 +0000",
       "creator": "Kyle Baird",
       "contentSnippet": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.",
       "source": "The Block"
-    },
-    {
-      "title": "Bitget secures Dubai license for spot and margin crypto trading",
-      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 18 Dec 2026 14:35:31 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
@@ -410,14 +394,6 @@
       "source": "The Block"
     },
     {
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-      "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-      "pubDate": "Fri, 18 Dec 2026 10:37:46 +0000",
-      "creator": "James Van Straten",
-      "contentSnippet": "After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains.",
-      "source": "Coindesk"
-    },
-    {
       "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
       "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 18 Dec 2026 07:24:15 +0000",
@@ -482,14 +458,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 20:05:06 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market p...",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
       "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
       "pubDate": "Thu, 17 Dec 2026 18:46:03 +0000",
@@ -498,28 +466,12 @@
       "source": "Decrypt"
     },
     {
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
-      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 18:45:33 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors...",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
       "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
       "pubDate": "Thu, 17 Dec 2026 18:01:58 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-      "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 17:12:06 +0000",
-      "creator": "Isabelle Castro",
-      "contentSnippet": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemakin...",
-      "source": "Cointelegraph"
     },
     {
       "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
@@ -599,22 +551,6 @@
       "pubDate": "Tue, 15 Dec 2026 17:29:27 +0000",
       "creator": "Agent",
       "contentSnippet": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-      "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
-      "pubDate": "Tue, 15 Dec 2026 17:15:36 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-      "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
-      "pubDate": "Tue, 15 Dec 2026 15:54:09 +0000",
-      "creator": "Agent",
-      "contentSnippet": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
       "source": "Decrypt"
     },
     {
