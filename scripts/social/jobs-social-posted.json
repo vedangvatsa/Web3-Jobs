@@ -341506,7 +341506,8 @@
       },
       "account": "channel:growth",
       "attemptId": "22c4281d-b10f-4a63-af86-d1a5cdf6c0d7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1495f989c4e8ef9cb8562533cb73c45c34140a5c"
     }
   ]
 }
