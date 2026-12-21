@@ -170,6 +170,9 @@
   "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
   "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
   "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+  "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -512,6 +515,12 @@
   "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
   "Clay Institute Delays $1M Prize for Riemann Hypothesis Proof",
   "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+  "FTC and DOJ subject AI reverse acquihires to antitrust review",
+  "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+  "China launches World AI Cooperation Organization in Shanghai",
+  "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+  "Public opposition to data centers shifts toward AI concerns",
+  "Why People Hate Data Centers This Time Around",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -682,5 +691,8 @@
   "fp:anthropic|are|becom|compet|curv|establish|fast|figur|frontier|internal",
   "fp:access|between|direct|distinct|enabl|factual|internal|knowledg|mapp|may",
   "fp:allen|built|can|competitor|cost|creat|dollar|eighteen|environment|fak",
-  "fp:accept|award|but|call|clay|comprehend|delay|enormous|fully|historic"
+  "fp:accept|award|but|call|clay|comprehend|delay|enormous|fully|historic",
+  "fp:acquihir|acquir|antitrust|doj|fac|federal|formal|ftc|issu|policy",
+  "fp:assist|begin|body|china|construction|cooperation|databas|international|member|nation",
+  "fp:around|center|concern|consumption|facility|hat|mov|opposition|peopl|public"
 ]

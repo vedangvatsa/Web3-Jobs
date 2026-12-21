@@ -2243,7 +2243,7 @@
     "rejectedReason": "stale reservation cleared"
   },
   "0e340bae-0c14-4dae-89e4-5b238d593245": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-21T11:10:23.836Z",
     "stories": [
       {
@@ -2275,6 +2275,8 @@
         "originalTitle": "Why People Hate Data Centers This Time Around"
       }
     ],
-    "slotKey": "2026-12-21:morning"
+    "slotKey": "2026-12-21:morning",
+    "messageId": 193680,
+    "sentAt": "2026-12-21T11:10:35.646Z"
   }
 }
