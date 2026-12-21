@@ -340757,7 +340757,8 @@
       },
       "account": "channel:design",
       "attemptId": "51196c4c-d621-4bcd-8244-c4997b809935",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: The operation was aborted due to timeout"
     }
   ]
 }
