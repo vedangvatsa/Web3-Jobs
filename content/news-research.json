@@ -311192,11 +311192,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "b0cffee4843c57153e40",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-23T07:43:00.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "reason": "not-a-concrete-event",
+      "note": "Cointelegraph's report is a market-sentiment color piece on investor losses during the price decline, not a discrete event. It also derives entirely from one Korea Times article, so there is no second independent source.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:54:16.137Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "c1dbb5f289cf213e3941": {
       "source": "BeInCrypto",
@@ -607095,6 +607105,18 @@
           ],
           "reviewedAt": "2026-12-21T07:53:43.900Z",
           "articleSlug": "coinbasew9"
+        },
+        "b0cffee4843c57153e40": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Cointelegraph's report is a market-sentiment color piece on investor losses during the price decline, not a discrete event. It also derives entirely from one Korea Times article, so there is no second independent source.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:54:16.137Z"
         }
       },
       "baselineSlugs": [
