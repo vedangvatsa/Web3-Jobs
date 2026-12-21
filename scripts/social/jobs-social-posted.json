@@ -340361,7 +340361,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "2cff6bb8-a2a7-4b40-b41c-e3ae51a78df5",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: The operation was aborted due to timeout"
     }
   ]
 }
