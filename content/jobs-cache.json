@@ -1,18 +1,5 @@
 [
   {
-    "id": "mudrex-10ddbf5a-4d2e-48b3-bb38-d928e484766d",
-    "title": "Customer Success Executive",
-    "company": "Mudrex",
-    "link": "https://mudrex.careers-page.com/jobs/10ddbf5a-4d2e-48b3-bb38-d928e484766d",
-    "date": "2026-12-21T07:20:10.857Z",
-    "dateVerified": true,
-    "dateSource": "Manatal.JobPosting.datePosted",
-    "source": "Manatal: Mudrex [mudrex]",
-    "location": "Bangalore, India",
-    "active": true,
-    "slug": "cse2"
-  },
-  {
     "id": "mudrex-348c3291-ed0a-4179-b046-4d844f983172",
     "title": "Senior Product Manager, Investments & Derivatives Products",
     "company": "Mudrex",
@@ -24,6 +11,19 @@
     "location": "Bangalore, India",
     "active": true,
     "slug": "pm925"
+  },
+  {
+    "id": "mudrex-10ddbf5a-4d2e-48b3-bb38-d928e484766d",
+    "title": "Customer Success Executive",
+    "company": "Mudrex",
+    "link": "https://mudrex.careers-page.com/jobs/10ddbf5a-4d2e-48b3-bb38-d928e484766d",
+    "date": "2026-12-21T07:20:10.857Z",
+    "dateVerified": true,
+    "dateSource": "Manatal.JobPosting.datePosted",
+    "source": "Manatal: Mudrex [mudrex]",
+    "location": "Bangalore, India",
+    "active": true,
+    "slug": "cse2"
   },
   {
     "id": "sygnum-VN308",
@@ -2237,6 +2237,20 @@
     "slug": "mgr542"
   },
   {
+    "id": "coindcx-1855",
+    "title": "Specialist, Talent Acquisition",
+    "company": "CoinDCX",
+    "link": "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4NTUsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D",
+    "date": "2026-12-17T17:38:56.473Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn",
+    "source": "MyNextHire: CoinDCX [coindcx]",
+    "location": "Bangalore",
+    "department": "Human Resources",
+    "active": true,
+    "slug": "rec117"
+  },
+  {
     "id": "5083297101",
     "title": "IT - Junior Technology Support - Tokyo",
     "company": "B2C2",
@@ -2421,6 +2435,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "eng1375"
+  },
+  {
+    "id": "coindcx-1853",
+    "title": "Specialist - HR Operations",
+    "company": "CoinDCX",
+    "link": "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4NTMsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D",
+    "date": "2026-12-17T12:13:20.639Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn",
+    "source": "MyNextHire: CoinDCX [coindcx]",
+    "location": "Mumbai",
+    "department": "HR Operations",
+    "active": true,
+    "slug": "rec116"
   },
   {
     "id": "8477960",
@@ -4881,6 +4909,20 @@
     "slug": "pisv"
   },
   {
+    "id": "coindcx-1840",
+    "title": "Senior Analyst - Business Operations",
+    "company": "CoinDCX",
+    "link": "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4NDAsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D",
+    "date": "2026-12-15T10:55:33.021Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn",
+    "source": "MyNextHire: CoinDCX [coindcx]",
+    "location": "Mumbai",
+    "department": "Payments and Banking",
+    "active": true,
+    "slug": "ops477"
+  },
+  {
     "id": "8235453003",
     "title": "Compliance Analyst, Market Surveillance",
     "company": "OKX",
@@ -4949,6 +4991,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "cc13"
+  },
+  {
+    "id": "coindcx-1849",
+    "title": "Manager/Senior Manager - Enterprise Risk",
+    "company": "CoinDCX",
+    "link": "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4NDksInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D",
+    "date": "2026-12-15T07:17:47.627Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn",
+    "source": "MyNextHire: CoinDCX [coindcx]",
+    "location": "Bangalore",
+    "department": "Risk",
+    "active": true,
+    "slug": "mgr601"
   },
   {
     "id": "5078871101",
@@ -6226,6 +6282,20 @@
     "active": true,
     "dateVerified": true,
     "slug": "csrf"
+  },
+  {
+    "id": "coindcx-1847",
+    "title": "Key Account Manager - VIP Accounts",
+    "company": "CoinDCX",
+    "link": "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4NDcsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D",
+    "date": "2026-12-14T10:32:35.514Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn",
+    "source": "MyNextHire: CoinDCX [coindcx]",
+    "location": "Mumbai",
+    "department": "Business",
+    "active": true,
+    "slug": "sls859"
   },
   {
     "id": "5077767101",
@@ -21959,6 +22029,20 @@
     "slug": "fe37"
   },
   {
+    "id": "coindcx-1845",
+    "title": "Assistant Manager/Manager- Company Secretary",
+    "company": "CoinDCX",
+    "link": "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4NDUsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D",
+    "date": "2026-11-27T11:51:30.088Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn",
+    "source": "MyNextHire: CoinDCX [coindcx]",
+    "location": "Mumbai",
+    "department": "Finance & Accounts",
+    "active": true,
+    "slug": "aso774"
+  },
+  {
     "id": "170538",
     "title": "Analista GRC–Resiliencia Operativa Digital (DORA)",
     "company": "Bit2Me",
@@ -22238,6 +22322,48 @@
     "slug": "pm349",
     "active": true,
     "dateVerified": true
+  },
+  {
+    "id": "coindcx-1843",
+    "title": "Associate Director - Business Finance",
+    "company": "CoinDCX",
+    "link": "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4NDMsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D",
+    "date": "2026-11-26T15:23:01.986Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn",
+    "source": "MyNextHire: CoinDCX [coindcx]",
+    "location": "Bangalore",
+    "department": "Finance & Accounts",
+    "active": true,
+    "slug": "aso773"
+  },
+  {
+    "id": "coindcx-1842",
+    "title": "Assistant Manager - Social Media Marketing",
+    "company": "CoinDCX",
+    "link": "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4NDIsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D",
+    "date": "2026-11-26T15:22:40.514Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn",
+    "source": "MyNextHire: CoinDCX [coindcx]",
+    "location": "Bangalore, Mumbai",
+    "department": "Growth & Marketing",
+    "active": true,
+    "slug": "mkt356"
+  },
+  {
+    "id": "coindcx-1841",
+    "title": "Assistant Manager - Legal",
+    "company": "CoinDCX",
+    "link": "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4NDEsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D",
+    "date": "2026-11-26T15:22:19.070Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn",
+    "source": "MyNextHire: CoinDCX [coindcx]",
+    "location": "Mumbai",
+    "department": "Legal",
+    "active": true,
+    "slug": "cmp453"
   },
   {
     "id": "6268426004",
@@ -24643,6 +24769,20 @@
     "slug": "tbp"
   },
   {
+    "id": "coindcx-1838",
+    "title": "Product Manager",
+    "company": "CoinDCX",
+    "link": "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4MzgsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D",
+    "date": "2026-11-24T07:18:13.244Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn",
+    "source": "MyNextHire: CoinDCX [coindcx]",
+    "location": "Bangalore",
+    "department": "Product",
+    "active": true,
+    "slug": "pm926"
+  },
+  {
     "id": "5030531101",
     "title": "AI Security Engineer (APAC Remote)",
     "company": "Binance",
@@ -25492,6 +25632,34 @@
     "active": true,
     "dateVerified": true,
     "slug": "pcr"
+  },
+  {
+    "id": "coindcx-1837",
+    "title": "AML Analyst / Senior AML Analyst",
+    "company": "CoinDCX",
+    "link": "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4MzcsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D",
+    "date": "2026-11-23T11:13:29.087Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn",
+    "source": "MyNextHire: CoinDCX [coindcx]",
+    "location": "Bangalore",
+    "department": "Risk and Compliance",
+    "active": true,
+    "slug": "an369"
+  },
+  {
+    "id": "coindcx-1836",
+    "title": "Operations & KYC – Client Onboarding",
+    "company": "CoinDCX",
+    "link": "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4MzYsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D",
+    "date": "2026-11-23T11:12:37.478Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn",
+    "source": "MyNextHire: CoinDCX [coindcx]",
+    "location": "Mumbai",
+    "department": "Business",
+    "active": true,
+    "slug": "ob59"
   },
   {
     "id": "8411018",

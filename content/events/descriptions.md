@@ -24347,18 +24347,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-c0890acc7839e8c0"></a>
-
-## Bitcoin Hardware Wallets Workshop \| Andheri, Mumbai
-
-- Record: `luma-evt-VX61w7lHsYuURZL`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-21T05:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/ek0em94o>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-e11e490a6c94c39f"></a>
 
 ## Bitcoin Indonesia Community Meetup Jakarta 21 November 2026

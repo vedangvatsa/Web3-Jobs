@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T18:23:28.877Z",
+  "generatedAt": "2026-12-21T07:55:56.728Z",
   "year": 2026,
   "snapshotLabel": "Q4 2026 Index",
   "totalEmployers": 100,
-  "totalActiveJobs": 1219,
-  "avgRemotePct": 46,
-  "avgSalaryTransparencyPct": 16,
+  "totalActiveJobs": 1252,
+  "avgRemotePct": 43,
+  "avgSalaryTransparencyPct": 17,
   "employers": [
     {
       "rank": 1,
@@ -88,16 +88,16 @@
       "category": "Exchanges & Custody",
       "website": "https://bybit.com",
       "headquarters": "Remote / Global",
-      "activeJobs": 59,
+      "activeJobs": 61,
       "departmentCount": 25,
-      "remotePercentage": 14,
+      "remotePercentage": 16,
       "salaryTransparencyPct": 0,
       "scores": {
-        "hiringVolume": 45.9,
+        "hiringVolume": 46.2,
         "departmentBreadth": 20,
-        "remoteFlexibility": 1.4,
+        "remoteFlexibility": 1.6,
         "salaryTransparency": 0,
-        "composite": 67.3
+        "composite": 67.8
       },
       "highlightBadges": [
         "Multi-Department"
@@ -111,23 +111,23 @@
       "category": "Web3 Infrastructure",
       "website": "https://icapital.com",
       "headquarters": "Remote / Global",
-      "activeJobs": 49,
-      "departmentCount": 26,
+      "activeJobs": 46,
+      "departmentCount": 25,
       "remotePercentage": 0,
       "salaryTransparencyPct": 59,
       "salaryBenchmark": "$125k – $140k/yr",
       "scores": {
-        "hiringVolume": 43.8,
+        "hiringVolume": 43.1,
         "departmentBreadth": 20,
         "remoteFlexibility": 0,
         "salaryTransparency": 5.9,
-        "composite": 69.7
+        "composite": 69
       },
       "highlightBadges": [
         "Salary Transparency",
         "Multi-Department"
       ],
-      "summary": "iCapital has 49 active roles listed on Hashtag Web3. Current openings include Transactional Operations -Vice President, Broker Dealer Compliance, Annuities - Vice President, Pega Systems Architect - Vice President. Listed locations include Salt Lake City, UT, Greenwich, CT, New York, NY."
+      "summary": "iCapital has 46 active roles listed on Hashtag Web3. Current openings include Transactional Operations -Vice President, Broker Dealer Compliance, Annuities - Vice President, Pega Systems Architect - Vice President. Listed locations include Salt Lake City, UT, Greenwich, CT, New York, NY."
     },
     {
       "rank": 6,
@@ -137,17 +137,17 @@
       "website": "https://coinbase.com",
       "headquarters": "San Francisco, California, USA",
       "founded": 2012,
-      "activeJobs": 46,
+      "activeJobs": 45,
       "departmentCount": 17,
       "remotePercentage": 93,
       "salaryTransparencyPct": 87,
       "salaryBenchmark": "$87.5k – $103k/yr",
       "scores": {
-        "hiringVolume": 43.1,
+        "hiringVolume": 42.9,
         "departmentBreadth": 20,
         "remoteFlexibility": 9.3,
         "salaryTransparency": 8.7,
-        "composite": 81.1
+        "composite": 80.9
       },
       "highlightBadges": [
         "93% Remote",
@@ -163,16 +163,16 @@
       "category": "Web3 Infrastructure",
       "website": "https://www.goldmansachs.com",
       "headquarters": "Remote / Global",
-      "activeJobs": 46,
+      "activeJobs": 44,
       "departmentCount": 1,
       "remotePercentage": 0,
       "salaryTransparencyPct": 0,
       "scores": {
-        "hiringVolume": 43.1,
+        "hiringVolume": 42.6,
         "departmentBreadth": 2,
         "remoteFlexibility": 0,
         "salaryTransparency": 0,
-        "composite": 45.1
+        "composite": 44.6
       },
       "highlightBadges": [],
       "summary": "The Goldman Sachs Group, Inc. is a leading global investment banking, securities, and asset and wealth management firm that provides a wide range of financial services to corporations, financial institutions, governments, and individuals. Goldman Sachs advises on mergers and acquisitions, raises capital, makes markets,..."
@@ -226,6 +226,27 @@
     },
     {
       "rank": 10,
+      "slug": "bullish",
+      "name": "Bullish",
+      "category": "Exchanges & Custody",
+      "website": "https://www.bullish.com/",
+      "headquarters": "Remote / Global",
+      "activeJobs": 29,
+      "departmentCount": 1,
+      "remotePercentage": 0,
+      "salaryTransparencyPct": 0,
+      "scores": {
+        "hiringVolume": 38.1,
+        "departmentBreadth": 2,
+        "remoteFlexibility": 0,
+        "salaryTransparency": 0,
+        "composite": 40.1
+      },
+      "highlightBadges": [],
+      "summary": "Bullish operates a regulated digital asset exchange and institutional trading platform built for deep liquidity, automated market making, and transparent order-book execution. Licensed by the Gibraltar Financial Services Commission, Bullish pairs exchange infrastructure with portfolio and treasury tooling aimed at prof..."
+    },
+    {
+      "rank": 11,
       "slug": "ripple",
       "name": "Ripple",
       "category": "Fintech & Payments",
@@ -251,7 +272,7 @@
       "summary": "Ripple, founded in 2012 in San Francisco as OpenCoin, builds enterprise blockchain payments via Ripple Payments and the XRP Ledger, a fast, low-cost open network. Lab is distinct from XRP the asset, which it uses for on-demand liquidity. Ripple holds 45B+ XRP in escrow and has fought a landmark SEC case, now focused on..."
     },
     {
-      "rank": 11,
+      "rank": 12,
       "slug": "dtcpay",
       "name": "dtcpay",
       "category": "Fintech & Payments",
@@ -274,7 +295,7 @@
       "summary": "dtcpay is a Singapore-based fintech providing fiat and crypto payment, wallet, and merchant acceptance services for businesses operating across Asia and digital-asset corridors. Licensed under MAS and related frameworks, dtcpay supports stablecoin settlement, card programs, and treasury accounts for enterprises that ne..."
     },
     {
-      "rank": 12,
+      "rank": 13,
       "slug": "drw",
       "name": "DRW",
       "category": "Trading & Quant",
@@ -299,7 +320,7 @@
       "summary": "DRW, founded in 1992 in Chicago, is a diversified proprietary trading firm operating across equities, fixed income, FX, commodities, energy and crypto with offices in North America, Europe and Asia. The firm trades its own capital and is known for technology-driven execution, research culture and autonomy. In digital a..."
     },
     {
-      "rank": 13,
+      "rank": 14,
       "slug": "monzo",
       "name": "Monzo",
       "category": "Web3 Infrastructure",
@@ -322,73 +343,52 @@
       "summary": "Monzo has 19 active roles listed on Hashtag Web3. Current openings include Lead Financial Crime Analyst, Transaction Monitoring (12-month Fixed Term Contract), Senior FinCrime & Fraud Analyst, Director of Savings. Listed locations include Cardiff, London or Remote (UK), Dublin, London."
     },
     {
-      "rank": 14,
+      "rank": 15,
       "slug": "chainalysis",
       "name": "Chainalysis",
       "category": "Security & Auditing",
       "website": "https://www.chainalysis.com",
       "headquarters": "Remote / Global",
-      "activeJobs": 19,
+      "activeJobs": 18,
       "departmentCount": 3,
-      "remotePercentage": 84,
+      "remotePercentage": 83,
       "salaryTransparencyPct": 0,
       "scores": {
-        "hiringVolume": 33.6,
+        "hiringVolume": 33,
         "departmentBreadth": 6,
-        "remoteFlexibility": 8.4,
+        "remoteFlexibility": 8.3,
         "salaryTransparency": 0,
-        "composite": 48
+        "composite": 47.3
       },
       "highlightBadges": [
-        "84% Remote"
+        "83% Remote"
       ],
       "summary": "Chainalysis, founded in 2014 in New York by Michael Gronager, is the leading blockchain analytics platform used by 1,200+ governments and institutions to investigate crypto crime, comply with sanctions and measure market activity. Covering 15+ chains, its Reactor and KYT products traced flows in major cases. Valued at ..."
     },
     {
-      "rank": 15,
+      "rank": 16,
       "slug": "kraken",
       "name": "Kraken",
       "category": "Exchanges & Custody",
       "website": "https://kraken.com",
       "headquarters": "San Francisco, California, USA",
       "founded": 2011,
-      "activeJobs": 17,
+      "activeJobs": 16,
       "departmentCount": 7,
       "remotePercentage": 94,
       "salaryTransparencyPct": 0,
       "scores": {
-        "hiringVolume": 32.4,
+        "hiringVolume": 31.7,
         "departmentBreadth": 14,
         "remoteFlexibility": 9.4,
         "salaryTransparency": 0,
-        "composite": 55.8
+        "composite": 55.1
       },
       "highlightBadges": [
         "94% Remote",
         "Multi-Department"
       ],
       "summary": "Kraken, founded in 2011 by Jesse Powell in San Francisco, is one of the oldest regulated crypto exchanges, serving 10M+ clients and 200+ countries with spot, margin, futures and staking, plus a UK FCA-registered and US FinCEN-registered footprint. Privately held, it emphasizes security, proof-of-reserves and 24/7 clien..."
-    },
-    {
-      "rank": 16,
-      "slug": "bullish",
-      "name": "Bullish",
-      "category": "Exchanges & Custody",
-      "website": "https://www.bullish.com/",
-      "headquarters": "Remote / Global",
-      "activeJobs": 16,
-      "departmentCount": 1,
-      "remotePercentage": 0,
-      "salaryTransparencyPct": 0,
-      "scores": {
-        "hiringVolume": 31.7,
-        "departmentBreadth": 2,
-        "remoteFlexibility": 0,
-        "salaryTransparency": 0,
-        "composite": 33.7
-      },
-      "highlightBadges": [],
-      "summary": "Bullish operates a regulated digital asset exchange and institutional trading platform built for deep liquidity, automated market making, and transparent order-book execution. Licensed by the Gibraltar Financial Services Commission, Bullish pairs exchange infrastructure with portfolio and treasury tooling aimed at prof..."
     },
     {
       "rank": 17,
@@ -464,6 +464,29 @@
     },
     {
       "rank": 20,
+      "slug": "coindcx",
+      "name": "CoinDCX",
+      "category": "Exchanges & Custody",
+      "website": "https://coindcx.com",
+      "headquarters": "Remote / Global",
+      "activeJobs": 12,
+      "departmentCount": 10,
+      "remotePercentage": 0,
+      "salaryTransparencyPct": 0,
+      "scores": {
+        "hiringVolume": 28.7,
+        "departmentBreadth": 20,
+        "remoteFlexibility": 0,
+        "salaryTransparency": 0,
+        "composite": 48.7
+      },
+      "highlightBadges": [
+        "Multi-Department"
+      ],
+      "summary": "CoinDCX, founded in 2018 by Sumit Gupta and Neeraj Khandelwal in Mumbai, is India's first cryptocurrency unicorn and largest licensed digital assets exchange with over 15 million registered users. Registered under India's Financial Intelligence Unit (FIU-IND) and compliant with domestic AML/CFT standards, CoinDCX offer..."
+    },
+    {
+      "rank": 21,
       "slug": "fireblocks",
       "name": "Fireblocks",
       "category": "Infrastructure & Tooling",
@@ -489,7 +512,7 @@
       "summary": "Fireblocks, founded in 2018 in Tel Aviv and New York by Michael Shaulov, provides institutional MPC custody and settlement for 1,800+ institutions securing $6T+ in transfers across 60+ chains. Its network connects exchanges, custodians and banks without single points of failure. Valued at $8B in 2022, Fireblocks is the..."
     },
     {
-      "rank": 21,
+      "rank": 22,
       "slug": "grvt",
       "name": "GRVT",
       "category": "Trading & Quant",
@@ -512,7 +535,7 @@
       "summary": "GRVT, founded in 2022 by Hong Gyu Yea, Aaron Ong and Matthew Quek in Singapore, develops a hybrid exchange that combines centralized orderbook performance with on-chain settlement and privacy. Its platform, GRVT Exchange, offers spot and perpetuals trading with off-chain matching for low latency and zk-based custody th..."
     },
     {
-      "rank": 22,
+      "rank": 23,
       "slug": "blockchain-com",
       "name": "Blockchain.com",
       "category": "Fintech & Payments",
@@ -535,7 +558,7 @@
       "summary": "Blockchain.com, founded in 2011 in Luxembourg and London by Peter Smith, pioneered the first Bitcoin block explorer and now serves 90M+ wallets and institutional trading via an exchange and custody. One of the earliest crypto brands, it has raised $500M+ and remains private. Headquartered in London with hubs in Miami a..."
     },
     {
-      "rank": 23,
+      "rank": 24,
       "slug": "chaingpt",
       "name": "ChainGPT",
       "category": "AI & DePIN",
@@ -556,7 +579,7 @@
       "summary": "Unleash the power of Blockchain AI with ChainGPT. An advanced AI model designed specifically for Blockchain Technology and Crypto related topics. It uses the latest algorithms and high speed computing capabilities, to address challenging issues in the Blockchain and Crypto space. Using ChainGPT, users may quickly obtai..."
     },
     {
-      "rank": 24,
+      "rank": 25,
       "slug": "wealthsimple",
       "name": "Wealthsimple",
       "category": "Web3 Infrastructure",
@@ -580,7 +603,7 @@
       "summary": "Wealthsimple has 11 active roles listed on Hashtag Web3. Current openings include Senior Advisor, Wealth Management (Service) Quebec Clients, Senior Associate, BOR & Tax Operations, Associate, Compliance. Listed locations include Remote (Canada)."
     },
     {
-      "rank": 25,
+      "rank": 26,
       "slug": "ondo-finance",
       "name": "Ondo Finance",
       "category": "DeFi Protocols",
@@ -603,7 +626,7 @@
       "summary": "Ondo Finance, founded in 2021 in New York by Nathan Allman, formerly of Goldman Sachs, with co-founder Pinku Surana, leads tokenized Treasuries and yield products including OUSG and USDY, plus development of Ondo Chain for institutional settlement. The platform bridges Wall Street yield to decentralized finance composa..."
     },
     {
-      "rank": 26,
+      "rank": 27,
       "slug": "mesh",
       "name": "Mesh",
       "category": "Security & Auditing",
@@ -628,7 +651,7 @@
       "summary": "Mesh, founded in 2020 in San Francisco by Bam Azizi with co-founder Adam Israel, builds embedded crypto payments and account aggregation via Mesh Connect. The platform enables hundreds of consumer and fintech apps to move assets without exposing keys, offering smart funding and conversion APIs that power transfers insi..."
     },
     {
-      "rank": 27,
+      "rank": 28,
       "slug": "jane-street",
       "name": "Jane Street",
       "category": "Trading & Quant",
@@ -652,7 +675,7 @@
       "summary": "Jane Street, founded in 2000 in New York, is a quantitative trading firm and major liquidity provider in equities, ETFs, options and crypto. It trades $20B+ daily with 2,600+ employees across New York, London and Hong Kong, known for deep OCaml and functional programming culture and rigorous research. In Web3, Jane Str..."
     },
     {
-      "rank": 28,
+      "rank": 29,
       "slug": "jump-trading",
       "name": "Jump Trading",
       "category": "Trading & Quant",
@@ -674,7 +697,7 @@
       "summary": "At Jump, traders, builders, and researchers solve the hardest market problems, improving models, tools, and systems that power global trading. Jump Trading Group stresses research-grounded strategies stress-tested in live markets, cross-disciplinary engineering, and teams that work from first principles on models and p..."
     },
     {
-      "rank": 29,
+      "rank": 30,
       "slug": "ajaib-crypto",
       "name": "Ajaib Crypto",
       "category": "Trading & Quant",
@@ -695,7 +718,7 @@
       "summary": "Ajaib Crypto, launched as the dedicated digital asset arm of Indonesian unicorn Ajaib founded in 2018 by Anderson Sumarli and Yada Piyajomkwan in Jakarta, is one of Southeast Asia's fastest-growing retail crypto and investment platforms. Licensed and supervised by Bappebti and the Financial Services Authority (OJK), Aj..."
     },
     {
-      "rank": 30,
+      "rank": 31,
       "slug": "jpmorgan-chase",
       "name": "JPMorgan Chase",
       "category": "Web3 Infrastructure",
@@ -716,7 +739,7 @@
       "summary": "JPMorgan Chase & Co. is a leading global financial services firm with businesses in investment banking, asset and wealth management, consumer and community banking, and commercial banking. JPMorgan Chase serves millions of customers, clients and communities in over 100 global markets. For more than 225 years, the firm'..."
     },
     {
-      "rank": 31,
+      "rank": 32,
       "slug": "cross-river-bank",
       "name": "Cross River Bank",
       "category": "Web3 Infrastructure",
@@ -741,7 +764,49 @@
       "summary": "Cross River Bank has 10 active roles listed on Hashtag Web3. Current openings include AVP, Product I, US Card Processing, VP, Agentic Commerce, Microsoft Dynamics 365 Senior Configurator / Configurator. Listed locations include Fort Lee, NJ, Jerusalem, Israel."
     },
     {
-      "rank": 32,
+      "rank": 33,
+      "slug": "sygnum-bank",
+      "name": "Sygnum Bank",
+      "category": "Exchanges & Custody",
+      "website": "https://www.sygnum.com",
+      "headquarters": "Remote / Global",
+      "activeJobs": 10,
+      "departmentCount": 1,
+      "remotePercentage": 0,
+      "salaryTransparencyPct": 0,
+      "scores": {
+        "hiringVolume": 26.9,
+        "departmentBreadth": 2,
+        "remoteFlexibility": 0,
+        "salaryTransparency": 0,
+        "composite": 28.9
+      },
+      "highlightBadges": [],
+      "summary": "Sygnum is a global digital asset banking group founded on Swiss and Singapore heritage, holding a Swiss banking licence alongside CMS and Major Payment Institution licences in Singapore, with regulated operations in Abu Dhabi, Luxembourg, and Liechtenstein. The firm provides institutional-grade digital asset custody, r..."
+    },
+    {
+      "rank": 34,
+      "slug": "coindesk",
+      "name": "CoinDesk",
+      "category": "Web3 Infrastructure",
+      "website": "https://www.coindesk.com",
+      "headquarters": "Remote / Global",
+      "activeJobs": 10,
+      "departmentCount": 1,
+      "remotePercentage": 0,
+      "salaryTransparencyPct": 0,
+      "scores": {
+        "hiringVolume": 26.9,
+        "departmentBreadth": 2,
+        "remoteFlexibility": 0,
+        "salaryTransparency": 0,
+        "composite": 28.9
+      },
+      "highlightBadges": [],
+      "summary": "CoinDesk is an independent news and data platform covering digital assets, blockchain infrastructure, and Web3 markets for institutional and professional audiences worldwide. Its newsroom reports on protocol development, markets, regulation, and culture, while CoinDesk Indices and research products support benchmarking..."
+    },
+    {
+      "rank": 35,
       "slug": "bitpanda",
       "name": "Bitpanda",
       "category": "Exchanges & Custody",
@@ -764,32 +829,7 @@
       "summary": "Bitpanda, founded in 2014 in Vienna by Eric Demuth, Paul Klanschek and Christian Trummer as Coinimal, is a leading European investment platform offering stocks, exchange-traded funds, crypto and precious metals to millions of users. Regulated under European frameworks and licensed in Austria, the platform emphasizes re..."
     },
     {
-      "rank": 33,
-      "slug": "figure",
-      "name": "Figure",
-      "category": "Fintech & Payments",
-      "website": "https://www.figure.com",
-      "headquarters": "San Francisco, USA",
-      "activeJobs": 8,
-      "departmentCount": 5,
-      "remotePercentage": 50,
-      "salaryTransparencyPct": 88,
-      "salaryBenchmark": "$50.6k – $70k/yr",
-      "scores": {
-        "hiringVolume": 24.6,
-        "departmentBreadth": 10,
-        "remoteFlexibility": 5,
-        "salaryTransparency": 8.8,
-        "composite": 48.4
-      },
-      "highlightBadges": [
-        "Salary Transparency",
-        "Multi-Department"
-      ],
-      "summary": "Figure, founded in 2018 by Mike Cagney and June Ou in San Francisco, builds blockchain-native lending and capital markets infrastructure on the Provenance Blockchain. Its flagship products include Figure HELOCs, mortgage and marketplace lending with on-chain securitization that shortens settlement from weeks to days. H..."
-    },
-    {
-      "rank": 34,
+      "rank": 36,
       "slug": "bitdeer",
       "name": "Bitdeer",
       "category": "Exchanges & Custody",
@@ -812,7 +852,7 @@
       "summary": "Bitdeer, founded in 2021 via Bitmain spin-out led by Jihan Wu and listed on Nasdaq (BTDR), operates proprietary and hosted Bitcoin mining data centers in the US, Norway and Bhutan with 20+ EH/s under management. Singapore-headquartered, it sells cloud hashrate and HPC services. Sustainability is central, with hydro and..."
     },
     {
-      "rank": 35,
+      "rank": 37,
       "slug": "flow-traders",
       "name": "Flow Traders",
       "category": "Trading & Quant",
@@ -835,7 +875,7 @@
       "summary": "Flow Traders, founded in 2004 in Amsterdam and listed on Euronext (FLOW), is a leading global ETP market maker and crypto liquidity provider, trading $100B+ quarterly across equities, fixed income and digital assets. With 600+ employees across Amsterdam, New York, Hong Kong and Singapore, it provides tight spreads for ..."
     },
     {
-      "rank": 36,
+      "rank": 38,
       "slug": "gomining",
       "name": "GoMining",
       "category": "AI & DePIN",
@@ -856,7 +896,7 @@
       "summary": "GoMining, established in 2021 in the British Virgin Islands as GMT and operating from Limassol, Cyprus, runs a Bitcoin mining ecosystem that tokenizes hashrate via GoMining NFTs and the GOMINING token. Led by Chief Executive Mark Zalan, the platform connects retail users to industrial data centers without hardware owne..."
     },
     {
-      "rank": 37,
+      "rank": 39,
       "slug": "complyadvantage",
       "name": "ComplyAdvantage",
       "category": "Security & Auditing",
@@ -877,7 +917,32 @@
       "summary": "ComplyAdvantage, founded in 2014 in London by Charles Delingpole, provides artificial intelligence-driven financial crime compliance including transaction monitoring, customer screening and risk rating for banks and fintechs. Its platform covers sanctions, politically exposed persons and adverse media across many langu..."
     },
     {
-      "rank": 38,
+      "rank": 40,
+      "slug": "figure",
+      "name": "Figure",
+      "category": "Fintech & Payments",
+      "website": "https://www.figure.com",
+      "headquarters": "San Francisco, USA",
+      "activeJobs": 7,
+      "departmentCount": 5,
+      "remotePercentage": 57,
+      "salaryTransparencyPct": 100,
+      "salaryBenchmark": "$50.6k – $70k/yr",
+      "scores": {
+        "hiringVolume": 23.3,
+        "departmentBreadth": 10,
+        "remoteFlexibility": 5.7,
+        "salaryTransparency": 10,
+        "composite": 49
+      },
+      "highlightBadges": [
+        "Salary Transparency",
+        "Multi-Department"
+      ],
+      "summary": "Figure, founded in 2018 by Mike Cagney and June Ou in San Francisco, builds blockchain-native lending and capital markets infrastructure on the Provenance Blockchain. Its flagship products include Figure HELOCs, mortgage and marketplace lending with on-chain securitization that shortens settlement from weeks to days. H..."
+    },
+    {
+      "rank": 41,
       "slug": "bvnk",
       "name": "BVNK",
       "category": "Fintech & Payments",
@@ -901,7 +966,7 @@
       "summary": "BVNK, founded in 2021 by Donald Jackson, Chris Harmse and Jesse Hemson-Struthers in London, builds stablecoin-powered banking infrastructure for businesses. Its platform offers global payments, treasury and embedded wallets that let companies hold, convert and pay in stablecoins and fiat across numerous currencies with..."
     },
     {
-      "rank": 39,
+      "rank": 42,
       "slug": "unlimit",
       "name": "Unlimit",
       "category": "Fintech & Payments",
@@ -924,7 +989,7 @@
       "summary": "Unlimit, founded in 2009 by Kirill Evstratov in London, is a global financial technology company and payments provider operating one of the world's largest proprietary financial rails. Through Unlimit Crypto, the firm delivers frictionless fiat on-and-off ramp APIs, merchant acquiring, and card issuing that allow decen..."
     },
     {
-      "rank": 40,
+      "rank": 43,
       "slug": "coins-ph",
       "name": "Coins.ph",
       "category": "Exchanges & Custody",
@@ -946,7 +1011,29 @@
       "summary": "Coins.ph, founded in 2014 in Manila, is the Philippines' leading crypto wallet and payments app with 18M+ registered users. Acquired by Gojek then spun out, it offers PHP trading, bills payment, remittance and GCash interoperability, licensed by the Bangko Sentral ng Pilipinas. It bridges cash and crypto for everyday F..."
     },
     {
-      "rank": 41,
+      "rank": 44,
+      "slug": "circle",
+      "name": "Circle",
+      "category": "Fintech & Payments",
+      "website": "https://circle.com",
+      "headquarters": "Boston, Massachusetts, USA",
+      "founded": 2013,
+      "activeJobs": 7,
+      "departmentCount": 1,
+      "remotePercentage": 71,
+      "salaryTransparencyPct": 0,
+      "scores": {
+        "hiringVolume": 23.3,
+        "departmentBreadth": 2,
+        "remoteFlexibility": 7.1,
+        "salaryTransparency": 0,
+        "composite": 32.4
+      },
+      "highlightBadges": [],
+      "summary": "Circle, founded in 2013 in Boston by Jeremy Allaire and Sean Neville, issues USDC, the second-largest regulated stablecoin with $35B+ in circulation, and EURC, plus developer tools for programmable money. With $400B+ USDC on-chain settlement annually and a path to public listing, Circle emphasizes audited reserves and ..."
+    },
+    {
+      "rank": 45,
       "slug": "hut-8",
       "name": "Hut 8",
       "category": "AI & DePIN",
@@ -967,7 +1054,7 @@
       "summary": "Hut 8, founded in 2017 in Toronto and Nasdaq-listed (HUT), is a North American energy infrastructure operator for Bitcoin mining and high-performance computing, managing 1,000+ MW across Alberta, Ontario, Texas and New York. Formed from the Hut 8-US Bitcoin Corp merger, it runs self-mining, hosting and HPC verticals. S..."
     },
     {
-      "rank": 42,
+      "rank": 46,
       "slug": "luno",
       "name": "Luno",
       "category": "Exchanges & Custody",
@@ -988,7 +1075,7 @@
       "summary": "Luno, founded in 2013 by Marcus Swanepoel, Timothy Stranex and colleagues originally as BitX in London and Singapore, operates a global crypto exchange and wallet focused on accessible retail investing. Now part of Digital Currency Group, Luno offers spot trading, staking, savings and educational content across the UK,..."
     },
     {
-      "rank": 43,
+      "rank": 47,
       "slug": "caladan",
       "name": "Caladan",
       "category": "Trading & Quant",
@@ -1009,7 +1096,7 @@
       "summary": "Caladan (formerly AlphaLab Capital) is a premier digital asset market maker and quantitative trading firm processing billions in daily volume across 100+ exchanges and DeFi protocols. Utilizing proprietary high-frequency execution algorithms and automated risk management, Caladan provides liquidity for top blockchain p..."
     },
     {
-      "rank": 44,
+      "rank": 48,
       "slug": "openzeppelin",
       "name": "OpenZeppelin",
       "category": "Security & Auditing",
@@ -1032,7 +1119,7 @@
       "summary": "OpenZeppelin, founded in 2015 by Demian Brener and Manuel Araoz in the United States with a globally distributed team, defines the security standard for smart contract development. Its open-source Contracts library is the most widely used collection of audited Solidity primitives for tokens, governance and access contr..."
     },
     {
-      "rank": 45,
+      "rank": 49,
       "slug": "falconx",
       "name": "FalconX",
       "category": "Trading & Quant",
@@ -1058,7 +1145,7 @@
       "summary": "FalconX, founded in 2018 in San Mateo by Raghu Yarlagadda and Prabhakar Reddy, is an institutional prime brokerage combining trading, credit and custody for funds, corporates and protocols. Its over-the-counter and derivatives desk provides deep liquidity across many assets with post-trade settlement, treasury manageme..."
     },
     {
-      "rank": 46,
+      "rank": 50,
       "slug": "moonpay",
       "name": "MoonPay",
       "category": "Fintech & Payments",
@@ -1080,29 +1167,7 @@
       "summary": "MoonPay, founded in 2019 in Miami by Ivan Soto-Wright and Victor Faramond with Maximilian Crown, provides crypto on-ramps and NFT checkout infrastructure used by hundreds of partners including wallets and marketplaces. Its widget handles cards, bank transfers and Apple Pay across many countries with know-your-customer ..."
     },
     {
-      "rank": 47,
-      "slug": "circle",
-      "name": "Circle",
-      "category": "Fintech & Payments",
-      "website": "https://circle.com",
-      "headquarters": "Boston, Massachusetts, USA",
-      "founded": 2013,
-      "activeJobs": 6,
-      "departmentCount": 1,
-      "remotePercentage": 50,
-      "salaryTransparencyPct": 0,
-      "scores": {
-        "hiringVolume": 21.8,
-        "departmentBreadth": 2,
-        "remoteFlexibility": 5,
-        "salaryTransparency": 0,
-        "composite": 28.8
-      },
-      "highlightBadges": [],
-      "summary": "Circle, founded in 2013 in Boston by Jeremy Allaire and Sean Neville, issues USDC, the second-largest regulated stablecoin with $35B+ in circulation, and EURC, plus developer tools for programmable money. With $400B+ USDC on-chain settlement annually and a path to public listing, Circle emphasizes audited reserves and ..."
-    },
-    {
-      "rank": 48,
+      "rank": 51,
       "slug": "reap",
       "name": "Reap",
       "category": "Security & Auditing",
@@ -1125,7 +1190,7 @@
       "summary": "Reap has 5 active roles listed on Hashtag Web3. Current openings include Head of Security, APAC, Responsible Officer - Securities Dealing & Operations, Compliance Analyst (AML / CFT). Listed locations include Remote (Hong Kong), Hybrid (Hong Kong), Remote (Mexico)."
     },
     {
-      "rank": 49,
+      "rank": 52,
       "slug": "proof",
       "name": "Proof",
       "category": "Web3 Infrastructure",
@@ -1149,7 +1214,7 @@
       "summary": "Proof is a litigation services platform used by law firms to access a nationwide network of vetted process servers for document delivery and e-filing. Its about page describes Proof as a legal technology company reimagining efficiency with modern, automated solutions, and its structured data cites an on-demand process ..."
     },
     {
-      "rank": 50,
+      "rank": 53,
       "slug": "paxos",
       "name": "Paxos",
       "category": "Infrastructure & Tooling",
@@ -1172,7 +1237,7 @@
       "summary": "Paxos, founded in 2012 as itBit by Charles Cascarilla and Richmond Teo in New York, operates regulated blockchain infrastructure for stablecoins, settlement and custody. As a New York limited-purpose trust company overseen by NYDFS, it issues and custodies Pax Dollar (USDP), PayPal USD (PYUSD) with PayPal, and previous..."
     },
     {
-      "rank": 51,
+      "rank": 54,
       "slug": "securitize",
       "name": "Securitize",
       "category": "Trading & Quant",
@@ -1193,7 +1258,7 @@
       "summary": "Securitize, founded in 2017 by Carlos Domingo in Miami, provides regulated tokenization infrastructure for private securities, funds and treasuries on public blockchains. As an SEC-registered transfer agent and broker-dealer, its platform handles issuance, KYC, cap table management and secondary trading for tokenized a..."
     },
     {
-      "rank": 52,
+      "rank": 55,
       "slug": "coinflow",
       "name": "Coinflow",
       "category": "Fintech & Payments",
@@ -1214,7 +1279,7 @@
       "summary": "Coinflow, founded in 2022 in Chicago by Daniel Lev and Ben Meeder, provides instant settlement for crypto payments through coinflow.cash, converting card and wallet sales into stablecoins with fast finality and chargeback protection. Built for marketplaces and gaming, its products handle know-your-customer checks, frau..."
     },
     {
-      "rank": 53,
+      "rank": 56,
       "slug": "consensys",
       "name": "Consensys",
       "category": "Infrastructure & Tooling",
@@ -1240,7 +1305,7 @@
       "summary": "Consensys, founded in 2014 by Joseph Lubin, co-founder of Ethereum, in Brooklyn, builds core infrastructure for the Ethereum ecosystem. Its products include MetaMask, the most widely used self-custody wallet serving millions, Infura, the node and API suite powering most dApps, and Linea, a ZK-rollup for scaling. The co..."
     },
     {
-      "rank": 54,
+      "rank": 57,
       "slug": "zero-hash",
       "name": "Zero Hash",
       "category": "Exchanges & Custody",
@@ -1263,7 +1328,7 @@
       "summary": "Zero Hash, launched in 2017 in Chicago as the settlement subsidiary of Seed CX, provides business-to-business embedded crypto infrastructure for custody, liquidity, staking and settlement via APIs. Seed CX itself was founded in 2015 by Edward Woodford and Brian Liston as a CFTC-registered swap execution facility, later..."
     },
     {
-      "rank": 55,
+      "rank": 58,
       "slug": "hedera",
       "name": "Hedera",
       "category": "L1 / L2 Protocols",
@@ -1286,7 +1351,7 @@
       "summary": "Hedera is a public distributed ledger technology platform."
     },
     {
-      "rank": 56,
+      "rank": 59,
       "slug": "elliptic",
       "name": "Elliptic",
       "category": "Security & Auditing",
@@ -1309,7 +1374,7 @@
       "summary": "Elliptic, founded in 2013 in London by James Smith, Tom Robinson and Adam Joyce, pioneered blockchain analytics for investigations and compliance, serving law enforcement, regulators and exchanges across many chains. Its Holistic screening traces flows through mixers and cross-chain bridges, helping recover funds and m..."
     },
     {
-      "rank": 57,
+      "rank": 60,
       "slug": "helius",
       "name": "Helius",
       "category": "Infrastructure & Tooling",
@@ -1332,7 +1397,7 @@
       "summary": "Helius, founded in 2022 by Mert Mumtaz, Liam Vovk and Nicolas Pennie in the United States, provides Solana-native developer infrastructure spanning RPC nodes, APIs, webhooks and indexing for high-performance crypto apps. Created during the bear market by former Coinbase and Amazon engineers who met at Queen's Universit..."
     },
     {
-      "rank": 58,
+      "rank": 61,
       "slug": "utila",
       "name": "Utila",
       "category": "Exchanges & Custody",
@@ -1353,7 +1418,7 @@
       "summary": "Utila is an enterprise digital asset operations and custody platform providing MPC wallet infrastructure, automated transaction workflows, and multi-chain support for institutions and fintechs."
     },
     {
-      "rank": 59,
+      "rank": 62,
       "slug": "sardine",
       "name": "Sardine",
       "category": "Fintech & Payments",
@@ -1376,7 +1441,7 @@
       "summary": "Sardine, founded in 2020 in San Francisco by Soups Ranjan with co-founders Aditya Goel and Zahid Shaikh, builds real-time fraud and compliance infrastructure for fintech and crypto that combines device, identity and behavior signals with AI risk scoring. Its platform helps hundreds of customers including fintechs and c..."
     },
     {
-      "rank": 60,
+      "rank": 63,
       "slug": "prime-intellect",
       "name": "Prime Intellect",
       "category": "AI & DePIN",
@@ -1397,7 +1462,7 @@
       "summary": "Prime Intellect, founded in 2023 by Vincent Weisser and Johannes Hagemann in San Francisco, builds decentralized artificial intelligence compute infrastructure and open-source foundation model training networks. Its platform aggregates global GPU clusters from data centers, crypto miners and compute providers into a un..."
     },
     {
-      "rank": 61,
+      "rank": 64,
       "slug": "bitvavo",
       "name": "Bitvavo",
       "category": "Exchanges & Custody",
@@ -1418,7 +1483,7 @@
       "summary": "Bitvavo, founded in 2018 by Tim Baardse, Jelle de Boer and William Boersma in Amsterdam, operates a leading European crypto exchange and brokerage for retail and high-volume traders. Its platform offers spot trading, staking and custody across a broad range of assets with EUR rails, FIX and REST APIs, and institutional..."
     },
     {
-      "rank": 62,
+      "rank": 65,
       "slug": "openfx",
       "name": "OpenFX",
       "category": "Fintech & Payments",
@@ -1439,7 +1504,7 @@
       "summary": "OpenFX is on a mission to move money as freely as data, unrestricted by time zones, banking hours, or legacy systems. According to its careers pages, the company is building infrastructure for the next generation of cross-border payment systems for institutions. OpenFX's site describes real-time cross-border FX payment..."
     },
     {
-      "rank": 63,
+      "rank": 66,
       "slug": "virtu-financial",
       "name": "Virtu Financial",
       "category": "Security & Auditing",
@@ -1460,7 +1525,7 @@
       "summary": "Virtu Financial has 4 active roles listed on Hashtag Web3. Current openings include Recruiter - APAC, Business Development Analyst, Information Security Engineer. Listed locations include Singapore, Austin, TX, Dublin, Ireland."
     },
     {
-      "rank": 64,
+      "rank": 67,
       "slug": "tools-for-humanity",
       "name": "Tools for Humanity",
       "category": "Fintech & Payments",
@@ -1482,7 +1547,7 @@
       "summary": "Tools for Humanity, founded in 2019 in San Francisco by Sam Altman, Alex Blania and Max Novendstern, builds World, formerly Worldcoin, centered on World ID proof of personhood via the Orb hardware device and the WLD token. The project aims to distinguish humans from AI online while preserving privacy through zero-knowl..."
     },
     {
-      "rank": 65,
+      "rank": 68,
       "slug": "bitgo",
       "name": "BitGo",
       "category": "Exchanges & Custody",
@@ -1504,7 +1569,7 @@
       "summary": "BitGo, founded in 2013 in Palo Alto by Mike Belshe and Ben Davenport with Will O'Brien and Bill Lee, pioneered multi-signature custody for Bitcoin and built institutional wallet infrastructure now used for qualified custody, hot wallets, self-custody, staking and trading. The company became a qualified custodian with S..."
     },
     {
-      "rank": 66,
+      "rank": 69,
       "slug": "bit2me",
       "name": "Bit2Me",
       "category": "Trading & Quant",
@@ -1525,7 +1590,7 @@
       "summary": "Bit2Me is a Spain-based cryptocurrency platform offering exchange services, wallets, and institutional products for users and businesses across Europe. Licensed and supervised under European frameworks, it provides euro on-ramps, trading, educational content, and API integrations for partners embedding crypto services...."
     },
     {
-      "rank": 67,
+      "rank": 70,
       "slug": "rain",
       "name": "Rain",
       "category": "Fintech & Payments",
@@ -1549,7 +1614,7 @@
       "summary": "Rain builds stablecoin-powered card issuing and global payments infrastructure for platforms, fintechs, and Web3 companies that need branded spend and payout products. Its APIs cover consumer and corporate card programs, wallet accounts, on-ramps and off-ramps, rewards, and cross-border settlement using digital dollar ..."
     },
     {
-      "rank": 68,
+      "rank": 71,
       "slug": "phantom",
       "name": "Phantom",
       "category": "Exchanges & Custody",
@@ -1573,7 +1638,7 @@
       "summary": "Phantom, founded in 2021 by Brandon Millman, Chris Kalani and Francesco Agosti in San Francisco, builds the leading self-custody wallet for Solana and multichain ecosystems. Originally a Solana-native browser extension, it now supports Ethereum, Polygon and Bitcoin with in-app staking, swaps, NFT management and Ledger ..."
     },
     {
-      "rank": 69,
+      "rank": 72,
       "slug": "ava-labs",
       "name": "Ava Labs",
       "category": "Infrastructure & Tooling",
@@ -1596,7 +1661,7 @@
       "summary": "Ava Labs, founded in 2018 by Emin Gün Sirer, Kevin Sekniqi and Maofan Ted Yin at Cornell and headquartered in Brooklyn and New York, is the core developer of Avalanche. The platform uses Snowman consensus for sub-second finality and high throughput, powering a primary network with distinct X, P and C chains and customi..."
     },
     {
-      "rank": 70,
+      "rank": 73,
       "slug": "trust-wallet",
       "name": "Trust Wallet",
       "category": "Exchanges & Custody",
@@ -1619,7 +1684,7 @@
       "summary": "Trust Wallet, originally founded in 2017 by Viktor Radchenko in San Francisco and acquired by Binance in 2018, is a leading self-custody, multichain wallet serving a broad global audience. Supporting numerous chains and a wide range of assets including EVM, Bitcoin, Solana and Cosmos, it offers in-app swaps, staking, W..."
     },
     {
-      "rank": 71,
+      "rank": 74,
       "slug": "morpho",
       "name": "Morpho",
       "category": "DeFi Protocols",
@@ -1642,7 +1707,7 @@
       "summary": "Morpho is a decentralized lending protocol on Ethereum and Base that optimizes interest rates for borrowers and lenders by matching supply and demand peer-to-peer while falling back on underlying liquidity pools like Compound and Aave. Known for its permissionless Morpho Blue primitives and vault architecture, Morpho p..."
     },
     {
-      "rank": 72,
+      "rank": 75,
       "slug": "airtm",
       "name": "Airtm",
       "category": "Fintech & Payments",
@@ -1665,7 +1730,7 @@
       "summary": "Airtm is a digital dollar account and cross-border payment platform serving over 1 million users across Latin America and emerging markets. Airtm enables freelancers, digital workers, and remote teams to receive payouts, hold USDC digital dollars, and cash out into local bank accounts with low fees. Airtm provides digi..."
     },
     {
-      "rank": 73,
+      "rank": 76,
       "slug": "douro-labs",
       "name": "Douro Labs",
       "category": "Infrastructure & Tooling",
@@ -1689,7 +1754,7 @@
       "summary": "Douro Labs is a premier Oracle / Infrastructure company building mission-critical blockchain infrastructure, decentralized applications, and high-performance Web3 solutions for users and institutions globally."
     },
     {
-      "rank": 74,
+      "rank": 77,
       "slug": "gauntlet",
       "name": "Gauntlet",
       "category": "DeFi Protocols",
@@ -1712,7 +1777,7 @@
       "summary": "Gauntlet, founded in 2018 by Tarun Chitra, a former D. E. Shaw researcher, with Rei Chiang and John Morrow in New York, provides quantitative risk management and optimization for DeFi protocols. Its simulation platform models market, liquidity and liquidation risk to recommend parameter changes for lenders including Aa..."
     },
     {
-      "rank": 75,
+      "rank": 78,
       "slug": "ripio",
       "name": "Ripio",
       "category": "Exchanges & Custody",
@@ -1735,7 +1800,7 @@
       "summary": "Ripio, founded in 2013 by Sebastián Serrano and Luciana Cavanagh in Buenos Aires, is one of Latin America's pioneer blockchain companies and leading digital asset platforms, serving over 10 million users across Argentina, Brazil, Colombia, Uruguay, Mexico, and Spain. Ripio develops a comprehensive ecosystem of consumer..."
     },
     {
-      "rank": 76,
+      "rank": 79,
       "slug": "pave-bank",
       "name": "Pave Bank",
       "category": "AI & DePIN",
@@ -1758,7 +1823,7 @@
       "summary": "Pave Bank operates as a regulated commercial bank providing a platform for 24/7 global financial services to corporate and institutional clients. The company specializes in multi-asset and multi-currency accounts, allowing clients to manage traditional fiat and digital assets within a single platform. Pave Bank also in..."
     },
     {
-      "rank": 77,
+      "rank": 80,
       "slug": "public",
       "name": "Public",
       "category": "Web3 Infrastructure",
@@ -1782,7 +1847,7 @@
       "summary": "Public has 3 active roles listed on Hashtag Web3. Current openings include Senior Brand Designer (Contract), Social Video Producer & Editor (Contract), Sr Data Scientist. Listed locations include New York, NY."
     },
     {
-      "rank": 78,
+      "rank": 81,
       "slug": "taxbit",
       "name": "TaxBit",
       "category": "Fintech & Payments",
@@ -1806,7 +1871,7 @@
       "summary": "TaxBit, founded in 2018 by Austin Woodward, Justin Woodward and Mike Hudson in Draper, Utah, develops tax and accounting software for digital assets. Its platform automates transaction aggregation across numerous exchanges and wallets, cost-basis calculation, gains reporting and withholding for enterprises, governments..."
     },
     {
-      "rank": 79,
+      "rank": 82,
       "slug": "ledger",
       "name": "Ledger",
       "category": "Exchanges & Custody",
@@ -1829,7 +1894,7 @@
       "summary": "Ledger, founded in 2014 by Eric Larcheveque, Joel Pobeda, Nicolas Bacca and Thomas France in Paris, develops hardware wallets and enterprise custody for digital assets. Its flagship devices, Ledger Nano S Plus, X and Stax, plus Ledger Live companion, let consumers and institutions secure private keys in secure element ..."
     },
     {
-      "rank": 80,
+      "rank": 83,
       "slug": "talos",
       "name": "Talos",
       "category": "Security & Auditing",
@@ -1850,7 +1915,7 @@
       "summary": "Talos, founded in 2018 in New York by Anton Katz and Ethan Feldman, provides institutional trading infrastructure including order management, portfolio management and request-for-quote connectivity to many exchanges and over-the-counter desks. Its platform centralizes execution, compliance and settlement, serving funds..."
     },
     {
-      "rank": 81,
+      "rank": 84,
       "slug": "coingecko",
       "name": "CoinGecko",
       "category": "AI & DePIN",
@@ -1871,7 +1936,7 @@
       "summary": "CoinGecko, founded in 2014 by TM Lee and Bobby Ong in Kuala Lumpur, Malaysia, operates the largest independent crypto data aggregator for prices, volumes and on-chain metrics. Its platform tracks millions of coins across 900+ exchanges, plus DeFi, NFT, derivatives and portfolio tools that serve consumers, institutions ..."
     },
     {
-      "rank": 82,
+      "rank": 85,
       "slug": "keyrock",
       "name": "Keyrock",
       "category": "Trading & Quant",
@@ -1892,7 +1957,7 @@
       "summary": "Keyrock, founded in 2017 by Kevin de Patoul, Juan David Mendieta and Jeremy de Groodt in Brussels, operates as a global digital asset market maker and liquidity provider. Active on numerous exchanges and OTC venues, it provides tight spreads, treasury management and options hedging for token issuers and funds using pro..."
     },
     {
-      "rank": 83,
+      "rank": 86,
       "slug": "arbitrum",
       "name": "Arbitrum",
       "category": "L1 / L2 Protocols",
@@ -1914,7 +1979,7 @@
       "summary": "Arbitrum, developed by Offchain Labs and governed by the Arbitrum DAO, is the leading Ethereum Layer 2 scaling suite, securing tens of billions in total value locked. Powered by Nitro technology, Arbitrum One and Arbitrum Nova deliver high-throughput, low-cost execution while inheriting Ethereum L1 cryptographic securi..."
     },
     {
-      "rank": 84,
+      "rank": 87,
       "slug": "augustus",
       "name": "Augustus",
       "category": "Fintech & Payments",
@@ -1935,7 +2000,7 @@
       "summary": "Augustus is building a global dollar bank and stablecoin-native financial infrastructure for businesses and institutions that need regulated custody, issuance and treasury rails across borders. The company combines banking partnerships, compliance and on-chain settlement so customers can hold, move and deploy dollar li..."
     },
     {
-      "rank": 85,
+      "rank": 88,
       "slug": "animoca-brands",
       "name": "Animoca Brands",
       "category": "Web3 Infrastructure",
@@ -1956,7 +2021,7 @@
       "summary": "Animoca Brands, founded in 2014 by Yat Siu in Hong Kong, is a leading Web3 gaming, metaverse and digital property company. Through investments in a broad portfolio of companies and products including The Sandbox, Phantom Galaxies and Mocaverse, it champions digital ownership via NFTs and tokens. The firm operates publi..."
     },
     {
-      "rank": 86,
+      "rank": 89,
       "slug": "pump-fun",
       "name": "pump.fun",
       "category": "Web3 Infrastructure",
@@ -1977,7 +2042,7 @@
       "summary": "pump.fun (developed and operated by Baton Corporation in New York) is the leading crypto social network and decentralized token launchpad on the Solana blockchain. Launched in early 2024, pump.fun became one of the fastest-growing applications in Web3 history. The team engineers high-performance bonding curve algorithm..."
     },
     {
-      "rank": 87,
+      "rank": 90,
       "slug": "mercuryo",
       "name": "Mercuryo",
       "category": "Exchanges & Custody",
@@ -1998,7 +2063,7 @@
       "summary": "Mercuryo is a global Web3 financial technology and crypto payments infrastructure provider building fiat-to-crypto on-ramps, off-ramps, and corporate crypto debit solutions. Founded in 2018 and headquartered in London, Mercuryo serves over 3 million retail users and partners with leading blockchain protocols, digital a..."
     },
     {
-      "rank": 88,
+      "rank": 91,
       "slug": "akash-network",
       "name": "Akash Network",
       "category": "Web3 Infrastructure",
@@ -2023,7 +2088,7 @@
       "summary": "Akash Network has 2 active roles listed on Hashtag Web3. Current openings include Head of Sales, Business Development Lead, Inference and Partnerships. Listed locations include Remote (San Francisco, CA)."
     },
     {
-      "rank": 89,
+      "rank": 92,
       "slug": "bnb-chain",
       "name": "BNB Chain",
       "category": "L1 / L2 Protocols",
@@ -2046,7 +2111,7 @@
       "summary": "BNB Chain is a community-driven, decentralized blockchain ecosystem powered by BNB. It consists of BNB Smart Chain (BSC), a high-throughput EVM-compatible Layer 1 blockchain; opBNB, an ultra-low-cost optimistic rollup Layer 2 network; and BNB Greenfield, a decentralized storage infrastructure network. Together, BNB Cha..."
     },
     {
-      "rank": 90,
+      "rank": 93,
       "slug": "hifi",
       "name": "HIFI",
       "category": "Fintech & Payments",
@@ -2070,7 +2135,7 @@
       "summary": "HIFI builds stablecoin and payment infrastructure for developers who need programmable dollar accounts, issuance controls, and compliance-ready APIs. Its stack targets fintechs, payment platforms, and Web3 apps that want to move value on stablecoin rails without building banking integrations and policy engines from scr..."
     },
     {
-      "rank": 91,
+      "rank": 94,
       "slug": "0g-labs",
       "name": "0G Labs",
       "category": "AI & DePIN",
@@ -2093,7 +2158,7 @@
       "summary": "0G Labs, founded in 2023 by Michael Heinrich, Ming Wu, Fan Long and Thomas Yao in San Francisco, builds 0G, a modular decentralized AI chain designed as an operating system for AI. Its stack combines a high-throughput data availability and storage layer with compute and serving infrastructure, including 0G Storage, 0G ..."
     },
     {
-      "rank": 92,
+      "rank": 95,
       "slug": "parallel",
       "name": "Parallel",
       "category": "Trading & Quant",
@@ -2117,30 +2182,7 @@
       "summary": "Parallel, founded in 2021 by Kalos and a team of veteran AAA game developers in Toronto, creates next-generation gaming experiences and sci-fi universes powered by Ethereum and Base blockchain infrastructure. Its flagship products include Parallel TCG, an acclaimed competitive digital trading card game with provable ca..."
     },
     {
-      "rank": 93,
-      "slug": "spruce",
-      "name": "Spruce",
-      "category": "Web3 Infrastructure",
-      "website": "https://spruceid.com",
-      "headquarters": "Remote / Global",
-      "activeJobs": 2,
-      "departmentCount": 2,
-      "remotePercentage": 100,
-      "salaryTransparencyPct": 0,
-      "scores": {
-        "hiringVolume": 12.3,
-        "departmentBreadth": 4,
-        "remoteFlexibility": 10,
-        "salaryTransparency": 0,
-        "composite": 26.3
-      },
-      "highlightBadges": [
-        "100% Remote"
-      ],
-      "summary": "Spruce, founded in 2020 by Wayne Chang and Gregory Rocco in New York, builds open-source identity and data control infrastructure for Web3. Its products, SpruceID and Kepler, provide decentralized identifiers, credential wallets and storage that let users control authentication and data sharing across apps without cent..."
-    },
-    {
-      "rank": 94,
+      "rank": 96,
       "slug": "venice-ai",
       "name": "Venice AI",
       "category": "Web3 Infrastructure",
@@ -2163,7 +2205,7 @@
       "summary": "Venice AI is a privacy-first artificial intelligence platform and decentralized compute network dedicated to permissionless intelligence. Unlike centralized AI providers that log user queries and censor responses, Venice AI ensures complete user confidentiality through local client-side encryption, zero server-side log..."
     },
     {
-      "rank": 95,
+      "rank": 97,
       "slug": "chainlink-labs",
       "name": "Chainlink Labs",
       "category": "AI & DePIN",
@@ -2187,7 +2229,7 @@
       "summary": "Chainlink Labs, originally founded in 2014 in San Francisco as SmartContract.com by Sergey Nazarov and Steve Ellis, builds Chainlink, the industry-standard oracle network for decentralized finance. The network delivers Data Feeds, Cross-Chain Interoperability Protocol and Functions that let smart contracts access off-c..."
     },
     {
-      "rank": 96,
+      "rank": 98,
       "slug": "a16z-crypto",
       "name": "a16z crypto",
       "category": "Venture & Research",
@@ -2211,7 +2253,7 @@
       "summary": "a16z crypto is the dedicated digital assets practice at Andreessen Horowitz, investing in crypto protocols, infrastructure, and consumer Web3 companies from early seed through growth stages. The team publishes open research, runs Crypto Startup School, and supports portfolio companies on token design, governance, secur..."
     },
     {
-      "rank": 97,
+      "rank": 99,
       "slug": "catena",
       "name": "Catena",
       "category": "Web3 Infrastructure",
@@ -2234,7 +2276,7 @@
       "summary": "Catena has 2 active roles listed on Hashtag Web3. Current openings include Content Lead (Editorial, AEO/GEO & Social), Trust Operations Manager. Listed locations include Remote - United States."
     },
     {
-      "rank": 98,
+      "rank": 100,
       "slug": "allium",
       "name": "Allium",
       "category": "Infrastructure & Tooling",
@@ -2255,62 +2297,15 @@
         "100% Remote"
       ],
       "summary": "Allium, founded in 2021 by Ethan Chan and Cheng Han Lee, former engineering leaders at Meta and Primer, in New York, provides enterprise blockchain data infrastructure for institutions. Its platform ingests, normalizes and indexes data from numerous chains to deliver real-time analytics, compliance queries and warehous..."
-    },
-    {
-      "rank": 99,
-      "slug": "braiins",
-      "name": "Braiins",
-      "category": "AI & DePIN",
-      "website": "https://braiins.com",
-      "headquarters": "Prague, Czech Republic",
-      "activeJobs": 2,
-      "departmentCount": 2,
-      "remotePercentage": 100,
-      "salaryTransparencyPct": 0,
-      "scores": {
-        "hiringVolume": 12.3,
-        "departmentBreadth": 4,
-        "remoteFlexibility": 10,
-        "salaryTransparency": 0,
-        "composite": 26.3
-      },
-      "highlightBadges": [
-        "100% Remote"
-      ],
-      "summary": "Braiins, founded in 2011 by Jan Capek and Pavel Moravec in Prague, develops Bitcoin mining software and fleet management around the legacy of Slush Pool, the first Bitcoin mining pool launched in 2010 by Marek Palatinus. Its products include Braiins Pool with Stratum V2, Braiins OS+ firmware for ASIC optimization, and ..."
-    },
-    {
-      "rank": 100,
-      "slug": "coinspaid",
-      "name": "CoinsPaid",
-      "category": "Fintech & Payments",
-      "website": "https://coinspaid.com",
-      "headquarters": "Tallinn, Estonia",
-      "founded": 2014,
-      "activeJobs": 2,
-      "departmentCount": 2,
-      "remotePercentage": 100,
-      "salaryTransparencyPct": 0,
-      "scores": {
-        "hiringVolume": 12.3,
-        "departmentBreadth": 4,
-        "remoteFlexibility": 10,
-        "salaryTransparency": 0,
-        "composite": 26.3
-      },
-      "highlightBadges": [
-        "100% Remote"
-      ],
-      "summary": "CoinsPaid (operating CryptoProcessing by CoinsPaid), founded in 2014 by Max Krupyshev and headquartered in Tallinn, Estonia, is a licensed European cryptocurrency payment ecosystem and merchant gateway. Providing secure crypto payment processing, corporate multi-currency treasury wallets, and automated fiat settlement ..."
     }
   ],
   "sectors": [
     {
-      "name": "Fintech & Payments",
-      "count": 21
+      "name": "Exchanges & Custody",
+      "count": 22
     },
     {
-      "name": "Exchanges & Custody",
+      "name": "Fintech & Payments",
       "count": 20
     },
     {
@@ -2327,7 +2322,7 @@
     },
     {
       "name": "AI & DePIN",
-      "count": 9
+      "count": 8
     },
     {
       "name": "Infrastructure & Tooling",

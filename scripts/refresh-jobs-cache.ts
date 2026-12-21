@@ -227,7 +227,7 @@ function cleanTitle(text: string | undefined): string | undefined {
 }
 
 function isDirectSource(source: string): boolean {
-  return /^(Greenhouse|Lever|Ashby|Workable|Recruitee|Workday|SmartRecruiters|Breezy|BambooHR|Comeet|Teamtailor|Rippling|Dover|FirstParty|Superteam|Kula):/i.test(source);
+  return /^(Greenhouse|Lever|Ashby|Workable|Recruitee|Workday|SmartRecruiters|Breezy|BambooHR|Comeet|Teamtailor|Rippling|Dover|FirstParty|Superteam|Kula|MyNextHire):/i.test(source);
 }
 
 function sourceLabel(provider: string, board: string, company: string): string {
@@ -2375,6 +2375,116 @@ async function refreshJobsCache() {
     } catch (error: any) {
       feedsFailed++;
       console.warn(`  ❌ Manatal (${mb.company}): ${error.message}`);
+    }
+  }
+
+  // --- MyNextHire Sources ---
+  const normalizeMyNextHireJobHtml = (html: string): string => {
+    if (!html?.trim()) return '';
+    const $m = load(html);
+    $m('[style]').removeAttr('style');
+    $m('u, span').each((_, el) => { $m(el).replaceWith($m(el).contents()); });
+    $m('h1, h2, h3, h4').each((_, el) => {
+      const $h = $m(el);
+      $h.find('strong, b').each((__, b) => { $m(b).replaceWith($m(b).contents()); });
+      const txt = $h.text().replace(/\s+/g, ' ').trim();
+      if (!txt) { $h.remove(); return; }
+      if (el.tagName === 'h2' && (txt.length > 90 || /\.\s*$/.test(txt))) {
+        $h.replaceWith(`<p>${$h.html() || txt}</p>`);
+      }
+    });
+    $m('p').each((_, el) => {
+      if (!$m(el).text().trim()) $m(el).remove();
+    });
+    return ($m('body').html() || $m.root().html() || '').trim();
+  };
+
+  const MYNEXTHIRE_BOARDS = [
+    {
+      slug: 'coindcx',
+      company: 'CoinDCX',
+      host: 'coindcx.mynexthire.com',
+      objectHost: 'coindcx.prod.us1.mynexthire.io/d17',
+      careersUrl: 'https://coindcx.com/opportunities/jd',
+    },
+  ];
+
+  for (const mnh of MYNEXTHIRE_BOARDS) {
+    registerDirectSource('MyNextHire', mnh.slug, mnh.company);
+    try {
+      const listRes = await fetch(`https://${mnh.host}/employer/careers/reqlist/get`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0' },
+        body: JSON.stringify({ source: 'careers', code: '', filterByBuId: -1, pageSize: 100, startIndex: 0 }),
+      });
+      if (!listRes.ok) throw new Error(`HTTP ${listRes.status}`);
+      const listData = await listRes.json() as {
+        reqDetailsBOList?: Array<{
+          reqId: number;
+          statusId?: number;
+          buName?: string;
+          reqTitle?: string;
+          location?: string;
+          approvedOn?: string | number;
+          jdDisplay?: string;
+        }>;
+      };
+      const items = (listData.reqDetailsBOList || []).filter((r) => r.reqId && r.reqTitle && (r.statusId === undefined || r.statusId === 3));
+
+      removeJobs((job) => matchesRefreshedSource(job, 'MyNextHire', mnh.slug, mnh.company));
+      removeAggregatorCopiesForCompany(mnh.company);
+
+      let added = 0;
+      await runInBatches(items, 4, async (item) => {
+        const title = cleanTitle(item.reqTitle || '');
+        if (!title || !isConcreteOpening(title)) return;
+        const datePosted = item.approvedOn ? new Date(item.approvedOn).toISOString() : new Date().toISOString();
+        const payload = Buffer.from(JSON.stringify({
+          pageType: 'jd',
+          cvSource: 'careers',
+          reqId: item.reqId,
+          requester: { id: '', code: '', name: '' },
+          page: 'careers',
+          bufilter: -1,
+        })).toString('base64');
+        const link = `${mnh.careersUrl}?src=careers&p=${encodeURIComponent(payload)}`;
+        const location = (item.location || '').replace(/\s*\/\s*/g, ', ').trim();
+
+        let description = item.jdDisplay || '';
+        try {
+          const objRes = await fetch(`https://${mnh.objectHost}/careers/requisition/object`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0' },
+            body: JSON.stringify({ reqId: item.reqId, source: 'careers', code: '' }),
+          });
+          if (objRes.ok) {
+            const objData = await objRes.json() as { data?: { reqDetailsBO?: { jdDisplay?: string } } };
+            if (objData?.data?.reqDetailsBO?.jdDisplay) description = objData.data.reqDetailsBO.jdDisplay;
+          }
+        } catch {}
+
+        const candidate: CachedJob = {
+          id: `${mnh.slug}-${item.reqId}`,
+          title,
+          company: mnh.company,
+          link,
+          date: datePosted,
+          ...(item.approvedOn ? { dateVerified: true, dateSource: 'MyNextHire.approvedOn' } : {}),
+          source: sourceLabel('MyNextHire', mnh.slug, mnh.company),
+          ...(location ? { location } : {}),
+          ...(item.buName ? { department: item.buName } : {}),
+          active: true,
+        };
+        if (upsertJob(candidate)) added++;
+        description = normalizeMyNextHireJobHtml(description);
+        rememberDescription(candidate, description);
+      });
+
+      feedsOk++;
+      console.log(`  ✅ MyNextHire (${mnh.company}): ${items.length} unique jobs, ${added} new`);
+    } catch (error: any) {
+      feedsFailed++;
+      console.warn(`  ❌ MyNextHire (${mnh.company}): ${error.message}`);
     }
   }
 
