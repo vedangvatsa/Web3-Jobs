@@ -311549,9 +311549,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "d30aaa33bb94c036b615",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-23T13:12:06.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
       "articleSlug": "quorum",
@@ -311577,7 +311577,25 @@
         "updatedAt": "2026-12-21T08:02:20.067Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the Metaplanet Dec. 18 adjournment notice, the Dec. 30 meeting guide and CryptoSlate's report. Verified quorum figures, adjournment date, carry-over rule, voting deadlines and capital-reduction details.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://metaplanet.jp/disclosure-pdf/140120261218599456.pdf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://metaplanet.jp/en/events/egm-dec-2026",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T08:02:51.718Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "a886068c27d04c75abaf": {
       "source": "BeInCrypto",
@@ -607218,6 +607236,27 @@
           ],
           "reviewedAt": "2026-12-21T08:01:19.329Z",
           "articleSlug": "benji"
+        },
+        "d30aaa33bb94c036b615": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the Metaplanet Dec. 18 adjournment notice, the Dec. 30 meeting guide and CryptoSlate's report. Verified quorum figures, adjournment date, carry-over rule, voting deadlines and capital-reduction details.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://metaplanet.jp/disclosure-pdf/140120261218599456.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://metaplanet.jp/en/events/egm-dec-2026",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:02:51.718Z",
+          "articleSlug": "quorum"
         }
       },
       "baselineSlugs": [
