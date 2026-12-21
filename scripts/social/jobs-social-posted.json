@@ -340613,7 +340613,8 @@
       },
       "account": "channel:solana",
       "attemptId": "ef09a9ca-1da9-4651-b81c-8b4476bcf744",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xee57ad0f04089022bbcfbd7f6123680f0f147cd6"
     }
   ]
 }
