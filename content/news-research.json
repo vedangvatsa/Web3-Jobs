@@ -308224,11 +308224,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "da37ce5e4dbd88bba515",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T20:18:03.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "reason": "verified-event",
+      "note": "Read OpenAI's Dec. 18 primary study and The Next Web coverage; cross-checked figures on the Codex oversight quiz and classifier analysis. The Defiant link returned HTTP 403. Draft and hero image pass local audits.",
+      "sourceChecks": [
+        {
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/ai/openai-quiz-finds-gaps-in-tracking-codex-s-decisions",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-21T08:12:47.131Z",
+      "articleSlug": "codexstudy",
+      "lastReviewedDay": "2026-12-21"
     },
     "6677fe18a9dcc020ad66": {
       "source": "CryptoSlate",
@@ -607409,6 +607428,27 @@
             }
           ],
           "reviewedAt": "2026-12-21T08:11:33.910Z"
+        },
+        "da37ce5e4dbd88bba515": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read OpenAI's Dec. 18 primary study and The Next Web coverage; cross-checked figures on the Codex oversight quiz and classifier analysis. The Defiant link returned HTTP 403. Draft and hero image pass local audits.",
+          "sourceChecks": [
+            {
+              "url": "https://openai.com/index/human-oversight-of-ai-research/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/ai/openai-quiz-finds-gaps-in-tracking-codex-s-decisions",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:12:47.131Z",
+          "articleSlug": "codexstudy"
         }
       },
       "baselineSlugs": [
