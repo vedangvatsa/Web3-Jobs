@@ -339650,6 +339650,41 @@
       "attemptId": "d21a3936-97c9-4811-8f33-ea217b39e39b",
       "verification": "verified",
       "postId": "0xfbdc173ca3f88184d4a61ebcce883902b0e0aa00"
+    },
+    {
+      "slug": "rec106",
+      "company": "Airtm",
+      "title": "Senior Recruiter",
+      "platform": "farcaster",
+      "postedAt": "2026-12-21T11:08:09.980Z",
+      "expectedText": "Airtm is hiring Senior Recruiter\n\nhttps://hashtagweb3.com/rec106/fc",
+      "snapshot": {
+        "id": "b453c57e-a25d-4e03-a553-3253e5fe96ce",
+        "title": "Senior Recruiter",
+        "company": "Airtm",
+        "link": "https://jobs.lever.co/airtm/b453c57e-a25d-4e03-a553-3253e5fe96ce",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Airtm [airtm]",
+        "location": "Remote (LATAM)",
+        "workplaceType": "remote",
+        "department": "Operations Team",
+        "active": true,
+        "slug": "rec106"
+      },
+      "payload": {
+        "text": "Airtm is hiring Senior Recruiter\n\nhttps://hashtagweb3.com/rec106/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/rec106/fc"
+          }
+        ],
+        "channel_id": "developers"
+      },
+      "account": "channel:developers",
+      "attemptId": "2bc8a976-980f-4747-a4ce-3391dd22c30f",
+      "verification": "creating"
     }
   ]
 }
