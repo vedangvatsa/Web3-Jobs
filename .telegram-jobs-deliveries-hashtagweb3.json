@@ -11957,7 +11957,7 @@
     "sentAt": "2026-12-21T11:07:13.790Z"
   },
   "9d0694bb-639d-4cbb-a1f4-a6894a6ba325": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-21T17:09:19.847Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -12079,6 +12079,8 @@
       }
     ],
     "message": "- OKX is hiring <a href=\"https://hashtagweb3.com/pm482?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Designer, Growth</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/eng1235?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Engineer</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/infra104?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Infrastructure Facility Director</a>\n- Kalshi is hiring <a href=\"https://hashtagweb3.com/cc12?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Commercial Counsel</a>\n- MoonPay is hiring <a href=\"https://hashtagweb3.com/ps1m?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Payroll Specialist</a>",
-    "slotKey": "2026-12-21:afternoon"
+    "slotKey": "2026-12-21:afternoon",
+    "messageId": 156832,
+    "sentAt": "2026-12-21T17:09:22.661Z"
   }
 }
