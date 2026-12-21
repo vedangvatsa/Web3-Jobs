@@ -311387,7 +311387,23 @@
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 0,
       "expiresAt": "2026-12-23T20:18:46.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "articleSlug": "benji",
+      "draftProgress": {
+        "id": "92edd903145ef5ecaca9",
+        "day": "2026-12-21",
+        "articleSlug": "benji",
+        "note": "Read the CryptoSlate report; opening the tZERO release and SEC prospectus before drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-21T07:54:47.665Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "a07f6d0f3d04d5188b44": {
       "source": "The Defiant",
