@@ -3324,5 +3324,36 @@
     "slotKey": "2026-12-21:morning",
     "messageId": 156831,
     "sentAt": "2026-12-21T11:11:09.531Z"
+  },
+  "48d43f06-5558-4ef9-93d4-c6debddb665f": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T17:10:43.535Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bank of Japan raises interest rate to 1.5 percent",
+        "summary": "The central bank increased rates by 25 basis points while bitcoin traded above forty-five thousand dollars.",
+        "link": "https://hashtagweb3.com/bojrate?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bank of Japan raises key interest rate to 1.5%, highest since 1995"
+      },
+      {
+        "index": -1,
+        "headline": "Bitcoin developers publish Waystone cryptography proposal",
+        "summary": "The updated document removes the Tripwire rule and excludes standalone secp256k1 signatures.",
+        "link": "https://hashtagweb3.com/waystone?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitcoin developers publish Waystone proposal dropping Tripwire"
+      },
+      {
+        "index": -1,
+        "headline": "Coinbase requires W-9 forms by 2027 to prevent tax withholding",
+        "summary": "American users must verify tax status to avoid automatic federal deductions on cryptocurrency sales starting in January 2027.",
+        "link": "https://hashtagweb3.com/coinbasew9?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase sets Jan. 1 W-9 deadline with 24% backup withholding on crypto sales"
+      }
+    ],
+    "slotKey": "2026-12-21:afternoon"
   }
 }
