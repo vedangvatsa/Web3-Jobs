@@ -3589,5 +3589,53 @@
     "slotKey": "2026-12-20:evening",
     "messageId": 156824,
     "sentAt": "2026-12-20T22:41:48.405Z"
+  },
+  "e21e762a-df83-462c-abda-657ea420fe6a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T11:07:00.322Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "luma-crypto-B2jSNAxm5kVK4TB",
+        "slug": "offchain-t",
+        "name": "OffChain Tokyo x DeltaForesight｜日本円ステーブルコイン「JPYdf」が拓くJPY DeFiの実像",
+        "startDate": "2026-12-23T09:30:00.000Z",
+        "keys": [
+          "luma-crypto-b2jsnaxm5kvk4tb",
+          "page:offchain-t:2026-12-23",
+          "luma:evt-b2jsnaxm5kvk4tb",
+          "luma-url:/lijb4dk9",
+          "event:offchaintokyoxdeltaforesight日本円ステーブルコインjpydfが拓くjpydefiの実像:2026-12-23:港区"
+        ]
+      },
+      {
+        "id": "luma-crypto-zsQr8B7xpOC4AaL",
+        "slug": "tech-commu-tempe",
+        "name": "Tech Community Meetup - Arizona Crypto & Blockchain Builders",
+        "startDate": "2026-12-24T01:00:00.000Z",
+        "keys": [
+          "luma-crypto-zsqr8b7xpoc4aal",
+          "page:tech-commu-tempe:2026-12-23",
+          "luma:evt-zsqr8b7xpoc4aal",
+          "luma-url:/3jpdbyu2",
+          "event:techcommunitymeetuparizonacryptoblockchainbuilders:2026-12-23:tempe"
+        ]
+      },
+      {
+        "id": "luma-crypto-JYNZcXILBBRpuFO",
+        "slug": "buzoku-ai",
+        "name": "BUZOKU | AI & Crypto Meetup",
+        "startDate": "2026-12-30T18:30:00.000Z",
+        "keys": [
+          "luma-crypto-jynzcxilbbrpufo",
+          "page:buzoku-ai:2026-12-30",
+          "luma:evt-jynzcxilbbrpufo",
+          "luma-url:/1c71d2x0",
+          "event:buzokuaicryptomeetup:2026-12-30:barcelona"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-21:morning"
   }
 }
