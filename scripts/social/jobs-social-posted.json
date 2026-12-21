@@ -340289,7 +340289,8 @@
       },
       "account": "channel:web3",
       "attemptId": "1116a870-8dfb-437b-9779-3cc0ef169371",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd985bc6c31bddd7ca82defb7366e3fb679a80695"
     }
   ]
 }
