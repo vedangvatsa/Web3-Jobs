@@ -311121,12 +311121,12 @@
       ],
       "alsoCoveredBy": [],
       "id": "5393e1b00d8578686a60",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-23T08:30:31.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "articleSlug": "backup",
+      "articleSlug": "coinbasew9",
       "draftProgress": {
         "id": "5393e1b00d8578686a60",
         "day": "2026-12-21",
@@ -311141,7 +311141,41 @@
         "updatedAt": "2026-12-21T07:46:44.980Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Coinbase W-9 deadline and 24% backup withholding from Jan. 1, 2027 against crypto.news, TokenPost, both Coinbase help pages, IRS Notice 2025-33 and the IRS digital assets page. Draft, image and audits pass.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/coinbase-w9-deadline-24-percent-crypto-tax-withholding/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/regulation/79032",
+          "outcome": "read"
+        },
+        {
+          "url": "https://help.coinbase.com/en/coinbase/taxes/forms-reports/w9",
+          "outcome": "read"
+        },
+        {
+          "url": "https://help.coinbase.com/en/coinbase/taxes/general-information/withholding",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.irs.gov/filing/digital-assets",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.irs.gov/pub/irs-drop/n-25-33.pdf",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:53:43.900Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "b0cffee4843c57153e40": {
       "source": "Cointelegraph",
@@ -607024,6 +607058,43 @@
             }
           ],
           "reviewedAt": "2026-12-21T07:46:33.757Z"
+        },
+        "5393e1b00d8578686a60": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Coinbase W-9 deadline and 24% backup withholding from Jan. 1, 2027 against crypto.news, TokenPost, both Coinbase help pages, IRS Notice 2025-33 and the IRS digital assets page. Draft, image and audits pass.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/coinbase-w9-deadline-24-percent-crypto-tax-withholding/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/regulation/79032",
+              "outcome": "read"
+            },
+            {
+              "url": "https://help.coinbase.com/en/coinbase/taxes/forms-reports/w9",
+              "outcome": "read"
+            },
+            {
+              "url": "https://help.coinbase.com/en/coinbase/taxes/general-information/withholding",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.irs.gov/filing/digital-assets",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.irs.gov/pub/irs-drop/n-25-33.pdf",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:53:43.900Z",
+          "articleSlug": "coinbasew9"
         }
       },
       "baselineSlugs": [
