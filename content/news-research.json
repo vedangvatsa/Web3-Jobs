@@ -310696,11 +310696,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "29cae6142cb62cee193e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T01:32:03.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "reason": "opinion",
+      "note": "Cointelegraph report covers Satya Nadella's essay warning about AI and cyberattack costs; it is an executive commentary essay rather than a concrete news event such as a launch, filing, ruling, or hack.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:44:13.253Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "632fab1e8a2db43df5f7": {
       "source": "The Defiant",
@@ -606838,6 +606848,18 @@
           ],
           "reviewedAt": "2026-12-21T07:43:27.287Z",
           "duplicateOf": "binancewithdrawals"
+        },
+        "29cae6142cb62cee193e": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Cointelegraph report covers Satya Nadella's essay warning about AI and cyberattack costs; it is an executive commentary essay rather than a concrete news event such as a launch, filing, ruling, or hack.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:44:13.253Z"
         }
       },
       "baselineSlugs": [
@@ -607489,7 +607511,11 @@
         ],
         "total": 41,
         "checkedAt": "2026-12-21T01:57:34.725Z"
-      }
+      },
+      "validationErrors": [
+        "Source link HTTP 403: https://farside.co.uk/btc/",
+        "Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/"
+      ]
     }
   }
 }
