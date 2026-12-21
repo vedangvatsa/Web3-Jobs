@@ -2122,9 +2122,6 @@ async function refreshJobsCache() {
             if (detailData.jobPostingInfo?.startDate) {
               datePosted = detailData.jobPostingInfo.startDate;
             }
-            if (!description) {
-              description = ($d('.job-post-description').html() || '').trim();
-            }
           }
         } catch {}
 
