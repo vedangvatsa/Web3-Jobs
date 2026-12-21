@@ -1634,6 +1634,7 @@ async function refreshJobsCache() {
         const { description, ...dateFields } = verified;
         Object.assign(candidate, dateFields);
         if (upsertJob(candidate)) added++;
+        description = normalizeManatalJobHtml(description);
         rememberDescription(candidate, description);
       });
       feedsOk++;
@@ -2136,6 +2137,7 @@ async function refreshJobsCache() {
           active: true,
         };
         if (upsertJob(candidate)) added++;
+        description = normalizeManatalJobHtml(description);
         rememberDescription(candidate, description);
       });
 
@@ -2243,6 +2245,50 @@ async function refreshJobsCache() {
   }
 
   // --- Manatal (careers-page.com) Sources ---
+  const normalizeManatalJobHtml = (html: string): string => {
+    if (!html?.trim()) return '';
+    const $m = load(html);
+    let nested = $m('strong strong, strong b, b strong, b b, em em, em i, i em, i i');
+    while (nested.length > 0) {
+      nested.each((_, el) => { $m(el).replaceWith($m(el).contents()); });
+      nested = $m('strong strong, strong b, b strong, b b, em em, em i, i em, i i');
+    }
+    $m('span').each((_, el) => { $m(el).replaceWith($m(el).contents()); });
+    $m('h1, h2, h3, h4').each((_, el) => {
+      $m(el).find('strong, b').each((__, bEl) => { $m(bEl).replaceWith($m(bEl).contents()); });
+    });
+    $m('p').each((_, el) => {
+      const $p = $m(el);
+      if (!$p.text().trim()) {
+        $p.remove();
+        return;
+      }
+      const pHtml = ($p.html() || '').trim();
+      const inlineAbout = pHtml.match(/^\s*<(?:strong|b)[^>]*>([^<]{5,60}?)<\/(?:strong|b)>\s*([\s\S]+)$/i);
+      if (inlineAbout) {
+        const heading = inlineAbout[1].replace(/:$/, '').trim();
+        const body = inlineAbout[2].trimStart();
+        if (/^about\s+\S/i.test(heading) && !/[.!?,;]$/.test(heading) && /^[A-Z]/.test(body)) {
+          $p.replaceWith(`<h3>${heading}</h3>\n<p>${body}</p>`);
+          return;
+        }
+      }
+      const standalone = pHtml.match(/^\s*<(?:strong|b)[^>]*>\s*([^<]{3,80}?)\s*<\/(?:strong|b)>\s*$/i);
+      if (standalone) {
+        const heading = standalone[1].replace(/:$/, '').trim();
+        if (heading && !/[.!?,;]$/.test(heading)) {
+          $p.replaceWith(`<h3>${heading}</h3>`);
+          return;
+        }
+      }
+      const midSplit = pHtml.match(/^\s*<(?:strong|b)[^>]*>([^<]{3,60}?)<\/(?:strong|b)>\s*([\s\S]+)$/);
+      if (midSplit && !/[:.!?,]$/.test(midSplit[1].trim())) {
+        $p.html(`${midSplit[1].trim()} ${midSplit[2].trimStart()}`);
+      }
+    });
+    return ($m('body').html() || $m.root().html() || '').trim();
+  };
+
   const MANATAL_BOARDS = [
     { slug: 'mudrex', company: 'Mudrex', baseUrl: 'https://mudrex.careers-page.com' },
   ];
@@ -2320,6 +2366,7 @@ async function refreshJobsCache() {
           active: true,
         };
         if (upsertJob(candidate)) added++;
+        description = normalizeManatalJobHtml(description);
         rememberDescription(candidate, description);
       });
 

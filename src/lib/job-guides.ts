@@ -1292,24 +1292,34 @@ function extractJobBlocks($: cheerio.CheerioAPI, html: string, job?: Job): Array
     $el.replaceWith(` ⇧JOBLINK:${href}⁄${label}⇩ `);
   });
 
-  // Unwrap redundant <b><strong>X</strong></b> nesting (Rippling/Google-
-  // Translate span soup) so split headings become mergeable siblings below.
-  $('b').each((_, el) => {
-    const $b = $(el);
-    const kids = $b.contents().filter((_, n: any) => !(n.type === 'text' && !String(n.data || '').trim()));
-    if (kids.length === 1 && (kids[0] as any).type === 'tag' && ((kids[0] as any).name === 'strong' || (kids[0] as any).name === 'b')) {
-      $b.replaceWith($(kids[0]));
-    }
-  });
+  // Unwrap redundant nested bolds (<b><strong>X</strong></b>, <strong><strong>X</strong></strong>)
+  // so split headings merge cleanly and inner bolds don't masquerade as standalone blocks.
+  let nestedBold = $('strong strong, strong b, b strong, b b');
+  while (nestedBold.length > 0) {
+    nestedBold.each((_, el) => {
+      $(el).replaceWith($(el).contents());
+    });
+    nestedBold = $('strong strong, strong b, b strong, b b');
+  }
 
-  // Split leading <p><strong>Heading:</strong><br><br>Body...</p> into heading + body
+  // Split leading <p><strong>Heading:</strong><br><br>Body...</p> and glued <p><strong>About ...</strong> Body...</p> into heading + body
   $('p').each((_, pEl) => {
     const html = $(pEl).html() || '';
     const m = html.match(/^\s*<(?:strong|b)(?:\s+[^>]*)?>([^<]{3,80}?)<\/(?:strong|b)>\s*(?:<br\s*\/?>\s*)+([\s\S]+)$/i);
-    if (!m) return;
-    const heading = m[1].replace(/&nbsp;/gi, ' ').replace(/:$/, '').trim();
-    if (heading.length >= 3 && !/[.!]$/.test(heading)) {
-      $(pEl).replaceWith(`\n###HEADING###${heading}\n<p>${m[2]}</p>`);
+    if (m) {
+      const heading = m[1].replace(/&nbsp;/gi, ' ').replace(/:$/, '').trim();
+      if (heading.length >= 3 && !/[.!]$/.test(heading)) {
+        $(pEl).replaceWith(`\n###HEADING###${heading}\n<p>${m[2]}</p>`);
+      }
+      return;
+    }
+    const inlineAbout = html.match(/^\s*<(?:strong|b)(?:\s+[^>]*)?>([^<]{5,60}?)<\/(?:strong|b)>\s*([\s\S]+)$/i);
+    if (inlineAbout) {
+      const heading = inlineAbout[1].replace(/&nbsp;/gi, ' ').replace(/:$/, '').trim();
+      const body = inlineAbout[2].trimStart();
+      if (/^about\s+\S/i.test(heading) && !/[.!?,;]$/.test(heading) && /^[A-Z]/.test(body)) {
+        $(pEl).replaceWith(`\n###HEADING###${heading}\n<p>${body}</p>`);
+      }
     }
   });
 
@@ -1320,7 +1330,7 @@ function extractJobBlocks($: cheerio.CheerioAPI, html: string, job?: Job): Array
   // a fragment ("pportunity...") as body text.
   $('strong, b').each((_, el) => {
     const $el = $(el);
-    if ($el.parents('h1,h2,h3,h4,h5,h6').length) return;
+    if ($el.parents('h1,h2,h3,h4,h5,h6,strong,b').length) return;
     let combined = $el.text();
     let mergedSiblings = false;
     // Climb through single-child wrappers (<b><strong>X</strong></b>) so the

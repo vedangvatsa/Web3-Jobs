@@ -31,7 +31,7 @@ const ATS_HOSTNAMES = new Set([
 
 const ATS_HOSTNAME_SUFFIXES = [
  '.gohire.io', '.ashbyhq.com', '.bamboohr.com', '.breezy.hr', '.comeet.com',
- '.greenhouse.io', '.lever.co', '.myworkdayjobs.com', '.rippling.com', '.salesforce-sites.com',
+ '.greenhouse.io', '.lever.co', '.myworkdayjobs.com', '.rippling.com', '.salesforce-sites.com', '.careers-page.com',
  '.smartrecruiters.com', '.teamtailor.com', '.traffit.com', '.workable.com',
 ];
 

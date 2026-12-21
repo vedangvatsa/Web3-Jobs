@@ -211,4 +211,23 @@ const $braveInt67 = cheerio.load(braveInt67Html);
 const braveHeadings = $braveInt67('h3').map((_, el) => $braveInt67(el).text()).get();
 assert.deepEqual(braveHeadings, ['Remote - Winter Session'], 'Title-echo h3 should not render under page H1');
 
+const mudrexCseSource =
+  '<p><strong><strong>About Mudrex</strong></strong> Mudrex is one of India\'s leading crypto investment platforms.</p>' +
+  '<p><strong><strong>The role of Customer</strong></strong><span> Success at Mudrex is the front line of customer trust. You\'ll own end-to-end interactions across chat, email, calls, and social.</span></p>' +
+  '<p><strong><strong>What you\'ll do</strong></strong></p>' +
+  '<ul><li>Resolve customer queries across chat, email, calls, and social channels</li></ul>' +
+  '<p><strong><strong>Added Advantage </strong></strong>if experience is in fintech, crypto/Web3, trading platforms, or wealth management.</p>';
+const mudrexRendered = buildSynthesizedJobContent({ ...fixture, company: 'Mudrex', title: 'Customer Success Executive' }, mudrexCseSource);
+const $mudrex = cheerio.load(mudrexRendered);
+const mudrexHeadings = $mudrex('h3').map((_, el) => $mudrex(el).text()).get();
+assert.deepEqual(mudrexHeadings, ['About Mudrex', 'Key Responsibilities']);
+assert.ok(
+  $mudrex('p').toArray().some((el) => $mudrex(el).text().startsWith('The role of Customer Success at Mudrex is')),
+  'Nested strong mid-phrase must not split into phantom heading',
+);
+assert.ok(
+  $mudrex('p').toArray().some((el) => $mudrex(el).text().startsWith('Added Advantage if experience is in fintech')),
+  'Added Advantage nested strong must remain intact inline in paragraph',
+);
+
 console.log(`Job formatting regression passed: fixtures and ${checked} matching published descriptions.`);
