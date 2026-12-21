@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     title: investorsSocialTitle,
     description: 'Explore top Web3, crypto, and blockchain venture capital firms, funds, and investors.',
     url: 'https://hashtagweb3.com/investors',
-    images: [{ url: 'https://hashtagweb3.com/og-companies.png', width: 1200, height: 630, alt: 'Top Web3 Investors and Crypto VCs' }],
+    images: [{ url: 'https://hashtagweb3.com/og-investors.png', width: 1200, height: 630, alt: 'Top Web3 Investors and Crypto VCs' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: investorsSocialTitle,
     description: 'Explore top Web3, crypto, and blockchain venture capital firms, funds, and investors.',
-    images: ['https://hashtagweb3.com/og-companies.png'],
+    images: ['https://hashtagweb3.com/og-investors.png'],
   },
 };
 
