@@ -311559,14 +311559,22 @@
         "id": "d30aaa33bb94c036b615",
         "day": "2026-12-21",
         "articleSlug": "quorum",
-        "note": "Read CryptoSlate on the Dec. 18 Metaplanet quorum miss; opening the adjournment notice and meeting guide.",
+        "note": "Read CryptoSlate, the Metaplanet adjournment notice and the Dec. 30 meeting guide; drafting now.",
         "sourceChecks": [
           {
             "url": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
             "outcome": "read"
+          },
+          {
+            "url": "https://metaplanet.jp/disclosure-pdf/140120261218599456.pdf",
+            "outcome": "read"
+          },
+          {
+            "url": "https://metaplanet.jp/en/events/egm-dec-2026",
+            "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-21T08:01:35.222Z",
+        "updatedAt": "2026-12-21T08:02:20.067Z",
         "approved": false,
         "mustReview": true
       }
