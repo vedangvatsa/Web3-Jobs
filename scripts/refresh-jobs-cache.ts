@@ -817,6 +817,7 @@ async function refreshJobsCache() {
     { board: 'getmidas', company: 'Midas', fullBoard: true }, // crunchbase csv — full board; never web3TitlesOnly
     { board: 'milocredit', company: 'Milo' }, // crunchbase csv 2026-12-08
     { board: 'cleanspark', company: 'CleanSpark' },
+    { board: 'daos-hub', company: 'DAOS Hub' },
   ];
 
   for (const lv of LEVER_BOARDS) {
