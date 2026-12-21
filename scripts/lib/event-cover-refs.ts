@@ -7,7 +7,7 @@ const ROOT = process.cwd();
 const OVERRIDES_PATH = path.join(ROOT, 'content/event-image-overrides.json');
 
 /** Static covers referenced outside the live listing (curated / marketing). */
-const EXTRA_KEEP_BASENAMES = new Set(['ethlisbon.gif']);
+const EXTRA_KEEP_BASENAMES = new Set<string>();
 
 function basenameFromEventPath(value: string): string | null {
   const trimmed = value.trim();
