@@ -2317,5 +2317,42 @@
     "slotKey": "2026-12-21:afternoon",
     "messageId": 193681,
     "sentAt": "2026-12-21T17:10:46.302Z"
+  },
+  "2aeba665-1fd6-450e-8404-fcb003cf1c49": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T20:25:08.943Z",
+    "stories": [
+      {
+        "index": 7,
+        "original_title": "In a first, Amazon opens site to external AI",
+        "headline": "Amazon allows external AI agents to access e-commerce platform",
+        "summary": "The company is enabling third-party artificial intelligence agents to interact directly with its marketplace for the first time.",
+        "event_rationale": "This covers the first instance of a major e-commerce platform opening its infrastructure to external autonomous AI agents.",
+        "link": "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
+        "source": "TechXplore",
+        "originalTitle": "In a first, Amazon opens site to external AI"
+      },
+      {
+        "index": 8,
+        "original_title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+        "headline": "OpenAI model solves complex poker optimization problem",
+        "summary": "A specialized model developed an autonomous poker bot that outperformed human-level strategies by solving a long-standing mathematical optimization challenge.",
+        "event_rationale": "This highlights a specific research breakthrough where an AI model solved a complex, multi-year human research problem independently.",
+        "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+        "source": "The Decoder",
+        "originalTitle": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years"
+      },
+      {
+        "index": 13,
+        "original_title": "Earendil releases Pi Roam, an open source agentic operating system",
+        "headline": "Earendil launches open source operating system for AI agents",
+        "summary": "The startup secured $25 million in funding to release a platform designed to manage and execute autonomous agent workflows.",
+        "event_rationale": "This covers a significant funding round and the release of new infrastructure specifically designed for agentic AI operations.",
+        "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+        "source": "TechCrunch",
+        "originalTitle": "Earendil releases Pi Roam, an open source agentic operating system"
+      }
+    ],
+    "slotKey": "2026-12-21:evening"
   }
 }
