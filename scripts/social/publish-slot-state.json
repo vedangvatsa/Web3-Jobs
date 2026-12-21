@@ -2225,6 +2225,28 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-20T11:02:05.928Z"
       }
+    ],
+    "2026-12-21": [
+      {
+        "date": "2026-12-21",
+        "id": "50786491753-1",
+        "sourceCommit": "3d44a424d158cc54c7740857cdf2b22655cd2418",
+        "jobsCheckedAt": "2026-12-21T01:53:08.779Z",
+        "newsCompletedAt": "2026-12-21T09:30:01.086Z",
+        "articleSlugs": [
+          "codexstudy",
+          "coinbasew9",
+          "msquantum",
+          "waystone",
+          "sharebridge",
+          "japantaxtrust",
+          "bojrate"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-21T11:08:16.038Z",
+        "buildId": "daily-20261221-50786491753-1",
+        "rolloutId": "daily-20261221-50786491753-1"
+      }
     ]
   }
 }
