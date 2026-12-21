@@ -3291,5 +3291,36 @@
     "slotKey": "2026-12-20:evening",
     "messageId": 156826,
     "sentAt": "2026-12-20T22:45:51.273Z"
+  },
+  "d18b15a7-f186-4a13-b7fa-7d3291dce1f7": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T11:11:00.485Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Binance Allocates $6.34 Billion to Cover Stolen Customer Funds",
+        "summary": "The crypto exchange will use its corporate reserves to restore user balances following a cyberattack.",
+        "link": "https://hashtagweb3.com/binancecover?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance Sets Aside $6.34 Billion to Cover Hack Losses"
+      },
+      {
+        "index": -1,
+        "headline": "Robinhood Receives Regulatory Approval for Dubai Expansion",
+        "summary": "The DFSA authorized the platform to provide trading and custody services for ten asset classes starting in 2027.",
+        "link": "https://hashtagweb3.com/robinhooddubai?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Robinhood wins Dubai license for 2027 Middle East launch"
+      },
+      {
+        "index": -1,
+        "headline": "Solana Alpenglow update cuts transaction finality to 150 milliseconds",
+        "summary": "The upgrade replaced TowerBFT on October 21 to speed up confirmations on the network's mainnet-beta.",
+        "link": "https://hashtagweb3.com/alpenglowlive?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Solana Alpenglow goes live on mainnet, cutting finality to 150 milliseconds"
+      }
+    ],
+    "slotKey": "2026-12-21:morning"
   }
 }
