@@ -311484,11 +311484,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "510f067d3e9d13e7673f",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-23T14:00:00.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "reason": "opinion",
+      "note": "This is a signed opinion column by Susie Violet Ward arguing about HMRC information powers and physical-safety risk, not a reported news event. It belongs to Cointelegraph's Opinion section.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:54:32.453Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "d30aaa33bb94c036b615": {
       "source": "CryptoSlate",
@@ -607117,6 +607127,18 @@
             }
           ],
           "reviewedAt": "2026-12-21T07:54:16.137Z"
+        },
+        "510f067d3e9d13e7673f": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "This is a signed opinion column by Susie Violet Ward arguing about HMRC information powers and physical-safety risk, not a reported news event. It belongs to Cointelegraph's Opinion section.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:54:32.453Z"
         }
       },
       "baselineSlugs": [
