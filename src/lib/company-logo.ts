@@ -98,6 +98,8 @@ const COMPANY_FAVICON_DOMAINS: Record<string, string> = {
   'moon': 'paywithmoon.com',
   'mavryk': 'mavrykdynamics.com',
   'mavryk-dynamics': 'mavrykdynamics.com',
+  'sygnum-bank': 'www.sygnum.com',
+  'sygnum': 'www.sygnum.com',
   'molecule': 'molecule.xyz',
   'stronghold': 'stronghold.co',
   'douro-labs': 'dourolabs.xyz',
