@@ -2664,5 +2664,36 @@
     "slotKey": "2026-12-20:evening",
     "messageId": 65907,
     "sentAt": "2026-12-20T22:44:16.656Z"
+  },
+  "c95eddea-52fd-4a55-9f9b-75a5474de412": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T11:13:07.090Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Akash Network votes on migrating from Cosmos to Solana",
+        "summary": "Governance Proposal 346 would launch the AKT token on Solana through a one-way migration portal.",
+        "link": "https://hashtagweb3.com/akash?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Akash Opens Vote to Move Its Network From Cosmos to Solana"
+      },
+      {
+        "index": -1,
+        "headline": "Canada proposes new rules for stablecoin reserves and redemptions",
+        "summary": "Proposed rules mandate one-to-one reserves at local custodians and three-day redemption periods for stablecoin issuers.",
+        "link": "https://hashtagweb3.com/canadastablecoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Canada Opens 60-Day Consultation on Draft Stablecoin Rules"
+      },
+      {
+        "index": -1,
+        "headline": "Osmosis stops OSMO inflation to fund staking with protocol revenue",
+        "summary": "Proposal 1053 passed with 91.07% approval, ending new token creation and using protocol fees for staker rewards.",
+        "link": "https://hashtagweb3.com/osmosis?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Osmosis Votes to End OSMO Inflation and Fund Staking From Revenue"
+      }
+    ],
+    "slotKey": "2026-12-21:morning"
   }
 }
