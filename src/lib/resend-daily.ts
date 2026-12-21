@@ -99,6 +99,7 @@ export function wasJobAlertSent(job: { id?: string; slug?: string }, sentIds: Se
 
 export function selectJobAlertCandidates(allJobs: Job[], sentIds: Set<string>, limit: number, now = Date.now()): Job[] {
   const counts = new Map<string, number>();
+  const seenCompanyTitles = new Set<string>();
   return allJobs.filter(job => isJobAgeEligible(job, now)
     && job.dateSource !== GREENHOUSE_BOARD_FETCH_DATE_SOURCE
     && Date.parse(job.date) >= now - 7 * 86400000 && !wasJobAlertSent(job, sentIds))
@@ -109,8 +110,11 @@ export function selectJobAlertCandidates(allJobs: Job[], sentIds: Set<string>, l
     })
     .filter(job => {
       const key = job.company.toLowerCase();
+      const titleKey = `${key}:::${job.title.trim().toLowerCase().replace(/\s+/g, ' ')}`;
+      if (seenCompanyTitles.has(titleKey)) return false;
       const count = counts.get(key) || 0;
       if (count >= 2) return false;
+      seenCompanyTitles.add(titleKey);
       counts.set(key, count + 1);
       return true;
     }).slice(0, Math.min(20, Math.max(1, limit)));

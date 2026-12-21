@@ -218,3 +218,28 @@ test('a later Greenhouse fetch day cannot replace first_published', () => {
   );
   assert.equal(stamped.date, '2026-09-02T00:32:05-04:00');
 });
+
+test('selectJobAlertCandidates deduplicates same company + title across multiple postings', () => {
+  const dup1 = base({
+    id: 'b1',
+    slug: 'infra134',
+    title: 'Senior Software Engineer, Service Infrastructure - Compute & Observability',
+    company: 'Block',
+    location: 'New York, NY',
+  });
+  const dup2 = base({
+    id: 'b2',
+    slug: 'infra133',
+    title: 'Senior Software Engineer, Service Infrastructure - Compute & Observability',
+    company: 'Block',
+    location: 'San Francisco, CA',
+  });
+  const other = base({
+    id: 'b3',
+    slug: 'pm900',
+    title: 'Product Manager',
+    company: 'Block',
+  });
+  const selected = selectJobAlertCandidates([dup1, dup2, other], new Set(), 10, NOW);
+  assert.deepEqual(selected.map((j) => j.id), ['b1', 'b3']);
+});
