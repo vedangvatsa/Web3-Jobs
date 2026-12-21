@@ -12084,7 +12084,7 @@
     "sentAt": "2026-12-21T17:09:22.661Z"
   },
   "b092be5f-6f4d-4777-b9d7-883e54b86e13": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-21T20:23:07.179Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -12196,6 +12196,8 @@
       }
     ],
     "message": "- OKX is hiring <a href=\"https://hashtagweb3.com/aso587?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Assistant Relationship Manager</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/csra3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Service Representative</a>\n- Ondo Finance is hiring <a href=\"https://hashtagweb3.com/ds23?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Scientist</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/eng1333?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Application Support Engineer</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/eng890?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer, Batch Compute</a>",
-    "slotKey": "2026-12-21:evening"
+    "slotKey": "2026-12-21:evening",
+    "messageId": 156836,
+    "sentAt": "2026-12-21T20:23:10.479Z"
   }
 }
