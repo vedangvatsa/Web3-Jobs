@@ -3359,7 +3359,7 @@
     "sentAt": "2026-12-21T17:10:53.081Z"
   },
   "fa127653-8de1-4371-8269-66968bd119de": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-21T20:23:25.855Z",
     "stories": [
       {
@@ -3387,6 +3387,8 @@
         "originalTitle": "OpenAI researchers scored 51% on key Codex decisions in internal study"
       }
     ],
-    "slotKey": "2026-12-21:evening"
+    "slotKey": "2026-12-21:evening",
+    "messageId": 156837,
+    "sentAt": "2026-12-21T20:23:29.170Z"
   }
 }

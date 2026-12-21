@@ -303,6 +303,9 @@
   "https://hashtagweb3.com/bojrate?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/waystone?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/coinbasew9?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/japantaxtrust?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/msquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/codexstudy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -909,6 +912,12 @@
   "Bitcoin developers publish Waystone proposal dropping Tripwire",
   "Coinbase requires W-9 forms by 2027 to prevent tax withholding",
   "Coinbase sets Jan. 1 W-9 deadline with 24% backup withholding on crypto sales",
+  "Japan Proposes Removing Holder Filings for Trust-Type Stablecoins",
+  "Japan ruling parties propose ending holder reports for trust-type yen stablecoins",
+  "Microsoft Moves Post-Quantum Encryption Target to 2027",
+  "Microsoft moves post-quantum encryption deadline to end of 2027",
+  "OpenAI researchers correctly identified half of Codex agent decisions",
+  "OpenAI researchers scored 51% on key Codex decisions in internal study",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1212,5 +1221,8 @@
   "fp:alpenglow|beta|confirmation|cut|cutt|finality|goe|liv|mainnet|millisecond",
   "fp:abov|bank|basis|by25|central|dollar|fiv|forty|highest|increas",
   "fp:cryptography|document|dropp|exclud|proposal|publish|remov|rul|secp256k1|signatur",
-  "fp:american|automatic|avoid|backup|by2027|coinbas|cryptocurrency|deadlin|deduction|federal"
+  "fp:american|automatic|avoid|backup|by2027|coinbas|cryptocurrency|deadlin|deduction|federal",
+  "fp:approval|beneficiary|chang|eliminat|end|fil|holder|issu|japan|legislativ",
+  "fp:adopt|counter|cryptographic|deadlin|driven|earlier|encryption|end|hybrid|microsoft",
+  "fp:actions43|answered51|codex|correctly|decision|half|identifi|internal|major|openai"
 ]
