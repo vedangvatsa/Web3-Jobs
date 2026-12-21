@@ -31,7 +31,7 @@ const ATS_HOSTNAMES = new Set([
 
 const ATS_HOSTNAME_SUFFIXES = [
  '.gohire.io', '.ashbyhq.com', '.bamboohr.com', '.breezy.hr', '.comeet.com',
- '.greenhouse.io', '.lever.co', '.myworkdayjobs.com', '.rippling.com',
+ '.greenhouse.io', '.lever.co', '.myworkdayjobs.com', '.rippling.com', '.salesforce-sites.com',
  '.smartrecruiters.com', '.teamtailor.com', '.traffit.com', '.workable.com',
 ];
 
@@ -402,6 +402,8 @@ export const COMPANY_WEBSITE_OVERRIDES: Record<string, string> = {
  'aligned': 'https://www.aligned.team',
  'bullish': 'https://bullish.com',
  'coindesk': 'https://www.coindesk.com',
+ 'sygnum-bank': 'https://www.sygnum.com',
+ 'sygnum': 'https://www.sygnum.com',
  'vana': 'https://www.vana.org',
  'gelato-network': 'https://www.gelato.network',
  'weex': 'https://www.weex.com',

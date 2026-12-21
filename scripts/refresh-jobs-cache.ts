@@ -2054,28 +2054,54 @@ async function refreshJobsCache() {
   for (const wd of WORKDAY_CXS_BOARDS) {
     registerDirectSource('Workday', wd.site, wd.company);
     try {
-      const listUrl = `https://${wd.domain}/wday/cxs/${wd.tenant}/${wd.site}/jobs`;
-      const res = await fetch(listUrl, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ appliedFacets: {}, limit: 20, offset: 0, searchText: '' }),
-      });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const data = await res.json() as {
-        jobPostings: Array<{
-          title: string;
-          externalPath: string;
-          locationsText?: string;
-          postedOn?: string;
-          bulletFields?: string[];
-        }>;
+      const fetchWorkdayWithRetry = async (url: string, init?: RequestInit) => {
+        for (let attempt = 0; attempt < 4; attempt++) {
+          const res = await fetch(url, {
+            ...init,
+            headers: {
+              'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+              Accept: 'application/json',
+              ...(init?.headers || {}),
+            },
+          });
+          if (res.status !== 429) return res;
+          await new Promise((r) => setTimeout(r, 1200 * (attempt + 1)));
+        }
+        return fetch(url, init);
       };
+
+      const listUrl = `https://${wd.domain}/wday/cxs/${wd.tenant}/${wd.site}/jobs`;
+      const allPostings: Array<{
+        title: string;
+        externalPath: string;
+        locationsText?: string;
+        postedOn?: string;
+        bulletFields?: string[];
+      }> = [];
+      let total = 0;
+      for (let offset = 0; offset === 0 || offset < total; offset += 20) {
+        const res = await fetchWorkdayWithRetry(listUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ appliedFacets: {}, limit: 20, offset, searchText: '' }),
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const page = await res.json() as {
+          total?: number;
+          jobPostings?: typeof allPostings;
+        };
+        if (offset === 0) total = page.total || 0;
+        const batch = page.jobPostings || [];
+        if (!batch.length) break;
+        allPostings.push(...batch);
+        await new Promise((r) => setTimeout(r, 300));
+      }
 
       removeJobs((job) => matchesRefreshedSource(job, 'Workday', wd.site, wd.company));
       removeAggregatorCopiesForCompany(wd.company);
 
       let added = 0;
-      await runInBatches(data.jobPostings || [], 6, async (posting) => {
+      await runInBatches(allPostings, 3, async (posting) => {
         const title = cleanTitle(posting.title);
         if (!title || !isConcreteOpening(title)) return;
 
@@ -2085,7 +2111,7 @@ async function refreshJobsCache() {
         let datePosted = new Date().toISOString();
 
         try {
-          const detailRes = await fetch(detailUrl);
+          const detailRes = await fetchWorkdayWithRetry(detailUrl);
           if (detailRes.ok) {
             const detailData = await detailRes.json() as {
               jobPostingInfo?: {
@@ -2115,11 +2141,106 @@ async function refreshJobsCache() {
       });
 
       feedsOk++;
-      console.log(`  ✅ Workday (${wd.company}): ${data.jobPostings?.length || 0} unique jobs, ${added} new`);
+      console.log(`  ✅ Workday (${wd.company}): ${allPostings.length} unique jobs, ${added} new`);
+      await new Promise((r) => setTimeout(r, 600));
     } catch (error: any) {
       feedsFailed++;
       console.warn(`  ❌ Workday (${wd.company}): ${error.message}`);
     }
+  }
+
+  // --- Salesforce Recruiting Sources ---
+  try {
+    registerDirectSource('Salesforce', 'sygnum', 'Sygnum Bank');
+    const listUrl = 'https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJobList';
+    const listRes = await fetch(listUrl, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+    if (!listRes.ok) throw new Error(`HTTP ${listRes.status}`);
+    const listHtml = await listRes.text();
+    const $list = load(listHtml);
+
+    const listings: Array<{
+      vacancyNo: string;
+      title: string;
+      link: string;
+      location: string;
+      remotePolicy: string;
+    }> = [];
+    const seenVacancies = new Set<string>();
+
+    $list('a[href*="fRecruit__ApplyJob?vacancyNo="]').each((_, el) => {
+      const href = ($list(el).attr('href') || '').trim();
+      const m = href.match(/vacancyNo=([^&#]+)/i);
+      if (!m) return;
+      const vacancyNo = m[1].trim();
+      if (seenVacancies.has(vacancyNo)) return;
+      seenVacancies.add(vacancyNo);
+
+      const rawTitle = $list(el).text().trim();
+      const title = cleanTitle(rawTitle);
+      if (!title || !isConcreteOpening(title)) return;
+
+      const cols = $list(el).closest('tr').find('td').map((__, td) => $list(td).text().trim()).get();
+      const country = cols[1] || '';
+      const city = cols[2] || '';
+      const remotePolicy = cols[5] || '';
+      const locationParts = [city, country].filter(Boolean);
+      const uniqueLocParts = [...new Set(locationParts)];
+      const location = uniqueLocParts.join(', ') || 'Switzerland';
+      const link = href.startsWith('http')
+        ? href
+        : `https://sygnumpeopleportal.my.salesforce-sites.com${href.startsWith('/') ? '' : '/'}${href}`;
+
+      listings.push({ vacancyNo, title, link, location, remotePolicy });
+    });
+
+    removeJobs((job) => matchesRefreshedSource(job, 'Salesforce', 'sygnum', 'Sygnum Bank'));
+    removeAggregatorCopiesForCompany('Sygnum Bank');
+
+    let added = 0;
+    await runInBatches(listings, 4, async (item) => {
+      let description = '';
+      try {
+        const detailRes = await fetch(item.link, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+        if (detailRes.ok) {
+          const detailHtml = await detailRes.text();
+          const $d = load(detailHtml);
+          const sections: string[] = [];
+          $d('.pbBody table.detailList tr').each((_, tr) => {
+            const label = $d(tr).find('th.labelCol').text().trim();
+            if (!label || /^(posting title|country|location city|work time|contract type|home office|department)$/i.test(label)) {
+              return;
+            }
+            const rich = $d(tr).find('td.data2Col .sfdc_richtext').html() || $d(tr).find('td.data2Col').html() || '';
+            const cleaned = rich.trim();
+            if (cleaned && $d(`<div>${cleaned}</div>`).text().trim().length >= 20) {
+              sections.push(`<h3>${label}</h3>${cleaned}`);
+            }
+          });
+          description = sections.join('\n');
+        }
+      } catch {}
+
+      const isRemote = /full home office|100% home office|remote/i.test(item.remotePolicy);
+      const candidate: CachedJob = {
+        id: `sygnum-${item.vacancyNo}`,
+        title: item.title,
+        company: 'Sygnum Bank',
+        link: item.link,
+        date: new Date().toISOString(),
+        source: sourceLabel('Salesforce', 'sygnum', 'Sygnum Bank'),
+        location: item.location,
+        ...(isRemote ? { isRemote: true, workplaceType: 'Remote' } : {}),
+        active: true,
+      };
+      if (upsertJob(candidate)) added++;
+      rememberDescription(candidate, description);
+    });
+
+    feedsOk++;
+    console.log(`  ✅ Salesforce (Sygnum Bank): ${listings.length} unique jobs, ${added} new`);
+  } catch (error: any) {
+    feedsFailed++;
+    console.warn(`  ❌ Salesforce (Sygnum Bank): ${error.message}`);
   }
 
   // Verified employer-owned career pages that do not expose a conventional

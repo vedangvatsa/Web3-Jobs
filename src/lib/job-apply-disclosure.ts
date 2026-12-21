@@ -4,6 +4,7 @@ const THIRD_PARTY_HOST_LABELS: Array<{ test: (host: string) => boolean; label: s
   { test: (h) => h.includes('lever.co'), label: 'Lever' },
   { test: (h) => h.includes('workable.com'), label: 'Workable' },
   { test: (h) => h.includes('myworkdayjobs.com') || h.includes('wd1.myworkday'), label: 'Workday' },
+  { test: (h) => h.includes('salesforce-sites.com'), label: 'Salesforce Recruiting' },
   { test: (h) => h.includes('smartrecruiters.com'), label: 'SmartRecruiters' },
   { test: (h) => h.includes('breezy.hr'), label: 'Breezy HR' },
   { test: (h) => h.includes('recruitee.com'), label: 'Recruitee' },
