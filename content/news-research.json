@@ -307210,11 +307210,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "1f2c5f6fee12114a3ab3",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-21T16:05:42.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "reason": "opinion",
+      "note": "CryptoSlate labels the piece Opinion: it is a personal essay on whether the author would keep buying bitcoin through a bear market, comparing cycle drawdowns and sentiment. It is not a concrete news event, and the second source returned HTTP 403.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoin-was-also-down-65-this-far-into-the-last-bear-market-why-does-it-feel-so-much-worse-now/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/security/what-galaxy-s-1-211-btc-estimate-says-about-ledger",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-21T08:11:33.910Z",
+      "lastReviewedDay": "2026-12-21"
     },
     "396da74c02e5cd11c5ba": {
       "source": "CryptoSlate",
@@ -607379,6 +607393,22 @@
           ],
           "reviewedAt": "2026-12-21T08:11:23.743Z",
           "articleSlug": "waystone"
+        },
+        "1f2c5f6fee12114a3ab3": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "CryptoSlate labels the piece Opinion: it is a personal essay on whether the author would keep buying bitcoin through a bear market, comparing cycle drawdowns and sentiment. It is not a concrete news event, and the second source returned HTTP 403.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoin-was-also-down-65-this-far-into-the-last-bear-market-why-does-it-feel-so-much-worse-now/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/security/what-galaxy-s-1-211-btc-estimate-says-about-ledger",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:11:33.910Z"
         }
       },
       "baselineSlugs": [
