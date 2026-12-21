@@ -117,7 +117,6 @@ const RETIRED_BAD_BOARD_KEYS = new Set([
   'ashby:cosmos', 'ashby:backpack', 'ashby:biconomy', 'ashby:cubist',
   'workable:blast',
   'bamboohr:ramp',
-  'manatal:mudrex',
   'recruitee:circle', 'recruitee:harmony', 'recruitee:bitfinex',
   'recruitee:jump', 'recruitee:celestia', 'recruitee:holepunch',
 ]);
@@ -2123,6 +2122,9 @@ async function refreshJobsCache() {
             if (detailData.jobPostingInfo?.startDate) {
               datePosted = detailData.jobPostingInfo.startDate;
             }
+            if (!description) {
+              description = ($d('.job-post-description').html() || '').trim();
+            }
           }
         } catch {}
 
@@ -2241,6 +2243,95 @@ async function refreshJobsCache() {
   } catch (error: any) {
     feedsFailed++;
     console.warn(`  ❌ Salesforce (Sygnum Bank): ${error.message}`);
+  }
+
+  // --- Manatal (careers-page.com) Sources ---
+  const MANATAL_BOARDS = [
+    { slug: 'mudrex', company: 'Mudrex', baseUrl: 'https://mudrex.careers-page.com' },
+  ];
+
+  for (const mb of MANATAL_BOARDS) {
+    registerDirectSource('Manatal', mb.slug, mb.company);
+    try {
+      const listRes = await fetch(mb.baseUrl, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+      if (!listRes.ok) throw new Error(`HTTP ${listRes.status}`);
+      const listHtml = await listRes.text();
+      const $list = load(listHtml);
+
+      const items: Array<{ id: string; title: string; link: string; location: string }> = [];
+      const seenIds = new Set<string>();
+
+      $list('a.job-title-link[href*="/jobs/"]').each((_, el) => {
+        const href = ($list(el).attr('href') || '').trim();
+        const id = ($list(el).attr('data-job-id') || href.split('/').pop() || '').trim();
+        if (!id || seenIds.has(id)) return;
+        seenIds.add(id);
+
+        const rawTitle = ($list(el).attr('data-job-title') || $list(el).text() || '').trim();
+        const title = cleanTitle(rawTitle);
+        if (!title || !isConcreteOpening(title)) return;
+
+        const city = ($list(el).attr('data-job-city') || '').trim();
+        const country = ($list(el).attr('data-job-country') || '').trim();
+        const location = [...new Set([city, country].filter(Boolean))].join(', ');
+        const link = href.startsWith('http') ? href : `${mb.baseUrl}${href.startsWith('/') ? '' : '/'}${href}`;
+        items.push({ id, title, link, location });
+      });
+
+      removeJobs((job) => matchesRefreshedSource(job, 'Manatal', mb.slug, mb.company));
+      removeAggregatorCopiesForCompany(mb.company);
+
+      let added = 0;
+      await runInBatches(items, 4, async (item) => {
+        let description = '';
+        let datePosted = new Date().toISOString();
+        let verifiedDate = false;
+        let location = item.location;
+
+        try {
+          const dRes = await fetch(item.link, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+          if (dRes.ok) {
+            const dHtml = await dRes.text();
+            const $d = load(dHtml);
+            $d('script[type="application/ld+json"]').each((_, sEl) => {
+              try {
+                const rawJson = JSON.parse($d(sEl).text() || '{}');
+                if (rawJson?.['@type'] === 'JobPosting') {
+                  if (typeof rawJson.description === 'string') description = rawJson.description;
+                  if (typeof rawJson.datePosted === 'string' && rawJson.datePosted) {
+                    datePosted = rawJson.datePosted;
+                    verifiedDate = true;
+                  }
+                }
+              } catch {}
+            });
+            if (!description) {
+              description = ($d('.job-post-description').html() || '').trim();
+            }
+          }
+        } catch {}
+
+        const candidate: CachedJob = {
+          id: `${mb.slug}-${item.id}`,
+          title: item.title,
+          company: mb.company,
+          link: item.link,
+          date: datePosted,
+          ...(verifiedDate ? { dateVerified: true, dateSource: 'Manatal.JobPosting.datePosted' } : {}),
+          source: sourceLabel('Manatal', mb.slug, mb.company),
+          ...(location ? { location } : {}),
+          active: true,
+        };
+        if (upsertJob(candidate)) added++;
+        rememberDescription(candidate, description);
+      });
+
+      feedsOk++;
+      console.log(`  ✅ Manatal (${mb.company}): ${items.length} unique jobs, ${added} new`);
+    } catch (error: any) {
+      feedsFailed++;
+      console.warn(`  ❌ Manatal (${mb.company}): ${error.message}`);
+    }
   }
 
   // Verified employer-owned career pages that do not expose a conventional

@@ -70569,5 +70569,25 @@
   "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN308": {
     "date": "2026-12-21T00:15:02.487Z",
     "dateVerified": true
+  },
+  "https://mudrex.careers-page.com/jobs/057449e9-1a77-460f-be8d-ef15aa5ab3eb": {
+    "date": "2026-11-11T10:58:10.968453+00:00",
+    "dateVerified": true,
+    "dateSource": "Manatal.JobPosting.datePosted"
+  },
+  "https://mudrex.careers-page.com/jobs/23131c98-0e2e-4a09-b3f0-536b1e593073": {
+    "date": "2026-09-03T09:27:35.527360+00:00",
+    "dateVerified": true,
+    "dateSource": "Manatal.JobPosting.datePosted"
+  },
+  "https://mudrex.careers-page.com/jobs/10ddbf5a-4d2e-48b3-bb38-d928e484766d": {
+    "date": "2026-12-21T07:20:10.857Z",
+    "dateVerified": true,
+    "dateSource": "Manatal.JobPosting.datePosted"
+  },
+  "https://mudrex.careers-page.com/jobs/348c3291-ed0a-4179-b046-4d844f983172": {
+    "date": "2026-12-21T07:20:11.235Z",
+    "dateVerified": true,
+    "dateSource": "Manatal.JobPosting.datePosted"
   }
 }

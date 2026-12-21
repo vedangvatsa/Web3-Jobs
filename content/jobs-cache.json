@@ -1,5 +1,31 @@
 [
   {
+    "id": "mudrex-10ddbf5a-4d2e-48b3-bb38-d928e484766d",
+    "title": "Customer Success Executive",
+    "company": "Mudrex",
+    "link": "https://mudrex.careers-page.com/jobs/10ddbf5a-4d2e-48b3-bb38-d928e484766d",
+    "date": "2026-12-21T07:20:10.857Z",
+    "dateVerified": true,
+    "dateSource": "Manatal.JobPosting.datePosted",
+    "source": "Manatal: Mudrex [mudrex]",
+    "location": "Bangalore, India",
+    "active": true,
+    "slug": "cse2"
+  },
+  {
+    "id": "mudrex-348c3291-ed0a-4179-b046-4d844f983172",
+    "title": "Senior Product Manager, Investments & Derivatives Products",
+    "company": "Mudrex",
+    "link": "https://mudrex.careers-page.com/jobs/348c3291-ed0a-4179-b046-4d844f983172",
+    "date": "2026-12-21T07:20:11.235Z",
+    "dateVerified": true,
+    "dateSource": "Manatal.JobPosting.datePosted",
+    "source": "Manatal: Mudrex [mudrex]",
+    "location": "Bangalore, India",
+    "active": true,
+    "slug": "pm925"
+  },
+  {
     "id": "sygnum-VN308",
     "title": "Front Risk Manager",
     "company": "Sygnum Bank",
@@ -25889,18 +25915,5 @@
     "active": true,
     "dateVerified": true,
     "slug": "pm433"
-  },
-  {
-    "id": "ey-1407798533",
-    "title": "Senior Associate, Assurance Advisory (Blockchain & Digital Assets), Financial Services",
-    "company": "EY",
-    "link": "https://careers.ey.com/ey/job/Senior-Associate%2C-Assurance-Advisory-%28Blockchain-&-Digital-Assets%29%2C-Financial-Services-048583/1407798533/",
-    "applyUrl": "https://careers.ey.com/ey/job/Senior-Associate%2C-Assurance-Advisory-%28Blockchain-&-Digital-Assets%29%2C-Financial-Services-048583/1407798533/",
-    "date": "2026-11-21T02:00:00.000Z",
-    "dateVerified": true,
-    "dateSource": "EY Careers",
-    "source": "EY Careers [ey]",
-    "active": true,
-    "slug": "aso117"
   }
 ]
