@@ -241,6 +241,9 @@
   "https://hashtagweb3.com/bojrate?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/waystone?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/coinbasew9?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/codexstudy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/au10tixcut?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/efwarmode?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -722,6 +725,12 @@
   "Bitcoin developers publish Waystone proposal dropping Tripwire",
   "Coinbase sets January 2027 deadline for mandatory W-9 forms",
   "Coinbase sets Jan. 1 W-9 deadline with 24% backup withholding on crypto sales",
+  "OpenAI Researchers Correctly Identify Codex Decisions 51% of Time",
+  "OpenAI researchers scored 51% on key Codex decisions in internal study",
+  "Coinbase stops using AU10TIX after vendor data breach",
+  "Coinbase cuts ties with identity verification provider AU10TIX after data breach",
+  "Ethereum Foundation prioritizes quantum security for all teams",
+  "Ethereum Foundation puts every team on quantum defense",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -963,5 +972,8 @@
   "fp:approval|creation|end|fee|inflation|osmo|osmosis|pass|proposal1053|protocol",
   "fp:000|abov|approv|bank|basis|highest|hik|increas|interest|japan",
   "fp:cryptography|dropp|exclud|propos|proposal|protocol|publish|remov|revis|rul",
-  "fp:avoid24|backup|coinbas|cryptocurrency|customer|deadlin|federal|form|jan1|january2027"
+  "fp:avoid24|backup|coinbas|cryptocurrency|customer|deadlin|federal|form|jan1|january2027",
+  "fp:action|codex|correctly|decision|decisions51|forty|found|identify|internal|openai",
+  "fp:au10tix|breach|coinbas|cut|december18|end|exchang|firm|follow|identity",
+  "fp:all|defens|every|foundation|implement|measur|of2027|organization|post|prioritiz"
 ]

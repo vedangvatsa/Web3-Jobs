@@ -2732,7 +2732,7 @@
     "sentAt": "2026-12-21T17:10:40.309Z"
   },
   "c8295c25-7f41-40a4-ad7c-56d74e49384d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-21T20:23:45.469Z",
     "stories": [
       {
@@ -2760,6 +2760,8 @@
         "originalTitle": "Ethereum Foundation puts every team on quantum defense"
       }
     ],
-    "slotKey": "2026-12-21:evening"
+    "slotKey": "2026-12-21:evening",
+    "messageId": 65910,
+    "sentAt": "2026-12-21T20:23:48.746Z"
   }
 }
