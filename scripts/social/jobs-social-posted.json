@@ -339540,7 +339540,8 @@
       },
       "account": "channel:web3",
       "attemptId": "c265fbab-6f64-4eac-b0ac-79d0663f9bab",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Employer application unverified: The operation was aborted due to timeout"
     }
   ]
 }
