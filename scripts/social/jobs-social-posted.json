@@ -340930,7 +340930,8 @@
       },
       "account": "profile",
       "attemptId": "868a2520-3d0c-4d31-9670-5fc19d4d2a23",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3682433a920db609bc1b310cf18f6565f669989f"
     }
   ]
 }
