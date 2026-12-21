@@ -49,23 +49,6 @@
       }
     },
     {
-      "id": "premier-ibt-lucknow-2026",
-      "oldSlug": "ibt-lucknow",
-      "slug": "ibt-lucknow",
-      "candidate": true,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 2664,
-      "characters": 351,
-      "source": {
-        "url": "https://indiablockchaintour.com/",
-        "fetchedAt": "2026-10-12T11:25:29.258Z",
-        "status": 200,
-        "sha256": "93ac972b8925ea7b59a0ee13c1d7fc1d6a63bb192b125cc02d72f0b1841bd2c9"
-      },
-      "note": "City ticket URL returned tour-wide content; city-specific agenda and venue remain unverified."
-    },
-    {
       "id": "premier-ibt-chandigarh-2026",
       "oldSlug": "ibt-chandigarh",
       "slug": "ibt-chandigarh",

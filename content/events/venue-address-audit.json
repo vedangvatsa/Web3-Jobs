@@ -29,33 +29,6 @@
       "applied": false
     },
     {
-      "id": "premier-ibt-lucknow-2026",
-      "status": "not-announced",
-      "evidence": [
-        {
-          "url": "https://indiablockchaintour.com/2026-nodes/lucknow",
-          "fetchedAt": "2026-10-19T19:52:02.799Z",
-          "claim": "The current Lucknow event page leaves the venue TBD and gives November 12 rather than the target's November 21.",
-          "excerpt": "India Blockchain & AI Tour — Lucknow. Date: 12th November 2026. Location: TBD."
-        },
-        {
-          "url": "https://indiablockchaintour.com/2026-nodes/lucknow/ticket",
-          "fetchedAt": "2026-10-19T19:57:38.724Z",
-          "claim": "The actual target ticket URL serves a Lucknow-specific page and public matching registration widget.",
-          "excerpt": "Buy Your Lucknow Ticket."
-        },
-        {
-          "url": "https://konfhub.com/india-blockchain-tour-2026-lucknow-node",
-          "fetchedAt": "2026-10-19T19:58:34.915Z",
-          "claim": "The corresponding ticket event page also starts November 12 and names only the city as its venue.",
-          "excerpt": "India Blockchain Tour 2026 - Lucknow Node. Venue: Lucknow, Uttar Pradesh, India. Nov 12th, 2026 12:00 PM to 6:00 PM (GMT+05:30). Hosted by Octaloop."
-        }
-      ],
-      "note": "No named venue or detailed address. Date conflict: both current organizer pages give November 12, whereas the target gives November 21. Dates were not edited.",
-      "name": "India Blockchain & AI Tour 2026 - Lucknow",
-      "applied": false
-    },
-    {
       "id": "premier-ibt-chandigarh-2026",
       "status": "not-announced",
       "evidence": [

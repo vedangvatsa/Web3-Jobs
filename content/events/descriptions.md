@@ -55,50 +55,6 @@ Find new opportunities in analytics, compliance, fraud protection, and AI automa
 - 10:30-17:00 - Conference & Expo
 - 16:30-18:00 - Farewell Drinks Don't miss the AI in iGaming Summit 2026 offers an exciting opportunity to interact, learn, and shape the future of AI-powered iGaming, from responsible innovation to intelligent automation.
 
-<a id="event-26ce44a3e74cad0f"></a>
-
-## India Blockchain & AI Tour 2026 — Lucknow
-
-- Record: `premier-ibt-lucknow-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-21T10:00:00+05:30
-- Description: Source-backed
-- Original page: <https://indiablockchaintour.com/2026-nodes/lucknow>
-- Original page: <https://indiablockchaintour.com/2026-nodes/lucknow/ticket>
-- Original page: <https://indiablockchaintour.com/>
-
-### About the event
-
-India Blockchain & AI Tour includes Lucknow in its 2026 city circuit. Octaloop's series brings local developers and founders into conversation with blockchain and AI ecosystem teams and investors. The Lucknow ticket link currently shows tour-wide information. Consult the organizer for the city's final venue, session timetable and ticket conditions.
-
-### About the tour
-
-India Blockchain & AI Tour 2026 is the fifth edition of the India Blockchain & AI Tour - Octaloop's most ambitious journey through the heart of the world's fastest-growing Web3 economy. As the global spotlight turns to India for Devcon 2026, the tour returns to 10 cities to bridge the gap between global innovation and local grassroots talent. It is the biggest year yet, designed to connect 15,000+ builders, founders, and leaders across Tier 1 and Tier 2 hubs - not just a set of events, but a distribution layer for the Indian ecosystem.
-
-### Why attend
-
-Architect networking: with 65%+ decision-maker attendance, IBT is where global protocol founders meet India's institutional capital.
-
-Market penetration: bridge the gap between global tech and India's 500M+ digital natives across 10 strategic cities.
-
-Talent integration: engage with the world's densest pool of Ethereum, Solana, and Polygon developers via curated talent showcases.
-
-Elite VIP access: from private HNI dinners to exclusive Whale Lounges, experience the highest tier of Indian business hospitality.
-
-### Flagship event
-
-The IBT26 flagship event is Metamorphosis Hyderabad. Metamorphosis is the crown jewel of the India Blockchain Tour: a high-impact convergence of global protocols and India's leading AI x Web3 innovators. Over two days in Hyderabad, the program moves beyond panels to outcomes - from curated investor roundtables to the Founder Demo Day, this is where the industry's next $100M ideas get mapped out.
-
-### Who should attend
-
-Founders & CXOs: connect with global protocols and local venture capital to turn an MVP into a market leader.
-
-Institutional investors: access a high-density pool of vetted Web3 startups and the developers behind India's most successful dApps.
-
-Global ecosystems: deploy a GTM strategy across 10 strategic nodes and integrate with the world's largest Web3 workforce.
-
-Policy & enterprise: engage with regulators and industry titans to lead the institutional adoption of blockchain in Bharat.
-
 <a id="event-79549319623a3829"></a>
 
 ## India Blockchain & AI Tour 2026 — Chandigarh
@@ -24368,18 +24324,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-21T09:00:00-08:00
 - Description: Unverified stored copy
 - Original page: <https://www.meetup.com/velogirls/events/317448645/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-926d4f4621e77283"></a>
-
-## field:work \| Poetry in Computation (Stanza Schematics)
-
-- Record: `luma-evt-VneRRDYEJk3swDT`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-21T09:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/t7t3q8xz>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

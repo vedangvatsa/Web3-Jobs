@@ -33,29 +33,6 @@
       ]
     },
     {
-      "id": "premier-ibt-lucknow-2026",
-      "slug": "ibt-lucknow",
-      "name": "India Blockchain & AI Tour 2026 - Lucknow",
-      "status": "source-backed",
-      "source": {
-        "url": "https://indiablockchaintour.com/",
-        "fetchedAt": "2026-09-20T00:20:52.308Z"
-      },
-      "sections": [
-        "Welcome to India Blockchain & AI Tour 2026",
-        "Architect Networking",
-        "Market Penetration",
-        "Talent Integration",
-        "Elite VIP Access",
-        "IBT26 Sponsors",
-        "Our IBT26 flagship event Metamorphosis Hyderabad",
-        "Founders & CXOs",
-        "Institutional Investors",
-        "Global Ecosystems",
-        "Policy & Enterprise"
-      ]
-    },
-    {
       "id": "premier-ibt-chandigarh-2026",
       "slug": "ibt-chandigarh",
       "name": "India Blockchain & AI Tour 2026 - Chandigarh",

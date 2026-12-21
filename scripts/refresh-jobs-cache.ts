@@ -104,7 +104,7 @@ const RETIRED_BAD_BOARD_KEYS = new Set([
   'greenhouse:worldcoin', 'greenhouse:berachain', 'greenhouse:gnosis',
   'greenhouse:wormhole', 'greenhouse:moralis', 'greenhouse:dydx',
   'greenhouse:pancakeswap', 'greenhouse:farcaster', 'greenhouse:etherscan',
-  'lever:zeta', 'lever:cleanspark', 'lever:starknet', 'lever:serotonin',
+  'lever:zeta', 'lever:starknet', 'lever:serotonin',
   'lever:kraken', 'lever:bigtime', 'lever:neon',
   'lever:mantra',
   'ashby:jump', 'ashby:jane', 'ashby:electric', 'ashby:tokenterminal',
@@ -664,6 +664,9 @@ async function refreshJobsCache() {
     { board: 'courtyardinc', company: 'Courtyard' }, // crunchbase csv 2026-12-08
     { board: 'assetreality', company: 'Asset Reality' }, // crunchbase csv 2026-12-08
     { board: 'virtu', company: 'Virtu Financial' }, // crunchbase csv 2026-12-08
+    { board: 'adyen', company: 'Adyen', web3TitlesOnly: true },
+    { board: 'ebury', company: 'Ebury', web3TitlesOnly: true },
+    { board: 'moniepoint', company: 'Moniepoint', web3TitlesOnly: true },
   ];
 
   for (const gh of GREENHOUSE_BOARDS) {
@@ -813,6 +816,7 @@ async function refreshJobsCache() {
     { board: 'xsolla', company: 'Xsolla', web3TitlesOnly: true },
     { board: 'getmidas', company: 'Midas', fullBoard: true }, // crunchbase csv — full board; never web3TitlesOnly
     { board: 'milocredit', company: 'Milo' }, // crunchbase csv 2026-12-08
+    { board: 'cleanspark', company: 'CleanSpark' },
   ];
 
   for (const lv of LEVER_BOARDS) {
@@ -1110,6 +1114,15 @@ async function refreshJobsCache() {
     { board: 'wealthsimple', company: 'Wealthsimple', fullBoard: true }, // crunchbase csv — full board; never web3TitlesOnly
     { board: 'reap', company: 'Reap' }, // crunchbase csv 2026-12-08
     { board: 'bitstack', company: 'Bitstack' }, // crunchbase csv 2026-12-08
+    { board: 'wynd-labs', company: 'Wynd Labs' },
+    { board: 'ARQ', company: 'ARQ' },
+    { board: 'hyperbolic', company: 'Hyperbolic' },
+    { board: 'hamsa', company: 'Hamsa' },
+    { board: 'checkout.com', company: 'Checkout.com', web3TitlesOnly: true },
+    { board: 'trustly', company: 'Trustly', web3TitlesOnly: true },
+    { board: 'footprint', company: 'Footprint', web3TitlesOnly: true },
+    { board: 'rainforest-pay', company: 'Rainforest', web3TitlesOnly: true },
+    { board: 'astra', company: 'Astra', web3TitlesOnly: true },
   ];
 
   for (const ab of ASHBY_BOARDS) {
@@ -1288,6 +1301,7 @@ async function refreshJobsCache() {
     { board: 'chaingpt', company: 'ChainGPT' },
     { board: 'norbloc-se', company: 'norbloc' },
     { board: 'zodia-custody', company: 'Zodia Custody' },
+    { board: 'rockawayx', company: 'RockawayX' },
   ];
 
   for (const wb of WORKABLE_BOARDS) {
@@ -1517,6 +1531,7 @@ async function refreshJobsCache() {
   // --- SmartRecruiters Sources ---
   const SMARTRECRUITERS_BOARDS = [
     { board: 'Solflare', company: 'Solflare' },
+    { board: 'MicroStrategy1', company: 'Strategy' },
   ];
 
   for (const sr of SMARTRECRUITERS_BOARDS) {
@@ -1634,7 +1649,6 @@ async function refreshJobsCache() {
         const { description, ...dateFields } = verified;
         Object.assign(candidate, dateFields);
         if (upsertJob(candidate)) added++;
-        description = normalizeManatalJobHtml(description);
         rememberDescription(candidate, description);
       });
       feedsOk++;
@@ -2049,6 +2063,13 @@ async function refreshJobsCache() {
       site: 'BH_ExternalCareers',
       baseUrl: 'https://brevanhoward.wd3.myworkdayjobs.com/BH_ExternalCareers',
     },
+    {
+      company: 'Core Scientific',
+      domain: 'corescientific.wd108.myworkdayjobs.com',
+      tenant: 'corescientific',
+      site: 'corescientificcareers',
+      baseUrl: 'https://corescientific.wd108.myworkdayjobs.com/corescientificcareers',
+    },
   ];
 
   for (const wd of WORKDAY_CXS_BOARDS) {
@@ -2137,7 +2158,6 @@ async function refreshJobsCache() {
           active: true,
         };
         if (upsertJob(candidate)) added++;
-        description = normalizeManatalJobHtml(description);
         rememberDescription(candidate, description);
       });
 
@@ -2366,7 +2386,6 @@ async function refreshJobsCache() {
           active: true,
         };
         if (upsertJob(candidate)) added++;
-        description = normalizeManatalJobHtml(description);
         rememberDescription(candidate, description);
       });
 

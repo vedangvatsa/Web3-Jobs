@@ -30,14 +30,6 @@
       "descriptionSha256": "633ae789bcc47770ea1c496efd9fcd32f4d6372bf19f25b3267a34ffb9a2efea"
     },
     {
-      "id": "premier-ibt-lucknow-2026",
-      "slug": "ibt-lucknow",
-      "aliases": [],
-      "startDate": "2026-11-21T10:00:00+05:30",
-      "endDate": "2026-11-21T17:00:00+05:30",
-      "descriptionSha256": "2f86eadece1231eeb33aca295b6ac5d3b971b47223ec4c3ba61a5471d4c39dd1"
-    },
-    {
       "id": "premier-ibt-chandigarh-2026",
       "slug": "ibt-chandigarh",
       "aliases": [],
@@ -4227,12 +4219,6 @@
       "url": "https://indiablockchaintour.com/2026-nodes",
       "result": "duplicate-with-date-review",
       "note": "All seven remaining city nodes already exist. Current navigation and cards say Pune October 29, Lucknow November 12 and Chandigarh November 21, differing from runtime November 1, 21 and 22. These are review issues, not new identities.",
-      "lane": "india"
-    },
-    {
-      "url": "https://indiablockchaintour.com/2026-nodes/lucknow/ticket",
-      "result": "duplicate-date-review",
-      "note": "Navigation says November 12; existing runtime says November 21. No production edit.",
       "lane": "india"
     },
     {
