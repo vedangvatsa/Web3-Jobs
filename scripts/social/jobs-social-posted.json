@@ -339308,6 +339308,35 @@
       "attemptId": "2f66f2ee-14f3-4c1c-a82a-b154852d3237",
       "verification": "creating",
       "error": "Buffer channel check failed: HTTP 429"
+    },
+    {
+      "slug": "cmp343",
+      "company": "Coins.ph",
+      "title": "Senior Legal Counsel",
+      "platform": "facebook",
+      "postedAt": "2026-12-21T01:49:42.421Z",
+      "expectedText": "Coins​.ph is hiring Senior Legal Counsel: https://hashtagweb3.com/cmp343/fb",
+      "snapshot": {
+        "id": "546bc467-66a5-466c-9e88-af5467305f70",
+        "title": "Senior Legal Counsel",
+        "company": "Coins.ph",
+        "link": "https://jobs.lever.co/coins/546bc467-66a5-466c-9e88-af5467305f70",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Coins.ph [coins]",
+        "location": "Hybrid (Taguig City, Metro Manila, Philippines)",
+        "workplaceType": "hybrid",
+        "department": "Legal",
+        "active": true,
+        "slug": "cmp343"
+      },
+      "payload": {
+        "message": "Coins​.ph is hiring Senior Legal Counsel: https://hashtagweb3.com/cmp343/fb",
+        "link": "https://hashtagweb3.com/cmp343/fb"
+      },
+      "attemptId": "240233e8-965c-4b47-bf6d-723b7a55b517",
+      "verification": "creating"
     }
   ]
 }
