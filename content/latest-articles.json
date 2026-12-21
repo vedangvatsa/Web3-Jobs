@@ -1,42 +1,42 @@
 [
   {
-    "slug": "iranusdtburn",
-    "title": "Tether destroys 474 million USDT after court authorizes liquidation of Iran-linked wallets",
-    "description": "Tether destroyed 474,308,844 USDT on Dec. 17 across six Tron wallets a federal court tied to Iran's central bank, three weeks after a judge authorized the U.S. Marshals Service to liquidate them.",
+    "slug": "bojrate",
+    "title": "Bank of Japan raises key interest rate to 1.5%, highest since 1995",
+    "description": "The Bank of Japan raised its policy rate by 25 basis points to 1.5% in a 7-2 vote, its third hike this year, as bitcoin traded above $45,000.",
     "category": "News",
-    "publishedDate": "2026-12-20",
-    "image": "/images/news/iranusdtburn.jpg"
+    "publishedDate": "2026-12-21",
+    "image": "/images/news/bojrate.jpg"
   },
   {
-    "slug": "au10tixcut",
-    "title": "Coinbase cuts ties with identity verification provider AU10TIX after data breach",
-    "description": "Coinbase said on Dec. 18 it stopped sharing customer data with identity verification vendor AU10TIX after a breach at the vendor involved records belonging...",
+    "slug": "codexstudy",
+    "title": "OpenAI researchers scored 51% on key Codex decisions in internal study",
+    "description": "An OpenAI study published Dec. 18 found researchers were unsure what its Codex agent had done 43% of the time and answered 51% of attempted questions on the most important decisions correctly.",
     "category": "News",
-    "publishedDate": "2026-12-19",
-    "image": "/images/news/au10tixcut.jpg"
+    "publishedDate": "2026-12-21",
+    "image": "/images/news/codexstudy.jpg"
   },
   {
-    "slug": "binancekucoin",
-    "title": "Binance halts KuCoin transfers after EU adopts 22nd Russia sanctions package",
-    "description": "Binance said it will stop processing transactions involving KuCoin Global and 15 other platforms, a day after the EU adopted its 22nd Russia sanctions...",
+    "slug": "coinbasew9",
+    "title": "Coinbase sets Jan. 1 W-9 deadline with 24% backup withholding on crypto sales",
+    "description": "Coinbase requires all U.S. customers to submit and verify Form W-9 by Jan. 1, 2027, when federal backup withholding of 24% begins applying to crypto sale proceeds.",
     "category": "News",
-    "publishedDate": "2026-12-19",
-    "image": "/images/news/binancekucoin.jpg"
+    "publishedDate": "2026-12-21",
+    "image": "/images/news/coinbasew9.jpg"
   },
   {
-    "slug": "efcurvebreak",
-    "title": "Ethereum Foundation team found a stronger attack on elliptic curve cryptography, Justin Drake says",
-    "description": "Ethereum Foundation researcher Justin Drake said seven foundation researchers found an unreleased attack stronger than the AI-assisted preprint published on...",
+    "slug": "japantaxtrust",
+    "title": "Japan ruling parties propose ending holder reports for trust-type yen stablecoins",
+    "description": "The Liberal Democratic Party and Japan Innovation Party's fiscal 2027 tax outline would remove a beneficiary filing for trust-type stablecoins, pending Diet legislation.",
     "category": "News",
-    "publishedDate": "2026-12-18",
-    "image": "/images/news/efcurvebreak.jpg"
+    "publishedDate": "2026-12-21",
+    "image": "/images/news/japantaxtrust.jpg"
   },
   {
-    "slug": "bittensorpq",
-    "title": "Bittensor sets Dec. 17 v501 cutoff for post-quantum key migration",
-    "description": "Opentensor set a Dec. 17 mainnet deadline for Bittensor node operators to upgrade to v501, shifting block-producing and finalizing keys to post-quantum...",
+    "slug": "msquantum",
+    "title": "Microsoft moves post-quantum encryption deadline to end of 2027",
+    "description": "Microsoft will move critical products and services to hybrid post-quantum cryptography by the end of 2027, two years earlier than planned, citing AI-assisted cryptographic risk.",
     "category": "News",
-    "publishedDate": "2026-12-17",
-    "image": "https://hashtagweb3.com/og-news.png"
+    "publishedDate": "2026-12-21",
+    "image": "/images/news/msquantum.jpg"
   }
 ]

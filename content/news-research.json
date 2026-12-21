@@ -307076,7 +307076,7 @@
         "Unchained"
       ],
       "id": "b5ed9bd7d911d614f312",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 1,
       "expiresAt": "2026-12-21T16:55:00.000Z",
@@ -307134,7 +307134,8 @@
         }
       ],
       "reviewedAt": "2026-12-21T08:11:23.743Z",
-      "lastReviewedDay": "2026-12-21"
+      "lastReviewedDay": "2026-12-21",
+      "publishedAt": "2026-12-21T09:30:01.086Z"
     },
     "1253484a9aaab4bb1e0f": {
       "source": "The Block",
@@ -308239,7 +308240,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "da37ce5e4dbd88bba515",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 1,
       "expiresAt": "2026-12-21T20:18:03.000Z",
@@ -308262,7 +308263,8 @@
       ],
       "reviewedAt": "2026-12-21T08:12:47.131Z",
       "articleSlug": "codexstudy",
-      "lastReviewedDay": "2026-12-21"
+      "lastReviewedDay": "2026-12-21",
+      "publishedAt": "2026-12-21T09:30:01.086Z"
     },
     "6677fe18a9dcc020ad66": {
       "source": "CryptoSlate",
@@ -308349,7 +308351,7 @@
         "Cointelegraph"
       ],
       "id": "58ae7ccf4c849d88f7be",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 1,
       "expiresAt": "2026-12-21T19:09:13.000Z",
@@ -308391,7 +308393,8 @@
         }
       ],
       "reviewedAt": "2026-12-21T08:27:20.351Z",
-      "lastReviewedDay": "2026-12-21"
+      "lastReviewedDay": "2026-12-21",
+      "publishedAt": "2026-12-21T09:30:01.086Z"
     },
     "6afb11d680f5cb1e57c3": {
       "source": "The Defiant",
@@ -309096,7 +309099,7 @@
         "The Defiant"
       ],
       "id": "d994a6fd70b8efebe59c",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 1,
       "expiresAt": "2026-12-21T11:17:06.000Z",
@@ -309150,7 +309153,8 @@
         }
       ],
       "reviewedAt": "2026-12-21T08:42:19.340Z",
-      "lastReviewedDay": "2026-12-21"
+      "lastReviewedDay": "2026-12-21",
+      "publishedAt": "2026-12-21T09:30:01.086Z"
     },
     "0a0f40cd10b1d9100a73": {
       "source": "Cointelegraph",
@@ -309300,7 +309304,7 @@
         "Cointelegraph"
       ],
       "id": "07756ffcd658ee4010e6",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 1,
       "expiresAt": "2026-12-21T07:52:10.000Z",
@@ -309327,7 +309331,8 @@
       ],
       "reviewedAt": "2026-12-21T08:42:19.341Z",
       "articleSlug": "bojrate",
-      "lastReviewedDay": "2026-12-21"
+      "lastReviewedDay": "2026-12-21",
+      "publishedAt": "2026-12-21T09:30:01.086Z"
     },
     "af74b624ed233571388c": {
       "source": "The Defiant",
@@ -310662,7 +310667,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "e29d6b2cd93be38ab52b",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T11:12:09.000Z",
@@ -310691,8 +310696,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Re-read CryptoSlate, Farside bitcoin flow table and Goodman Macro; cross-checked Dec 14-18 daily and weekly flows, IBIT/ETHA figures and in-kind settlement context. Restored draft expanded to 638 audited words; quality and formatting audits clean for ibitflows.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://farside.co.uk/btc/; Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
@@ -310707,8 +310712,40 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-21T07:40:36.982Z",
-      "lastReviewedDay": "2026-12-21"
+      "reviewedAt": "2026-12-21T09:29:41.865Z",
+      "lastReviewedDay": "2026-12-21",
+      "retrySearches": [
+        "Repair and revalidate the preserved ibitflows draft against its original sources: Source link HTTP 403: https://farside.co.uk/btc/; Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/"
+      ],
+      "nextReviewDate": "2026-12-22",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-read CryptoSlate, Farside bitcoin flow table and Goodman Macro; cross-checked Dec 14-18 daily and weekly flows, IBIT/ETHA figures and in-kind settlement context. Restored draft expanded to 638 audited words; quality and formatting audits clean for ibitflows.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://farside.co.uk/btc/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.goodman-macro.com/en/articles/20261220-crypto-flows/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:40:36.982Z",
+          "articleSlug": "ibitflows"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://farside.co.uk/btc/",
+          "Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/"
+        ],
+        "isolatedAt": "2026-12-21T09:29:41.865Z"
+      }
     },
     "7337d2065bc23cdd49b2": {
       "source": "CoinDesk",
@@ -311316,7 +311353,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "5393e1b00d8578686a60",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T08:30:31.000Z",
@@ -311370,7 +311407,8 @@
         }
       ],
       "reviewedAt": "2026-12-21T07:53:43.900Z",
-      "lastReviewedDay": "2026-12-21"
+      "lastReviewedDay": "2026-12-21",
+      "publishedAt": "2026-12-21T09:30:01.086Z"
     },
     "b0cffee4843c57153e40": {
       "source": "Cointelegraph",
@@ -311578,7 +311616,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "92edd903145ef5ecaca9",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T20:18:46.000Z",
@@ -311599,8 +311637,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Read the tZERO Dec. 17 release, the fund prospectus and CryptoSlate's report. Verified the distributor role, token-to-share ratio, transfer rules, redemption timing and holiday schedule. Image reused from verified Wikimedia Franklin Templeton office photo.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
@@ -311615,8 +311653,39 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-21T08:01:19.329Z",
-      "lastReviewedDay": "2026-12-21"
+      "reviewedAt": "2026-12-21T09:29:41.865Z",
+      "lastReviewedDay": "2026-12-21",
+      "retrySearches": [
+        "Repair and revalidate the preserved benji draft against its original sources: Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/"
+      ],
+      "nextReviewDate": "2026-12-22",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the tZERO Dec. 17 release, the fund prospectus and CryptoSlate's report. Verified the distributor role, token-to-share ratio, transfer rules, redemption timing and holiday schedule. Image reused from verified Wikimedia Franklin Templeton office photo.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1786958/000165558926000970/c485bpos.htm",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:01:19.329Z",
+          "articleSlug": "benji"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/"
+        ],
+        "isolatedAt": "2026-12-21T09:29:41.865Z"
+      }
     },
     "a07f6d0f3d04d5188b44": {
       "source": "The Defiant",
@@ -311744,7 +311813,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "d30aaa33bb94c036b615",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T13:12:06.000Z",
@@ -311773,8 +311842,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Read the Metaplanet Dec. 18 adjournment notice, the Dec. 30 meeting guide and CryptoSlate's report. Verified quorum figures, adjournment date, carry-over rule, voting deadlines and capital-reduction details.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
@@ -311789,8 +311858,39 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-21T08:02:51.718Z",
-      "lastReviewedDay": "2026-12-21"
+      "reviewedAt": "2026-12-21T09:29:41.866Z",
+      "lastReviewedDay": "2026-12-21",
+      "retrySearches": [
+        "Repair and revalidate the preserved quorum draft against its original sources: Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/"
+      ],
+      "nextReviewDate": "2026-12-22",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the Metaplanet Dec. 18 adjournment notice, the Dec. 30 meeting guide and CryptoSlate's report. Verified quorum figures, adjournment date, carry-over rule, voting deadlines and capital-reduction details.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://metaplanet.jp/disclosure-pdf/140120261218599456.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://metaplanet.jp/en/events/egm-dec-2026",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:02:51.718Z",
+          "articleSlug": "quorum"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/"
+        ],
+        "isolatedAt": "2026-12-21T09:29:41.866Z"
+      }
     },
     "a886068c27d04c75abaf": {
       "source": "BeInCrypto",
@@ -311847,7 +311947,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "5b771ceff9610e58948b",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T11:53:00.000Z",
@@ -311893,7 +311993,8 @@
         }
       ],
       "reviewedAt": "2026-12-21T08:09:38.913Z",
-      "lastReviewedDay": "2026-12-21"
+      "lastReviewedDay": "2026-12-21",
+      "publishedAt": "2026-12-21T09:30:01.086Z"
     },
     "bde3854aabddc769b920": {
       "source": "The Defiant",
@@ -607267,9 +607368,9 @@
           ]
         },
         "e29d6b2cd93be38ab52b": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Re-read CryptoSlate, Farside bitcoin flow table and Goodman Macro; cross-checked Dec 14-18 daily and weekly flows, IBIT/ETHA figures and in-kind settlement context. Restored draft expanded to 638 audited words; quality and formatting audits clean for ibitflows.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://farside.co.uk/btc/; Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
@@ -607284,8 +607385,39 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-21T07:40:36.982Z",
-          "articleSlug": "ibitflows"
+          "reviewedAt": "2026-12-21T09:29:41.865Z",
+          "articleSlug": "ibitflows",
+          "retrySearches": [
+            "Repair and revalidate the preserved ibitflows draft against its original sources: Source link HTTP 403: https://farside.co.uk/btc/; Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Re-read CryptoSlate, Farside bitcoin flow table and Goodman Macro; cross-checked Dec 14-18 daily and weekly flows, IBIT/ETHA figures and in-kind settlement context. Restored draft expanded to 638 audited words; quality and formatting audits clean for ibitflows.",
+              "sourceChecks": [
+                {
+                  "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://farside.co.uk/btc/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.goodman-macro.com/en/articles/20261220-crypto-flows/",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-21T07:40:36.982Z",
+              "articleSlug": "ibitflows"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://farside.co.uk/btc/",
+              "Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/"
+            ],
+            "isolatedAt": "2026-12-21T09:29:41.865Z"
+          }
         },
         "2677ad6c680dd5369506": {
           "status": "rejected",
@@ -607393,7 +607525,7 @@
           "reviewedAt": "2026-12-21T07:46:33.757Z"
         },
         "5393e1b00d8578686a60": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Coinbase W-9 deadline and 24% backup withholding from Jan. 1, 2027 against crypto.news, TokenPost, both Coinbase help pages, IRS Notice 2025-33 and the IRS digital assets page. Draft, image and audits pass.",
           "sourceChecks": [
@@ -607427,7 +607559,8 @@
             }
           ],
           "reviewedAt": "2026-12-21T07:53:43.900Z",
-          "articleSlug": "coinbasew9"
+          "articleSlug": "coinbasew9",
+          "publishedAt": "2026-12-21T09:30:01.086Z"
         },
         "b0cffee4843c57153e40": {
           "status": "rejected",
@@ -607454,9 +607587,9 @@
           "reviewedAt": "2026-12-21T07:54:32.453Z"
         },
         "92edd903145ef5ecaca9": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read the tZERO Dec. 17 release, the fund prospectus and CryptoSlate's report. Verified the distributor role, token-to-share ratio, transfer rules, redemption timing and holiday schedule. Image reused from verified Wikimedia Franklin Templeton office photo.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
@@ -607471,13 +607604,43 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-21T08:01:19.329Z",
-          "articleSlug": "benji"
+          "reviewedAt": "2026-12-21T09:29:41.865Z",
+          "articleSlug": "benji",
+          "retrySearches": [
+            "Repair and revalidate the preserved benji draft against its original sources: Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Read the tZERO Dec. 17 release, the fund prospectus and CryptoSlate's report. Verified the distributor role, token-to-share ratio, transfer rules, redemption timing and holiday schedule. Image reused from verified Wikimedia Franklin Templeton office photo.",
+              "sourceChecks": [
+                {
+                  "url": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.sec.gov/Archives/edgar/data/1786958/000165558926000970/c485bpos.htm",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-21T08:01:19.329Z",
+              "articleSlug": "benji"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/"
+            ],
+            "isolatedAt": "2026-12-21T09:29:41.865Z"
+          }
         },
         "d30aaa33bb94c036b615": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read the Metaplanet Dec. 18 adjournment notice, the Dec. 30 meeting guide and CryptoSlate's report. Verified quorum figures, adjournment date, carry-over rule, voting deadlines and capital-reduction details.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
@@ -607492,11 +607655,41 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-21T08:02:51.718Z",
-          "articleSlug": "quorum"
+          "reviewedAt": "2026-12-21T09:29:41.866Z",
+          "articleSlug": "quorum",
+          "retrySearches": [
+            "Repair and revalidate the preserved quorum draft against its original sources: Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Read the Metaplanet Dec. 18 adjournment notice, the Dec. 30 meeting guide and CryptoSlate's report. Verified quorum figures, adjournment date, carry-over rule, voting deadlines and capital-reduction details.",
+              "sourceChecks": [
+                {
+                  "url": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://metaplanet.jp/disclosure-pdf/140120261218599456.pdf",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://metaplanet.jp/en/events/egm-dec-2026",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-21T08:02:51.718Z",
+              "articleSlug": "quorum"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/"
+            ],
+            "isolatedAt": "2026-12-21T09:29:41.866Z"
+          }
         },
         "5b771ceff9610e58948b": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Microsoft's Dec. 18 blog post, CNBC and Cointelegraph reporting on the accelerated post-quantum deadline, PQCA membership and early-2027 tools. Draft and hero image pass local audits.",
           "sourceChecks": [
@@ -607514,10 +607707,11 @@
             }
           ],
           "reviewedAt": "2026-12-21T08:09:38.913Z",
-          "articleSlug": "msquantum"
+          "articleSlug": "msquantum",
+          "publishedAt": "2026-12-21T09:30:01.086Z"
         },
         "b5ed9bd7d911d614f312": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Waystone against the Delving Bitcoin proposal, Unchained, Decrypt and Bitcoin Magazine. Draft and hero image pass local quality and formatting audits. The Defiant link returned HTTP 403.",
           "sourceChecks": [
@@ -607543,7 +607737,8 @@
             }
           ],
           "reviewedAt": "2026-12-21T08:11:23.743Z",
-          "articleSlug": "waystone"
+          "articleSlug": "waystone",
+          "publishedAt": "2026-12-21T09:30:01.086Z"
         },
         "1f2c5f6fee12114a3ab3": {
           "status": "rejected",
@@ -607562,7 +607757,7 @@
           "reviewedAt": "2026-12-21T08:11:33.910Z"
         },
         "da37ce5e4dbd88bba515": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read OpenAI's Dec. 18 primary study and The Next Web coverage; cross-checked figures on the Codex oversight quiz and classifier analysis. The Defiant link returned HTTP 403. Draft and hero image pass local audits.",
           "sourceChecks": [
@@ -607580,10 +607775,11 @@
             }
           ],
           "reviewedAt": "2026-12-21T08:12:47.131Z",
-          "articleSlug": "codexstudy"
+          "articleSlug": "codexstudy",
+          "publishedAt": "2026-12-21T09:30:01.086Z"
         },
         "58ae7ccf4c849d88f7be": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the SEC no-action letter dated Dec. 18, the Equiniti/Bullish press release and Cointelegraph reporting; figures, quotes and timing cross-checked. Article passes quality and formatting audits with a self-hosted Wikimedia image.",
           "sourceChecks": [
@@ -607601,7 +607797,8 @@
             }
           ],
           "reviewedAt": "2026-12-21T08:27:20.351Z",
-          "articleSlug": "sharebridge"
+          "articleSlug": "sharebridge",
+          "publishedAt": "2026-12-21T09:30:01.086Z"
         },
         "5d74a093d3119bd4105c": {
           "status": "rejected",
@@ -607656,7 +607853,7 @@
           ]
         },
         "d994a6fd70b8efebe59c": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read the LDP FY2027 tax outline PDF, CoinShark and Cryptoeconomics coverage. Both independent outlets and the primary policy document match on the beneficiary reporting exemption, Jan. 1, 2027 trigger and pending Diet legislation.",
           "sourceChecks": [
@@ -607682,10 +607879,11 @@
             }
           ],
           "reviewedAt": "2026-12-21T08:42:19.340Z",
-          "articleSlug": "japantaxtrust"
+          "articleSlug": "japantaxtrust",
+          "publishedAt": "2026-12-21T09:30:01.086Z"
         },
         "07756ffcd658ee4010e6": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph and BBC reports on the BOJ decision. Both confirm the 25 basis point hike to 1.5%, the 7-2 vote, third hike of 2026 and highest rate since 1995.",
           "sourceChecks": [
@@ -607707,7 +607905,8 @@
             }
           ],
           "reviewedAt": "2026-12-21T08:42:19.341Z",
-          "articleSlug": "bojrate"
+          "articleSlug": "bojrate",
+          "publishedAt": "2026-12-21T09:30:01.086Z"
         }
       },
       "baselineSlugs": [
@@ -608360,12 +608559,190 @@
         "total": 41,
         "checkedAt": "2026-12-21T01:57:34.725Z"
       },
-      "validationErrors": [
-        "Source link HTTP 403: https://farside.co.uk/btc/",
-        "Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
-        "Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
-        "Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-21T09:30:01.086Z",
+        "publishedIds": [
+          "da37ce5e4dbd88bba515",
+          "5393e1b00d8578686a60",
+          "5b771ceff9610e58948b",
+          "b5ed9bd7d911d614f312",
+          "58ae7ccf4c849d88f7be",
+          "d994a6fd70b8efebe59c",
+          "07756ffcd658ee4010e6"
+        ],
+        "articleSlugs": [
+          "codexstudy",
+          "coinbasew9",
+          "msquantum",
+          "waystone",
+          "sharebridge",
+          "japantaxtrust",
+          "bojrate"
+        ],
+        "pendingIds": [
+          "98a28f95d5088c1dbb03",
+          "a75eebb5ddb12bb89587",
+          "4031e7d3917a8d659383",
+          "e29d6b2cd93be38ab52b",
+          "7337d2065bc23cdd49b2",
+          "7b48eab7e0f176e6749c",
+          "e337f6f7bbb6e75fb727",
+          "632fab1e8a2db43df5f7",
+          "3b785ed749051384e778",
+          "fec29f02d7de4017e139",
+          "a00fe01cf535e8244fc2",
+          "3656e8fec1b3325de73a",
+          "c1dbb5f289cf213e3941",
+          "aaf3bd58b6d37dea102c",
+          "ad1b688bc03808c61d92",
+          "70f88d7a82ca0ee4a2f1",
+          "92edd903145ef5ecaca9",
+          "a07f6d0f3d04d5188b44",
+          "3dc1d208cdafa44179c5",
+          "d30aaa33bb94c036b615",
+          "a886068c27d04c75abaf",
+          "bde3854aabddc769b920",
+          "41506e33b6fad21736f8",
+          "89a12f71837c8b264389",
+          "7952a74df3b54ff3b534",
+          "84fec6be1119c1586b78",
+          "b68912e2cd0625e8eacb",
+          "d1ac22e02f2b27bd712c",
+          "a35b5a17689f216c457f",
+          "92fee88df9af5c10573c",
+          "163e07413bd3ea07a1cc",
+          "0fbc19dd4e4e24f0bcac",
+          "3917951aa867d50c67b5",
+          "dbcfe10c7a8cb31eb865",
+          "5536757aaa26f865ce40",
+          "bec660e8a44bc0c331e6",
+          "be84eb9beaa2fa4d2147",
+          "49fd06b6153e64cf501e",
+          "0518f2a4cd092b52aca2",
+          "1d82e2d8fb672c04fe73",
+          "59c8f450c188b6711bae",
+          "757d01beafeaa270ec8c",
+          "160f5c0b29e85bfe6e71",
+          "67ed26e306137093fdfb",
+          "319dbcd9c58272d03bd6",
+          "925a88aa8edb0caae197",
+          "1a506c7ebd90c85cee8a",
+          "290ec43367bb8ddf9cf5",
+          "3c82cd00bebf35c679cd",
+          "6f53215d1b45dab4806c",
+          "55e22cf4668df3970013",
+          "196dd2a46e019a5df269",
+          "a740df48284e5f85f323",
+          "b446c82254fa99810ba7",
+          "16077287b267e1a9cb3e",
+          "17e15935bf336e146d06",
+          "722ec19869db1870cbbe",
+          "328202576408e1d30460",
+          "758867988027a6697ba6",
+          "da96bdd885d8957b1187",
+          "b7b684f31cf472190308",
+          "575eb4d0e1998c19463d",
+          "b27e2b09ef36601ea654",
+          "6cdfd5c350a4ad9c9fff",
+          "649ef195dd2650511f95",
+          "632c59f4744b5684f641",
+          "1253484a9aaab4bb1e0f",
+          "396da74c02e5cd11c5ba",
+          "09756eb3dcd8ddc9519b",
+          "c16921230ab3edaf088c",
+          "281a1b7d2ac6c442c341",
+          "129be86c72ec82d26869",
+          "2e07005addcdbcbc7b32",
+          "5310f8d4f84c578aaf48",
+          "d6fbed5dfeb4add283a4",
+          "9a68538bf34ec49bedc2",
+          "377b33cbe6734ad6fb39",
+          "abd04bd0462268c5f3d4",
+          "09842ed9823775fba054",
+          "bdf6c83e7e52247bfff8",
+          "6efe497c470cd3eb1f0d",
+          "76b3bbcacb338e21a62f",
+          "b72a1ba2448b59901a77",
+          "61b2c3c811d880cb2123",
+          "a727a799aec72e41b91d",
+          "4abf55cf3bf9713fe170",
+          "c6ed26e839be9216e213",
+          "bf5ec73facdde673ad6c",
+          "0b7f6ab65c106176ffda",
+          "7e5207fedae66f0cbbb0",
+          "e11e54140f9b82ebdc08",
+          "690ac317d9e97a9b5141",
+          "ef10e4f4a1fe26c1de7d",
+          "29cadfcc010cea6f8d9e",
+          "cec419e5b0d06d2bbe2d",
+          "6677fe18a9dcc020ad66",
+          "8a96200778e5db89386c",
+          "04688328c324a4c9803b",
+          "6afb11d680f5cb1e57c3",
+          "8f4ef0f093cc8e2b8d5b",
+          "86ac732860fa83bc9af1",
+          "ff6b1fc42ddcd49296c9",
+          "17adf39aa9cd86e131c6",
+          "194c5ba038d20ee6598d",
+          "e19dce54645dfe099a77",
+          "0d8567900490078b1326",
+          "5ac9b4ef29170bc78d36",
+          "e3395945730f7417ae5d",
+          "c4e14175bc2d8283c080",
+          "a9561a0ab49b93538f44",
+          "c0a6a672a72357f0b443",
+          "681b455fb9a7cdec423b",
+          "8e847d4c98f2fb3c3159",
+          "7734ad9d7c74f2ad0a5c",
+          "f95b6f5b72948afe0629",
+          "40cff9750d373fb75322",
+          "2adee395b7d7ece64367",
+          "0ddff87d715695ca2135",
+          "c42d5eced874dcf9905e",
+          "0919fdcbb830d4b54062",
+          "751f36602bee6936a2b9",
+          "224be8966ab9c57e6393",
+          "e0e1ebf8aa2c3ada9feb",
+          "0a0f40cd10b1d9100a73",
+          "c6f9702d07dd9465719f",
+          "c288d3b8c0badae464e3",
+          "c1413d69f873df7765a3",
+          "a4bb0d5715c7d13370eb",
+          "5500440310ffb1680577",
+          "af74b624ed233571388c",
+          "2ef60b921d524f1ff34d",
+          "dc8cc202327c3ea82a1f",
+          "b7a6c6ef3e8c0e6bf2c9",
+          "c441a45f22c59fbe6c3a",
+          "fb3507d9d76a001d7fa0",
+          "da65336c431345b187f8",
+          "be37dbeb0eaeaa4c685c",
+          "e637a0f398a89d612ac4",
+          "49de7472440f69005aa6",
+          "04da4e05fb67eaef2055",
+          "ec83bde1c8b55aba1c93",
+          "bec75ecf20284003549a",
+          "7b631faecfcb2c91668f",
+          "e84167414393167eace5",
+          "f69701b2e741f6a16305",
+          "76b074da5d9f2136f534",
+          "0ef4ab825f405a9167af",
+          "6ca65d9a8ffb5a9d4470",
+          "e982a59431aef0b1792a",
+          "4f583edcef96a36dd25c",
+          "68b3561cd10c54432646",
+          "7f0645f7860e1cba21f2",
+          "34f5857916e7192fec86",
+          "168c020c5c850325f87f",
+          "fa0d5aa040a9458f1676",
+          "960bb42f74eb7711b39f",
+          "f8c728d4db02d020e809",
+          "3c59eda9b5ec9de07671",
+          "10fa27d5f9a4515baad7"
+        ]
+      }
     }
   }
 }
