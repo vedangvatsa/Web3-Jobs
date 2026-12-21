@@ -340433,7 +340433,8 @@
       },
       "account": "channel:developers",
       "attemptId": "aa49a43b-8228-413f-bb4c-905b067427f1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd97866c876a6f9a9d0605514692fc9f7f49fdb3d"
     }
   ]
 }
