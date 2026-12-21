@@ -173,6 +173,9 @@
   "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
   "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
   "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+  "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+  "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -521,6 +524,12 @@
   "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
   "Public opposition to data centers shifts toward AI concerns",
   "Why People Hate Data Centers This Time Around",
+  "Prime Intellect releases 284B parameter open-weight agent model",
+  "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+  "Meta integrates AI chat data into advertising systems",
+  "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+  "FAA air traffic control AI system faces operational criticism",
+  "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -694,5 +703,8 @@
   "fp:accept|award|but|call|clay|comprehend|delay|enormous|fully|historic",
   "fp:acquihir|acquir|antitrust|doj|fac|federal|formal|ftc|issu|policy",
   "fp:assist|begin|body|china|construction|cooperation|databas|international|member|nation",
-  "fp:around|center|concern|consumption|facility|hat|mov|opposition|peopl|public"
+  "fp:around|center|concern|consumption|facility|hat|mov|opposition|peopl|public",
+  "fp:284b|architectur|autonomous|design|expert|intellect|intellect4|mixtur|open|parameter",
+  "fp:advertis|chat|conversation|facebook|generat|instagram|integrat|meta|mus|now",
+  "fp:air|caus|confus|confusion|control|controller|criticism|faa|fac|friction"
 ]
