@@ -341508,6 +341508,47 @@
       "attemptId": "22c4281d-b10f-4a63-af86-d1a5cdf6c0d7",
       "verification": "verified",
       "postId": "0x1495f989c4e8ef9cb8562533cb73c45c34140a5c"
+    },
+    {
+      "slug": "fts",
+      "company": "Midas",
+      "title": "FX Trading Specialist",
+      "platform": "linkedin",
+      "postedAt": "2026-12-21T23:10:48.081Z",
+      "expectedText": "Midas is hiring FX Trading Specialist: https://hashtagweb3.com/fts/li",
+      "snapshot": {
+        "id": "43d7a7b1-5d7f-4f57-a47b-2b7e957e75a1",
+        "title": "FX Trading Specialist",
+        "company": "Midas",
+        "link": "https://jobs.lever.co/getmidas/43d7a7b1-5d7f-4f57-a47b-2b7e957e75a1",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Midas [getmidas]",
+        "location": "Hybrid (İstanbul, Turkey)",
+        "workplaceType": "hybrid",
+        "department": "Brokerage Operations",
+        "active": true,
+        "slug": "fts"
+      },
+      "payload": {
+        "text": "Midas is hiring FX Trading Specialist: https://hashtagweb3.com/fts/li",
+        "link": {
+          "url": "https://hashtagweb3.com/fts/li",
+          "title": "FX Trading Specialist at Midas | Hashtag Web3",
+          "description": "Join Midas as FX Trading Specialist. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/fts.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "cb2f1a5b-3c7f-42f4-b652-122b36dd9c47",
+      "verification": "creating"
     }
   ]
 }
