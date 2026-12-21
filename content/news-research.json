@@ -308579,35 +308579,27 @@
       "id": "e19dce54645dfe099a77",
       "status": "deferred",
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-21T17:34:23.000Z",
       "lastSeenAt": "2026-12-20T01:47:07.664Z",
       "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"3Jane Turns to Weekly Auctions for USD3 Redemptions\": https://thedefiant.io/news/defi/3jane-turns-to-weekly-auctions-for-usd3-redemptions -> HTTP 403; https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "note": "Both The Defiant URLs returned HTTP 403 again on retry; no readable primary or independent source yet.",
       "sourceChecks": [
         {
           "url": "https://thedefiant.io/news/defi/3jane-turns-to-weekly-auctions-for-usd3-redemptions",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-20T01:47:17.401Z"
+          "outcome": "blocked"
         },
         {
           "url": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-20T01:47:17.444Z"
+          "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-20T01:47:29.528Z",
+      "reviewedAt": "2026-12-21T08:27:50.061Z",
       "retrySearches": [
-        "Find a readable primary announcement or filing for: 3Jane Turns to Weekly Auctions for USD3 Redemptions",
-        "Find independent reporting confirming the event in: 3Jane Turns to Weekly Auctions for USD3 Redemptions",
-        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+        "Find a readable primary announcement from 3Jane or Re about USD3 weekly auction redemptions, plus independent reporting confirming the mechanism and dates"
       ],
-      "lastReviewedDay": "2026-12-20",
-      "nextReviewDate": "2026-12-21"
+      "lastReviewedDay": "2026-12-21",
+      "nextReviewDate": "2026-12-22"
     },
     "0d8567900490078b1326": {
       "source": "The Defiant",
@@ -607570,6 +607562,25 @@
             }
           ],
           "reviewedAt": "2026-12-21T08:27:37.870Z"
+        },
+        "e19dce54645dfe099a77": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Both The Defiant URLs returned HTTP 403 again on retry; no readable primary or independent source yet.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/defi/3jane-turns-to-weekly-auctions-for-usd3-redemptions",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-21T08:27:50.061Z",
+          "retrySearches": [
+            "Find a readable primary announcement from 3Jane or Re about USD3 weekly auction redemptions, plus independent reporting confirming the mechanism and dates"
+          ]
         }
       },
       "baselineSlugs": [
