@@ -308338,7 +308338,27 @@
       "firstSeenAt": "2026-12-19T02:02:06.850Z",
       "attempts": 0,
       "expiresAt": "2026-12-21T19:09:13.000Z",
-      "lastSeenAt": "2026-12-19T02:02:06.850Z"
+      "lastSeenAt": "2026-12-19T02:02:06.850Z",
+      "articleSlug": "sharebridge",
+      "draftProgress": {
+        "id": "58ae7ccf4c849d88f7be",
+        "day": "2026-12-21",
+        "articleSlug": "sharebridge",
+        "note": "Read SEC no-action letter, Equiniti/Bullish press release and Cointelegraph; drafting article and sourcing image.",
+        "sourceChecks": [
+          {
+            "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-21T08:14:22.450Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "6afb11d680f5cb1e57c3": {
       "source": "The Defiant",
