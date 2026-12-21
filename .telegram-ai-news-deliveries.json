@@ -2319,7 +2319,7 @@
     "sentAt": "2026-12-21T17:10:46.302Z"
   },
   "2aeba665-1fd6-450e-8404-fcb003cf1c49": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-21T20:25:08.943Z",
     "stories": [
       {
@@ -2353,6 +2353,8 @@
         "originalTitle": "Earendil releases Pi Roam, an open source agentic operating system"
       }
     ],
-    "slotKey": "2026-12-21:evening"
+    "slotKey": "2026-12-21:evening",
+    "messageId": 193683,
+    "sentAt": "2026-12-21T20:25:11.836Z"
   }
 }

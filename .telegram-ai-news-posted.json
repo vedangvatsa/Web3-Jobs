@@ -176,6 +176,9 @@
   "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
   "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
   "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
+  "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+  "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -530,6 +533,12 @@
   "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
   "FAA air traffic control AI system faces operational criticism",
   "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+  "Amazon allows external AI agents to access e-commerce platform",
+  "In a first, Amazon opens site to external AI",
+  "OpenAI model solves complex poker optimization problem",
+  "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+  "Earendil launches open source operating system for AI agents",
+  "Earendil releases Pi Roam, an open source agentic operating system",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -706,5 +715,8 @@
   "fp:around|center|concern|consumption|facility|hat|mov|opposition|peopl|public",
   "fp:284b|architectur|autonomous|design|expert|intellect|intellect4|mixtur|open|parameter",
   "fp:advertis|chat|conversation|facebook|generat|instagram|integrat|meta|mus|now",
-  "fp:air|caus|confus|confusion|control|controller|criticism|faa|fac|friction"
+  "fp:air|caus|confus|confusion|control|controller|criticism|faa|fac|friction",
+  "fp:access|allow|amazon|commerc|directly|enabl|external|interact|marketplac|open",
+  "fp:ada|autonomous|bot|challeng|complex|develop|expert|gpt|human|level",
+  "fp:25m|agentic|autonomous|design|earendil|execut|manag|open|operat|roam"
 ]
