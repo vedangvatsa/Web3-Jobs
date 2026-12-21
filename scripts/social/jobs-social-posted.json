@@ -341040,6 +341040,41 @@
       "attemptId": "e7c968c6-7cbd-4268-802e-2635f64a3beb",
       "verification": "verified",
       "postId": "0xd332af603c1049fd0d45a3aee7ff9d294cd15c40"
+    },
+    {
+      "slug": "fts",
+      "company": "Midas",
+      "title": "FX Trading Specialist",
+      "platform": "farcaster",
+      "postedAt": "2026-12-21T23:10:48.081Z",
+      "expectedText": "Midas is hiring FX Trading Specialist\n\nhttps://hashtagweb3.com/fts/fc",
+      "snapshot": {
+        "id": "43d7a7b1-5d7f-4f57-a47b-2b7e957e75a1",
+        "title": "FX Trading Specialist",
+        "company": "Midas",
+        "link": "https://jobs.lever.co/getmidas/43d7a7b1-5d7f-4f57-a47b-2b7e957e75a1",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Midas [getmidas]",
+        "location": "Hybrid (İstanbul, Turkey)",
+        "workplaceType": "hybrid",
+        "department": "Brokerage Operations",
+        "active": true,
+        "slug": "fts"
+      },
+      "payload": {
+        "text": "Midas is hiring FX Trading Specialist\n\nhttps://hashtagweb3.com/fts/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/fts/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "7cc52f10-2a64-41d6-92b3-cad8bfea629d",
+      "verification": "creating"
     }
   ]
 }
