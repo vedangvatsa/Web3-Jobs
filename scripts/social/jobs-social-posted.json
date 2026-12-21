@@ -340088,6 +340088,37 @@
       "provider": "buffer",
       "attemptId": "c94d8cef-43da-4939-8ed6-4fcb7254e7bb",
       "verification": "creating"
+    },
+    {
+      "slug": "sls689",
+      "company": "Akash Network",
+      "title": "Head of Sales",
+      "platform": "x",
+      "postedAt": "2026-12-21T17:11:00.574Z",
+      "expectedText": "Akash Network is hiring Head of Sales\n\nhttps://hashtagweb3.com/sls689/x",
+      "snapshot": {
+        "id": "1351de71-b38e-445d-b313-72d0dde326fd",
+        "title": "Head of Sales",
+        "company": "Akash Network",
+        "link": "https://jobs.lever.co/AkashNetwork/1351de71-b38e-445d-b313-72d0dde326fd",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: Akash Network [AkashNetwork]",
+        "location": "Remote (San Francisco, CA)",
+        "workplaceType": "remote",
+        "department": "Business Development",
+        "active": true,
+        "slug": "sls689"
+      },
+      "payload": {
+        "text": "Akash Network is hiring Head of Sales\n\nhttps://hashtagweb3.com/sls689/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "16daa056-7451-4b2e-9c15-bf1acdc7770e",
+      "verification": "creating"
     }
   ]
 }
