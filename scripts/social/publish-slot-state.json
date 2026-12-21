@@ -2242,10 +2242,12 @@
           "japantaxtrust",
           "bojrate"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-21T11:08:16.038Z",
         "buildId": "daily-20261221-50786491753-1",
-        "rolloutId": "daily-20261221-50786491753-1"
+        "rolloutId": "daily-20261221-50786491753-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-21T11:26:07.201Z"
       }
     ]
   }
