@@ -3689,5 +3689,53 @@
     "slotKey": "2026-12-21:afternoon",
     "messageId": 156833,
     "sentAt": "2026-12-21T17:09:33.388Z"
+  },
+  "9f3833b4-8b10-4287-bff0-2c18b6908b71": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T20:22:50.759Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "luma-crypto-GUlVRDspGXUq65s",
+        "slug": "fixing-pcs",
+        "name": "From Fixing PCs to AI & Blockchain at 70: An Evening with Dr. Liew VK",
+        "startDate": "2027-01-13T10:00:00.000Z",
+        "keys": [
+          "luma-crypto-gulvrdspgxuq65s",
+          "page:fixing-pcs:2027-01-13",
+          "luma:evt-gulvrdspgxuq65s",
+          "luma-url:/aic-kul-20270113",
+          "event:fromfixingpcstoaiblockchainat70aneveningwithdrliewvk:2027-01-13:kuala lumpur"
+        ]
+      },
+      {
+        "id": "luma-crypto-GAJGc213qPP4j3k",
+        "slug": "paris-onch",
+        "name": "Paris Onchain - Afterwork #03",
+        "startDate": "2027-01-21T18:00:00.000Z",
+        "keys": [
+          "luma-crypto-gajgc213qpp4j3k",
+          "page:paris-onch:2027-01-21",
+          "luma:evt-gajgc213qpp4j3k",
+          "luma-url:/v5njft2o",
+          "event:parisonchainafterwork03:2027-01-21:paris"
+        ]
+      },
+      {
+        "id": "luma-crypto-XGShkC10j0viAfB",
+        "slug": "ethereum-m",
+        "name": "Ethereum Munich #9 - Crypto & Taxes",
+        "startDate": "2027-01-26T17:30:00.000Z",
+        "keys": [
+          "luma-crypto-xgshkc10j0viafb",
+          "page:ethereum-m:2027-01-26",
+          "luma:evt-xgshkc10j0viafb",
+          "luma-url:/fwktvmxz",
+          "event:ethereummunich9cryptotaxes:2027-01-26:munich"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-21:evening"
   }
 }
