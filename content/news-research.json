@@ -310092,7 +310092,31 @@
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 0,
       "expiresAt": "2026-12-23T11:12:09.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "articleSlug": "ibitflows",
+      "draftProgress": {
+        "id": "e29d6b2cd93be38ab52b",
+        "day": "2026-12-21",
+        "articleSlug": "ibitflows",
+        "note": "Read CryptoSlate report, Farside primary table and Goodman Macro; figures cross-check. Draft and image still needed.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://farside.co.uk/btc/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.goodman-macro.com/en/articles/20261220-crypto-flows/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-21T02:01:25.043Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "7337d2065bc23cdd49b2": {
       "source": "CoinDesk",
