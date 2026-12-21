@@ -341254,7 +341254,8 @@
       },
       "account": "channel:base",
       "attemptId": "e9973d9e-34aa-45fd-b540-323c2b716d7d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2e0883b28bf6c58ef5182ff093a65605be6e0bf9"
     }
   ]
 }
