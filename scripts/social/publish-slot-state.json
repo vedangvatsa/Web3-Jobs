@@ -8,7 +8,7 @@
     "afternoon": "2026-12-06",
     "evening": "2026-10-31"
   },
-  "deployed": "2026-12-20",
+  "deployed": "2026-12-21",
   "ingested": "2026-12-21",
   "dailyDeployments": {
     "2026-10-23": [
@@ -2242,12 +2242,14 @@
           "japantaxtrust",
           "bojrate"
         ],
-        "phase": "rolling-out",
+        "phase": "succeeded",
         "startedAt": "2026-12-21T11:08:16.038Z",
         "buildId": "daily-20261221-50786491753-1",
         "rolloutId": "daily-20261221-50786491753-1",
         "buildState": "READY",
-        "observedAt": "2026-12-21T11:26:07.201Z"
+        "observedAt": "2026-12-21T11:26:40.150Z",
+        "rolloutState": "SUCCEEDED",
+        "confirmedAt": "2026-12-21T11:26:40.150Z"
       }
     ]
   }
