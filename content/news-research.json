@@ -310664,11 +310664,22 @@
       ],
       "alsoCoveredBy": [],
       "id": "2677ad6c680dd5369506",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-23T12:12:31.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z"
+      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "reason": "duplicate",
+      "note": "CryptoSlate's Dec 20 piece is a retrospective timeline of the Oct 29 Binance hack: Nov 12 balance coverage is already covered by /binancefull and the Nov 26 final withdrawal suspension lift is already covered by /binancewithdrawals. Its Chainalysis estimate that Binance accounted for about 65% of more than $10 billion in 2026 thefts is an update on the already-reported overall theft tally (/dprk74b), not a new Binance event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-21T07:43:27.287Z",
+      "duplicateOf": "binancewithdrawals",
+      "lastReviewedDay": "2026-12-21"
     },
     "29cae6142cb62cee193e": {
       "source": "Cointelegraph",
@@ -606814,6 +606825,19 @@
           ],
           "reviewedAt": "2026-12-21T07:40:36.982Z",
           "articleSlug": "ibitflows"
+        },
+        "2677ad6c680dd5369506": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "CryptoSlate's Dec 20 piece is a retrospective timeline of the Oct 29 Binance hack: Nov 12 balance coverage is already covered by /binancefull and the Nov 26 final withdrawal suspension lift is already covered by /binancewithdrawals. Its Chainalysis estimate that Binance accounted for about 65% of more than $10 billion in 2026 thefts is an update on the already-reported overall theft tally (/dprk74b), not a new Binance event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-21T07:43:27.287Z",
+          "duplicateOf": "binancewithdrawals"
         }
       },
       "baselineSlugs": [
