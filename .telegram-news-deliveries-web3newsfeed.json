@@ -2730,5 +2730,36 @@
     "slotKey": "2026-12-21:afternoon",
     "messageId": 65909,
     "sentAt": "2026-12-21T17:10:40.309Z"
+  },
+  "c8295c25-7f41-40a4-ad7c-56d74e49384d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-21T20:23:45.469Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "OpenAI Researchers Correctly Identify Codex Decisions 51% of Time",
+        "summary": "An internal study found researchers were unsure of the AI agent's actions forty-three percent of the time.",
+        "link": "https://hashtagweb3.com/codexstudy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "OpenAI researchers scored 51% on key Codex decisions in internal study"
+      },
+      {
+        "index": -1,
+        "headline": "Coinbase stops using AU10TIX after vendor data breach",
+        "summary": "The exchange ended data sharing on December 18 following a security breach at the identity verification firm.",
+        "link": "https://hashtagweb3.com/au10tixcut?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase cuts ties with identity verification provider AU10TIX after data breach"
+      },
+      {
+        "index": -1,
+        "headline": "Ethereum Foundation prioritizes quantum security for all teams",
+        "summary": "The organization plans to implement post-quantum security measures by the first quarter of 2027.",
+        "link": "https://hashtagweb3.com/efwarmode?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum Foundation puts every team on quantum defense"
+      }
+    ],
+    "slotKey": "2026-12-21:evening"
   }
 }
