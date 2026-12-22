@@ -314307,7 +314307,31 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T16:45:59.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "articleSlug": "bitminecap",
+      "draftProgress": {
+        "id": "b01062afd21be9c2b13f",
+        "day": "2026-12-22",
+        "articleSlug": "bitminecap",
+        "note": "Read Cointelegraph, Decrypt and Unchained; checking PR Newswire primary release before drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses",
+            "outcome": "read"
+          },
+          {
+            "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/bitmine-crosses-5-of-eth-supply-as-price-gains-outpace-its-weekly-buying/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-22T01:58:17.298Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "2fb05b1f2c748d910400": {
       "source": "The Defiant",
