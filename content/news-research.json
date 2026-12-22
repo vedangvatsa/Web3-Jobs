@@ -313912,9 +313912,9 @@
         "Bitcoin Magazine"
       ],
       "id": "57f4a70db409b4cd3c28",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T05:16:41.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
       "articleSlug": "exposures",
@@ -313948,7 +313948,33 @@
         "updatedAt": "2026-12-22T02:49:06.379Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Glassnode dashboard (Cloudflare blocks curl GET, read via WebFetch), Crypto Briefing, Crypto Economy and ChainQuery. Verified 5.61M BTC/27.9% exposed, 1.56M 30-day drop, structural/reuse split, exchange moves and independent ChainQuery count. Draft 616 words, audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://quantum.glassnode.com/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto-economy.com/bitcoin-quantum-exposure-falls/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://chainquery.com/reports/quantum-exposure",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:52:18.914Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "f7ce43795dd8d98d27d2": {
       "source": "CryptoSlate",
@@ -614314,6 +614340,35 @@
           ],
           "reviewedAt": "2026-12-22T02:48:31.419Z",
           "articleSlug": "fundrating"
+        },
+        "57f4a70db409b4cd3c28": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Glassnode dashboard (Cloudflare blocks curl GET, read via WebFetch), Crypto Briefing, Crypto Economy and ChainQuery. Verified 5.61M BTC/27.9% exposed, 1.56M 30-day drop, structural/reuse split, exchange moves and independent ChainQuery count. Draft 616 words, audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://quantum.glassnode.com/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto-economy.com/bitcoin-quantum-exposure-falls/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://chainquery.com/reports/quantum-exposure",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:52:18.914Z",
+          "articleSlug": "exposures"
         }
       },
       "baselineSlugs": [
