@@ -313170,11 +313170,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "3248687f2d5503eb1fac",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T23:46:24.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "reason": "opinion",
+      "note": "Bitcoin Magazine video interview in which Carl Dong gives commentary on Google's elliptic-curve warning and quantum risk. Not a concrete event, and both candidate URLs are the same outlet with no independent corroboration.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:28:36.245Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "1586d11c5ac228d8ca7a": {
       "source": "CryptoSlate",
@@ -614167,6 +614181,22 @@
             }
           ],
           "reviewedAt": "2026-12-22T02:28:28.477Z"
+        },
+        "3248687f2d5503eb1fac": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Bitcoin Magazine video interview in which Carl Dong gives commentary on Google's elliptic-curve warning and quantum risk. Not a concrete event, and both candidate URLs are the same outlet with no independent corroboration.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:28:36.245Z"
         }
       },
       "baselineSlugs": [
