@@ -2765,7 +2765,7 @@
     "sentAt": "2026-12-21T20:23:48.746Z"
   },
   "829dc5ca-c494-42e9-96fc-5836fc4f0d92": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-22T05:13:36.279Z",
     "stories": [
       {
@@ -2793,6 +2793,8 @@
         "originalTitle": "ECB reports bank cyber incidents doubled to 90 in 2026"
       }
     ],
-    "slotKey": "2026-12-22:morning"
+    "slotKey": "2026-12-22:morning",
+    "messageId": 65911,
+    "sentAt": "2026-12-22T05:13:39.329Z"
   }
 }

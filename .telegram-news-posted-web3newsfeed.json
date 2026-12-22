@@ -244,6 +244,9 @@
   "https://hashtagweb3.com/codexstudy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/au10tixcut?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/efwarmode?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bitminecap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/ondoruling?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/ecbcyber?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -731,6 +734,12 @@
   "Coinbase cuts ties with identity verification provider AU10TIX after data breach",
   "Ethereum Foundation prioritizes quantum security for all teams",
   "Ethereum Foundation puts every team on quantum defense",
+  "Bitmine ends weekly ether purchases after reaching 5% supply",
+  "Bitmine reaches 5% of ether supply as Tom Lee ends weekly buys",
+  "Delaware Court Confirms Kathleen Allman as Ondo Finance CEO",
+  "Delaware court backs Kathleen Allman as Ondo CEO as estate faces tax bill",
+  "Bank cyberattacks doubled to 90 in 2026, ECB says",
+  "ECB reports bank cyber incidents doubled to 90 in 2026",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -975,5 +984,8 @@
   "fp:avoid24|backup|coinbas|cryptocurrency|customer|deadlin|federal|form|jan1|january2027",
   "fp:action|codex|correctly|decision|decisions51|forty|found|identify|internal|openai",
   "fp:au10tix|breach|coinbas|cut|december18|end|exchang|firm|follow|identity",
-  "fp:all|defens|every|foundation|implement|measur|of2027|organization|post|prioritiz"
+  "fp:all|defens|every|foundation|implement|measur|of2027|organization|post|prioritiz",
+  "fp:115|76th|953|bitmin|brought|buy|confirm|end|ether|lee",
+  "fp:act|allman|appointment|back|bill|bod|ceo|confirm|court|delawar",
+  "fp:anneli|bank|board|criminal|cyber|cyberattack|doubl|ecb|hid|in2026"
 ]
