@@ -313532,9 +313532,9 @@
         "The Defiant"
       ],
       "id": "9cb0496eed950fe45d25",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T12:14:52.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
       "articleSlug": "kakaowon",
@@ -313560,7 +313560,37 @@
         "updatedAt": "2026-12-22T02:07:33.598Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Kakao Pay release and independent reports from Reuters via CNA, Cointelegraph and Bitcoin.com on the Dec. 21 won stablecoin agreement; draft and compressed hero image are on disk. The Block and The Defiant returned 403 but accessible alternatives support all facts.",
+      "sourceChecks": [
+        {
+          "url": "https://kakaopay.com/news/pr_detail?id=872&page=1",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/business/south-korea-kakao-pay-partners-coinbase-won-backed-stablecoin-initiative-6729001",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
+          "outcome": "read"
+        },
+        {
+          "url": "https://news.bitcoin.com/market-updates/kakaopay-coinbase-won-stablecoin-korea/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/kakao-pay-and-coinbase-explore-a-won-stablecoin",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:16:22.701Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "bf7fe557bc5c01e0c901": {
       "source": "The Defiant",
@@ -613888,6 +613918,39 @@
             }
           ],
           "reviewedAt": "2026-12-22T02:06:56.842Z"
+        },
+        "9cb0496eed950fe45d25": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Kakao Pay release and independent reports from Reuters via CNA, Cointelegraph and Bitcoin.com on the Dec. 21 won stablecoin agreement; draft and compressed hero image are on disk. The Block and The Defiant returned 403 but accessible alternatives support all facts.",
+          "sourceChecks": [
+            {
+              "url": "https://kakaopay.com/news/pr_detail?id=872&page=1",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.channelnewsasia.com/business/south-korea-kakao-pay-partners-coinbase-won-backed-stablecoin-initiative-6729001",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
+              "outcome": "read"
+            },
+            {
+              "url": "https://news.bitcoin.com/market-updates/kakaopay-coinbase-won-stablecoin-korea/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/kakao-pay-and-coinbase-explore-a-won-stablecoin",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:16:22.701Z",
+          "articleSlug": "kakaowon"
         }
       },
       "baselineSlugs": [
