@@ -2796,5 +2796,36 @@
     "slotKey": "2026-12-22:morning",
     "messageId": 65911,
     "sentAt": "2026-12-22T05:13:39.329Z"
+  },
+  "51a58d0d-c192-4bff-b16b-8820c66db2e9": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T14:55:37.263Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "EU Regulators Review Nvidia's $12.93B Hugging Face Deal",
+        "summary": "The European Commission accepted Nvidia's referral request to evaluate the proposed acquisition under regional merger rules.",
+        "link": "https://hashtagweb3.com/euhib?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "EU takes over review of Nvidia's $12.93 billion Hugging Face deal"
+      },
+      {
+        "index": -1,
+        "headline": "Hong Kong Orders Crypto Brokers to Improve Withdrawal Security",
+        "summary": "The Securities and Futures Commission issued the directive following four unauthorized withdrawal incidents at licensed firms.",
+        "link": "https://hashtagweb3.com/hkbroker?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Hong Kong tells crypto brokers to fix withdrawal controls or stop service"
+      },
+      {
+        "index": -1,
+        "headline": "House passes bill banning death-related prediction market contracts",
+        "summary": "The legislation prohibits betting on war, terrorism, and assassinations, moving to the president for final approval.",
+        "link": "https://hashtagweb3.com/deathhouse?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "House passes DEATH BETS Act, sending bill to Trump"
+      }
+    ],
+    "slotKey": "2026-12-22:afternoon"
   }
 }
