@@ -3423,5 +3423,36 @@
     "slotKey": "2026-12-22:morning",
     "messageId": 156840,
     "sentAt": "2026-12-22T05:13:16.517Z"
+  },
+  "3cd2789d-e39d-4ab6-9e57-a76123dce154": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T14:54:43.577Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "ECB reports bank cyber incidents doubled to 90 in 2026",
+        "summary": "Officials warned that artificial intelligence and crypto assets make tracing stolen money more difficult.",
+        "link": "https://hashtagweb3.com/ecbcyber?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "ECB reports bank cyber incidents doubled to 90 in 2026"
+      },
+      {
+        "index": -1,
+        "headline": "EU Regulators Review Nvidia's $12.93 Billion Hugging Face Acquisition",
+        "summary": "The European Commission will assess the proposed merger after member states approved Nvidia's referral request.",
+        "link": "https://hashtagweb3.com/euhib?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "EU takes over review of Nvidia's $12.93 billion Hugging Face deal"
+      },
+      {
+        "index": -1,
+        "headline": "Hong Kong Orders Crypto Brokers to Secure Withdrawal Systems",
+        "summary": "The directive follows a regulator review into four unauthorized crypto withdrawal incidents.",
+        "link": "https://hashtagweb3.com/hkbroker?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Hong Kong tells crypto brokers to fix withdrawal controls or stop service"
+      }
+    ],
+    "slotKey": "2026-12-22:afternoon"
   }
 }
