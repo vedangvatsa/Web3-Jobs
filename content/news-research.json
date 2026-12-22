@@ -314586,11 +314586,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "2340fbe1eaacde7a17ae",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T19:46:44.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "reason": "opinion",
+      "note": "Bankless analysis column and premium newsletter summarizing a podcast debate about open-weight AI and Tornado Cash; no concrete new event is reported. The newsletter version is gated behind premium.",
+      "sourceChecks": [
+        {
+          "url": "https://www.bankless.com/read/does-crypto-s-case-for-tornado-cash-hold-up-for-ai",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-22T03:04:59.186Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "31c4b7e48e2f119ce905": {
       "source": "The Defiant",
@@ -614685,6 +614695,18 @@
           ],
           "reviewedAt": "2026-12-22T03:04:43.371Z",
           "articleSlug": "gptcyber"
+        },
+        "2340fbe1eaacde7a17ae": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Bankless analysis column and premium newsletter summarizing a podcast debate about open-weight AI and Tornado Cash; no concrete new event is reported. The newsletter version is gated behind premium.",
+          "sourceChecks": [
+            {
+              "url": "https://www.bankless.com/read/does-crypto-s-case-for-tornado-cash-hold-up-for-ai",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-22T03:04:59.186Z"
         }
       },
       "baselineSlugs": [
