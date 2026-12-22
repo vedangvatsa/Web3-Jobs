@@ -313916,7 +313916,39 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T05:16:41.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "articleSlug": "exposures",
+      "draftProgress": {
+        "id": "57f4a70db409b4cd3c28",
+        "day": "2026-12-22",
+        "articleSlug": "exposures",
+        "note": "Read Glassnode dashboard, Crypto Briefing, Crypto Economy and ChainQuery; CoinDesk still 429. Drafting article and sourcing image.",
+        "sourceChecks": [
+          {
+            "url": "https://quantum.glassnode.com/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://crypto-economy.com/bitcoin-quantum-exposure-falls/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://chainquery.com/reports/quantum-exposure",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-22T02:49:06.379Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "f7ce43795dd8d98d27d2": {
       "source": "CryptoSlate",
