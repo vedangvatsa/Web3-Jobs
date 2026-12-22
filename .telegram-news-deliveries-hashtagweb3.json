@@ -3456,5 +3456,36 @@
     "slotKey": "2026-12-22:afternoon",
     "messageId": 156846,
     "sentAt": "2026-12-22T14:54:46.880Z"
+  },
+  "a9441116-a6f0-481c-acb7-48090f9c330d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T21:11:31.611Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "U.S. House Passes Bill Banning Death-Related Prediction Markets",
+        "summary": "The approved legislation creates a statutory ban on prediction market contracts tied to war, terrorism, and assassination.",
+        "link": "https://hashtagweb3.com/deathhouse?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "House passes DEATH BETS Act, sending bill to Trump"
+      },
+      {
+        "index": -1,
+        "headline": "Particula Assigns Risk Ratings to 12 Solana Tokenized Funds",
+        "summary": "Under Project Harmonia, BlackRock, VanEck, and Wellington earned top AAA ratings, with all 12 funds scoring BBB+ or higher.",
+        "link": "https://hashtagweb3.com/fundrating?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Particula rates 12 tokenized funds in Project Harmonia"
+      },
+      {
+        "index": -1,
+        "headline": "SEC sues Broad Street and SRN for $68 million fraud",
+        "summary": "Four executives allegedly hid trading costs using cryptocurrency, casino chips, and sports memorabilia to deceive their clients.",
+        "link": "https://hashtagweb3.com/etffraud?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SEC charges Broad Street and SRN Advisors in $68 million ETF fraud"
+      }
+    ],
+    "slotKey": "2026-12-22:evening"
   }
 }
