@@ -12199,5 +12199,120 @@
     "slotKey": "2026-12-21:evening",
     "messageId": 156836,
     "sentAt": "2026-12-21T20:23:10.479Z"
+  },
+  "dbaed3a0-dadb-4d19-a55d-ce238ffb6146": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T05:12:14.424Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "d8d6d3a5-2492-47ce-aebd-a2ac03784a92",
+          "title": "Program Manager - Customer Office",
+          "company": "Elliptic",
+          "link": "https://jobs.ashbyhq.com/elliptic/d8d6d3a5-2492-47ce-aebd-a2ac03784a92",
+          "date": "2026-12-17T18:16:39.112+00:00",
+          "source": "Ashby: Elliptic [Elliptic]",
+          "location": "Hybrid (New York, NY)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Customer Office",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr543"
+        },
+        "key": "d8d6d3a5-2492-47ce-aebd-a2ac03784a92",
+        "slug": "mgr543",
+        "url": "https://hashtagweb3.com/mgr543?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Elliptic",
+        "title": "Program Manager"
+      },
+      {
+        "snapshot": {
+          "id": "792eb3b2-50de-4ca4-8506-686381723b97",
+          "title": "Senior Backend Engineer, Data Platform",
+          "company": "Helius",
+          "link": "https://talent.superteam.fun/jobs/senior-backend-engineer-data-platform-at-helius-792eb3b2-50de-4ca4-8506-686381723b97",
+          "date": "2026-11-25T15:16:57.488229+00:00",
+          "source": "Superteam: Helius [superteam]",
+          "location": "Remote · North America",
+          "department": "Full-Time",
+          "active": true,
+          "dateVerified": true,
+          "slug": "be92"
+        },
+        "key": "792eb3b2-50de-4ca4-8506-686381723b97",
+        "slug": "be92",
+        "url": "https://hashtagweb3.com/be92?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Helius",
+        "title": "Senior Backend Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "4734708006",
+          "title": "Sales Director, (Mexico and Central America)",
+          "company": "Fireblocks",
+          "link": "https://www.fireblocks.com/careers/position?gh_jid=4734708006",
+          "date": "2026-12-14T15:04:40-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Fireblocks [fireblocks]",
+          "location": "Mexico City, Mexico",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt306"
+        },
+        "key": "4734708006",
+        "slug": "mkt306",
+        "url": "https://hashtagweb3.com/mkt306?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fireblocks",
+        "title": "Sales Director"
+      },
+      {
+        "snapshot": {
+          "id": "8498913",
+          "title": "Principal, Business Borrowing & Underwriting",
+          "company": "Monzo",
+          "link": "https://job-boards.greenhouse.io/monzo/jobs/8498913",
+          "date": "2026-12-21T04:17:51-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Monzo [monzo]",
+          "location": "London; Remote (UK)",
+          "department": "Borrowing",
+          "active": true,
+          "slug": "bbu",
+          "dateVerified": true
+        },
+        "key": "8498913",
+        "slug": "bbu",
+        "url": "https://hashtagweb3.com/bbu?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Monzo",
+        "title": "Principal, Business Borrowing & Underwriting"
+      },
+      {
+        "snapshot": {
+          "id": "4d0d5b42-caca-47cc-8131-12cccd5691a5",
+          "title": "Senior Protocol Engineer",
+          "company": "Morpho",
+          "link": "https://jobs.ashbyhq.com/morpho/4d0d5b42-caca-47cc-8131-12cccd5691a5",
+          "date": "2026-11-27T13:58:23.887+00:00",
+          "source": "Ashby: Morpho [Morpho]",
+          "location": "Remote (Paris)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Protocol",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng904"
+        },
+        "key": "4d0d5b42-caca-47cc-8131-12cccd5691a5",
+        "slug": "eng904",
+        "url": "https://hashtagweb3.com/eng904?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Morpho",
+        "title": "Senior Protocol Engineer"
+      }
+    ],
+    "message": "- Elliptic is hiring <a href=\"https://hashtagweb3.com/mgr543?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Program Manager</a>\n- Helius is hiring <a href=\"https://hashtagweb3.com/be92?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Backend Engineer, Data Platform</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/mkt306?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Director,</a>\n- Monzo is hiring <a href=\"https://hashtagweb3.com/bbu?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal, Business Borrowing &amp; Underwriting</a>\n- Morpho is hiring <a href=\"https://hashtagweb3.com/eng904?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Protocol Engineer</a>",
+    "slotKey": "2026-12-22:morning"
   }
 }
