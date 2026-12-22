@@ -2798,7 +2798,7 @@
     "sentAt": "2026-12-22T05:13:39.329Z"
   },
   "51a58d0d-c192-4bff-b16b-8820c66db2e9": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-22T14:55:37.263Z",
     "stories": [
       {
@@ -2826,6 +2826,8 @@
         "originalTitle": "House passes DEATH BETS Act, sending bill to Trump"
       }
     ],
-    "slotKey": "2026-12-22:afternoon"
+    "slotKey": "2026-12-22:afternoon",
+    "messageId": 65912,
+    "sentAt": "2026-12-22T14:55:40.151Z"
   }
 }

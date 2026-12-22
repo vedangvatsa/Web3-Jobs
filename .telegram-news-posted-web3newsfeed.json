@@ -247,6 +247,9 @@
   "https://hashtagweb3.com/bitminecap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/ondoruling?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/ecbcyber?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/euhib?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/hkbroker?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/deathhouse?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -740,6 +743,12 @@
   "Delaware court backs Kathleen Allman as Ondo CEO as estate faces tax bill",
   "Bank cyberattacks doubled to 90 in 2026, ECB says",
   "ECB reports bank cyber incidents doubled to 90 in 2026",
+  "EU Regulators Review Nvidia's $12.93B Hugging Face Deal",
+  "EU takes over review of Nvidia's $12.93 billion Hugging Face deal",
+  "Hong Kong Orders Crypto Brokers to Improve Withdrawal Security",
+  "Hong Kong tells crypto brokers to fix withdrawal controls or stop service",
+  "House passes bill banning death-related prediction market contracts",
+  "House passes DEATH BETS Act, sending bill to Trump",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -987,5 +996,8 @@
   "fp:all|defens|every|foundation|implement|measur|of2027|organization|post|prioritiz",
   "fp:115|76th|953|bitmin|brought|buy|confirm|end|ether|lee",
   "fp:act|allman|appointment|back|bill|bod|ceo|confirm|court|delawar",
-  "fp:anneli|bank|board|criminal|cyber|cyberattack|doubl|ecb|hid|in2026"
+  "fp:anneli|bank|board|criminal|cyber|cyberattack|doubl|ecb|hid|in2026",
+  "fp:1293b|accept|acquisition|commission|european|evaluat|fac|hugg|merger|nvidia",
+  "fp:broker|commission|control|directiv|firm|fix|follow|four|futur|hong",
+  "fp:act|approval|assassination|bann|bet|bett|bill|contract|death|final"
 ]
