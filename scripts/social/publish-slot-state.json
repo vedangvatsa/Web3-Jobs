@@ -2251,6 +2251,32 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-21T11:26:40.150Z"
       }
+    ],
+    "2026-12-22": [
+      {
+        "date": "2026-12-22",
+        "id": "50947287154-1",
+        "sourceCommit": "dc8951b291090dc79019d2d728eb80f9bb62b0b9",
+        "jobsCheckedAt": "2026-12-21T01:53:08.779Z",
+        "newsCompletedAt": "2026-12-22T04:01:49.943Z",
+        "articleSlugs": [
+          "etffraud",
+          "ondoruling",
+          "casabreach",
+          "deathhouse",
+          "fundrating",
+          "bankrestore",
+          "ecbcyber",
+          "bitminecap",
+          "euhib",
+          "aptosquantum",
+          "hkbroker"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-22T04:03:23.557Z",
+        "buildId": "daily-20261222-50947287154-1",
+        "rolloutId": "daily-20261222-50947287154-1"
+      }
     ]
   }
 }
