@@ -313536,7 +313536,31 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T12:14:52.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "articleSlug": "kakaowon",
+      "draftProgress": {
+        "id": "9cb0496eed950fe45d25",
+        "day": "2026-12-22",
+        "articleSlug": "kakaowon",
+        "note": "Read Cointelegraph, Reuters via CNA, and Kakao Pay Korean press release; The Block and The Defiant returned 403. Drafting won stablecoin partnership story.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.channelnewsasia.com/business/south-korea-kakao-pay-partners-coinbase-won-backed-stablecoin-initiative-6729001",
+            "outcome": "read"
+          },
+          {
+            "url": "https://kakaopay.com/news/pr_detail?id=872",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-22T02:07:33.598Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "bf7fe557bc5c01e0c901": {
       "source": "The Defiant",
