@@ -312438,9 +312438,9 @@
         "The Defiant"
       ],
       "id": "4135d46ddf9bbc5400c4",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T20:52:58.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
       "articleSlug": "deathhouse",
@@ -312462,7 +312462,29 @@
         "updatedAt": "2026-12-22T02:05:24.351Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified House passage on Dec. 21 from Rep. Levin's release and Cointelegraph, including quotes, the Khamenei market volume and gaming-group opposition. This is the House vote, a new event after the existing Senate-passage article.",
+      "sourceChecks": [
+        {
+          "url": "https://levin.house.gov/media/press-releases/rep-mike-levins-bipartisan-death-bets-act-heads-to-presidents-desk",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/regulation/congress-passes-war-and-death-contracts-bill-for-registered-markets",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:06:08.505Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "4a8f51c0f9cbfdbf2f46": {
       "source": "CoinDesk",
@@ -613779,6 +613801,31 @@
           ],
           "reviewedAt": "2026-12-22T02:02:46.804Z",
           "articleSlug": "bitminecap"
+        },
+        "4135d46ddf9bbc5400c4": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified House passage on Dec. 21 from Rep. Levin's release and Cointelegraph, including quotes, the Khamenei market volume and gaming-group opposition. This is the House vote, a new event after the existing Senate-passage article.",
+          "sourceChecks": [
+            {
+              "url": "https://levin.house.gov/media/press-releases/rep-mike-levins-bipartisan-death-bets-act-heads-to-presidents-desk",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/regulation/congress-passes-war-and-death-contracts-bill-for-registered-markets",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:06:08.505Z",
+          "articleSlug": "deathhouse"
         }
       },
       "baselineSlugs": [
