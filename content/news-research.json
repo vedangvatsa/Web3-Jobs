@@ -314044,7 +314044,31 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T23:56:36.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "articleSlug": "bankrestore",
+      "draftProgress": {
+        "id": "81dc4dfa33f370b2df69",
+        "day": "2026-12-22",
+        "articleSlug": "bankrestore",
+        "note": "Read Cointelegraph and The Daily Star; BeInCrypto returned 403. Drafting article and sourcing image.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.thedailystar.net/business/news/online-banking-stay-shut-until-cyber-threat-clears-bb-4366121",
+            "outcome": "read"
+          },
+          {
+            "url": "https://beincrypto.com/bangladesh-banks-ai-cyberattack-customer-funds/",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-22T02:52:43.577Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "4bbc94dc6eef2edd9efb": {
       "source": "The Defiant",
