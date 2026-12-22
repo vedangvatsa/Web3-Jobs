@@ -22266,7 +22266,7 @@
     "sentAt": "2026-12-22T05:12:01.441Z"
   },
   "579ebbd8-b971-4720-84e3-3e5bdced4fca": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-22T05:12:03.920Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -22376,6 +22376,8 @@
       }
     ],
     "message": "- Telcoin is hiring <a href=\"https://hashtagweb3.com/fot?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Chief Financial Officer</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/mgr356?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Integrated Campaigns Manager, OpenRouter</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/eng1067?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Mobile Engineer</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/csrc2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Service Representative</a>\n- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/aso727?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Assistant Relationship Manager, Private Banking</a>",
-    "slotKey": "2026-12-22:morning"
+    "slotKey": "2026-12-22:morning",
+    "messageId": 283,
+    "sentAt": "2026-12-22T05:12:06.804Z"
   }
 }
