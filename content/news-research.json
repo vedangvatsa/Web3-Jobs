@@ -314131,9 +314131,9 @@
         "BeInCrypto"
       ],
       "id": "0981eb3b8ce8a56fb0f9",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T23:08:15.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
       "articleSlug": "ecbcyber",
@@ -314155,7 +314155,29 @@
         "updatedAt": "2026-12-22T02:54:24.547Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph report and the ECB's published Handelsblatt interview (primary source). BeInCrypto and Reuters returned 403/401. Verified 90 vs 45 incidents, 40% third-party link, Arkéa figures and quotes. Draft 630 words, audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/ecb-ai-cyberattacks-european-banks/",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:55:35.500Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "cf129d9e00e8d68b0016": {
       "source": "The Defiant",
@@ -614452,6 +614474,31 @@
           ],
           "reviewedAt": "2026-12-22T02:54:13.539Z",
           "articleSlug": "bankrestore"
+        },
+        "0981eb3b8ce8a56fb0f9": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph report and the ECB's published Handelsblatt interview (primary source). BeInCrypto and Reuters returned 403/401. Verified 90 vs 45 incidents, 40% third-party link, Arkéa figures and quotes. Draft 630 words, audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/ecb-ai-cyberattacks-european-banks/",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:55:35.500Z",
+          "articleSlug": "ecbcyber"
         }
       },
       "baselineSlugs": [
