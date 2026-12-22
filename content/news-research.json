@@ -312178,9 +312178,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "a5f58ca70392b68146c6",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T16:52:41.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
       "articleSlug": "etffraud",
@@ -312206,7 +312206,25 @@
         "updatedAt": "2026-12-22T03:15:08.131Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read SEC press release 2026-137 via direct download, FINRA expulsion release, and Wealth Management report. Draft passes quality and formatting audits; outbound links return 200 with checker UA.",
+      "sourceChecks": [
+        {
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.finra.org/media-center/newsreleases/2026/finra-expels-broad-street-capital-markets-bars-three-individuals",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.wealthmanagement.com/regulation-compliance/sec-charges-new-jersey-broker-dealer-including-ceo-and-head-trader-in-68m-etf-fraud-scheme",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-22T03:16:35.924Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "bc0a5f36a337b85ce69c": {
       "source": "Unchained",
@@ -614913,6 +614931,27 @@
           ],
           "reviewedAt": "2026-12-22T03:14:44.928Z",
           "articleSlug": "aptosquantum"
+        },
+        "a5f58ca70392b68146c6": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read SEC press release 2026-137 via direct download, FINRA expulsion release, and Wealth Management report. Draft passes quality and formatting audits; outbound links return 200 with checker UA.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.finra.org/media-center/newsreleases/2026/finra-expels-broad-street-capital-markets-bars-three-individuals",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.wealthmanagement.com/regulation-compliance/sec-charges-new-jersey-broker-dealer-including-ceo-and-head-trader-in-68m-etf-fraud-scheme",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-22T03:16:35.924Z",
+          "articleSlug": "etffraud"
         }
       },
       "baselineSlugs": [
