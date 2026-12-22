@@ -314422,9 +314422,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "b084bcfdac7b4fb7c823",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T20:43:52.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
       "articleSlug": "gptcyber",
@@ -314454,7 +314454,33 @@
         "updatedAt": "2026-12-22T03:03:20.116Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified OpenAI launch post and system card plus TechCrunch, SiliconANGLE and The Register reporting; benchmarks, access controls and disclosures match the opened sources.",
+      "sourceChecks": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "outcome": "read"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-22T03:04:43.371Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "83874d0c17b07a6ea3ed": {
       "source": "The Defiant",
@@ -614630,6 +614656,35 @@
           ],
           "reviewedAt": "2026-12-22T03:02:53.890Z",
           "articleSlug": "spacexkids"
+        },
+        "b084bcfdac7b4fb7c823": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified OpenAI launch post and system card plus TechCrunch, SiliconANGLE and The Register reporting; benchmarks, access controls and disclosures match the opened sources.",
+          "sourceChecks": [
+            {
+              "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+              "outcome": "read"
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-22T03:04:43.371Z",
+          "articleSlug": "gptcyber"
         }
       },
       "baselineSlugs": [
