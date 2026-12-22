@@ -12435,5 +12435,122 @@
     "slotKey": "2026-12-22:afternoon",
     "messageId": 156845,
     "sentAt": "2026-12-22T14:53:35.776Z"
+  },
+  "59a0e91a-0c63-44ea-86d3-6db8b2924323": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T21:07:55.775Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "b021b28c-916f-4cbd-b95c-7944a95484f5",
+          "title": "Full Stack Engineer, Data Platform",
+          "company": "Helius",
+          "link": "https://jobs.ashbyhq.com/helius/b021b28c-916f-4cbd-b95c-7944a95484f5",
+          "date": "2026-11-30T21:06:53.992+00:00",
+          "source": "Ashby: Helius [Helius]",
+          "location": "Remote (North America)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fs44"
+        },
+        "key": "b021b28c-916f-4cbd-b95c-7944a95484f5",
+        "slug": "fs44",
+        "url": "https://hashtagweb3.com/fs44?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Helius",
+        "title": "Full Stack Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5073275101",
+          "title": "KYB Product Manager",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5073275101",
+          "date": "2026-12-14T04:27:54-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Singapore",
+          "department": "Product Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm737"
+        },
+        "key": "5073275101",
+        "slug": "pm737",
+        "url": "https://hashtagweb3.com/pm737?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "KYB Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "c97e44bb-bb04-458b-86aa-dc79376a740f",
+          "title": "Customer Success Systems, Revenue Ops",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/c97e44bb-bb04-458b-86aa-dc79376a740f",
+          "date": "2026-12-11T17:58:10.292+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Go-To-Market",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops324"
+        },
+        "key": "c97e44bb-bb04-458b-86aa-dc79376a740f",
+        "slug": "ops324",
+        "url": "https://hashtagweb3.com/ops324?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Customer Success Systems"
+      },
+      {
+        "snapshot": {
+          "id": "5084233101",
+          "title": "Infrastructure Operations Intern",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5084233101",
+          "date": "2026-12-18T08:00:53-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Kuala Lumpur, Malaysia",
+          "department": "Infrastructure",
+          "active": true,
+          "dateVerified": true,
+          "slug": "infra132"
+        },
+        "key": "5084233101",
+        "slug": "infra132",
+        "url": "https://hashtagweb3.com/infra132?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Infrastructure Operations Intern"
+      },
+      {
+        "snapshot": {
+          "id": "c0bc419e-6921-4f17-a65a-a3ea40506a58",
+          "title": "Demand Generation Manager",
+          "company": "Hyperbolic",
+          "link": "https://jobs.ashbyhq.com/hyperbolic/c0bc419e-6921-4f17-a65a-a3ea40506a58",
+          "date": "2026-12-08T20:24:27.908+00:00",
+          "source": "Ashby: Hyperbolic [hyperbolic]",
+          "location": "Hybrid (San Francisco, CA)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Marketing",
+          "active": true,
+          "slug": "mgr615",
+          "dateVerified": true
+        },
+        "key": "c0bc419e-6921-4f17-a65a-a3ea40506a58",
+        "slug": "mgr615",
+        "url": "https://hashtagweb3.com/mgr615?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hyperbolic",
+        "title": "Demand Generation Manager"
+      }
+    ],
+    "message": "- Helius is hiring <a href=\"https://hashtagweb3.com/fs44?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Full Stack Engineer, Data Platform</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/pm737?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">KYB Product Manager</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/ops324?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Success Systems</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/infra132?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Infrastructure Operations Intern</a>\n- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/mgr615?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Demand Generation Manager</a>",
+    "slotKey": "2026-12-22:evening"
   }
 }
