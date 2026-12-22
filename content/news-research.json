@@ -313323,7 +313323,27 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T19:25:26.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "articleSlug": "fundrating",
+      "draftProgress": {
+        "id": "e41e9ab64816f9acbea6",
+        "day": "2026-12-22",
+        "articleSlug": "fundrating",
+        "note": "Read Cointelegraph report and Project Harmonia press release on Chainwire; drafting article and sourcing photo.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
+            "outcome": "read"
+          },
+          {
+            "url": "https://chainwire.org/2026/12/21/project-harmonia-publishes-first-independent-risk-assessments-of-12-tokenised-funds-on-solana/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-22T02:31:09.629Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "dce188217698272572fe": {
       "source": "Bankless",
