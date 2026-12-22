@@ -2831,7 +2831,7 @@
     "sentAt": "2026-12-22T14:55:40.151Z"
   },
   "db3d5eb8-becf-480a-aa9e-6d2f6743be21": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-22T21:12:10.799Z",
     "stories": [
       {
@@ -2859,6 +2859,8 @@
         "originalTitle": "Trump Media transfers $25 million after margin call on Blockchain.com bitcoin loan"
       }
     ],
-    "slotKey": "2026-12-22:evening"
+    "slotKey": "2026-12-22:evening",
+    "messageId": 65913,
+    "sentAt": "2026-12-22T21:12:13.554Z"
   }
 }
