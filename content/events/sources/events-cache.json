@@ -4811,20 +4811,6 @@
     "month": "November 2026"
   },
   {
-    "id": "mu-315813237",
-    "name": "Rockville Stitch and Bitch @ Filicori Zecchini",
-    "description": "",
-    "startDate": "2026-11-22T09:00:00-05:00",
-    "endDate": "2026-11-22T09:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/rockville-stitch-and-bitch/events/315813237/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
     "id": "eb-2003273751718",
     "name": "Decoding Bitcoin study cohort",
     "description": "Free 10-week online cohort: learn how Bitcoin works with Decoding Bitcoin. Mondays 7pm UTC+8 on Discord from 16 Nov.",
@@ -6586,20 +6572,6 @@
     "coverImage": "/events/mu-317271205-cfa9a770.webp",
     "source": "meetup",
     "month": "December 2026"
-  },
-  {
-    "id": "luma-evt-kbfNqpHN3cFEuQJ",
-    "name": "Entrance to kanarie by breakfast club in the back. Meet Dapplewood Books: make a picture book for a kid you love",
-    "description": "",
-    "startDate": "2026-11-22T10:00:00.000Z",
-    "endDate": "2026-11-22T15:00:00.000Z",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Amsterdam, Netherlands",
-    "url": "https://lu.ma/o3r5pl85",
-    "coverImage": "/events/luma-evt-kbfnqphn3cfeuqj-5598b7ff.webp",
-    "source": "luma",
-    "month": "November 2026"
   },
   {
     "id": "luma-evt-Kq8AIFefe3GBKkL",
@@ -17046,7 +17018,7 @@
     "country": "HN",
     "location": "Global, HN",
     "url": "https://thebitcoindistrict.com/bitchill",
-    "coverImage": null,
+    "coverImage": "/events/w3v-bitchill-s04-81ac4d8f.webp",
     "month": "January 2027"
   },
   {
@@ -17702,7 +17674,7 @@
     "country": "JP",
     "location": "Minato City, JP",
     "url": "https://2027.moneyx-asia.com",
-    "coverImage": null,
+    "coverImage": "/events/w3v-moneyx-2027-2027-03-01-5ed4cd74.webp",
     "month": "February 2027"
   },
   {
@@ -17858,7 +17830,7 @@
     "country": "PL",
     "location": "Wrocław, PL",
     "url": "https://ccconference.pl",
-    "coverImage": null,
+    "coverImage": "/events/w3v-crypto-community-conference-2027-04-03-ab6d5f0d.webp",
     "month": "April 2027"
   },
   {
@@ -18272,7 +18244,7 @@
     "country": "HK",
     "location": "Hong Kong, HK",
     "url": "https://luma.com/sdre7m8b",
-    "coverImage": "/events/w3v-sentiment-the-trading-2027-02-03-96089eae.webp",
+    "coverImage": null,
     "month": "February 2027"
   },
   {
@@ -18536,7 +18508,7 @@
     "country": "HK",
     "location": "Global, HK",
     "url": "https://luma.com/HarbourSocial",
-    "coverImage": "/events/w3v-harbour-social-with-2027-02-02-389a43b2.webp",
+    "coverImage": null,
     "month": "February 2027"
   },
   {
@@ -18673,7 +18645,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-phoenix/events/317704528/",
-    "coverImage": "/events/mu-317704528-05974886.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "January 2027"
   },
@@ -20088,7 +20060,7 @@
     "country": "SV",
     "location": "El Salvador, SV",
     "url": "https://luma.com/3m9ts2go",
-    "coverImage": "/events/w3v-bitfinex-securities-day-2027-01-28-d7fb9d24.webp",
+    "coverImage": null,
     "month": "January 2027"
   },
   {
@@ -20354,5 +20326,18 @@
     "coverImage": "/events/eb-761912379437-3107562b.webp",
     "source": "eventbrite",
     "month": "December 2027"
+  },
+  {
+    "id": "w3v-digital-assets-summit-2027-04-09",
+    "name": "Digital Assets Summit El Salvador 2027",
+    "description": "Digital Assets Summit El Salvador 2027: a conference in San Salvador dedicated to digital asset regulation, tokenization and financial supervision.",
+    "startDate": "2027-04-09T15:00:00.000Z",
+    "endDate": "2027-04-10T02:00:00.000Z",
+    "city": "San Salvador",
+    "country": "SV",
+    "location": "San Salvador, SV",
+    "url": "https://das.sv/",
+    "coverImage": "/events/w3v-digital-assets-summit-2027-04-09-7d5a3459.webp",
+    "month": "April 2027"
   }
 ]

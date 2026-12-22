@@ -4401,10 +4401,6 @@
       "sha256": "ccdc7a3b1da8cf60e5e4fb607edeee18b71170661535edff3c954561ef1a274b",
       "status": "optimized"
     },
-    "/events/luma-evt-kbfnqphn3cfeuqj-5598b7ff.webp": {
-      "sha256": "4370d99da44a184d488dc773e39d143378a4914a7e0288266ae877b79f5cdb29",
-      "status": "retained"
-    },
     "/events/luma-evt-kcao6ghhl7nzanz-fd0a94e1.webp": {
       "sha256": "4b08ede23d34b5c3009378704405fd76163ba8dff7eb8b2852d20fc40dd9a922",
       "status": "optimized"
@@ -5719,10 +5715,6 @@
     },
     "/events/premier-gts-2026-14026f76.webp": {
       "sha256": "9b5888bda51f6145c430f56f6203ff671f29c25a3ceaa99f14c99effe1fc750d",
-      "status": "optimized"
-    },
-    "/events/premier-ibt-tour-2026-4190c881.webp": {
-      "sha256": "716ffbd3394868ce85d38214e019904093531761614dcd2cee07da46318cf0c0",
       "status": "optimized"
     },
     "/events/premier-inclusive-fintech-forum-b099c450.webp": {

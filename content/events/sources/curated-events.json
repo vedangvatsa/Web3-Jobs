@@ -803,56 +803,6 @@
     }
   },
   {
-    "twitter": null,
-    "source": "curated-premier",
-    "coverImage": "/events/premier-ibt-tour-2026-4190c881.webp",
-    "id": "premier-ibt-tour-2026",
-    "slug": "ibt",
-    "name": "India Blockchain & AI Tour 2026",
-    "description": "India Blockchain & AI Tour 2026 is the fifth edition of Octaloop's multi-city event series for blockchain and AI developers, founders, investors and enterprise teams. The tour runs across ten Indian cities from September 26 to November 22.\n\nMetamorphosis in Hyderabad is the tour's two-day flagship event on September 26-27. Its announced program includes investor roundtables and a Founder Demo Day.\n\nThe remaining stops are Bengaluru on October 17, Chennai on October 18, Mumbai on October 31, Pune on November 1, Goa on November 7, Delhi on November 14, Jaipur on November 15, Lucknow on November 21 and Chandigarh on November 22. The organizer lists the city events from 10 AM to 5 PM.\n\nEach stop has its own event and\n\nregistration page. Use the official tour schedule to select a city and book its tickets; Hyderabad\n\nregistration is handled through the Metamorphosis website.",
-    "startDate": "2026-09-26T10:00:00+05:30",
-    "endDate": "2026-11-22T17:00:00+05:30",
-    "country": "India",
-    "location": "Multi-city, India",
-    "url": "https://indiablockchaintour.com/2026-nodes",
-    "website": "https://indiablockchaintour.com/",
-    "registrationUrl": "https://indiablockchaintour.com/2026-nodes",
-    "descriptionSource": {
-      "url": "https://indiablockchaintour.com/",
-      "fetchedAt": "2026-09-20T00:20:52.308Z",
-      "method": "official-section",
-      "pageTitle": "India Blockchain & AI Tour 2026",
-      "sha256": "cdbe0010ff12148fb181679c2fdf70f265ec218d03495cfa44a3ffcbf13fefbb"
-    }
-  },
-  {
-    "twitter": null,
-    "source": "curated-premier",
-    "coverImage": "/events/premier-ibt-tour-2026-4190c881.webp",
-    "id": "premier-ibt-chandigarh-2026",
-    "slug": "ibt-chandigarh",
-    "name": "India Blockchain & AI Tour 2026 — Chandigarh",
-    "description": "Chandigarh is a listed stop on Octaloop's India Blockchain & AI Tour 2026. The fifth edition of the tour focuses on Web3 and AI communities across India, including developers, founders, investors and enterprise participants. The linked city page currently returns the general tour site. Confirm Chandigarh's venue, hours and admission details through the organizer; the tour overview is not a city-specific agenda.\n\n## About the tour\n\nIndia Blockchain & AI Tour 2026 is the fifth edition of the India Blockchain & AI Tour - Octaloop's most ambitious journey through the heart of the world's fastest-growing Web3 economy. As the global spotlight turns to India for Devcon 2026, the tour returns to 10 cities to bridge the gap between global innovation and local grassroots talent. It is the biggest year yet, designed to connect 15,000+ builders, founders, and leaders across Tier 1 and Tier 2 hubs - not just a set of events, but a distribution layer for the Indian ecosystem.\n\n## Why attend\nArchitect networking: with 65%+ decision-maker attendance, IBT is where global protocol founders meet India's institutional capital.\nMarket penetration: bridge the gap between global tech and India's 500M+ digital natives across 10 strategic cities.\nTalent integration: engage with the world's densest pool of Ethereum, Solana, and Polygon developers via curated talent showcases.\nElite VIP access: from private HNI dinners to exclusive Whale Lounges, experience the highest tier of Indian business hospitality.\n\n## Flagship event\n\nThe IBT26 flagship event is Metamorphosis Hyderabad. Metamorphosis is the crown jewel of the India Blockchain Tour: a high-impact convergence of global protocols and India's leading AI x Web3 innovators. Over two days in Hyderabad, the program moves beyond panels to outcomes - from curated investor roundtables to the Founder Demo Day, this is where the industry's next $100M ideas get mapped out.\n\n## Who should attend\nFounders & CXOs: connect with global protocols and local venture capital to turn an MVP into a market leader.\nInstitutional investors: access a high-density pool of vetted Web3 startups and the developers behind India's most successful dApps.\nGlobal ecosystems: deploy a GTM strategy across 10 strategic nodes and integrate with the world's largest Web3 workforce.\nPolicy & enterprise: engage with regulators and industry titans to lead the institutional adoption of blockchain in Bharat.",
-    "startDate": "2026-11-22T10:00:00+05:30",
-    "endDate": "2026-11-22T17:00:00+05:30",
-    "city": "Chandigarh",
-    "country": "India",
-    "location": "Chandigarh, India",
-    "url": "https://indiablockchaintour.com/2026-nodes/chandigarh",
-    "website": "https://indiablockchaintour.com/",
-    "registrationUrl": "https://indiablockchaintour.com/2026-nodes/chandigarh/ticket",
-    "sideEventFor": [
-      "ibt"
-    ],
-    "descriptionSource": {
-      "url": "https://indiablockchaintour.com/",
-      "fetchedAt": "2026-09-20T00:20:52.308Z",
-      "method": "official-section",
-      "pageTitle": "India Blockchain & AI Tour 2026",
-      "sha256": "495175b885e9e7a2a9b9b7b8c3db998a820572d4bce9c1266e1a658f8af7140a"
-    }
-  },
-  {
     "id": "premier-hk-web3-festival-2027",
     "slug": "hk-web3-festival-2027",
     "name": "Hong Kong Web3 Festival 2027",

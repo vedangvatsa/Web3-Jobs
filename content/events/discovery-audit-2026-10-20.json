@@ -11,22 +11,6 @@
   },
   "previousCatalog": [
     {
-      "id": "premier-ibt-tour-2026",
-      "slug": "ibt",
-      "aliases": [],
-      "startDate": "2026-09-26T10:00:00+05:30",
-      "endDate": "2026-11-22T17:00:00+05:30",
-      "descriptionSha256": "aacd84e5ce590ad14c0ee79506d5842f7bb8ef161c089f16ca2e8e5e8d4fd15d"
-    },
-    {
-      "id": "premier-ibt-chandigarh-2026",
-      "slug": "ibt-chandigarh",
-      "aliases": [],
-      "startDate": "2026-11-22T10:00:00+05:30",
-      "endDate": "2026-11-22T17:00:00+05:30",
-      "descriptionSha256": "8d9b4557cd65fc5450148d696660b61dbcebfeb296399d0a9a0a4f08a98f5144"
-    },
-    {
       "id": "premier-planx",
       "slug": "planx",
       "aliases": [],
@@ -4144,18 +4128,6 @@
       "url": "https://eventyay.com/fossasia/osh2026/og-image",
       "result": "unavailable-cover",
       "note": "HTTP 404. Not used as coverImage; no placeholder substituted.",
-      "lane": "india"
-    },
-    {
-      "url": "https://indiablockchaintour.com/2026-nodes",
-      "result": "duplicate-with-date-review",
-      "note": "All seven remaining city nodes already exist. Current navigation and cards say Pune October 29, Lucknow November 12 and Chandigarh November 21, differing from runtime November 1, 21 and 22. These are review issues, not new identities.",
-      "lane": "india"
-    },
-    {
-      "url": "https://indiablockchaintour.com/2026-nodes/chandigarh/ticket",
-      "result": "duplicate-date-review",
-      "note": "Navigation says November 21; existing runtime says November 22. No production edit.",
       "lane": "india"
     },
     {

@@ -6,42 +6,6 @@
   "templates": 0,
   "events": [
     {
-      "id": "premier-ibt-tour-2026",
-      "slug": "ibt",
-      "name": "India Blockchain & AI Tour 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://indiablockchaintour.com/",
-        "fetchedAt": "2026-09-20T00:20:52.308Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
-      "id": "premier-ibt-chandigarh-2026",
-      "slug": "ibt-chandigarh",
-      "name": "India Blockchain & AI Tour 2026 - Chandigarh",
-      "status": "source-backed",
-      "source": {
-        "url": "https://indiablockchaintour.com/",
-        "fetchedAt": "2026-09-20T00:20:52.308Z"
-      },
-      "sections": [
-        "Welcome to India Blockchain & AI Tour 2026",
-        "Architect Networking",
-        "Market Penetration",
-        "Talent Integration",
-        "Elite VIP Access",
-        "IBT26 Sponsors",
-        "Our IBT26 flagship event Metamorphosis Hyderabad",
-        "Founders & CXOs",
-        "Institutional Investors",
-        "Global Ecosystems",
-        "Policy & Enterprise"
-      ]
-    },
-    {
       "id": "ma-blockcon-punta-cana-2026",
       "slug": "bpc",
       "name": "BlockCon Punta Cana 2026",

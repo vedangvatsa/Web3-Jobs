@@ -14770,5 +14770,21 @@
       "who-owns-f",
       "luma-crypto-pcc7pxe07fyepz8"
     ]
+  },
+  "premier-ibt-tour-2026": {
+    "until": "2027-12-22T15:04:53.172Z",
+    "slugs": [
+      "ibt",
+      "premier-ibt-tour-2026",
+      "ibt-tour-2026"
+    ]
+  },
+  "premier-ibt-chandigarh-2026": {
+    "until": "2027-12-22T15:04:53.172Z",
+    "slugs": [
+      "ibt-chandigarh",
+      "premier-ibt-chandigarh-2026",
+      "ibt-chandigarh-2026"
+    ]
   }
 }

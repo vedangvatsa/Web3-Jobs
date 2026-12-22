@@ -14,48 +14,6 @@
   },
   "records": [
     {
-      "id": "premier-ibt-tour-2026",
-      "status": "multi-venue",
-      "evidence": [
-        {
-          "url": "https://indiablockchaintour.com/2026-nodes",
-          "fetchedAt": "2026-10-19T19:56:16.353Z",
-          "claim": "The organizer presents a ten-city tour, not a single-venue event.",
-          "excerpt": "India Blockchain & AI Tour — 5th Edition. One Partnership. Ten Cities. Three Months of Visibility."
-        }
-      ],
-      "note": "No single address is appropriate for the umbrella tour. The seven assigned city stops were researched separately. Current organizer dates also differ from the target for Pune, Lucknow and Chandigarh; no dates or source records were edited.",
-      "name": "India Blockchain & AI Tour 2026",
-      "applied": false
-    },
-    {
-      "id": "premier-ibt-chandigarh-2026",
-      "status": "not-announced",
-      "evidence": [
-        {
-          "url": "https://indiablockchaintour.com/2026-nodes/chandigarh",
-          "fetchedAt": "2026-10-19T19:52:06.471Z",
-          "claim": "The current Chandigarh city event page marks location TBD and gives November 21.",
-          "excerpt": "India Blockchain & AI Tour — Chandigarh. Date: 21st November 2026. Location: TBD."
-        },
-        {
-          "url": "https://indiablockchaintour.com/2026-nodes/chandigarh/ticket",
-          "fetchedAt": "2026-10-19T19:57:42.887Z",
-          "claim": "The actual target ticket URL serves a Chandigarh-specific page and its matching public registration widget.",
-          "excerpt": "Buy Your Chandigarh Ticket."
-        },
-        {
-          "url": "https://konfhub.com/india-blockchain-tour-2026-chandigarh-node",
-          "fetchedAt": "2026-10-19T19:58:40.026Z",
-          "claim": "The organizer ticket listing has no named venue and gives a November 21–22 range.",
-          "excerpt": "India Blockchain Tour 2026 - Chandigarh Node. Venue: Chandigarh, India. Nov 21st, 2026 12:00 PM - Nov 22nd, 2026 6:00 PM (GMT+05:30). Hosted by Octaloop."
-        }
-      ],
-      "note": "No named venue or detailed address. Date discrepancy: the city page says November 21, the ticket page spans November 21–22, and the target is November 22 only. No date or registration changes are proposed.",
-      "name": "India Blockchain & AI Tour 2026 - Chandigarh",
-      "applied": false
-    },
-    {
       "id": "premier-world-token-congress-2026",
       "status": "verified",
       "patch": {

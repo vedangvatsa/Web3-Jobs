@@ -4,27 +4,6 @@
 
 Generated from `sources/`. Formatting uses the event-page organizer-copy formatter. Original descriptions remain in the source JSON files.
 
-<a id="event-576eb08ee94d90da"></a>
-
-## India Blockchain & AI Tour 2026
-
-- Record: `premier-ibt-tour-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-09-26T10:00:00+05:30
-- Description: Source-backed
-- Original page: <https://indiablockchaintour.com/2026-nodes>
-- Original page: <https://indiablockchaintour.com/>
-
-### About the event
-
-Octaloop's India Blockchain & AI Tour 2026 is the fifth edition of a national event series connecting developers, founders, investors and enterprise teams working on Web3 and AI. The tour lists ten cities, including the Metamorphosis flagship in Hyderabad and stops in Bengaluru, Chennai, Mumbai, Pune, Goa, Delhi, Jaipur, Lucknow and Chandigarh. Each city has its own
-
-registration route. The main tour page describes the series as a whole rather than a confirmed session program for every stop. Select the relevant city and verify its date, venue and ticket conditions before attending
-
-### Event details
-
-Date: Sep 26 - Nov 22, 2026, 04:30 Venue: India Event page:
-
 <a id="event-68bbe5da09512216"></a>
 
 ## AI in iGaming Summit 2026
@@ -54,50 +33,6 @@ Find new opportunities in analytics, compliance, fraud protection, and AI automa
 - 10:00 - Registration & Refreshments
 - 10:30-17:00 - Conference & Expo
 - 16:30-18:00 - Farewell Drinks Don't miss the AI in iGaming Summit 2026 offers an exciting opportunity to interact, learn, and shape the future of AI-powered iGaming, from responsible innovation to intelligent automation.
-
-<a id="event-79549319623a3829"></a>
-
-## India Blockchain & AI Tour 2026 — Chandigarh
-
-- Record: `premier-ibt-chandigarh-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-22T10:00:00+05:30
-- Description: Source-backed
-- Original page: <https://indiablockchaintour.com/2026-nodes/chandigarh>
-- Original page: <https://indiablockchaintour.com/2026-nodes/chandigarh/ticket>
-- Original page: <https://indiablockchaintour.com/>
-
-### About the event
-
-Chandigarh is a listed stop on Octaloop's India Blockchain & AI Tour 2026. The fifth edition of the tour focuses on Web3 and AI communities across India, including developers, founders, investors and enterprise participants. The linked city page currently returns the general tour site. Confirm Chandigarh's venue, hours and admission details through the organizer; the tour overview is not a city-specific agenda.
-
-### About the tour
-
-India Blockchain & AI Tour 2026 is the fifth edition of the India Blockchain & AI Tour - Octaloop's most ambitious journey through the heart of the world's fastest-growing Web3 economy. As the global spotlight turns to India for Devcon 2026, the tour returns to 10 cities to bridge the gap between global innovation and local grassroots talent. It is the biggest year yet, designed to connect 15,000+ builders, founders, and leaders across Tier 1 and Tier 2 hubs - not just a set of events, but a distribution layer for the Indian ecosystem.
-
-### Why attend
-
-Architect networking: with 65%+ decision-maker attendance, IBT is where global protocol founders meet India's institutional capital.
-
-Market penetration: bridge the gap between global tech and India's 500M+ digital natives across 10 strategic cities.
-
-Talent integration: engage with the world's densest pool of Ethereum, Solana, and Polygon developers via curated talent showcases.
-
-Elite VIP access: from private HNI dinners to exclusive Whale Lounges, experience the highest tier of Indian business hospitality.
-
-### Flagship event
-
-The IBT26 flagship event is Metamorphosis Hyderabad. Metamorphosis is the crown jewel of the India Blockchain Tour: a high-impact convergence of global protocols and India's leading AI x Web3 innovators. Over two days in Hyderabad, the program moves beyond panels to outcomes - from curated investor roundtables to the Founder Demo Day, this is where the industry's next $100M ideas get mapped out.
-
-### Who should attend
-
-Founders & CXOs: connect with global protocols and local venture capital to turn an MVP into a market leader.
-
-Institutional investors: access a high-density pool of vetted Web3 startups and the developers behind India's most successful dApps.
-
-Global ecosystems: deploy a GTM strategy across 10 strategic nodes and integrate with the world's largest Web3 workforce.
-
-Policy & enterprise: engage with regulators and industry titans to lead the institutional adoption of blockchain in Bharat.
 
 <a id="event-b837161a09cd1435"></a>
 
@@ -24244,30 +24179,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-f4e9b6f7475c2b59"></a>
-
-## Rockville Stitch and Bitch @ Filicori Zecchini
-
-- Record: `mu-315813237`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-22T09:00:00-05:00
-- Description: Missing
-- Original page: <https://www.meetup.com/rockville-stitch-and-bitch/events/315813237/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-aa1f3739940c8d1d"></a>
-
-## Entrance to kanarie by breakfast club in the back. Meet Dapplewood Books: make a picture book for a kid you love
-
-- Record: `luma-evt-kbfNqpHN3cFEuQJ`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-22T10:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/o3r5pl85>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-6039d68a6ed08aef"></a>
 
 ## The Philosophy of Trust in the Age of AI
@@ -39253,6 +39164,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-04-09T13:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://bitcoinbay.foundation/sound-money-soiree>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-01f7c2d4cdb23938"></a>
+
+## Digital Assets Summit El Salvador 2027
+
+- Record: `w3v-digital-assets-summit-2027-04-09`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-09T15:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://das.sv/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
