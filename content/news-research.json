@@ -313233,11 +313233,27 @@
         "Chainwire"
       ],
       "id": "dfb27e43c77d1f0c8e0a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T21:30:18.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "reason": "duplicate",
+      "note": "Same Dec. 21 Bitmine release covered by existing article bitminecap.md: 6,115,953 ETH, 5% of supply, $9.8 billion total holdings, $211 million cash, and the 10,276-share BMNP repurchase.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitmine-has-9-3-billion-in-ethereum-but-just-211-million-in-cash-and-marketable-securities/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://chainwire.org/2026/12/21/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-116-million-tokens-and-total-crypto-and-total-cash-marketable-securities-holdings-of-9-8-billion/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:29:25.738Z",
+      "duplicateOf": "bitminecap",
+      "mergedInto": "b01062afd21be9c2b13f",
+      "lastReviewedDay": "2026-12-22"
     },
     "3ee5601bcc8d41475daf": {
       "source": "Bitcoin Magazine",
@@ -614197,6 +614213,24 @@
             }
           ],
           "reviewedAt": "2026-12-22T02:28:36.245Z"
+        },
+        "dfb27e43c77d1f0c8e0a": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same Dec. 21 Bitmine release covered by existing article bitminecap.md: 6,115,953 ETH, 5% of supply, $9.8 billion total holdings, $211 million cash, and the 10,276-share BMNP repurchase.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitmine-has-9-3-billion-in-ethereum-but-just-211-million-in-cash-and-marketable-securities/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://chainwire.org/2026/12/21/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-116-million-tokens-and-total-crypto-and-total-cash-marketable-securities-holdings-of-9-8-billion/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:29:25.738Z",
+          "duplicateOf": "bitminecap",
+          "mergedInto": "b01062afd21be9c2b13f"
         }
       },
       "baselineSlugs": [
