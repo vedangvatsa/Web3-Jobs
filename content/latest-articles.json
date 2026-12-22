@@ -1,42 +1,42 @@
 [
   {
-    "slug": "bojrate",
-    "title": "Bank of Japan raises key interest rate to 1.5%, highest since 1995",
-    "description": "The Bank of Japan raised its policy rate by 25 basis points to 1.5% in a 7-2 vote, its third hike this year, as bitcoin traded above $45,000.",
+    "slug": "aptosquantum",
+    "title": "Aptos approves post-quantum signatures with 100% support",
+    "description": "Aptos tokenholders approved AIP-137 with 309.9 million APT in favor, enabling optional SLH-DSA-SHA2-128s signatures for mainnet accounts without changing wallet addresses.",
     "category": "News",
-    "publishedDate": "2026-12-21",
-    "image": "/images/news/bojrate.jpg"
+    "publishedDate": "2026-12-22",
+    "image": "/images/news/aptosquantum.jpg"
   },
   {
-    "slug": "codexstudy",
-    "title": "OpenAI researchers scored 51% on key Codex decisions in internal study",
-    "description": "An OpenAI study published Dec. 18 found researchers were unsure what its Codex agent had done 43% of the time and answered 51% of attempted questions on the most important decisions correctly.",
+    "slug": "bankrestore",
+    "title": "Bangladesh banks begin restoring online services after cyber scare",
+    "description": "Several Bangladeshi banks restored digital services on Dec. 21 after a central bank warning over possible cyberattacks, while Rupali Bank kept transaction limits in place.",
     "category": "News",
-    "publishedDate": "2026-12-21",
-    "image": "/images/news/codexstudy.jpg"
+    "publishedDate": "2026-12-22",
+    "image": "/images/news/bankrestore.jpg"
   },
   {
-    "slug": "coinbasew9",
-    "title": "Coinbase sets Jan. 1 W-9 deadline with 24% backup withholding on crypto sales",
-    "description": "Coinbase requires all U.S. customers to submit and verify Form W-9 by Jan. 1, 2027, when federal backup withholding of 24% begins applying to crypto sale proceeds.",
+    "slug": "bitminecap",
+    "title": "Bitmine reaches 5% of ether supply as Tom Lee ends weekly buys",
+    "description": "Bitmine held 6,115,953 ether on Dec. 20, or 5.00% of supply, after a 76th straight weekly purchase, and Tom Lee later told CoinDesk the buying has stopped.",
     "category": "News",
-    "publishedDate": "2026-12-21",
-    "image": "/images/news/coinbasew9.jpg"
+    "publishedDate": "2026-12-22",
+    "image": "/images/news/bitminecap.jpg"
   },
   {
-    "slug": "japantaxtrust",
-    "title": "Japan ruling parties propose ending holder reports for trust-type yen stablecoins",
-    "description": "The Liberal Democratic Party and Japan Innovation Party's fiscal 2027 tax outline would remove a beneficiary filing for trust-type stablecoins, pending Diet legislation.",
+    "slug": "casabreach",
+    "title": "Casa says breach exposed customer emails and subscription data",
+    "description": "Casa said an unauthorized party accessed subscription records on Dec. 13, exposing email addresses and plan details while leaving wallet keys and balances untouched.",
     "category": "News",
-    "publishedDate": "2026-12-21",
-    "image": "/images/news/japantaxtrust.jpg"
+    "publishedDate": "2026-12-22",
+    "image": "/images/news/casabreach.jpg"
   },
   {
-    "slug": "msquantum",
-    "title": "Microsoft moves post-quantum encryption deadline to end of 2027",
-    "description": "Microsoft will move critical products and services to hybrid post-quantum cryptography by the end of 2027, two years earlier than planned, citing AI-assisted cryptographic risk.",
+    "slug": "deathhouse",
+    "title": "House passes DEATH BETS Act, sending bill to Trump",
+    "description": "The House approved the DEATH BETS Act on Dec. 21, 2026, adding a statutory ban on prediction market contracts tied to war, terrorism, assassination and death.",
     "category": "News",
-    "publishedDate": "2026-12-21",
-    "image": "/images/news/msquantum.jpg"
+    "publishedDate": "2026-12-22",
+    "image": "/images/news/deathhouse.jpg"
   }
 ]

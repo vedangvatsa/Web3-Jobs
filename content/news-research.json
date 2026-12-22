@@ -312178,7 +312178,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "a5f58ca70392b68146c6",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T16:52:41.000Z",
@@ -312224,7 +312224,8 @@
         }
       ],
       "reviewedAt": "2026-12-22T03:16:35.924Z",
-      "lastReviewedDay": "2026-12-22"
+      "lastReviewedDay": "2026-12-22",
+      "publishedAt": "2026-12-22T04:01:49.943Z"
     },
     "bc0a5f36a337b85ce69c": {
       "source": "Unchained",
@@ -312241,7 +312242,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "bc0a5f36a337b85ce69c",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T12:45:27.000Z",
@@ -312287,7 +312288,8 @@
         }
       ],
       "reviewedAt": "2026-12-22T03:17:37.315Z",
-      "lastReviewedDay": "2026-12-22"
+      "lastReviewedDay": "2026-12-22",
+      "publishedAt": "2026-12-22T04:01:49.943Z"
     },
     "be44dec1a17870dd7044": {
       "source": "CryptoSlate",
@@ -312456,7 +312458,7 @@
         "The Defiant"
       ],
       "id": "eed038d727fad1e1356b",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T00:25:54.000Z",
@@ -312502,7 +312504,8 @@
         }
       ],
       "reviewedAt": "2026-12-22T02:28:10.452Z",
-      "lastReviewedDay": "2026-12-22"
+      "lastReviewedDay": "2026-12-22",
+      "publishedAt": "2026-12-22T04:01:49.943Z"
     },
     "505a32aa77ea4655e2ed": {
       "source": "The Block",
@@ -312578,7 +312581,7 @@
         "The Defiant"
       ],
       "id": "4135d46ddf9bbc5400c4",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T20:52:58.000Z",
@@ -312624,7 +312627,8 @@
         }
       ],
       "reviewedAt": "2026-12-22T02:06:08.505Z",
-      "lastReviewedDay": "2026-12-22"
+      "lastReviewedDay": "2026-12-22",
+      "publishedAt": "2026-12-22T04:01:49.943Z"
     },
     "4a8f51c0f9cbfdbf2f46": {
       "source": "CoinDesk",
@@ -313403,7 +313407,7 @@
         "Chainwire"
       ],
       "id": "e41e9ab64816f9acbea6",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T19:25:26.000Z",
@@ -313441,7 +313445,8 @@
         }
       ],
       "reviewedAt": "2026-12-22T02:48:31.419Z",
-      "lastReviewedDay": "2026-12-22"
+      "lastReviewedDay": "2026-12-22",
+      "publishedAt": "2026-12-22T04:01:49.943Z"
     },
     "dce188217698272572fe": {
       "source": "Bankless",
@@ -313750,7 +313755,7 @@
         "The Defiant"
       ],
       "id": "9cb0496eed950fe45d25",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T12:14:52.000Z",
@@ -313779,8 +313784,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified Kakao Pay release and independent reports from Reuters via CNA, Cointelegraph and Bitcoin.com on the Dec. 21 won stablecoin agreement; draft and compressed hero image are on disk. The Block and The Defiant returned 403 but accessible alternatives support all facts.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: kakaowon.md: template phrasing: unlock(?:ing)?; Source link unavailable: https://kakaopay.com/news/pr_detail?id=872&page=1. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://kakaopay.com/news/pr_detail?id=872&page=1",
@@ -313807,8 +313812,52 @@
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-22T02:16:22.701Z",
-      "lastReviewedDay": "2026-12-22"
+      "reviewedAt": "2026-12-22T04:01:25.918Z",
+      "lastReviewedDay": "2026-12-22",
+      "retrySearches": [
+        "Repair and revalidate the preserved kakaowon draft against its original sources: kakaowon.md: template phrasing: unlock(?:ing)?; Source link unavailable: https://kakaopay.com/news/pr_detail?id=872&page=1"
+      ],
+      "nextReviewDate": "2026-12-23",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Kakao Pay release and independent reports from Reuters via CNA, Cointelegraph and Bitcoin.com on the Dec. 21 won stablecoin agreement; draft and compressed hero image are on disk. The Block and The Defiant returned 403 but accessible alternatives support all facts.",
+          "sourceChecks": [
+            {
+              "url": "https://kakaopay.com/news/pr_detail?id=872&page=1",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.channelnewsasia.com/business/south-korea-kakao-pay-partners-coinbase-won-backed-stablecoin-initiative-6729001",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
+              "outcome": "read"
+            },
+            {
+              "url": "https://news.bitcoin.com/market-updates/kakaopay-coinbase-won-stablecoin-korea/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/kakao-pay-and-coinbase-explore-a-won-stablecoin",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:16:22.701Z",
+          "articleSlug": "kakaowon"
+        },
+        "validationErrors": [
+          "kakaowon.md: template phrasing: unlock(?:ing)?",
+          "Source link unavailable: https://kakaopay.com/news/pr_detail?id=872&page=1"
+        ],
+        "isolatedAt": "2026-12-22T04:01:25.918Z"
+      }
     },
     "bf7fe557bc5c01e0c901": {
       "source": "The Defiant",
@@ -313996,7 +314045,7 @@
         "Bitcoin Magazine"
       ],
       "id": "57f4a70db409b4cd3c28",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T05:16:41.000Z",
@@ -314033,8 +314082,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Read Glassnode dashboard (Cloudflare blocks curl GET, read via WebFetch), Crypto Briefing, Crypto Economy and ChainQuery. Verified 5.61M BTC/27.9% exposed, 1.56M 30-day drop, structural/reuse split, exchange moves and independent ChainQuery count. Draft 616 words, audits clean.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://quantum.glassnode.com/",
@@ -314057,8 +314106,47 @@
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-22T02:52:18.914Z",
-      "lastReviewedDay": "2026-12-22"
+      "reviewedAt": "2026-12-22T04:01:25.918Z",
+      "lastReviewedDay": "2026-12-22",
+      "retrySearches": [
+        "Repair and revalidate the preserved exposures draft against its original sources: Source link HTTP 403: https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/"
+      ],
+      "nextReviewDate": "2026-12-23",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Glassnode dashboard (Cloudflare blocks curl GET, read via WebFetch), Crypto Briefing, Crypto Economy and ChainQuery. Verified 5.61M BTC/27.9% exposed, 1.56M 30-day drop, structural/reuse split, exchange moves and independent ChainQuery count. Draft 616 words, audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://quantum.glassnode.com/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto-economy.com/bitcoin-quantum-exposure-falls/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://chainquery.com/reports/quantum-exposure",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:52:18.914Z",
+          "articleSlug": "exposures"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/"
+        ],
+        "isolatedAt": "2026-12-22T04:01:25.919Z"
+      }
     },
     "f7ce43795dd8d98d27d2": {
       "source": "CryptoSlate",
@@ -314124,7 +314212,7 @@
         "BeInCrypto"
       ],
       "id": "81dc4dfa33f370b2df69",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T23:56:36.000Z",
@@ -314170,7 +314258,8 @@
         }
       ],
       "reviewedAt": "2026-12-22T02:54:13.539Z",
-      "lastReviewedDay": "2026-12-22"
+      "lastReviewedDay": "2026-12-22",
+      "publishedAt": "2026-12-22T04:01:49.943Z"
     },
     "4bbc94dc6eef2edd9efb": {
       "source": "The Defiant",
@@ -314215,7 +314304,7 @@
         "BeInCrypto"
       ],
       "id": "0981eb3b8ce8a56fb0f9",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T23:08:15.000Z",
@@ -314261,7 +314350,8 @@
         }
       ],
       "reviewedAt": "2026-12-22T02:55:35.500Z",
-      "lastReviewedDay": "2026-12-22"
+      "lastReviewedDay": "2026-12-22",
+      "publishedAt": "2026-12-22T04:01:49.943Z"
     },
     "cf129d9e00e8d68b0016": {
       "source": "The Defiant",
@@ -314372,7 +314462,7 @@
         "The Defiant"
       ],
       "id": "1c5ba176da9c88856796",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T21:50:48.000Z",
@@ -314409,8 +314499,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified the Dec. 21 SpaceX and Treasury releases plus CNBC, CBS and StockAnalysis reporting on the 9.2 million deposits, valuation, eligibility and Shotwell gift.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/; Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
@@ -314441,8 +314531,56 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-22T03:02:53.890Z",
-      "lastReviewedDay": "2026-12-22"
+      "reviewedAt": "2026-12-22T04:01:25.919Z",
+      "lastReviewedDay": "2026-12-22",
+      "retrySearches": [
+        "Repair and revalidate the preserved spacexkids draft against its original sources: Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/; Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx"
+      ],
+      "nextReviewDate": "2026-12-23",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 21 SpaceX and Treasury releases plus CNBC, CBS and StockAnalysis reporting on the 9.2 million deposits, valuation, eligibility and Shotwell gift.",
+          "sourceChecks": [
+            {
+              "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+              "outcome": "read"
+            },
+            {
+              "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/436461b",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://stockanalysis.com/news/spacex-shares-reach-trump-accounts/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-22T03:02:53.890Z",
+          "articleSlug": "spacexkids"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+          "Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx"
+        ],
+        "isolatedAt": "2026-12-22T04:01:25.919Z"
+      }
     },
     "63e385c1ee48ea0616fc": {
       "source": "Cointelegraph",
@@ -314506,7 +314644,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "b084bcfdac7b4fb7c823",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T20:43:52.000Z",
@@ -314539,8 +314677,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified OpenAI launch post and system card plus TechCrunch, SiliconANGLE and The Register reporting; benchmarks, access controls and disclosures match the opened sources.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://exploitbench.ai/plus/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
@@ -314563,8 +314701,47 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-22T03:04:43.371Z",
-      "lastReviewedDay": "2026-12-22"
+      "reviewedAt": "2026-12-22T04:01:25.919Z",
+      "lastReviewedDay": "2026-12-22",
+      "retrySearches": [
+        "Repair and revalidate the preserved gptcyber draft against its original sources: Source link HTTP 403: https://exploitbench.ai/plus/"
+      ],
+      "nextReviewDate": "2026-12-23",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified OpenAI launch post and system card plus TechCrunch, SiliconANGLE and The Register reporting; benchmarks, access controls and disclosures match the opened sources.",
+          "sourceChecks": [
+            {
+              "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+              "outcome": "read"
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-22T03:04:43.371Z",
+          "articleSlug": "gptcyber"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://exploitbench.ai/plus/"
+        ],
+        "isolatedAt": "2026-12-22T04:01:25.919Z"
+      }
     },
     "83874d0c17b07a6ea3ed": {
       "source": "The Defiant",
@@ -314921,7 +315098,7 @@
         "Unchained"
       ],
       "id": "b01062afd21be9c2b13f",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T16:45:59.000Z",
@@ -314975,7 +315152,8 @@
         }
       ],
       "reviewedAt": "2026-12-22T02:02:46.804Z",
-      "lastReviewedDay": "2026-12-22"
+      "lastReviewedDay": "2026-12-22",
+      "publishedAt": "2026-12-22T04:01:49.943Z"
     },
     "2fb05b1f2c748d910400": {
       "source": "The Defiant",
@@ -315018,7 +315196,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "85520200a6e70d4e0885",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T16:12:02.000Z",
@@ -315096,7 +315274,8 @@
         }
       ],
       "reviewedAt": "2026-12-22T03:07:49.829Z",
-      "lastReviewedDay": "2026-12-22"
+      "lastReviewedDay": "2026-12-22",
+      "publishedAt": "2026-12-22T04:01:49.943Z"
     },
     "f5445a25f0872e89b99d": {
       "source": "The Defiant",
@@ -315202,7 +315381,7 @@
         "The Defiant"
       ],
       "id": "ff608a2fd183b0de717d",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T13:51:00.000Z",
@@ -315252,7 +315431,8 @@
         }
       ],
       "reviewedAt": "2026-12-22T03:14:44.928Z",
-      "lastReviewedDay": "2026-12-22"
+      "lastReviewedDay": "2026-12-22",
+      "publishedAt": "2026-12-22T04:01:49.943Z"
     },
     "29888d6dbec49c406b21": {
       "source": "The Defiant",
@@ -315488,7 +315668,7 @@
         "The Defiant"
       ],
       "id": "e8e2349a9df5b6388a02",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T12:53:55.000Z",
@@ -315530,7 +315710,8 @@
         }
       ],
       "reviewedAt": "2026-12-22T02:18:00.351Z",
-      "lastReviewedDay": "2026-12-22"
+      "lastReviewedDay": "2026-12-22",
+      "publishedAt": "2026-12-22T04:01:49.943Z"
     },
     "c39e628dae7ea8a2873e": {
       "source": "The Defiant",
@@ -612669,7 +612850,7 @@
     "2026-12-22": {
       "day": "2026-12-22",
       "startedAt": "2026-12-22T01:57:14.044Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "163e07413bd3ea07a1cc",
         "757d01beafeaa270ec8c",
@@ -614508,7 +614689,7 @@
           ]
         },
         "b01062afd21be9c2b13f": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Bitmine's Dec. 21 release and matched holdings, staking, buyback and ranking figures across Cointelegraph, Decrypt and Unchained. Decrypt reported Lee confirmed to CoinDesk that weekly purchases end.",
           "sourceChecks": [
@@ -614534,10 +614715,11 @@
             }
           ],
           "reviewedAt": "2026-12-22T02:02:46.804Z",
-          "articleSlug": "bitminecap"
+          "articleSlug": "bitminecap",
+          "publishedAt": "2026-12-22T04:01:49.943Z"
         },
         "4135d46ddf9bbc5400c4": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified House passage on Dec. 21 from Rep. Levin's release and Cointelegraph, including quotes, the Khamenei market volume and gaming-group opposition. This is the House vote, a new event after the existing Senate-passage article.",
           "sourceChecks": [
@@ -614559,7 +614741,8 @@
             }
           ],
           "reviewedAt": "2026-12-22T02:06:08.505Z",
-          "articleSlug": "deathhouse"
+          "articleSlug": "deathhouse",
+          "publishedAt": "2026-12-22T04:01:49.943Z"
         },
         "e05a5f6b8dced1f259eb": {
           "status": "rejected",
@@ -614582,9 +614765,9 @@
           "reviewedAt": "2026-12-22T02:06:56.842Z"
         },
         "9cb0496eed950fe45d25": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified Kakao Pay release and independent reports from Reuters via CNA, Cointelegraph and Bitcoin.com on the Dec. 21 won stablecoin agreement; draft and compressed hero image are on disk. The Block and The Defiant returned 403 but accessible alternatives support all facts.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: kakaowon.md: template phrasing: unlock(?:ing)?; Source link unavailable: https://kakaopay.com/news/pr_detail?id=872&page=1. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://kakaopay.com/news/pr_detail?id=872&page=1",
@@ -614611,8 +614794,51 @@
               "outcome": "blocked"
             }
           ],
-          "reviewedAt": "2026-12-22T02:16:22.701Z",
-          "articleSlug": "kakaowon"
+          "reviewedAt": "2026-12-22T04:01:25.918Z",
+          "articleSlug": "kakaowon",
+          "retrySearches": [
+            "Repair and revalidate the preserved kakaowon draft against its original sources: kakaowon.md: template phrasing: unlock(?:ing)?; Source link unavailable: https://kakaopay.com/news/pr_detail?id=872&page=1"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified Kakao Pay release and independent reports from Reuters via CNA, Cointelegraph and Bitcoin.com on the Dec. 21 won stablecoin agreement; draft and compressed hero image are on disk. The Block and The Defiant returned 403 but accessible alternatives support all facts.",
+              "sourceChecks": [
+                {
+                  "url": "https://kakaopay.com/news/pr_detail?id=872&page=1",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.channelnewsasia.com/business/south-korea-kakao-pay-partners-coinbase-won-backed-stablecoin-initiative-6729001",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://news.bitcoin.com/market-updates/kakaopay-coinbase-won-stablecoin-korea/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+                  "outcome": "blocked"
+                },
+                {
+                  "url": "https://thedefiant.io/converge/tradfi-and-fintech/kakao-pay-and-coinbase-explore-a-won-stablecoin",
+                  "outcome": "blocked"
+                }
+              ],
+              "reviewedAt": "2026-12-22T02:16:22.701Z",
+              "articleSlug": "kakaowon"
+            },
+            "validationErrors": [
+              "kakaowon.md: template phrasing: unlock(?:ing)?",
+              "Source link unavailable: https://kakaopay.com/news/pr_detail?id=872&page=1"
+            ],
+            "isolatedAt": "2026-12-22T04:01:25.918Z"
+          }
         },
         "92c204bd1d022af6cacf": {
           "status": "rejected",
@@ -614631,7 +614857,7 @@
           "reviewedAt": "2026-12-22T02:16:49.712Z"
         },
         "e8e2349a9df5b6388a02": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read SFC circular 26EC88 and Cointelegraph report on the Dec. 21 withdrawal safeguards directive; 632-word draft and compressed hero image are on disk. The Block and The Defiant returned 403.",
           "sourceChecks": [
@@ -614653,10 +614879,11 @@
             }
           ],
           "reviewedAt": "2026-12-22T02:18:00.351Z",
-          "articleSlug": "hkbroker"
+          "articleSlug": "hkbroker",
+          "publishedAt": "2026-12-22T04:01:49.943Z"
         },
         "eed038d727fad1e1356b": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Casa disclosure, Cointelegraph and crypto.news reporting; drafted 675-word article, image compressed, formatting/quality audits and tsc clean, outbound links 200.",
           "sourceChecks": [
@@ -614674,7 +614901,8 @@
             }
           ],
           "reviewedAt": "2026-12-22T02:28:10.452Z",
-          "articleSlug": "casabreach"
+          "articleSlug": "casabreach",
+          "publishedAt": "2026-12-22T04:01:49.943Z"
         },
         "7ecfe5511eff2164bdcc": {
           "status": "rejected",
@@ -614743,7 +614971,7 @@
           "mergedInto": "b01062afd21be9c2b13f"
         },
         "e41e9ab64816f9acbea6": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Restored draft, corrected the Reinsdorf quotation to the exact wording in the Project Harmonia release, verified rating details across Cointelegraph and the Chainwire release, confirmed the Wikimedia NYSE photo credit, and passed quality/formatting audits.",
           "sourceChecks": [
@@ -614757,12 +614985,13 @@
             }
           ],
           "reviewedAt": "2026-12-22T02:48:31.419Z",
-          "articleSlug": "fundrating"
+          "articleSlug": "fundrating",
+          "publishedAt": "2026-12-22T04:01:49.943Z"
         },
         "57f4a70db409b4cd3c28": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read Glassnode dashboard (Cloudflare blocks curl GET, read via WebFetch), Crypto Briefing, Crypto Economy and ChainQuery. Verified 5.61M BTC/27.9% exposed, 1.56M 30-day drop, structural/reuse split, exchange moves and independent ChainQuery count. Draft 616 words, audits clean.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://quantum.glassnode.com/",
@@ -614785,11 +615014,49 @@
               "outcome": "blocked"
             }
           ],
-          "reviewedAt": "2026-12-22T02:52:18.914Z",
-          "articleSlug": "exposures"
+          "reviewedAt": "2026-12-22T04:01:25.918Z",
+          "articleSlug": "exposures",
+          "retrySearches": [
+            "Repair and revalidate the preserved exposures draft against its original sources: Source link HTTP 403: https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Read Glassnode dashboard (Cloudflare blocks curl GET, read via WebFetch), Crypto Briefing, Crypto Economy and ChainQuery. Verified 5.61M BTC/27.9% exposed, 1.56M 30-day drop, structural/reuse split, exchange moves and independent ChainQuery count. Draft 616 words, audits clean.",
+              "sourceChecks": [
+                {
+                  "url": "https://quantum.glassnode.com/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://crypto-economy.com/bitcoin-quantum-exposure-falls/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://chainquery.com/reports/quantum-exposure",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+                  "outcome": "blocked"
+                }
+              ],
+              "reviewedAt": "2026-12-22T02:52:18.914Z",
+              "articleSlug": "exposures"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/"
+            ],
+            "isolatedAt": "2026-12-22T04:01:25.919Z"
+          }
         },
         "81dc4dfa33f370b2df69": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph and The Daily Star reports; BeInCrypto returned 403. Verified Sonali/Rupali/BRAC restorations, Bangladesh Bank warning details and spokesperson comments. Draft 607 words, audits clean.",
           "sourceChecks": [
@@ -614807,10 +615074,11 @@
             }
           ],
           "reviewedAt": "2026-12-22T02:54:13.539Z",
-          "articleSlug": "bankrestore"
+          "articleSlug": "bankrestore",
+          "publishedAt": "2026-12-22T04:01:49.943Z"
         },
         "0981eb3b8ce8a56fb0f9": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph report and the ECB's published Handelsblatt interview (primary source). BeInCrypto and Reuters returned 403/401. Verified 90 vs 45 incidents, 40% third-party link, Arkéa figures and quotes. Draft 630 words, audits clean.",
           "sourceChecks": [
@@ -614832,12 +615100,13 @@
             }
           ],
           "reviewedAt": "2026-12-22T02:55:35.500Z",
-          "articleSlug": "ecbcyber"
+          "articleSlug": "ecbcyber",
+          "publishedAt": "2026-12-22T04:01:49.943Z"
         },
         "1c5ba176da9c88856796": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified the Dec. 21 SpaceX and Treasury releases plus CNBC, CBS and StockAnalysis reporting on the 9.2 million deposits, valuation, eligibility and Shotwell gift.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/; Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
@@ -614868,13 +615137,60 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-22T03:02:53.890Z",
-          "articleSlug": "spacexkids"
+          "reviewedAt": "2026-12-22T04:01:25.919Z",
+          "articleSlug": "spacexkids",
+          "retrySearches": [
+            "Repair and revalidate the preserved spacexkids draft against its original sources: Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/; Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified the Dec. 21 SpaceX and Treasury releases plus CNBC, CBS and StockAnalysis reporting on the 9.2 million deposits, valuation, eligibility and Shotwell gift.",
+              "sourceChecks": [
+                {
+                  "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/436461b",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://stockanalysis.com/news/spacex-shares-reach-trump-accounts/",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-22T03:02:53.890Z",
+              "articleSlug": "spacexkids"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+              "Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx"
+            ],
+            "isolatedAt": "2026-12-22T04:01:25.919Z"
+          }
         },
         "b084bcfdac7b4fb7c823": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified OpenAI launch post and system card plus TechCrunch, SiliconANGLE and The Register reporting; benchmarks, access controls and disclosures match the opened sources.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://exploitbench.ai/plus/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
@@ -614897,8 +615213,46 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-22T03:04:43.371Z",
-          "articleSlug": "gptcyber"
+          "reviewedAt": "2026-12-22T04:01:25.919Z",
+          "articleSlug": "gptcyber",
+          "retrySearches": [
+            "Repair and revalidate the preserved gptcyber draft against its original sources: Source link HTTP 403: https://exploitbench.ai/plus/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified OpenAI launch post and system card plus TechCrunch, SiliconANGLE and The Register reporting; benchmarks, access controls and disclosures match the opened sources.",
+              "sourceChecks": [
+                {
+                  "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-22T03:04:43.371Z",
+              "articleSlug": "gptcyber"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://exploitbench.ai/plus/"
+            ],
+            "isolatedAt": "2026-12-22T04:01:25.919Z"
+          }
         },
         "2340fbe1eaacde7a17ae": {
           "status": "rejected",
@@ -614913,7 +615267,7 @@
           "reviewedAt": "2026-12-22T03:04:59.186Z"
         },
         "85520200a6e70d4e0885": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Primary EC notice plus Nvidia announcement and independent coverage (TNW, heise, Stock Analysis); Defiant URLs Cloudflare-blocked. Article 617 words, image/audits/links verified.",
           "sourceChecks": [
@@ -614947,10 +615301,11 @@
             }
           ],
           "reviewedAt": "2026-12-22T03:07:49.829Z",
-          "articleSlug": "euhib"
+          "articleSlug": "euhib",
+          "publishedAt": "2026-12-22T04:01:49.943Z"
         },
         "ff608a2fd183b0de717d": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Aptos AIP-137 passage and execution against governance proposal 208, the AIP-137 specification, and Cointelegraph. Draft passes quality and formatting audits; all outbound links return 200.",
           "sourceChecks": [
@@ -614972,10 +615327,11 @@
             }
           ],
           "reviewedAt": "2026-12-22T03:14:44.928Z",
-          "articleSlug": "aptosquantum"
+          "articleSlug": "aptosquantum",
+          "publishedAt": "2026-12-22T04:01:49.943Z"
         },
         "a5f58ca70392b68146c6": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read SEC press release 2026-137 via direct download, FINRA expulsion release, and Wealth Management report. Draft passes quality and formatting audits; outbound links return 200 with checker UA.",
           "sourceChecks": [
@@ -614993,10 +615349,11 @@
             }
           ],
           "reviewedAt": "2026-12-22T03:16:35.924Z",
-          "articleSlug": "etffraud"
+          "articleSlug": "etffraud",
+          "publishedAt": "2026-12-22T04:01:49.943Z"
         },
         "bc0a5f36a337b85ce69c": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Unchained, Cointelegraph, and InvestmentNews reports on the Delaware Chancery ruling and related estate disputes. Draft passes quality and formatting audits; all links return 200.",
           "sourceChecks": [
@@ -615014,7 +615371,8 @@
             }
           ],
           "reviewedAt": "2026-12-22T03:17:37.315Z",
-          "articleSlug": "ondoruling"
+          "articleSlug": "ondoruling",
+          "publishedAt": "2026-12-22T04:01:49.943Z"
         }
       },
       "baselineSlugs": [
@@ -615674,14 +616032,186 @@
         "total": 130,
         "checkedAt": "2026-12-22T01:57:14.044Z"
       },
-      "validationErrors": [
-        "kakaowon.md: template phrasing: unlock(?:ing)?",
-        "Source link unavailable: https://kakaopay.com/news/pr_detail?id=872&page=1",
-        "Source link HTTP 403: https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/",
-        "Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
-        "Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
-        "Source link HTTP 403: https://exploitbench.ai/plus/"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-22T04:01:49.943Z",
+        "publishedIds": [
+          "a5f58ca70392b68146c6",
+          "bc0a5f36a337b85ce69c",
+          "eed038d727fad1e1356b",
+          "4135d46ddf9bbc5400c4",
+          "e41e9ab64816f9acbea6",
+          "81dc4dfa33f370b2df69",
+          "0981eb3b8ce8a56fb0f9",
+          "b01062afd21be9c2b13f",
+          "85520200a6e70d4e0885",
+          "ff608a2fd183b0de717d",
+          "e8e2349a9df5b6388a02"
+        ],
+        "articleSlugs": [
+          "etffraud",
+          "ondoruling",
+          "casabreach",
+          "deathhouse",
+          "fundrating",
+          "bankrestore",
+          "ecbcyber",
+          "bitminecap",
+          "euhib",
+          "aptosquantum",
+          "hkbroker"
+        ],
+        "pendingIds": [
+          "7b631faecfcb2c91668f",
+          "f69701b2e741f6a16305",
+          "76b074da5d9f2136f534",
+          "7f0645f7860e1cba21f2",
+          "f8c728d4db02d020e809",
+          "7337d2065bc23cdd49b2",
+          "3b785ed749051384e778",
+          "ad1b688bc03808c61d92",
+          "70f88d7a82ca0ee4a2f1",
+          "be44dec1a17870dd7044",
+          "3f3441fe3497246a0635",
+          "6bda83b6fd1ee219b745",
+          "cea7f57e42ad66e73263",
+          "505a32aa77ea4655e2ed",
+          "4a8f51c0f9cbfdbf2f46",
+          "26aea1dfd3adc8ba9eb8",
+          "e23e2f03151362bd1ac4",
+          "53b204e6068b9cfbe01d",
+          "1aa14b3a6c68a5bed459",
+          "0aba925f1a4652872abc",
+          "acd03e6e91fd26a74915",
+          "d0895594b92703d160f3",
+          "c64a926f0559dbc41495",
+          "154ea28cb8ea142a7eea",
+          "3f582e6c2248e615526e",
+          "b2b8ac882084972823dc",
+          "7e172f31fead65d07aa3",
+          "f1ec49edaa8968844c0b",
+          "1b8f6e30194c1f3ef267",
+          "3952919be6900a415444",
+          "4e0a937337a5b8a5007a",
+          "1586d11c5ac228d8ca7a",
+          "3ee5601bcc8d41475daf",
+          "347e5c14a7707d476efd",
+          "dce188217698272572fe",
+          "fd397c03968e5e512a13",
+          "29b860748055537a6837",
+          "0129b71bf8e2b2b2bf74",
+          "c8d51a8b92dc74e76d56",
+          "af71fb9f8648d7b68398",
+          "c073baed54d3dd1c2ab9",
+          "1b16213d170e14a6404d",
+          "ba1dc3c42cebc50e9428",
+          "9cb0496eed950fe45d25",
+          "bf7fe557bc5c01e0c901",
+          "dc695dc77ba293afcc0c",
+          "9ca52aecd1eef1174386",
+          "6e3157235f29ebdea10c",
+          "f754d3ef8ec68dd0bb8c",
+          "279d6889f1b4aa643e7e",
+          "57f4a70db409b4cd3c28",
+          "f7ce43795dd8d98d27d2",
+          "5b68f8ce116354bb0657",
+          "4bbc94dc6eef2edd9efb",
+          "cf129d9e00e8d68b0016",
+          "d3242de39146469772ad",
+          "1c5ba176da9c88856796",
+          "63e385c1ee48ea0616fc",
+          "4437eade10b12a4199fe",
+          "b084bcfdac7b4fb7c823",
+          "83874d0c17b07a6ea3ed",
+          "2037087285eefc04743a",
+          "0a5221c3b527caf54767",
+          "de218434303d0dfb4556",
+          "31c4b7e48e2f119ce905",
+          "42fd4f521b3f90fd8ed4",
+          "6633da8cbe02085b387c",
+          "c703c7eda98de70fcff6",
+          "d90e60dca85d3903a7cc",
+          "ca02b6438fc185b57537",
+          "fa9c214360a80fbc810d",
+          "6d66db32c3f97326fe24",
+          "d845d78f25b891259bbb",
+          "2fb05b1f2c748d910400",
+          "f5445a25f0872e89b99d",
+          "ad55a9966f171ed90a4e",
+          "162ecf3c4c8b7e819aa9",
+          "29888d6dbec49c406b21",
+          "58a8839728c7860fce47",
+          "1c61dd5bb9ae5e3cb5c3",
+          "151421bacd6239bd11cc",
+          "71ab7f2456c568106a23",
+          "ae2ed6be03dbf9e26fad",
+          "55df87f57dbf3209b82c",
+          "93bc2d4e9adae49c3db6",
+          "c39e628dae7ea8a2873e",
+          "a7a079f67b1933c8a4b4",
+          "9cc8f6b72d37700d1ded",
+          "a185bfa2a8b3f66d7ef2",
+          "d60d5bc9d454f57ed805",
+          "2d23a48e8c297a408ae2",
+          "20bc1dfb2d909702281e",
+          "6242444584475e61e881",
+          "792e5f08c908f717c03b",
+          "70b190a11bf1c8815f79",
+          "07fdc49c54f1d7891923",
+          "b4acfa19e1d88c225e80",
+          "0d0b075123a5d3d009db",
+          "e60a09eaedd941dc0bd6",
+          "417506bce535f4edc5be",
+          "63e9b13ec380c336ed41",
+          "a3aeb2083142ba6b26b6",
+          "017d9fc859860fed67dd",
+          "a67004d5f3bbfbf578d9",
+          "2ef60b921d524f1ff34d",
+          "dc8cc202327c3ea82a1f",
+          "b7a6c6ef3e8c0e6bf2c9",
+          "c441a45f22c59fbe6c3a",
+          "fb3507d9d76a001d7fa0",
+          "da65336c431345b187f8",
+          "be37dbeb0eaeaa4c685c",
+          "e637a0f398a89d612ac4",
+          "49de7472440f69005aa6",
+          "04da4e05fb67eaef2055",
+          "ec83bde1c8b55aba1c93",
+          "bec75ecf20284003549a",
+          "e84167414393167eace5",
+          "0ef4ab825f405a9167af",
+          "98a28f95d5088c1dbb03",
+          "6ca65d9a8ffb5a9d4470",
+          "e982a59431aef0b1792a",
+          "4f583edcef96a36dd25c",
+          "68b3561cd10c54432646",
+          "34f5857916e7192fec86",
+          "168c020c5c850325f87f",
+          "fa0d5aa040a9458f1676",
+          "960bb42f74eb7711b39f",
+          "3c59eda9b5ec9de07671",
+          "10fa27d5f9a4515baad7",
+          "a75eebb5ddb12bb89587",
+          "4031e7d3917a8d659383",
+          "e29d6b2cd93be38ab52b",
+          "7b48eab7e0f176e6749c",
+          "e337f6f7bbb6e75fb727",
+          "632fab1e8a2db43df5f7",
+          "fec29f02d7de4017e139",
+          "a00fe01cf535e8244fc2",
+          "3656e8fec1b3325de73a",
+          "c1dbb5f289cf213e3941",
+          "aaf3bd58b6d37dea102c",
+          "92edd903145ef5ecaca9",
+          "a07f6d0f3d04d5188b44",
+          "3dc1d208cdafa44179c5",
+          "d30aaa33bb94c036b615",
+          "a886068c27d04c75abaf",
+          "bde3854aabddc769b920",
+          "41506e33b6fad21736f8"
+        ]
+      }
     }
   }
 }
