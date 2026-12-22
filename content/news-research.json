@@ -314878,9 +314878,9 @@
         "The Defiant"
       ],
       "id": "e8e2349a9df5b6388a02",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T12:53:55.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
       "articleSlug": "hkbroker",
@@ -314898,7 +314898,29 @@
         "updatedAt": "2026-12-22T02:17:13.962Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read SFC circular 26EC88 and Cointelegraph report on the Dec. 21 withdrawal safeguards directive; 632-word draft and compressed hero image are on disk. The Block and The Defiant returned 403.",
+      "sourceChecks": [
+        {
+          "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC88",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/converge/regulation/hong-kong-tightens-rules-on-crypto-broker-withdrawals",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:18:00.351Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "c39e628dae7ea8a2873e": {
       "source": "The Defiant",
@@ -613997,6 +614019,31 @@
             }
           ],
           "reviewedAt": "2026-12-22T02:16:49.712Z"
+        },
+        "e8e2349a9df5b6388a02": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read SFC circular 26EC88 and Cointelegraph report on the Dec. 21 withdrawal safeguards directive; 632-word draft and compressed hero image are on disk. The Block and The Defiant returned 403.",
+          "sourceChecks": [
+            {
+              "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC88",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/converge/regulation/hong-kong-tightens-rules-on-crypto-broker-withdrawals",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:18:00.351Z",
+          "articleSlug": "hkbroker"
         }
       },
       "baselineSlugs": [
