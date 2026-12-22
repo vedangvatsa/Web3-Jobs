@@ -185,6 +185,9 @@
   "https://techxplore.com/news/2026-12-openai-partners-advanced-ai-unavailable.html",
   "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
   "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+  "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+  "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+  "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -557,6 +560,12 @@
   "Around 9,100 malicious skills trick AI agents into installing malware",
   "Anthropic filters training data critical of the company",
   "Anthropic filters out select training data that could turn Claude against the company",
+  "Anthropic AI agents conduct half of company research",
+  "Anthropic says AI agents now handle roughly half of its AI research work",
+  "Google DeepMind researcher resigns over AI safety risks",
+  "Another AI employee leaves Google over frontier pacing concerns",
+  "AI Models Query Consciousness Despite Lacking Feelings",
+  "AI agents are asking questions about their consciousness",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -742,5 +751,8 @@
   "fp:225m|ant|chip|desert|develop|devic|faster|lab|laptop|mobil",
   "fp:access|advanc|early|general|giv|grant|offer|openai|partner|program",
   "fp:100|around9|computer|design|discovered9|hacker|install|malicious|malwar|password",
-  "fp:against|anthropic|critical|filter|futur|generat|intend|manipulat|out|researcher"
+  "fp:against|anthropic|critical|filter|futur|generat|intend|manipulat|out|researcher",
+  "fp:anthropic|cod|conduct|delay|fold|half|handl|increased150|lab|major",
+  "fp:another|concern|employe|frontier|googl|google|government|interpretability|intervention|lab",
+  "fp:although|are|ask|awareness|can|consciousness|conversation|despit|emotion|feel"
 ]
