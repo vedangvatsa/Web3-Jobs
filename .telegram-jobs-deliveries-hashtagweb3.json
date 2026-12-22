@@ -12437,7 +12437,7 @@
     "sentAt": "2026-12-22T14:53:35.776Z"
   },
   "59a0e91a-0c63-44ea-86d3-6db8b2924323": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-22T21:07:55.775Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -12551,6 +12551,8 @@
       }
     ],
     "message": "- Helius is hiring <a href=\"https://hashtagweb3.com/fs44?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Full Stack Engineer, Data Platform</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/pm737?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">KYB Product Manager</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/ops324?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Success Systems</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/infra132?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Infrastructure Operations Intern</a>\n- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/mgr615?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Demand Generation Manager</a>",
-    "slotKey": "2026-12-22:evening"
+    "slotKey": "2026-12-22:evening",
+    "messageId": 156848,
+    "sentAt": "2026-12-22T21:07:59.343Z"
   }
 }
