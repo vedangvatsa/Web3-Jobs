@@ -8,7 +8,7 @@
     "afternoon": "2026-12-06",
     "evening": "2026-10-31"
   },
-  "deployed": "2026-12-21",
+  "deployed": "2026-12-22",
   "ingested": "2026-12-21",
   "dailyDeployments": {
     "2026-10-23": [
@@ -2272,12 +2272,14 @@
           "aptosquantum",
           "hkbroker"
         ],
-        "phase": "rolling-out",
+        "phase": "succeeded",
         "startedAt": "2026-12-22T04:03:23.557Z",
         "buildId": "daily-20261222-50947287154-1",
         "rolloutId": "daily-20261222-50947287154-1",
         "buildState": "READY",
-        "observedAt": "2026-12-22T04:17:22.089Z"
+        "observedAt": "2026-12-22T04:17:57.215Z",
+        "rolloutState": "SUCCEEDED",
+        "confirmedAt": "2026-12-22T04:17:57.215Z"
       }
     ]
   }
