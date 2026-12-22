@@ -2829,5 +2829,36 @@
     "slotKey": "2026-12-22:afternoon",
     "messageId": 65912,
     "sentAt": "2026-12-22T14:55:40.151Z"
+  },
+  "db3d5eb8-becf-480a-aa9e-6d2f6743be21": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T21:12:10.799Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Particula issues risk ratings for 12 Solana tokenized funds",
+        "summary": "BlackRock, VanEck, and Wellington funds received AAA ratings, while all twelve evaluated products scored BBB+ or higher.",
+        "link": "https://hashtagweb3.com/fundrating?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Particula rates 12 tokenized funds in Project Harmonia"
+      },
+      {
+        "index": -1,
+        "headline": "SEC charges two firms in $68 million ETF fraud",
+        "summary": "Regulators allege executives hid trading costs using crypto, casino chips, and sports memorabilia.",
+        "link": "https://hashtagweb3.com/etffraud?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SEC charges Broad Street and SRN Advisors in $68 million ETF fraud"
+      },
+      {
+        "index": -1,
+        "headline": "Trump Media pays $25 million following bitcoin margin call",
+        "summary": "The company sent funds to Blockchain.com after its $200 million loan collateral fell below a required price index.",
+        "link": "https://hashtagweb3.com/trumpcollateral?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Trump Media transfers $25 million after margin call on Blockchain.com bitcoin loan"
+      }
+    ],
+    "slotKey": "2026-12-22:evening"
   }
 }
