@@ -314938,7 +314938,47 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T16:12:02.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "articleSlug": "euhib",
+      "draftProgress": {
+        "id": "85520200a6e70d4e0885",
+        "day": "2026-12-22",
+        "articleSlug": "euhib",
+        "note": "EC notice MEX/26/2893 read; Nvidia blog, TNW, heise, Stock Analysis opened; draft 617 words with image/audits.",
+        "sourceChecks": [
+          {
+            "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893",
+            "outcome": "read"
+          },
+          {
+            "url": "https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.heise.de/en/news/Competition-EU-reviews-Nvidia-s-multibillion-dollar-Hugging-Face-deal-11568587.html",
+            "outcome": "read"
+          },
+          {
+            "url": "https://stockanalysis.com/news/eu-to-review-nvidia-hugging-face-deal/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://thedefiant.io/frontier/regulation/eu-to-review-nvidia-s-12-9-billion-hugging-face-deal",
+            "outcome": "blocked"
+          },
+          {
+            "url": "https://thedefiant.io/frontier/regulation/warren-urges-doj-to-scrutinize-nvidia-s-hugging-face-deal",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-22T03:07:41.314Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "f5445a25f0872e89b99d": {
       "source": "The Defiant",
