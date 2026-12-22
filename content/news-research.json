@@ -314882,7 +314882,23 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T12:53:55.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "articleSlug": "hkbroker",
+      "draftProgress": {
+        "id": "e8e2349a9df5b6388a02",
+        "day": "2026-12-22",
+        "articleSlug": "hkbroker",
+        "note": "Read Cointelegraph and SFC circular 26EC88 text; drafting broker withdrawal safeguards story.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-22T02:17:13.962Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "c39e628dae7ea8a2873e": {
       "source": "The Defiant",
