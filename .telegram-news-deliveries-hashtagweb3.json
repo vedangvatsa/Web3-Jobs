@@ -3390,5 +3390,36 @@
     "slotKey": "2026-12-21:evening",
     "messageId": 156837,
     "sentAt": "2026-12-21T20:23:29.170Z"
+  },
+  "416459ec-d389-4165-9665-095dd740a15a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T05:13:13.477Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bangladesh banks restore online services following cyberattack warnings",
+        "summary": "Financial institutions resumed digital operations on December 21, though some banks maintained temporary transaction limits.",
+        "link": "https://hashtagweb3.com/bankrestore?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bangladesh banks begin restoring online services after cyber scare"
+      },
+      {
+        "index": -1,
+        "headline": "Bitmine stops weekly ether buys after reaching 5% supply",
+        "summary": "The firm held 6,115,953 ether on December 20 following 76 consecutive weeks of accumulation.",
+        "link": "https://hashtagweb3.com/bitminecap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitmine reaches 5% of ether supply as Tom Lee ends weekly buys"
+      },
+      {
+        "index": -1,
+        "headline": "Delaware Court Validates Kathleen Allman as Ondo Finance CEO",
+        "summary": "Ian De Bode remains acting chief executive as the estate prepares for a February tax deadline.",
+        "link": "https://hashtagweb3.com/ondoruling?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Delaware court backs Kathleen Allman as Ondo CEO as estate faces tax bill"
+      }
+    ],
+    "slotKey": "2026-12-22:morning"
   }
 }
