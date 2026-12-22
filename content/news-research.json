@@ -312241,9 +312241,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "bc0a5f36a337b85ce69c",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T12:45:27.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
       "articleSlug": "ondoruling",
@@ -312269,7 +312269,25 @@
         "updatedAt": "2026-12-22T03:16:53.088Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Unchained, Cointelegraph, and InvestmentNews reports on the Delaware Chancery ruling and related estate disputes. Draft passes quality and formatting audits; all links return 200.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/court-says-ondo-founders-mother-properly-took-ceo-role-as-estate-faces-february-tax-bill/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.investmentnews.com/alternatives/crypto-founders-death-leaves-11b-estate-in-legal-limbo/269570",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-22T03:17:37.315Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "be44dec1a17870dd7044": {
       "source": "CryptoSlate",
@@ -614976,6 +614994,27 @@
           ],
           "reviewedAt": "2026-12-22T03:16:35.924Z",
           "articleSlug": "etffraud"
+        },
+        "bc0a5f36a337b85ce69c": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Unchained, Cointelegraph, and InvestmentNews reports on the Delaware Chancery ruling and related estate disputes. Draft passes quality and formatting audits; all links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/court-says-ondo-founders-mother-properly-took-ceo-role-as-estate-faces-february-tax-bill/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.investmentnews.com/alternatives/crypto-founders-death-leaves-11b-estate-in-legal-limbo/269570",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-22T03:17:37.315Z",
+          "articleSlug": "ondoruling"
         }
       },
       "baselineSlugs": [
