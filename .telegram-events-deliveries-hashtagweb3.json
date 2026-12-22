@@ -3836,5 +3836,50 @@
     "slotKey": "2026-12-22:afternoon",
     "messageId": 156844,
     "sentAt": "2026-12-22T14:53:08.380Z"
+  },
+  "2533f256-82f2-4ba7-a469-7ef470c68c58": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T21:07:53.794Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-token2049-dubai-2027",
+        "slug": "token20491",
+        "name": "TOKEN2049 Dubai 2027",
+        "startDate": "2027-04-21",
+        "keys": [
+          "premier-token2049-dubai-2027",
+          "token2049-dubai",
+          "page:token20491:2027-04-21",
+          "event:token2049dubai2027:2027-04-21:dubai"
+        ]
+      },
+      {
+        "id": "premier-mexico-finance-fintech-summit",
+        "slug": "mexico-finance-fintech-summit-mexico-city",
+        "name": "Mexico Finance and Fintech Summit 2027",
+        "startDate": "2027-04-21T08:00:00.000Z",
+        "keys": [
+          "premier-mexico-finance-fintech-summit",
+          "page:mexico-finance-fintech-summit-mexico-city:2027-04-21",
+          "url:mexicobusiness.events/finance/2027/04:2027-04-21",
+          "event:mexicofinanceandfintechsummit2027:2027-04-21:mexico city"
+        ]
+      },
+      {
+        "id": "premier-money-expo-abu-dhabi",
+        "slug": "money-expo-abu-dhabi-2027",
+        "name": "Money Expo Abu Dhabi 2027",
+        "startDate": "2027-04-21T09:00:00.000Z",
+        "keys": [
+          "premier-money-expo-abu-dhabi",
+          "page:money-expo-abu-dhabi-2027:2027-04-21",
+          "url:moneyexpoglobal.com/abudhabi/en:2027-04-21",
+          "event:moneyexpoabudhabi2027:2027-04-21:abu dhabi"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-22:evening"
   }
 }
