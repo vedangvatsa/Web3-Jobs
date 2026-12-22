@@ -314303,9 +314303,9 @@
         "Unchained"
       ],
       "id": "b01062afd21be9c2b13f",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T16:45:59.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
       "articleSlug": "bitminecap",
@@ -314331,7 +314331,33 @@
         "updatedAt": "2026-12-22T01:58:17.298Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Bitmine's Dec. 21 release and matched holdings, staking, buyback and ranking figures across Cointelegraph, Decrypt and Unchained. Decrypt reported Lee confirmed to CoinDesk that weekly purchases end.",
+      "sourceChecks": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-116-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-8-billion-302972652.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/bitmine-crosses-5-of-eth-supply-as-price-gains-outpace-its-weekly-buying/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:02:46.804Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "2fb05b1f2c748d910400": {
       "source": "The Defiant",
@@ -613704,6 +613730,35 @@
             "Find independent reporting confirming the event in: Experts are Not Optimistic About Gold Price in 2027. Here’s Why",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "b01062afd21be9c2b13f": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Bitmine's Dec. 21 release and matched holdings, staking, buyback and ranking figures across Cointelegraph, Decrypt and Unchained. Decrypt reported Lee confirmed to CoinDesk that weekly purchases end.",
+          "sourceChecks": [
+            {
+              "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-116-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-8-billion-302972652.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/bitmine-crosses-5-of-eth-supply-as-price-gains-outpace-its-weekly-buying/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:02:46.804Z",
+          "articleSlug": "bitminecap"
         }
       },
       "baselineSlugs": [
