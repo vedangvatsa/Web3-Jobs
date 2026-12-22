@@ -314135,7 +314135,27 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T23:08:15.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "articleSlug": "ecbcyber",
+      "draftProgress": {
+        "id": "0981eb3b8ce8a56fb0f9",
+        "day": "2026-12-22",
+        "articleSlug": "ecbcyber",
+        "note": "Read Cointelegraph report; fetching ECB interview and Reuters for corroboration. BeInCrypto 403.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
+            "outcome": "read"
+          },
+          {
+            "url": "https://beincrypto.com/ecb-ai-cyberattacks-european-banks/",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-22T02:54:24.547Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "cf129d9e00e8d68b0016": {
       "source": "The Defiant",
