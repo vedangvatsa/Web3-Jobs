@@ -312358,9 +312358,9 @@
         "The Defiant"
       ],
       "id": "eed038d727fad1e1356b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T00:25:54.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
       "articleSlug": "casabreach",
@@ -312386,7 +312386,25 @@
         "updatedAt": "2026-12-22T02:19:06.158Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Casa disclosure, Cointelegraph and crypto.news reporting; drafted 675-word article, image compressed, formatting/quality audits and tsc clean, outbound links 200.",
+      "sourceChecks": [
+        {
+          "url": "https://blog.casa.io/december-2026-data-incident",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/casa-bitcoin-customer-data-breach/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:28:10.452Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "505a32aa77ea4655e2ed": {
       "source": "The Block",
@@ -614068,6 +614086,27 @@
           ],
           "reviewedAt": "2026-12-22T02:18:00.351Z",
           "articleSlug": "hkbroker"
+        },
+        "eed038d727fad1e1356b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Casa disclosure, Cointelegraph and crypto.news reporting; drafted 675-word article, image compressed, formatting/quality audits and tsc clean, outbound links 200.",
+          "sourceChecks": [
+            {
+              "url": "https://blog.casa.io/december-2026-data-incident",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/casa-bitcoin-customer-data-breach/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:28:10.452Z",
+          "articleSlug": "casabreach"
         }
       },
       "baselineSlugs": [
