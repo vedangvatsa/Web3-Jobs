@@ -314288,9 +314288,9 @@
         "The Defiant"
       ],
       "id": "1c5ba176da9c88856796",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T21:50:48.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
       "articleSlug": "spacexkids",
@@ -314324,7 +314324,41 @@
         "updatedAt": "2026-12-22T02:57:12.199Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 21 SpaceX and Treasury releases plus CNBC, CBS and StockAnalysis reporting on the 9.2 million deposits, valuation, eligibility and Shotwell gift.",
+      "sourceChecks": [
+        {
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+          "outcome": "read"
+        },
+        {
+          "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/436461b",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://stockanalysis.com/news/spacex-shares-reach-trump-accounts/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-22T03:02:53.890Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "63e385c1ee48ea0616fc": {
       "source": "Cointelegraph",
@@ -614531,6 +614565,43 @@
           ],
           "reviewedAt": "2026-12-22T02:55:35.500Z",
           "articleSlug": "ecbcyber"
+        },
+        "1c5ba176da9c88856796": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 21 SpaceX and Treasury releases plus CNBC, CBS and StockAnalysis reporting on the 9.2 million deposits, valuation, eligibility and Shotwell gift.",
+          "sourceChecks": [
+            {
+              "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+              "outcome": "read"
+            },
+            {
+              "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/436461b",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://stockanalysis.com/news/spacex-shares-reach-trump-accounts/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-22T03:02:53.890Z",
+          "articleSlug": "spacexkids"
         }
       },
       "baselineSlugs": [
