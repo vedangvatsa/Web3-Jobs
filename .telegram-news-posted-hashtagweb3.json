@@ -309,6 +309,9 @@
   "https://hashtagweb3.com/bankrestore?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bitminecap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/ondoruling?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/ecbcyber?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/euhib?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/hkbroker?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -927,6 +930,11 @@
   "Bitmine reaches 5% of ether supply as Tom Lee ends weekly buys",
   "Delaware Court Validates Kathleen Allman as Ondo Finance CEO",
   "Delaware court backs Kathleen Allman as Ondo CEO as estate faces tax bill",
+  "ECB reports bank cyber incidents doubled to 90 in 2026",
+  "EU Regulators Review Nvidia's $12.93 Billion Hugging Face Acquisition",
+  "EU takes over review of Nvidia's $12.93 billion Hugging Face deal",
+  "Hong Kong Orders Crypto Brokers to Secure Withdrawal Systems",
+  "Hong Kong tells crypto brokers to fix withdrawal controls or stop service",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1236,5 +1244,8 @@
   "fp:actions43|answered51|codex|correctly|decision|half|identifi|internal|major|openai",
   "fp:bangladesh|bank|begin|cyber|cyberattack|december21|digital|financial|follow|institution",
   "fp:115|953|accumulation|bitmin|buy|consecutiv|december20|end|ether|firm",
-  "fp:act|allman|back|bill|bod|ceo|chief|court|deadlin|delawar"
+  "fp:act|allman|back|bill|bod|ceo|chief|court|deadlin|delawar",
+  "fp:asset|bank|cyber|difficult|doubl|ecb|in2026|incident|money|official",
+  "fp:1293b|acquisition|approv|assess|commission|european|fac|hugg|member|merger",
+  "fp:broker|control|directiv|fix|follow|four|hong|incident|kong|order"
 ]
