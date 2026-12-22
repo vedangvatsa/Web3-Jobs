@@ -22619,5 +22619,123 @@
     "slotKey": "2026-12-22:afternoon",
     "messageId": 284,
     "sentAt": "2026-12-22T14:53:26.682Z"
+  },
+  "5421e17c-d377-41b2-a855-dc96371b422c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T21:07:43.290Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "43177d8e-3103-44e3-bb09-a3e15202b08a",
+          "title": "Social Media and Content Lead",
+          "company": "Paxos",
+          "link": "https://jobs.ashbyhq.com/paxos/43177d8e-3103-44e3-bb09-a3e15202b08a",
+          "date": "2026-12-02T22:22:52.405+00:00",
+          "source": "Ashby: Paxos [Paxos]",
+          "location": "Remote - United States",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Marketing & Communications",
+          "active": true,
+          "dateVerified": true,
+          "slug": "smc"
+        },
+        "key": "43177d8e-3103-44e3-bb09-a3e15202b08a",
+        "slug": "smc",
+        "url": "https://hashtagweb3.com/smc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Paxos",
+        "title": "Social Media and Content Lead"
+      },
+      {
+        "snapshot": {
+          "id": "3472d260-da0b-498c-903a-e231ba57f50b",
+          "title": "Head of Engineering, Ardence",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/3472d260-da0b-498c-903a-e231ba57f50b",
+          "date": "2026-12-15T15:17:20.691+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Hybrid (San Francisco, CA)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "R&D",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1291"
+        },
+        "key": "3472d260-da0b-498c-903a-e231ba57f50b",
+        "slug": "eng1291",
+        "url": "https://hashtagweb3.com/eng1291?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Head of Engineering"
+      },
+      {
+        "snapshot": {
+          "id": "8239314003",
+          "title": "Senior Compliance Manager (FCC Risk Assessment, RCSA & Compliance Control Inventory)",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8239314003",
+          "date": "2026-12-18T19:10:19-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "San Jose, CA",
+          "department": "Audit-Risk-Compliance Center",
+          "active": true,
+          "salary": "$171k – $215k/yr",
+          "dateVerified": true,
+          "slug": "cmp433"
+        },
+        "key": "8239314003",
+        "slug": "cmp433",
+        "url": "https://hashtagweb3.com/cmp433?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Senior Compliance Manager"
+      },
+      {
+        "snapshot": {
+          "id": "085e48b9-793b-4d35-840f-bd3f36640648",
+          "title": "Organic Growth Lead, International",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/085e48b9-793b-4d35-840f-bd3f36640648",
+          "date": "2026-12-19T06:52:51.685+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "London, UK",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt340"
+        },
+        "key": "085e48b9-793b-4d35-840f-bd3f36640648",
+        "slug": "mkt340",
+        "url": "https://hashtagweb3.com/mkt340?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Organic Growth Lead"
+      },
+      {
+        "snapshot": {
+          "id": "8473947",
+          "title": "Next Generation Technology Fellowship (PhD)",
+          "company": "Capco",
+          "link": "https://job-boards.greenhouse.io/capco/jobs/8473947",
+          "date": "2026-12-10T14:06:23-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Capco [capco]",
+          "location": "UK - London",
+          "department": "Tech & Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ngtf"
+        },
+        "key": "8473947",
+        "slug": "ngtf",
+        "url": "https://hashtagweb3.com/ngtf?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Capco",
+        "title": "Next Generation Technology Fellowship"
+      }
+    ],
+    "message": "- Paxos is hiring <a href=\"https://hashtagweb3.com/smc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Social Media and Content Lead</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/eng1291?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Engineering</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/cmp433?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Compliance Manager</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/mkt340?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Organic Growth Lead</a>\n- Capco is hiring <a href=\"https://hashtagweb3.com/ngtf?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Next Generation Technology Fellowship</a>",
+    "slotKey": "2026-12-22:evening"
   }
 }
