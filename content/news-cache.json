@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-21T20:22:26.207Z",
+  "generatedAt": "2026-12-22T01:45:23.527Z",
   "items": [
+    {
+      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 00:25:54 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and ad...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 23:08:15 +0000",
+      "creator": "Isabelle Castro",
+      "contentSnippet": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+      "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+      "pubDate": "Mon, 21 Dec 2026 21:46:39 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
+      "source": "The Block"
+    },
+    {
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+      "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 20:38:35 +0000",
+      "creator": "Isabelle Castro",
+      "contentSnippet": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+      "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+      "pubDate": "Mon, 21 Dec 2026 20:34:32 +0000",
+      "creator": "Krisztian Sandor",
+      "contentSnippet": "The SEC's overhaul could make it easier for onchain markets to compete with traditional platforms.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
+      "link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+      "pubDate": "Mon, 21 Dec 2026 20:33:31 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
+      "source": "The Block"
+    },
     {
       "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
       "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -34,16 +82,8 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "SEC Charges Broad Street Capital Markets and SRN Advisors in $68M Fraud",
-      "link": "https://blockchain.news/news/sec-charges-broad-street-srn-advisors-68m-fraud",
-      "pubDate": "Mon, 21 Dec 2026 18:06:08 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "The SEC has charged Broad Street Capital Markets, SRN Advisors, and key executives in a $68 million fraud scheme involving ETFs and undisclosed broker...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Mon, 21 Dec 2026 17:42:56 +0000",
       "creator": "Jona Jaupi",
       "contentSnippet": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
@@ -64,14 +104,6 @@
       "creator": "Yogita Khatri",
       "contentSnippet": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.",
       "source": "The Block"
-    },
-    {
-      "title": "Coinbase Cutting Ties With Third-Party Identity Platform After Vendor Data Breach Hits Customer Info",
-      "link": "https://dailyhodl.com/2026/12/21/coinbase-cutting-ties-with-third-party-identity-platform-after-vendor-data-breach-hits-customer-info/",
-      "pubDate": "Mon, 21 Dec 2026 17:03:21 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Coinbase has terminated its relationship with third-party identity verification provider Au10tix following a security incident limited to the vendor's...",
-      "source": "Daily Hodl"
     },
     {
       "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
@@ -354,22 +386,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
-      "creator": "Krisztian Sandor",
-      "contentSnippet": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion port...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-      "pubDate": "Sat, 19 Dec 2026 12:39:00 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
-      "source": "Coindesk"
-    },
-    {
       "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
       "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
       "pubDate": "Fri, 18 Dec 2026 22:09:09 +0000",
@@ -402,14 +418,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-      "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-      "pubDate": "Fri, 18 Dec 2026 21:16:29 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
-      "source": "The Block"
-    },
-    {
       "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
       "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 18 Dec 2026 21:09:22 +0000",
@@ -426,28 +434,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
-      "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
-      "pubDate": "Fri, 18 Dec 2026 20:48:09 +0000",
-      "creator": "Sarah Wynn",
-      "contentSnippet": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.",
-      "source": "The Block"
-    },
-    {
       "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
       "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
       "pubDate": "Fri, 18 Dec 2026 19:36:02 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 18 Dec 2026 17:40:44 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-      "source": "Cointelegraph"
     },
     {
       "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
@@ -464,22 +456,6 @@
       "creator": "Agent",
       "contentSnippet": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 18 Dec 2026 12:00:07 +0000",
-      "creator": "Yohan Yun",
-      "contentSnippet": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "OKX credits regulated derivatives for its European volume surge",
-      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 18 Dec 2026 11:03:17 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
