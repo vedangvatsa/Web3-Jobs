@@ -315122,7 +315122,31 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T13:51:00.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "articleSlug": "aptosquantum",
+      "draftProgress": {
+        "id": "ff608a2fd183b0de717d",
+        "day": "2026-12-22",
+        "articleSlug": "aptosquantum",
+        "note": "Read Cointelegraph, Aptos governance proposal 208, AIP-137 spec and discussion. Verifying image and drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support",
+            "outcome": "read"
+          },
+          {
+            "url": "https://governance.aptosfoundation.org/proposal/208",
+            "outcome": "read"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/aptos-foundation/AIPs/main/aips/aip-137-post-quantum-aptos-accounts-via-slh-dsa-sha2-128s.md",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-22T03:09:35.659Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "29888d6dbec49c406b21": {
       "source": "The Defiant",
@@ -615480,7 +615504,10 @@
       "validationErrors": [
         "kakaowon.md: template phrasing: unlock(?:ing)?",
         "Source link unavailable: https://kakaopay.com/news/pr_detail?id=872&page=1",
-        "Source link HTTP 403: https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/"
+        "Source link HTTP 403: https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/",
+        "Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+        "Source link HTTP 403: https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+        "Source link HTTP 403: https://exploitbench.ai/plus/"
       ]
     }
   }
