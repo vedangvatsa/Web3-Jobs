@@ -3789,5 +3789,50 @@
     "slotKey": "2026-12-22:morning",
     "messageId": 156838,
     "sentAt": "2026-12-22T05:12:15.338Z"
+  },
+  "11198be5-c526-4b64-8e84-3eab612539fc": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T14:53:05.354Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "luma-crypto-Idnjctg0mqUT1RZ",
+        "slug": "onchain-le",
+        "name": "Onchain Leaders Gathering II",
+        "startDate": "2027-03-09T08:00:00.000Z",
+        "keys": [
+          "luma-crypto-idnjctg0mqut1rz",
+          "page:onchain-le:2027-03-09",
+          "luma:evt-idnjctg0mqut1rz",
+          "luma-url:/psk4uisg",
+          "event:onchainleadersgatheringii:2027-03-09:geneva"
+        ]
+      },
+      {
+        "id": "premier-uk-fintech-week",
+        "slug": "uk-fintech-week-2027",
+        "name": "UK FinTech Week 2027",
+        "startDate": "2027-04-19T09:00:00.000Z",
+        "keys": [
+          "premier-uk-fintech-week",
+          "page:uk-fintech-week-2027:2027-04-19",
+          "url:innovatefinance.com/ukfintechweek:2027-04-19",
+          "event:ukfintechweek2027:2027-04-19:"
+        ]
+      },
+      {
+        "id": "premier-tokenfest-dubai",
+        "slug": "tokenfest-dubai-2027",
+        "name": "TokenFest Dubai 2027",
+        "startDate": "2027-04-20T09:00:00.000Z",
+        "keys": [
+          "premier-tokenfest-dubai",
+          "page:tokenfest-dubai-2027:2027-04-20",
+          "event:tokenfestdubai2027:2027-04-20:dubai"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-22:afternoon"
   }
 }
