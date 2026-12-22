@@ -314040,9 +314040,9 @@
         "BeInCrypto"
       ],
       "id": "81dc4dfa33f370b2df69",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T23:56:36.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
       "articleSlug": "bankrestore",
@@ -314068,7 +314068,25 @@
         "updatedAt": "2026-12-22T02:52:43.577Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph and The Daily Star reports; BeInCrypto returned 403. Verified Sonali/Rupali/BRAC restorations, Bangladesh Bank warning details and spokesperson comments. Draft 607 words, audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.thedailystar.net/business/news/online-banking-stay-shut-until-cyber-threat-clears-bb-4366121",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/bangladesh-banks-ai-cyberattack-customer-funds/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:54:13.539Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "4bbc94dc6eef2edd9efb": {
       "source": "The Defiant",
@@ -614393,6 +614411,27 @@
           ],
           "reviewedAt": "2026-12-22T02:52:18.914Z",
           "articleSlug": "exposures"
+        },
+        "81dc4dfa33f370b2df69": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph and The Daily Star reports; BeInCrypto returned 403. Verified Sonali/Rupali/BRAC restorations, Bangladesh Bank warning details and spokesperson comments. Draft 607 words, audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.thedailystar.net/business/news/online-banking-stay-shut-until-cyber-threat-clears-bb-4366121",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/bangladesh-banks-ai-cyberattack-customer-funds/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:54:13.539Z",
+          "articleSlug": "bankrestore"
         }
       },
       "baselineSlugs": [
