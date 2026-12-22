@@ -314292,7 +314292,39 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T21:50:48.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "articleSlug": "spacexkids",
+      "draftProgress": {
+        "id": "1c5ba176da9c88856796",
+        "day": "2026-12-22",
+        "articleSlug": "spacexkids",
+        "note": "Read SpaceX IR release, trumpaccounts.gov notice, CNBC, CBS and StockAnalysis; preparing draft and hero image.",
+        "sourceChecks": [
+          {
+            "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://stockanalysis.com/news/spacex-shares-reach-trump-accounts/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-22T02:57:12.199Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "63e385c1ee48ea0616fc": {
       "source": "Cointelegraph",
@@ -615159,7 +615191,9 @@
         "checkedAt": "2026-12-22T01:57:14.044Z"
       },
       "validationErrors": [
-        "kakaowon.md: template phrasing: unlock(?:ing)?"
+        "kakaowon.md: template phrasing: unlock(?:ing)?",
+        "Source link unavailable: https://kakaopay.com/news/pr_detail?id=872&page=1",
+        "Source link HTTP 403: https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply-drop/"
       ]
     }
   }
