@@ -313459,11 +313459,29 @@
         "Unchained"
       ],
       "id": "e05a5f6b8dced1f259eb",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T13:35:36.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "reason": "opinion",
+      "note": "Adam Back's X reply predicting Satoshi will move his coins is commentary and prediction with no coin movement, filing, vote or other concrete event. CryptoSlate labels its piece Opinion; Decrypt Morning Minute is a newsletter; Unchained reports only the posts and speculative quotes.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/adam-back-expects-satoshi-to-move-his-coins-as-bitcoin-debates-quantum-upgrades/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:06:56.842Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "ba1dc3c42cebc50e9428": {
       "source": "Decrypt",
@@ -613826,6 +613844,26 @@
           ],
           "reviewedAt": "2026-12-22T02:06:08.505Z",
           "articleSlug": "deathhouse"
+        },
+        "e05a5f6b8dced1f259eb": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Adam Back's X reply predicting Satoshi will move his coins is commentary and prediction with no coin movement, filing, vote or other concrete event. CryptoSlate labels its piece Opinion; Decrypt Morning Minute is a newsletter; Unchained reports only the posts and speculative quotes.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/adam-back-expects-satoshi-to-move-his-coins-as-bitcoin-debates-quantum-upgrades/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:06:56.842Z"
         }
       },
       "baselineSlugs": [
@@ -614484,7 +614522,8 @@
         ],
         "total": 130,
         "checkedAt": "2026-12-22T01:57:14.044Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
