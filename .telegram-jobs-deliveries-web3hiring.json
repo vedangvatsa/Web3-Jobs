@@ -22499,5 +22499,123 @@
     "slotKey": "2026-12-22:afternoon",
     "messageId": 16770,
     "sentAt": "2026-12-22T14:53:21.883Z"
+  },
+  "a61344d4-81c6-47eb-9371-cb6ff8d4c737": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T14:53:23.990Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8498913",
+          "title": "Principal, Business Borrowing & Underwriting",
+          "company": "Monzo",
+          "link": "https://job-boards.greenhouse.io/monzo/jobs/8498913",
+          "date": "2026-12-21T04:17:51-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Monzo [monzo]",
+          "location": "London; Remote (UK)",
+          "department": "Borrowing",
+          "active": true,
+          "slug": "bbu",
+          "dateVerified": true
+        },
+        "key": "8498913",
+        "slug": "bbu",
+        "url": "https://hashtagweb3.com/bbu?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Monzo",
+        "title": "Principal, Business Borrowing & Underwriting"
+      },
+      {
+        "snapshot": {
+          "id": "22ba52c8-d504-4e58-b1e7-1c32f7053eb3",
+          "title": "Head of VIP",
+          "company": "Phantom",
+          "link": "https://jobs.ashbyhq.com/phantom/22ba52c8-d504-4e58-b1e7-1c32f7053eb3",
+          "date": "2026-12-18T18:10:24.687+00:00",
+          "source": "Ashby: Phantom [Phantom]",
+          "location": "Remote-US",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Operations & Strategy",
+          "active": true,
+          "dateVerified": true,
+          "slug": "vip3"
+        },
+        "key": "22ba52c8-d504-4e58-b1e7-1c32f7053eb3",
+        "slug": "vip3",
+        "url": "https://hashtagweb3.com/vip3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Phantom",
+        "title": "Head of VIP"
+      },
+      {
+        "snapshot": {
+          "id": "0fb85e73-f6a9-4abd-a2ee-f385f679302c",
+          "title": "Security Assurance Analyst",
+          "company": "Coins.ph",
+          "link": "https://jobs.lever.co/coins/0fb85e73-f6a9-4abd-a2ee-f385f679302c",
+          "date": "2026-12-01",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Coins.ph [coins]",
+          "location": "Hybrid (Taguig City, Metro Manila, Philippines)",
+          "workplaceType": "hybrid",
+          "department": "Security",
+          "active": true,
+          "slug": "sec141"
+        },
+        "key": "0fb85e73-f6a9-4abd-a2ee-f385f679302c",
+        "slug": "sec141",
+        "url": "https://hashtagweb3.com/sec141?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Coins.ph",
+        "title": "Security Assurance Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "767c5ecf-1658-4ced-b6b7-b2e14c202715",
+          "title": "US and Canada Government Channel Manager",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/767c5ecf-1658-4ced-b6b7-b2e14c202715",
+          "date": "2026-12-15T16:03:56.267+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Go-To-Market",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr517"
+        },
+        "key": "767c5ecf-1658-4ced-b6b7-b2e14c202715",
+        "slug": "mgr517",
+        "url": "https://hashtagweb3.com/mgr517?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "US and Canada Government Channel Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8439763",
+          "title": "Manager, HR Business Partner, Engineering and Product",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8439763?gh_jid=8439763",
+          "date": "2026-12-04T17:38:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "San Francisco, CA, United States",
+          "department": "People Operations",
+          "active": true,
+          "salary": "$156k – $195k/yr",
+          "dateVerified": true,
+          "slug": "mgr325"
+        },
+        "key": "8439763",
+        "slug": "mgr325",
+        "url": "https://hashtagweb3.com/mgr325?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Manager, HR Business Partner, Engineering and Product"
+      }
+    ],
+    "message": "- Monzo is hiring <a href=\"https://hashtagweb3.com/bbu?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal, Business Borrowing &amp; Underwriting</a>\n- Phantom is hiring <a href=\"https://hashtagweb3.com/vip3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of VIP</a>\n- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/sec141?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security Assurance Analyst</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/mgr517?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">US and Canada Government Channel Manager</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/mgr325?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager, HR Business Partner, Engineering and Product</a>",
+    "slotKey": "2026-12-22:afternoon"
   }
 }
