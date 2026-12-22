@@ -18673,6 +18673,18 @@ OnCoin 作為整合「即時新聞、影音直播、創作者網絡與社群傳�
 
 OnCoin 是一個結合「即時資訊、影音直播、創作者網絡與全球社群分發」的 Web3 綜合內容生態平台，內容涵蓋加密貨幣市場趨勢、項目深度解讀，並延伸至股票、遊戲與體育等多元領域。透過獨創的 AI 驅動創作者生態（OnCoin Bot）與即時直播互動機制，OnCoin 為內容創作者與品牌方建立高效的流量增長閉環。目前平台已累積超過 300,000+ 用戶與 100,000+ 創作者網絡，不僅積極佈局 TOKEN2049、Coinfest Asia 等國際區塊鏈展會，更重磅邀請全球擁有 1.8 億粉絲的足球巨星羅納爾迪尼奧（Ronaldinho）出任品牌大使，持續擴大 Web3 跨界影響力。
 
+<a id="event-bbd1cc35a98eee0a"></a>
+
+## CryptoMondays Dubai: Real Estate Tokenization Edition
+
+- Record: `luma-crypto-GqtneHpiuzyxEdR`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2026-12-28T15:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/01vvdkpn>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-d29024ef6c77cfaf"></a>
 
 ## CryptoMondays NYC - The Quantum Threats & Solutions
@@ -19301,6 +19313,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-10T00:00:00.000Z
 - Description: Listing stub
 - Original page: <https://luma.com/lc3luwzh>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-7143fdbd3e0a56a1"></a>
+
+## Bitcoin Running Day — Tokyo Social Run & Coffee 🏃☕️
+
+- Record: `luma-crypto-WpAnjirFLAe8VqN`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-10T00:45:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/bu112m52>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -34411,6 +34435,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-fe0295fe441b50ca"></a>
+
+## Country Dancing Arizona 2-Step
+
+- Record: `mu-317636254`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-23T19:00:00-07:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/scootin-boots-country-dancing-meetup/events/317636254/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-aa22281ec92400ae"></a>
 
 ## Open Bitcoin Q&A chat!
@@ -34735,6 +34771,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-578d1abd3bd603ed"></a>
+
+## Live AI Crypto Trading Demo + Founder Q&A
+
+- Record: `mu-317792519`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-31T11:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/los-angeles-double-your-crypto-club/events/317792519/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-6d7313854672dbdf"></a>
+
+## Bitcoin 101
+
+- Record: `mu-317689464`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-03T18:00:00-07:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/arizona-bitcoin-meetup/events/317689464/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-43f33471f31778d8"></a>
 
 ## Etobicoke - Dance with Selva
@@ -34960,6 +35020,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-06
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/blockchain-and-business-networkingelevating-your-potential-ventura-county-tickets-2004907266605>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-49ef2089677bef58"></a>
+
+## Country Dancing 2-Step
+
+- Record: `mu-317868897`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-06T19:00:00-07:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/scootin-boots-country-dancing-meetup/events/317868897/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -35716,6 +35788,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-20T08:00:00-08:00
 - Description: Unverified stored copy
 - Original page: <https://www.meetup.com/lfdt-seattle-chapter/events/317704568/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-9bf25d90e48adf3f"></a>
+
+## Blockchain Privacy for Institutions
+
+- Record: `mu-317704528`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20T09:00:00-07:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-phoenix/events/317704528/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
