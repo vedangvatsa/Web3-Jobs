@@ -34291,6 +34291,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-f3514aa775cbc493"></a>
+
+## Bienvenidos a charla en Español.
+
+- Record: `mu-317680718`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-22T18:30:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/des-moines-spanish-conversation-group/events/317680718/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-d15c3dd2b7cc4ad9"></a>
 
 ## BitDevs: Portland Bitcoin Developers (4th Tuesdays)

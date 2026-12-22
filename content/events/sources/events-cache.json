@@ -17306,7 +17306,7 @@
     "country": "",
     "location": "Global",
     "url": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
-    "coverImage": "/events/w3v-bnb-privacy-hackathon-716785c4.webp",
+    "coverImage": null,
     "month": "December 2026"
   },
   {
@@ -18152,7 +18152,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/innovate-qa-seattle-meetup-group/events/317045834/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317045834-f62fd867.webp",
     "source": "meetup",
     "month": "January 2027",
     "speakers": [
@@ -18679,5 +18679,19 @@
     "coverImage": null,
     "source": "meetup",
     "month": "January 2027"
+  },
+  {
+    "id": "mu-317680718",
+    "name": "Bienvenidos a charla en Español.",
+    "description": "Bienvenidos! Charlamos en Español. Somos buenas gente.",
+    "startDate": "2026-12-22T18:30:00-06:00",
+    "endDate": "2026-12-22T18:30:00-06:00",
+    "city": "West Des Moines",
+    "country": "us",
+    "location": "West Des Moines, us",
+    "url": "https://www.meetup.com/des-moines-spanish-conversation-group/events/317680718/",
+    "coverImage": "/events/mu-317680718-010ce9f4.webp",
+    "source": "meetup",
+    "month": "December 2026"
   }
 ]
