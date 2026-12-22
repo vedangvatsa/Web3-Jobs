@@ -313970,11 +313970,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "92c204bd1d022af6cacf",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T21:51:26.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "reason": "out-of-scope",
+      "note": "The Axios scoop concerns OpenAI and Anthropic selling early access to unreleased AI models, with no crypto, blockchain or Web3 component. The Defiant article returned HTTP 403 (Cloudflare challenge) and its two related links are from the same AI vertical.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/ai/openai-anthropic-float-paid-early-ai-access-axios",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/ai/openai-launches-voyager-for-access-to-unreleased-ai-models",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:16:49.712Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "1c5ba176da9c88856796": {
       "source": "BeInCrypto",
@@ -613951,6 +613965,22 @@
           ],
           "reviewedAt": "2026-12-22T02:16:22.701Z",
           "articleSlug": "kakaowon"
+        },
+        "92c204bd1d022af6cacf": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "The Axios scoop concerns OpenAI and Anthropic selling early access to unreleased AI models, with no crypto, blockchain or Web3 component. The Defiant article returned HTTP 403 (Cloudflare challenge) and its two related links are from the same AI vertical.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/ai/openai-anthropic-float-paid-early-ai-access-axios",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/ai/openai-launches-voyager-for-access-to-unreleased-ai-models",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:16:49.712Z"
         }
       },
       "baselineSlugs": [
