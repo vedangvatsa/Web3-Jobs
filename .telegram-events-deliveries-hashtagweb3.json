@@ -3739,5 +3739,53 @@
     "slotKey": "2026-12-21:evening",
     "messageId": 156835,
     "sentAt": "2026-12-21T20:22:53.237Z"
+  },
+  "eddf7253-3bdb-4d02-aee8-68951150f537": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T05:12:02.704Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "luma-crypto-bKUV9LYQMaE2hfG",
+        "slug": "deans-dist",
+        "name": "Dean's Distinguished Speaker Series: Forensic Finance and Criminal Crypto Activity",
+        "startDate": "2027-02-01T10:30:00.000Z",
+        "keys": [
+          "luma-crypto-bkuv9lyqmae2hfg",
+          "page:deans-dist:2027-02-01",
+          "luma:evt-bkuv9lyqmae2hfg",
+          "luma-url:/q8n1avep",
+          "event:deansdistinguishedspeakerseriesforensicfinanceandcriminalcryptoactivity:2027-02-01:singapore"
+        ]
+      },
+      {
+        "id": "luma-crypto-g1TmZcPA0h2tlnU",
+        "slug": "bcnl-stabl",
+        "name": "BCNL Stablecoin Summit - 2nd edition",
+        "startDate": "2027-02-04T12:00:00.000Z",
+        "keys": [
+          "luma-crypto-g1tmzcpa0h2tlnu",
+          "page:bcnl-stabl:2027-02-04",
+          "luma:evt-g1tmzcpa0h2tlnu",
+          "luma-url:/l97zs6p0",
+          "event:bcnlstablecoinsummit2ndedition:2027-02-04:amsterdam"
+        ]
+      },
+      {
+        "id": "luma-crypto-E9FUFleYnjQtip0",
+        "slug": "hrf-x-pubk",
+        "name": "HRF x PubKey: Bitcoin Adoption In Africa | PubKey NYC",
+        "startDate": "2027-02-10T23:00:00.000Z",
+        "keys": [
+          "luma-crypto-e9fufleynjqtip0",
+          "page:hrf-x-pubk:2027-02-10",
+          "luma:evt-e9fufleynjqtip0",
+          "luma-url:/pubkey-h7ra",
+          "event:hrfxpubkeybitcoinadoptioninafricapubkeynyc:2027-02-10:new york"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-22:morning"
   }
 }
