@@ -2393,5 +2393,40 @@
     "slotKey": "2026-12-22:morning",
     "messageId": 193686,
     "sentAt": "2026-12-22T05:14:06.343Z"
+  },
+  "5d54e0a7-2e57-409c-8661-b179fa9d3d31": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T14:54:24.357Z",
+    "stories": [
+      {
+        "index": 14,
+        "original_title": "OpenAI offers some partners advanced AI models unavailable to public",
+        "headline": "OpenAI launches program granting partners early model access",
+        "summary": "The Voyager program gives select enterprise partners access to advanced models unavailable to the general public.",
+        "event_rationale": "Covers OpenAI launching a restricted enterprise partner access program, distinct from public model deployments and safety testing access.",
+        "link": "https://techxplore.com/news/2026-12-openai-partners-advanced-ai-unavailable.html",
+        "source": "TechXplore",
+        "originalTitle": "OpenAI offers some partners advanced AI models unavailable to public"
+      },
+      {
+        "index": 13,
+        "original_title": "Around 9,100 malicious skills trick AI agents into installing malware",
+        "headline": "Hackers target AI agent repository with thousands of malicious skills",
+        "summary": "Researchers discovered 9,100 malicious plugins on an agent repository designed to install password-stealing malware on computers.",
+        "event_rationale": "Covers a malware campaign compromising AI agent extension infrastructure, distinct from general corporate data breaches or model vulnerabilities.",
+        "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+        "source": "The Decoder",
+        "originalTitle": "Around 9,100 malicious skills trick AI agents into installing malware"
+      },
+      {
+        "index": 1,
+        "headline": "Anthropic filters training data critical of the company",
+        "summary": "A company researcher stated the filters target AI-generated text intended to manipulate future Claude models.",
+        "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+        "source": "The Decoder",
+        "originalTitle": "Anthropic filters out select training data that could turn Claude against the company"
+      }
+    ],
+    "slotKey": "2026-12-22:afternoon"
   }
 }
