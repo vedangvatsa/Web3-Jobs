@@ -22149,5 +22149,118 @@
     "slotKey": "2026-12-21:evening",
     "messageId": 282,
     "sentAt": "2026-12-21T20:22:51.023Z"
+  },
+  "a3ed6568-0ffa-4941-a86d-eaa6558bf646": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T05:11:58.030Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "6277147004",
+          "title": "Chief Financial Officer (TDAB)",
+          "company": "Telcoin",
+          "link": "https://job-boards.greenhouse.io/telcoin/jobs/6277147004",
+          "date": "2026-12-02T02:07:53-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Telcoin [telcoin]",
+          "location": "Norfolk, Nebraska - Flexible (remote, hybrid or on-site)",
+          "department": "Finance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fot"
+        },
+        "key": "6277147004",
+        "slug": "fot",
+        "url": "https://hashtagweb3.com/fot?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Telcoin",
+        "title": "Chief Financial Officer"
+      },
+      {
+        "snapshot": {
+          "id": "8445140",
+          "title": "Integrated Campaigns Manager, OpenRouter",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8445140",
+          "date": "2026-12-09T14:27:18-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "US Remote",
+          "department": "9021 OpenRouter - Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr356"
+        },
+        "key": "8445140",
+        "slug": "mgr356",
+        "url": "https://hashtagweb3.com/mgr356?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Integrated Campaigns Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5494766008",
+          "title": "Staff Mobile Engineer",
+          "company": "Mesh",
+          "link": "https://job-boards.greenhouse.io/mesh/jobs/5494766008",
+          "date": "2026-11-25T14:24:49-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Mesh [mesh]",
+          "location": "United States",
+          "department": "Engineering",
+          "active": true,
+          "salary": "$200k – $240k/yr",
+          "dateVerified": true,
+          "slug": "eng1067"
+        },
+        "key": "5494766008",
+        "slug": "eng1067",
+        "url": "https://hashtagweb3.com/eng1067?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Mesh",
+        "title": "Staff Mobile Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5082735101",
+          "title": "Customer Service Representative (Chinese & English)",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5082735101",
+          "date": "2026-12-18T06:36:07-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Malaysia; Taiwan",
+          "department": "Chinese Line",
+          "active": true,
+          "dateVerified": true,
+          "slug": "csrc2"
+        },
+        "key": "5082735101",
+        "slug": "csrc2",
+        "url": "https://hashtagweb3.com/csrc2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Customer Service Representative"
+      },
+      {
+        "snapshot": {
+          "id": "sygnum-VN288",
+          "title": "Assistant Relationship Manager, Private Banking (80-100%)",
+          "company": "Sygnum Bank",
+          "link": "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN288",
+          "date": "2026-12-21T00:14:56.156Z",
+          "source": "Salesforce: Sygnum Bank [sygnum]",
+          "location": "Zurich, Switzerland",
+          "active": true,
+          "dateVerified": true,
+          "slug": "aso727"
+        },
+        "key": "sygnum-VN288",
+        "slug": "aso727",
+        "url": "https://hashtagweb3.com/aso727?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Sygnum Bank",
+        "title": "Assistant Relationship Manager"
+      }
+    ],
+    "message": "- Telcoin is hiring <a href=\"https://hashtagweb3.com/fot?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Chief Financial Officer</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/mgr356?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Integrated Campaigns Manager, OpenRouter</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/eng1067?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Mobile Engineer</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/csrc2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Service Representative</a>\n- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/aso727?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Assistant Relationship Manager, Private Banking</a>",
+    "slotKey": "2026-12-22:morning"
   }
 }
