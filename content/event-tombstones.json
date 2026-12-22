@@ -14748,5 +14748,27 @@
       "premier-ibt-lucknow-2026",
       "ibt-lucknow-2026"
     ]
+  },
+  "luma-evt-mPCGxeHyKlTeEgN": {
+    "until": "2027-12-22T04:03:20.960Z",
+    "slugs": [
+      "ubc",
+      "university-blockchain-conference",
+      "luma-evt-mpcgxehyklteegn"
+    ]
+  },
+  "luma-crypto-ge7odIBtDrY0YAO": {
+    "until": "2027-12-22T04:03:20.960Z",
+    "slugs": [
+      "finding-sa",
+      "luma-crypto-ge7odibtdry0yao"
+    ]
+  },
+  "luma-crypto-pcC7PxE07FyePZ8": {
+    "until": "2027-12-22T04:03:20.960Z",
+    "slugs": [
+      "who-owns-f",
+      "luma-crypto-pcc7pxe07fyepz8"
+    ]
   }
 }

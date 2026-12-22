@@ -30,25 +30,6 @@
       }
     },
     {
-      "id": "luma-evt-mPCGxeHyKlTeEgN",
-      "oldSlug": "ubc",
-      "slug": "university-blockchain-conference",
-      "candidate": false,
-      "outcome": "reviewed-no-change",
-      "descriptionChanged": false,
-      "previousCharacters": 3337,
-      "characters": 3337,
-      "factChanges": {
-        "location": "The University of Texas at Austin, 2515 Speedway, Austin, TX 78712, USA"
-      },
-      "source": {
-        "url": "https://luma.com/n4ad0k9m",
-        "fetchedAt": "2026-10-12T11:44:23.642Z",
-        "status": 200,
-        "sha256": "fc64d6f96483722878ef21db399d7aa0a320849170cad934aa0efcf944bdc7ce"
-      }
-    },
-    {
       "id": "premier-ibt-chandigarh-2026",
       "oldSlug": "ibt-chandigarh",
       "slug": "ibt-chandigarh",

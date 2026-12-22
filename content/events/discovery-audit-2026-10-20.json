@@ -19,17 +19,6 @@
       "descriptionSha256": "aacd84e5ce590ad14c0ee79506d5842f7bb8ef161c089f16ca2e8e5e8d4fd15d"
     },
     {
-      "id": "luma-evt-mPCGxeHyKlTeEgN",
-      "slug": "university-blockchain-conference",
-      "aliases": [
-        "ubc"
-      ],
-      "startDate": "2026-11-20T15:00:00.000Z",
-      "endDate": "2026-11-21T23:00:00.000Z",
-      "timezone": "America/Chicago",
-      "descriptionSha256": "633ae789bcc47770ea1c496efd9fcd32f4d6372bf19f25b3267a34ffb9a2efea"
-    },
-    {
       "id": "premier-ibt-chandigarh-2026",
       "slug": "ibt-chandigarh",
       "aliases": [],
@@ -1202,21 +1191,6 @@
       ]
     },
     {
-      "url": "https://www.bitblockmine.com/",
-      "id": "w3v-bitblockmine-fort-worth-26-11-20",
-      "reason": "Cached 2026-11-20 to 2026-11-21 event has moved to Fall 2027 without exact dates. No 2027 day or month inferred.",
-      "lane": "global",
-      "evidence": [
-        {
-          "url": "https://www.bitblockmine.com/",
-          "fetchedAt": "2026-10-20T08:07:30.486Z",
-          "excerpt": "EVENT UPDATE: Bit Block Mine is coming Fall 2027. Our Flagship Bit Block Boom event returns in April of 2027. We'll see you there!",
-          "sha256": "16efaa70fbbf9b648712eac8349ae05c5b3608f00a5b6799b222df861f03fd04",
-          "representation": "HTTP response HTML"
-        }
-      ]
-    },
-    {
       "url": "https://www.bitblockboom.com/",
       "reason": "Calendar lead is 2027-04-01 to 2027-04-04, Fort Worth. Organizer homepage title and sister-event announcement establish 2027/April only; homepage and ticket page lack exact dates and program, including browser inspection. No known identity match.",
       "lane": "global",
@@ -1227,13 +1201,6 @@
           "excerpt": "BitBlockBoom | The True Bitcoin Conference | Fort Worth 2027. Extracted body only navigation and email signup; no exact event dates.",
           "sha256": "065b2f5a7b2d4e03726f401b8894375bf874fd66fc9e52aae791f25f3bf1857f",
           "representation": "HTTP response HTML, title and extraction observation"
-        },
-        {
-          "url": "https://www.bitblockmine.com/",
-          "fetchedAt": "2026-10-20T08:07:30.486Z",
-          "excerpt": "Our Flagship Bit Block Boom event returns in April of 2027.",
-          "sha256": "16efaa70fbbf9b648712eac8349ae05c5b3608f00a5b6799b222df861f03fd04",
-          "representation": "Same organizer's sister-event announcement"
         }
       ]
     },
@@ -1958,18 +1925,6 @@
       "id": "premier-auscryptocon-2026",
       "reason": "Australian Crypto Convention lead is the active CryptoCon Sydney 2026 identity, November 28-29.",
       "lane": "global"
-    },
-    {
-      "url": "https://luma.com/n4ad0k9m",
-      "id": "luma-evt-mPCGxeHyKlTeEgN",
-      "reason": "Already active. w3v-ubc-26-11-20 is a source alias. Current official November 20-21 schedule agrees with active Luma record.",
-      "lane": "global"
-    },
-    {
-      "url": "https://luma.com/n4ad0k9m",
-      "id": "luma-evt-mPCGxeHyKlTeEgN",
-      "reason": "Already active with the same Luma event ID, URL and dates.",
-      "lane": "americas"
     }
   ],
   "crossLaneDuplicates": [
@@ -2284,12 +2239,6 @@
       "lane": "global"
     },
     {
-      "url": "https://www.bitblockmine.com/",
-      "result": "postponed-undated",
-      "note": "Organizer says coming Fall 2027. Cached November 20-21, 2026 must not be recovered.",
-      "lane": "global"
-    },
-    {
       "url": "https://blockworks.com/events",
       "result": "checked",
       "note": "Upcoming DAS London and NYC; NYC now March 30-April 1, 2027. Permissionless listed only among past events.",
@@ -2449,18 +2398,6 @@
       "url": "https://btc-jpn.com/en",
       "result": "verified-rendered",
       "note": "Rendered organizer page confirms November 27-28, 2026 and Bellesalle Akihabara. Plain HTML is a JavaScript shell.",
-      "lane": "global"
-    },
-    {
-      "url": "https://www.universityblockchain.org/",
-      "result": "duplicate",
-      "note": "November 20-21, 2026 at UT Austin; active Luma identity already covers it.",
-      "lane": "global"
-    },
-    {
-      "url": "https://luma.com/n4ad0k9m",
-      "result": "duplicate",
-      "note": "Public evt-mPCGxeHyKlTeEgN with exact schedule; already active.",
       "lane": "global"
     },
     {
@@ -2821,12 +2758,6 @@
       "url": "https://api.lu.ma/discover/get-paginated-events?category_api_id=cat-crypto&pagination_limit=100&latitude=37.7749&longitude=-122.4194",
       "result": "partial-unfiltered",
       "note": "Returned general San Francisco events; no claim of complete regional coverage.",
-      "lane": "americas"
-    },
-    {
-      "url": "https://www.universityblockchain.org/",
-      "result": "verified-organizer",
-      "note": "Confirms November 20–21 at UT Austin and links to the already-published conference registration.",
       "lane": "americas"
     },
     {

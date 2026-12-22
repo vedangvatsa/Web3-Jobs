@@ -323,26 +323,5 @@
       "hello@staatslabor.ch",
       "u003ehello@staatslabor.ch"
     ]
-  },
-  {
-    "name": "University Blockchain Conference 2026",
-    "url": "https://lu.ma/n4ad0k9m",
-    "emails": [
-      "press@google.com"
-    ],
-    "event": {
-      "id": "luma-evt-mPCGxeHyKlTeEgN",
-      "name": "University Blockchain Conference 2026",
-      "description": "",
-      "startDate": "2026-11-20T15:00:00.000Z",
-      "endDate": "2026-11-21T23:00:00.000Z",
-      "city": "Austin",
-      "country": "United States",
-      "location": "Austin, United States",
-      "url": "https://lu.ma/n4ad0k9m",
-      "coverImage": "https://images.lumacdn.com/uploads/nb/fd196ef3-de6b-42c7-98b3-a5a02ec5e738.png",
-      "source": "luma",
-      "month": "November 2026"
-    }
   }
 ]

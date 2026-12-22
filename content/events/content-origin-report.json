@@ -19,20 +19,6 @@
       ]
     },
     {
-      "id": "luma-evt-mPCGxeHyKlTeEgN",
-      "slug": "ubc",
-      "name": "University Blockchain Conference 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://luma.com/n4ad0k9m",
-        "fetchedAt": "2026-09-19T23:55:04.275Z"
-      },
-      "sections": [
-        "About the event",
-        "About the Organizers"
-      ]
-    },
-    {
       "id": "premier-ibt-chandigarh-2026",
       "slug": "ibt-chandigarh",
       "name": "India Blockchain & AI Tour 2026 - Chandigarh",

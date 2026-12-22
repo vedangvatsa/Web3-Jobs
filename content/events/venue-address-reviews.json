@@ -286,30 +286,6 @@
       }
     }
   },
-  "luma-evt-mPCGxeHyKlTeEgN": {
-    "expectedStartDate": "2026-11-20T15:00:00.000Z",
-    "checkedAt": "2026-10-19T20:15:15.456Z",
-    "expectedSourceEventId": "evt-mPCGxeHyKlTeEgN",
-    "patch": {
-      "venueName": "The University of Texas at Austin",
-      "streetAddress": "2515 Speedway, Austin",
-      "addressLocality": "Austin",
-      "addressRegion": "Texas",
-      "addressCountry": "US",
-      "location": "The University of Texas at Austin, 2515 Speedway, Austin, TX 78712, USA",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T20:15:15.456Z",
-        "urls": [
-          "https://luma.com/n4ad0k9m"
-        ],
-        "venueName": "The University of Texas at Austin",
-        "streetAddress": "2515 Speedway, Austin",
-        "addressLocality": "Austin",
-        "addressCountry": "US",
-        "location": "The University of Texas at Austin, 2515 Speedway, Austin, TX 78712, USA"
-      }
-    }
-  },
   "luma-batch-evtt671wDnUAzkDr": {
     "expectedStartDate": "2026-12-22T13:00:00.000Z",
     "checkedAt": "2026-10-19T20:15:18.529Z",

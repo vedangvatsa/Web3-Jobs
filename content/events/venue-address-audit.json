@@ -700,50 +700,6 @@
       "applied": false
     },
     {
-      "id": "luma-evt-mPCGxeHyKlTeEgN",
-      "url": "https://luma.com/n4ad0k9m",
-      "fetchedAt": "2026-10-19T20:15:15.456Z",
-      "sourceEventId": "evt-mPCGxeHyKlTeEgN",
-      "sourceName": "University Blockchain Conference 2026",
-      "sourceStartDate": "2026-11-20T15:00:00.000Z",
-      "sourceEndDate": "2026-11-21T23:00:00.000Z",
-      "sourceTimezone": "America/Chicago",
-      "sha256": "046b9ce02c705e3f6074d16b5bdd349d890a931ed625ac1d897135960ee4e748",
-      "status": "verified",
-      "previouslyHidden": false,
-      "sourcePublicLocation": true,
-      "patch": {
-        "venueName": "The University of Texas at Austin",
-        "streetAddress": "2515 Speedway, Austin",
-        "addressLocality": "Austin",
-        "addressRegion": "Texas",
-        "addressCountry": "US",
-        "location": "The University of Texas at Austin, 2515 Speedway, Austin, TX 78712, USA",
-        "venueAddressSource": {
-          "checkedAt": "2026-10-19T20:15:15.456Z",
-          "urls": [
-            "https://luma.com/n4ad0k9m"
-          ],
-          "venueName": "The University of Texas at Austin",
-          "streetAddress": "2515 Speedway, Austin",
-          "addressLocality": "Austin",
-          "addressCountry": "US",
-          "location": "The University of Texas at Austin, 2515 Speedway, Austin, TX 78712, USA"
-        }
-      },
-      "evidence": [
-        {
-          "url": "https://luma.com/n4ad0k9m",
-          "fetchedAt": "2026-10-19T20:15:15.456Z",
-          "claim": "The same event/date explicitly marks the venue public and shows this complete address to anonymous visitors.",
-          "excerpt": "University Blockchain Conference 2026; 2026-11-20T15:00:00.000Z; Location: The University of Texas at Austin, 2515 Speedway, Austin, TX 78712, USA"
-        }
-      ],
-      "note": "Public organizer page and explicit public/shown flags agree. Registration restrictions are not changed.",
-      "name": "University Blockchain Conference 2026",
-      "applied": true
-    },
-    {
       "id": "luma-batch-gu8tBdih1P3Z2rD",
       "url": "https://luma.com/SEZDubaiApril2026",
       "fetchedAt": "2026-10-19T20:15:18.061Z",

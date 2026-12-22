@@ -8,63 +8,6 @@
       "reason": "The current organizer page and existing reviewed description agree on November 25–28, 2026. Replace the single-day placeholder without inventing opening or closing times."
     }
   },
-  "luma-evt-mPCGxeHyKlTeEgN": {
-    "name": "University Blockchain Conference 2026",
-    "startDate": "2026-11-20T15:00:00.000Z",
-    "endDate": "2026-11-21T23:00:00.000Z",
-    "timezone": "America/Chicago",
-    "registrationUrl": "https://luma.com/n4ad0k9m",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": false,
-    "city": "Austin",
-    "country": "United States",
-    "location": "The University of Texas at Austin, 2515 Speedway, Austin, TX 78712, USA",
-    "venueName": "The University of Texas at Austin",
-    "addressLocality": "Austin",
-    "addressRegion": "Texas",
-    "addressCountry": "US",
-    "neighborhood": "University of Texas at Austin",
-    "coordinates": {
-      "latitude": 30.285028399999998,
-      "longitude": -97.7335226
-    },
-    "hosts": [
-      "college.xyz",
-      "Evan Solomon",
-      "Shashank Kalluri"
-    ],
-    "organizer": {
-      "type": "Organization",
-      "name": "college.xyz",
-      "url": "https://luma.com/college.xyz"
-    },
-    "price": "USD 10",
-    "approvalRequired": false,
-    "ticketOffers": [
-      {
-        "name": "Industry (Early-Bird)",
-        "url": "https://luma.com/n4ad0k9m",
-        "price": 25,
-        "priceCurrency": "USD",
-        "availability": "InStock"
-      },
-      {
-        "name": "Student",
-        "url": "https://luma.com/n4ad0k9m",
-        "price": 10,
-        "priceCurrency": "USD",
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/n4ad0k9m",
-      "eventId": "evt-mPCGxeHyKlTeEgN",
-      "fetchedAt": "2026-10-12T11:44:23.642Z",
-      "method": "luma-page"
-    }
-  },
   "luma-batch-gu8tBdih1P3Z2rD": {
     "name": "SEZ Dubai 2026: General Admission Ticket",
     "startDate": "2026-12-07T07:00:00.000Z",
