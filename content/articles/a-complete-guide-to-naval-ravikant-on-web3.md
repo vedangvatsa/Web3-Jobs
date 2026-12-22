@@ -1,9 +1,7 @@
 ---
-title: What does Naval Ravikant think about Web3
+title: "Naval Ravikant on Web3, Crypto & Blockchains"
 ogTitle: "WHAT DOES NAVAL RAVIKANT THINK ABOUT WEB3"
-description: >-
-  A deep dive into the philosophy of Naval Ravikant, a celebrated entrepreneur,
-  investor, and philosopher, on Web3. This guide covers his views on.
+description: "Naval Ravikant's core thesis on Bitcoin, public blockchains, decentralization, and why crypto markets matter for software and wealth creation."
 image: /images/zhenyu-luo-kE0JmtbvXxM-unsplash.webp
 category: Industry Insights
 data-ai-hint: man thinking

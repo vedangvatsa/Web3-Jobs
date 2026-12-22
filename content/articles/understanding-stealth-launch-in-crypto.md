@@ -1,11 +1,9 @@
 ---
-title: Stealth Launch in Crypto
+title: "What Is a Stealth Launch in Crypto? (2026 Guide)"
 ogTitle: "UNDERSTANDING STEALTH LAUNCH IN CRYPTO"
 image: /images/anton-maksimov-5642-su-MSzGw5V0ui8-unsplash.jpg
 data-ai-hint: anonymous developer crypto
-description: >-
-  A stealth launch is a token launch strategy where a project goes live with no
-  prior marketing or announcement. This guide explains how it works, its.
+description: "Learn how a crypto stealth launch works, why teams skip pre-launch hype, key risks for buyers, and how fair-launch liquidity pools operate."
 category: Educational
 publishedDate: '2026-03-11'
 lastUpdated: '2026-12-20'
