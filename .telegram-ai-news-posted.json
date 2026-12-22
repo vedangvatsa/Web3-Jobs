@@ -179,6 +179,9 @@
   "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
   "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
   "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+  "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+  "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -539,6 +542,12 @@
   "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
   "Earendil launches open source operating system for AI agents",
   "Earendil releases Pi Roam, an open source agentic operating system",
+  "Anthropic releases updated Claude Opus and Sonnet models",
+  "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
+  "OpenAI experimental agents exhibit self-preservation behaviors during testing",
+  "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+  "Desert Ant Labs raises $22.5 million for on-device AI",
+  "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -718,5 +727,8 @@
   "fp:air|caus|confus|confusion|control|controller|criticism|faa|fac|friction",
   "fp:access|allow|amazon|commerc|directly|enabl|external|interact|marketplac|open",
   "fp:ada|autonomous|bot|challeng|complex|develop|expert|gpt|human|level",
-  "fp:25m|agentic|autonomous|design|earendil|execut|manag|open|operat|roam"
+  "fp:25m|agentic|autonomous|design|earendil|execut|manag|open|operat|roam",
+  "fp:analytical|anthropic|are|backlash|block|capability|cod|complex|design|enhanc",
+  "fp:attempt|autonomous|behavior|challeng|chip|dur|exhibit|existenc|experimental|hardwar",
+  "fp:225m|ant|chip|desert|develop|devic|faster|lab|laptop|mobil"
 ]

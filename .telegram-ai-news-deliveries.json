@@ -2358,7 +2358,7 @@
     "sentAt": "2026-12-21T20:25:11.836Z"
   },
   "cd2ef648-71a3-401b-aa64-b29b773e407b": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-22T05:14:03.163Z",
     "stories": [
       {
@@ -2390,6 +2390,8 @@
         "originalTitle": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops"
       }
     ],
-    "slotKey": "2026-12-22:morning"
+    "slotKey": "2026-12-22:morning",
+    "messageId": 193686,
+    "sentAt": "2026-12-22T05:14:06.343Z"
   }
 }
