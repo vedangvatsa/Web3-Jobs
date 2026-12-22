@@ -3458,7 +3458,7 @@
     "sentAt": "2026-12-22T14:54:46.880Z"
   },
   "a9441116-a6f0-481c-acb7-48090f9c330d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-22T21:11:31.611Z",
     "stories": [
       {
@@ -3486,6 +3486,8 @@
         "originalTitle": "SEC charges Broad Street and SRN Advisors in $68 million ETF fraud"
       }
     ],
-    "slotKey": "2026-12-22:evening"
+    "slotKey": "2026-12-22:evening",
+    "messageId": 156849,
+    "sentAt": "2026-12-22T21:11:34.671Z"
   }
 }

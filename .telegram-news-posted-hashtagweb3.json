@@ -312,6 +312,9 @@
   "https://hashtagweb3.com/ecbcyber?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/euhib?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/hkbroker?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/deathhouse?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/fundrating?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/etffraud?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -935,6 +938,12 @@
   "EU takes over review of Nvidia's $12.93 billion Hugging Face deal",
   "Hong Kong Orders Crypto Brokers to Secure Withdrawal Systems",
   "Hong Kong tells crypto brokers to fix withdrawal controls or stop service",
+  "U.S. House Passes Bill Banning Death-Related Prediction Markets",
+  "House passes DEATH BETS Act, sending bill to Trump",
+  "Particula Assigns Risk Ratings to 12 Solana Tokenized Funds",
+  "Particula rates 12 tokenized funds in Project Harmonia",
+  "SEC sues Broad Street and SRN for $68 million fraud",
+  "SEC charges Broad Street and SRN Advisors in $68 million ETF fraud",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1247,5 +1256,8 @@
   "fp:act|allman|back|bill|bod|ceo|chief|court|deadlin|delawar",
   "fp:asset|bank|cyber|difficult|doubl|ecb|in2026|incident|money|official",
   "fp:1293b|acquisition|approv|assess|commission|european|fac|hugg|member|merger",
-  "fp:broker|control|directiv|fix|follow|four|hong|incident|kong|order"
+  "fp:broker|control|directiv|fix|follow|four|hong|incident|kong|order",
+  "fp:act|approv|assassination|ban|bann|bet|bill|contract|creat|death",
+  "fp:aaa|all12|assign|bbb|blackrock|earn|harmonia|higher|particula|project",
+  "fp:68m|advisor|allegedly|broad|casino|charg|chip|client|cost|cryptocurrency"
 ]
