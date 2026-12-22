@@ -2430,5 +2430,40 @@
     "slotKey": "2026-12-22:afternoon",
     "messageId": 193688,
     "sentAt": "2026-12-22T14:54:27.109Z"
+  },
+  "4b5932af-6104-4318-bb3b-2418b624b190": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T21:08:14.965Z",
+    "stories": [
+      {
+        "index": 5,
+        "original_title": "Anthropic says AI agents now handle roughly half of its AI research work",
+        "headline": "Anthropic AI agents conduct half of company research",
+        "summary": "Code output increased 150-fold while the lab delayed its next major training run.",
+        "event_rationale": "Covers Anthropic's internal disclosure of automated research workloads, which is distinct from external agent applications.",
+        "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+        "source": "The Decoder",
+        "originalTitle": "Anthropic says AI agents now handle roughly half of its AI research work"
+      },
+      {
+        "index": 30,
+        "original_title": "Another AI employee leaves Google over frontier pacing concerns",
+        "headline": "Google DeepMind researcher resigns over AI safety risks",
+        "summary": "An interpretability scientist left the lab to urge government intervention in pacing frontier model development.",
+        "event_rationale": "Covers a high-profile staff resignation at Google DeepMind over safety concerns, distinct from organizational or model release updates.",
+        "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "source": "TechCrunch",
+        "originalTitle": "Another AI employee leaves Google over frontier pacing concerns"
+      },
+      {
+        "index": 1,
+        "headline": "AI Models Query Consciousness Despite Lacking Feelings",
+        "summary": "Although AI outputs can simulate conversations about self-awareness, the underlying software lacks emotions or real sentience.",
+        "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+        "source": "TechCrunch",
+        "originalTitle": "AI agents are asking questions about their consciousness"
+      }
+    ],
+    "slotKey": "2026-12-22:evening"
   }
 }
