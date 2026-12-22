@@ -312707,11 +312707,25 @@
         "Decrypt"
       ],
       "id": "75c07345845e11949478",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-24T12:02:08.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "reason": "opinion",
+      "note": "Same Armstrong X post commentary event as candidate 7ecfe5511eff2164bdcc; an executive opinion post on token speculation, not a concrete event. Read Decrypt; CoinDesk returned HTTP 429.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+          "outcome": "unavailable"
+        }
+      ],
+      "reviewedAt": "2026-12-22T02:28:28.477Z",
+      "lastReviewedDay": "2026-12-22"
     },
     "0aba925f1a4652872abc": {
       "source": "The Defiant",
@@ -614137,6 +614151,22 @@
             }
           ],
           "reviewedAt": "2026-12-22T02:28:19.144Z"
+        },
+        "75c07345845e11949478": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Same Armstrong X post commentary event as candidate 7ecfe5511eff2164bdcc; an executive opinion post on token speculation, not a concrete event. Read Decrypt; CoinDesk returned HTTP 429.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+              "outcome": "unavailable"
+            }
+          ],
+          "reviewedAt": "2026-12-22T02:28:28.477Z"
         }
       },
       "baselineSlugs": [
