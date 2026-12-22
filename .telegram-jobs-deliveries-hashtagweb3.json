@@ -12316,5 +12316,122 @@
     "slotKey": "2026-12-22:morning",
     "messageId": 156839,
     "sentAt": "2026-12-22T05:12:17.711Z"
+  },
+  "8def59bc-469e-4bf0-b6e6-835d1a996a7e": {
+    "status": "reserved",
+    "reservedAt": "2026-12-22T14:53:32.710Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "e0674b41-55a5-4cd9-af06-540c998c9265",
+          "title": "Content Marketer",
+          "company": "Pave Bank",
+          "link": "https://jobs.ashbyhq.com/PaveBank/e0674b41-55a5-4cd9-af06-540c998c9265",
+          "date": "2026-12-11T07:22:37.447+00:00",
+          "source": "Ashby: Pave Bank [PaveBank]",
+          "location": "Hybrid (Kuala Lumpur, Malaysia)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cm22"
+        },
+        "key": "e0674b41-55a5-4cd9-af06-540c998c9265",
+        "slug": "cm22",
+        "url": "https://hashtagweb3.com/cm22?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Pave Bank",
+        "title": "Content Marketer"
+      },
+      {
+        "snapshot": {
+          "id": "8500138",
+          "title": "Visual and Motion Designer",
+          "company": "Consensys",
+          "link": "https://job-boards.greenhouse.io/consensys/jobs/8500138",
+          "date": "2026-12-18T00:26:23-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Consensys [consensys]",
+          "location": "UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote",
+          "department": "Marketing",
+          "active": true,
+          "salary": "$114k – $149k/yr",
+          "dateVerified": true,
+          "slug": "des62"
+        },
+        "key": "8500138",
+        "slug": "des62",
+        "url": "https://hashtagweb3.com/des62?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Consensys",
+        "title": "Visual and Motion Designer"
+      },
+      {
+        "snapshot": {
+          "id": "5080168101",
+          "title": "Global Financial Crime/Sanctions Counsel",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5080168101",
+          "date": "2026-12-21T06:21:17-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Singapore",
+          "department": "Regulatory Legal",
+          "active": true,
+          "slug": "fcsc",
+          "dateVerified": true
+        },
+        "key": "5080168101",
+        "slug": "fcsc",
+        "url": "https://hashtagweb3.com/fcsc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Global Financial Crime/Sanctions Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "8218197003",
+          "title": "Senior Product Manager, Localization Platform and Quality",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8218197003",
+          "date": "2026-11-27T02:35:42-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Hong Kong; Singapore",
+          "department": "Product Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "qa113"
+        },
+        "key": "8218197003",
+        "slug": "qa113",
+        "url": "https://hashtagweb3.com/qa113?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Senior Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "c29f8615-0846-4a81-83eb-56dc46522dd1",
+          "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+          "company": "Keyrock",
+          "link": "https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1",
+          "date": "2026-12-06T00:43:41.689+00:00",
+          "source": "Ashby: Keyrock [keyrock]",
+          "location": "London",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Trading & Research",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tr160"
+        },
+        "key": "c29f8615-0846-4a81-83eb-56dc46522dd1",
+        "slug": "tr160",
+        "url": "https://hashtagweb3.com/tr160?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Keyrock",
+        "title": "DeFi Quant Research Intern"
+      }
+    ],
+    "message": "- Pave Bank is hiring <a href=\"https://hashtagweb3.com/cm22?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Content Marketer</a>\n- Consensys is hiring <a href=\"https://hashtagweb3.com/des62?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Visual and Motion Designer</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/fcsc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sanctions Counsel</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/qa113?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager, Localization Platform and Quality</a>\n- Keyrock is hiring <a href=\"https://hashtagweb3.com/tr160?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">DeFi Quant Research Intern</a>",
+    "slotKey": "2026-12-22:afternoon"
   }
 }
