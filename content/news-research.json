@@ -312442,7 +312442,27 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T20:52:58.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "articleSlug": "deathhouse",
+      "draftProgress": {
+        "id": "4135d46ddf9bbc5400c4",
+        "day": "2026-12-22",
+        "articleSlug": "deathhouse",
+        "note": "Read Cointelegraph and Rep. Levin press release on House passage; preparing draft.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death",
+            "outcome": "read"
+          },
+          {
+            "url": "https://levin.house.gov/media/press-releases/rep-mike-levins-bipartisan-death-bets-act-heads-to-presidents-desk",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-22T02:05:24.351Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "4a8f51c0f9cbfdbf2f46": {
       "source": "CoinDesk",
