@@ -823,6 +823,14 @@
     "lastUrl": "https://hashtagweb3.com/eng1421",
     "updatedAt": "2026-12-20T09:43:24.616Z"
   },
+  "8500138": {
+    "slugs": [
+      "des62"
+    ],
+    "lastSlug": "des62",
+    "lastUrl": "https://hashtagweb3.com/des62",
+    "updatedAt": "2026-12-22T14:53:35.776Z"
+  },
   "97930174": {
     "slugs": [
       "peo2"
@@ -4118,5 +4126,37 @@
     "lastSlug": "eng904",
     "lastUrl": "https://hashtagweb3.com/eng904",
     "updatedAt": "2026-12-22T05:12:17.711Z"
+  },
+  "e0674b41-55a5-4cd9-af06-540c998c9265": {
+    "slugs": [
+      "cm22"
+    ],
+    "lastSlug": "cm22",
+    "lastUrl": "https://hashtagweb3.com/cm22",
+    "updatedAt": "2026-12-22T14:53:35.776Z"
+  },
+  "5080168101": {
+    "slugs": [
+      "fcsc"
+    ],
+    "lastSlug": "fcsc",
+    "lastUrl": "https://hashtagweb3.com/fcsc",
+    "updatedAt": "2026-12-22T14:53:35.776Z"
+  },
+  "8218197003": {
+    "slugs": [
+      "qa113"
+    ],
+    "lastSlug": "qa113",
+    "lastUrl": "https://hashtagweb3.com/qa113",
+    "updatedAt": "2026-12-22T14:53:35.776Z"
+  },
+  "c29f8615-0846-4a81-83eb-56dc46522dd1": {
+    "slugs": [
+      "tr160"
+    ],
+    "lastSlug": "tr160",
+    "lastUrl": "https://hashtagweb3.com/tr160",
+    "updatedAt": "2026-12-22T14:53:35.776Z"
   }
 }
