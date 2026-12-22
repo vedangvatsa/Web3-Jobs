@@ -23987,18 +23987,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-6d592aa0327b577d"></a>
-
-## BCH BLAZE 2026
-
-- Record: `w3v-bch-blaze-2026`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-14T09:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://bchblaze.cash>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-4277bc1b8e3fb648"></a>
 
 ## StrongHER — Women's Strength Training
@@ -24176,78 +24164,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-22
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/alma-lusa-espectaculo-tantrico-imersivo-tickets-2005033691746>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-6039d68a6ed08aef"></a>
-
-## The Philosophy of Trust in the Age of AI
-
-- Record: `mu-317138627`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-22T12:00:00-08:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/the-philosophy-club/events/317138627/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-3b216e0dab4cec2f"></a>
-
-## The Philosophy of Trust in the Age of AI
-
-- Record: `mu-317138651`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-22T12:00:00-08:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/northwest-artificial-general-intelligence-meetup-group/events/317138651/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-017cec8c3b7511c8"></a>
-
-## ICONIC PARTY “AESPA 6TH ANNIVERSARY”
-
-- Record: `luma-evt-D3z5JIUWYbtiu2q`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-22T14:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/1y6ofbt6>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-7bbb4d36f1999a6e"></a>
-
-## TÁCTICO 90 PRESENTS: A FRIENDSGIVING HATE WATCH LIVERPOOL VS UNITED AT FORGTMENOT
-
-- Record: `luma-evt-Kq8AIFefe3GBKkL`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-22T15:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/fjmiyn72>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-3d20fe2780f536eb"></a>
-
-## CONVOCATORIA PARA PROFESIONALES ECUATORIANOS EN EL REINO UNIDO
-
-- Record: `luma-evt-ufzzzFPbKBwmSC7`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-22T16:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/4huops0s>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-08bd3aa9b2f779bd"></a>
-
-## Festival RIZOMA: Proyección Océano Titánico, de Konstantina Kotzamani
-
-- Record: `luma-evt-ZLZd2m148fItjGX`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-22T18:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/5y0ml7zp>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -34766,6 +34682,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-7cce50fc9c77727f"></a>
+
+## Latin × Electronic
+
+- Record: `luma-evt-mnZr6d9gc0cEW7J`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-26T18:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/x44zql7n>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-c5ffeff56b65f1c8"></a>
 
 ## Making it Big in Crypto
@@ -36314,6 +36242,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-9dbe936823742ba2"></a>
+
+## Cryptonic 5e édition
+
+- Record: `luma-evt-a8gkpm2DJQ8Qjzi`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-15T19:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/cryptonic5>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-0982bb2240bc26f6"></a>
 
 ## BTC Melbourne Meet Up
@@ -36518,6 +36458,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-dbcf50b9e7cd5d81"></a>
+
+## Test Forward 2027 - Software Quality in the Age of AI
+
+- Record: `luma-evt-2j6CnVCvfmuzmMd`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-19T13:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/p7en2ff5>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-18c2584ff16e5f4a"></a>
 
 ## Finnovation Night @ ICE Barcelona \| BridgerPay × Hands In × CryptoProcessing by Coinspaid
@@ -36539,6 +36491,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-19T18:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/waibsu-xdp5>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-9c77d268e969ebf7"></a>
+
+## Capitol City Bitcoin meetup - virtual
+
+- Record: `mu-314396582`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-19T19:00:00-05:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/columbia-bitcoin-meetup-group/events/314396582/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -37742,6 +37706,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-02-04T14:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://thesovereignsummit.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-a2bfdd38dcc8c01b"></a>
+
+## Fairways & Friends Vol. 03 BHM Edition
+
+- Record: `luma-evt-LUGrNu0MTs65uCV`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-05T03:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/1zu2py2e>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
