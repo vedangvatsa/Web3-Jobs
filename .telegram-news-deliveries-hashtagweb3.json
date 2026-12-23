@@ -3489,5 +3489,36 @@
     "slotKey": "2026-12-22:evening",
     "messageId": 156849,
     "sentAt": "2026-12-22T21:11:34.671Z"
+  },
+  "4f03123d-2dbf-49d8-b45c-6237ffbccb0f": {
+    "status": "reserved",
+    "reservedAt": "2026-12-23T10:45:53.621Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Anthropic releases 222 Claude cryptography notes on GitHub",
+        "summary": "These documents analyze post-quantum security designs for the Bitcoin and Zcash blockchain protocols.",
+        "link": "https://hashtagweb3.com/claudenotes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Anthropic publishes 222 Claude cryptography notes covering Bitcoin and Zcash quantum designs"
+      },
+      {
+        "index": -1,
+        "headline": "Aragon adds post-quantum security layer to multisig wallets",
+        "summary": "This setup combines existing ECDSA multisigs with post-quantum approval, and Zama is the first organization to use it.",
+        "link": "https://hashtagweb3.com/aragon?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Aragon adds post-quantum approval layer to existing multisigs"
+      },
+      {
+        "index": -1,
+        "headline": "Bitmine and Partners Form Quantum-Resistant Ethereum Validator Alliance",
+        "summary": "Nine organizations are developing institutional custody platforms to protect Ethereum validators from future quantum computing threats.",
+        "link": "https://hashtagweb3.com/quantumalliance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitmine Forms Post-Quantum Alliance With BNY, Coinbase and Kraken"
+      }
+    ],
+    "slotKey": "2026-12-23:morning"
   }
 }
