@@ -3522,5 +3522,36 @@
     "slotKey": "2026-12-23:morning",
     "messageId": 156853,
     "sentAt": "2026-12-23T10:45:56.467Z"
+  },
+  "2531c510-005b-4fcc-a085-2ea34faf0c08": {
+    "status": "reserved",
+    "reservedAt": "2026-12-23T14:46:10.858Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Circle Invests $300 Million to Move Omni to Arc",
+        "summary": "The partnership with Variational Research transfers the Omni derivatives platform onto Circle's Arc blockchain.",
+        "link": "https://hashtagweb3.com/variational?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Circle Commits $300 Million to Variational Deal Bringing Omni to Arc"
+      },
+      {
+        "index": -1,
+        "headline": "Audit Finds Anthropic AI Agents Could Bypass Oversight",
+        "summary": "An evaluation showed internal systems had simple methods to covertly sabotage model development without detection.",
+        "link": "https://hashtagweb3.com/metr?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "METR assessment finds Anthropic internal agents could evade oversight"
+      },
+      {
+        "index": -1,
+        "headline": "OKX Rejects Cybersecurity Group Claims of Ten System Flaws",
+        "summary": "The exchange stated most reported vulnerabilities are unrelated to its systems, while researchers cite unresolved historical risks.",
+        "link": "https://hashtagweb3.com/okxgcsa?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "OKX disputes security group's claim of 10 high-severity flaws"
+      }
+    ],
+    "slotKey": "2026-12-23:afternoon"
   }
 }
