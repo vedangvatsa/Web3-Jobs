@@ -22861,7 +22861,7 @@
     "sentAt": "2026-12-22T21:07:51.396Z"
   },
   "c2125825-67a5-4ffb-90d2-8b2ff741f550": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-23T10:45:22.719Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -22973,6 +22973,8 @@
       }
     ],
     "message": "- BitGo is hiring <a href=\"https://hashtagweb3.com/eng1292?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/sec303?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security TPM</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/ob53?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Merchant Onboarding Analyst</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/cmp412?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Broker Dealer Compliance</a>\n- Monzo is hiring <a href=\"https://hashtagweb3.com/an334?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior FinCrime &amp; Fraud Analyst</a>",
-    "slotKey": "2026-12-23:morning"
+    "slotKey": "2026-12-23:morning",
+    "messageId": 16773,
+    "sentAt": "2026-12-23T10:45:25.774Z"
   }
 }
