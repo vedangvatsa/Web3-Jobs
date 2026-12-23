@@ -319081,9 +319081,9 @@
         "The Defiant"
       ],
       "id": "880bb2ec890961156882",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T13:42:49.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
       "articleSlug": "xpo",
@@ -319117,7 +319117,33 @@
         "updatedAt": "2026-12-23T04:18:47.214Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Payward's Dec. 22 announcement with Kraken blog, Kraken support terms and two independent reports; drafted 623-word article and passed quality, formatting, typecheck and link checks.",
+      "sourceChecks": [
+        {
+          "url": "https://www.payward.com/press-release/payward-virgo-abra-xpo",
+          "outcome": "read"
+        },
+        {
+          "url": "https://blog.kraken.com/product/xstocks/first-xpos-coming-soon-virgo-and-abra",
+          "outcome": "read"
+        },
+        {
+          "url": "https://support.kraken.com/articles/virgo-xpo",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/business/80436",
+          "outcome": "read"
+        },
+        {
+          "url": "https://coinmarketcap.com/academy/article/kraken-xpo-virgo-abra-tokenized-private-shares",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-23T04:24:05.025Z",
+      "lastReviewedDay": "2026-12-23"
     },
     "b14faab65e8b06bbcd16": {
       "source": "BeInCrypto",
@@ -621137,6 +621163,35 @@
           ],
           "reviewedAt": "2026-12-23T04:16:50.822Z",
           "articleSlug": "aragon"
+        },
+        "880bb2ec890961156882": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Payward's Dec. 22 announcement with Kraken blog, Kraken support terms and two independent reports; drafted 623-word article and passed quality, formatting, typecheck and link checks.",
+          "sourceChecks": [
+            {
+              "url": "https://www.payward.com/press-release/payward-virgo-abra-xpo",
+              "outcome": "read"
+            },
+            {
+              "url": "https://blog.kraken.com/product/xstocks/first-xpos-coming-soon-virgo-and-abra",
+              "outcome": "read"
+            },
+            {
+              "url": "https://support.kraken.com/articles/virgo-xpo",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/business/80436",
+              "outcome": "read"
+            },
+            {
+              "url": "https://coinmarketcap.com/academy/article/kraken-xpo-virgo-abra-tokenized-private-shares",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-23T04:24:05.025Z",
+          "articleSlug": "xpo"
         }
       },
       "baselineSlugs": [
