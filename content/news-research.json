@@ -318193,12 +318193,12 @@
         "The Defiant"
       ],
       "id": "a14a8994e0430c047ce3",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T23:02:28.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "articleSlug": "paribu",
+      "articleSlug": "paribuhalt",
       "draftProgress": {
         "id": "a14a8994e0430c047ce3",
         "day": "2026-12-23",
@@ -318221,7 +318221,25 @@
         "updatedAt": "2026-12-23T03:58:11.287Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Paribu status page updates, Cointelegraph and Bloomberg HT; drafted 651-word article covering the initial suspension, Oral's statement, the later reopening of lira and crypto deposits while withdrawals stay closed, and undisclosed loss size. Used new root slug paribuhalt because /paribu is already owned.",
+      "sourceChecks": [
+        {
+          "url": "https://status.paribu.com/incidents/z51x7f2h1w52",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.bloomberght.com/paribu-da-para-cekme-ve-yatirma-islemleri-durduruldu-3798556",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-23T04:02:21.731Z",
+      "lastReviewedDay": "2026-12-23"
     },
     "07e7c1486e01261990d8": {
       "source": "The Defiant",
@@ -620932,6 +620950,27 @@
           ],
           "reviewedAt": "2026-12-23T03:57:30.694Z",
           "articleSlug": "bitmax"
+        },
+        "a14a8994e0430c047ce3": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Paribu status page updates, Cointelegraph and Bloomberg HT; drafted 651-word article covering the initial suspension, Oral's statement, the later reopening of lira and crypto deposits while withdrawals stay closed, and undisclosed loss size. Used new root slug paribuhalt because /paribu is already owned.",
+          "sourceChecks": [
+            {
+              "url": "https://status.paribu.com/incidents/z51x7f2h1w52",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bloomberght.com/paribu-da-para-cekme-ve-yatirma-islemleri-durduruldu-3798556",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-23T04:02:21.731Z",
+          "articleSlug": "paribuhalt"
         }
       },
       "baselineSlugs": [
