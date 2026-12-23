@@ -317597,11 +317597,29 @@
         "The Defiant"
       ],
       "id": "b9f914117685ff0f53e0",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T16:00:00.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "source-blocked",
+      "note": "Read Bitcoin Magazine's account of the DART filing, but the second listed source at The Defiant returned HTTP 403 and the linked DART filing was not opened. Need independent reporting to corroborate the 551.5 BTC sale, USDT proceeds and share-issue terms.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/converge/regulation/south-korea-plans-rules-for-cross-border-stablecoins",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-23T03:47:17.496Z",
+      "retrySearches": [
+        "Find independent coverage or an accessible DART filing confirming Bitmax's 551.5 BTC USDT sale and the share issuance to Taurus No. 1 Investment Association"
+      ],
+      "lastReviewedDay": "2026-12-23",
+      "nextReviewDate": "2026-12-24"
     },
     "585c968cc9c29884e189": {
       "source": "Unchained",
@@ -620704,6 +620722,25 @@
           "note": "The candidate is a daily bitcoin and ether price range update from The Defiant, and both cited links are market-price stories from the same outlet rather than a concrete event.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-23T03:46:54.381Z"
+        },
+        "b9f914117685ff0f53e0": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Read Bitcoin Magazine's account of the DART filing, but the second listed source at The Defiant returned HTTP 403 and the linked DART filing was not opened. Need independent reporting to corroborate the 551.5 BTC sale, USDT proceeds and share-issue terms.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/converge/regulation/south-korea-plans-rules-for-cross-border-stablecoins",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-23T03:47:17.496Z",
+          "retrySearches": [
+            "Find independent coverage or an accessible DART filing confirming Bitmax's 551.5 BTC USDT sale and the share issuance to Taurus No. 1 Investment Association"
+          ]
         }
       },
       "baselineSlugs": [
