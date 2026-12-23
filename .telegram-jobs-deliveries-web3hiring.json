@@ -22976,5 +22976,120 @@
     "slotKey": "2026-12-23:morning",
     "messageId": 16773,
     "sentAt": "2026-12-23T10:45:25.774Z"
+  },
+  "908317fe-44d0-4375-98f4-5c365a899141": {
+    "status": "reserved",
+    "reservedAt": "2026-12-23T10:45:27.910Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8987295002",
+          "title": "Senior Software Engineer - Accounting & Ledger Systems",
+          "company": "BitGo",
+          "link": "https://job-boards.greenhouse.io/bitgo/jobs/8987295002",
+          "date": "2026-12-15T14:18:40-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BitGo [bitgo]",
+          "location": "Palo Alto, CA",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1292"
+        },
+        "key": "8987295002",
+        "slug": "eng1292",
+        "url": "https://hashtagweb3.com/eng1292?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BitGo",
+        "title": "Senior Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "6294581004",
+          "title": "Security TPM",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6294581004",
+          "date": "2026-12-17T07:24:39-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - Americas",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec303"
+        },
+        "key": "6294581004",
+        "slug": "sec303",
+        "url": "https://hashtagweb3.com/sec303?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Security TPM"
+      },
+      {
+        "snapshot": {
+          "id": "5513259008",
+          "title": "Merchant Onboarding Analyst",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5513259008?gh_jid=5513259008",
+          "date": "2026-12-18T16:35:18-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "London, United Kingdom",
+          "department": "30117 Risk - Risk Ops - Cash App",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ob53"
+        },
+        "key": "5513259008",
+        "slug": "ob53",
+        "url": "https://hashtagweb3.com/ob53?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Merchant Onboarding Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "8988422002",
+          "title": "Broker Dealer Compliance, Annuities - Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8988422002",
+          "date": "2026-12-16T10:21:50-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "Des Moines, IA",
+          "department": "Regulatory and Compliance",
+          "active": true,
+          "salary": "$125k – $155k/yr",
+          "dateVerified": true,
+          "slug": "cmp412"
+        },
+        "key": "8988422002",
+        "slug": "cmp412",
+        "url": "https://hashtagweb3.com/cmp412?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Broker Dealer Compliance"
+      },
+      {
+        "snapshot": {
+          "id": "8498522",
+          "title": "Senior FinCrime & Fraud Analyst",
+          "company": "Monzo",
+          "link": "https://job-boards.greenhouse.io/monzo/jobs/8498522",
+          "date": "2026-12-18T07:02:10-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Monzo [monzo]",
+          "location": "Dublin",
+          "department": "Customer Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "an334"
+        },
+        "key": "8498522",
+        "slug": "an334",
+        "url": "https://hashtagweb3.com/an334?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Monzo",
+        "title": "Senior FinCrime & Fraud Analyst"
+      }
+    ],
+    "message": "- BitGo is hiring <a href=\"https://hashtagweb3.com/eng1292?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/sec303?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security TPM</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/ob53?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Merchant Onboarding Analyst</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/cmp412?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Broker Dealer Compliance</a>\n- Monzo is hiring <a href=\"https://hashtagweb3.com/an334?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior FinCrime &amp; Fraud Analyst</a>",
+    "slotKey": "2026-12-23:morning"
   }
 }
