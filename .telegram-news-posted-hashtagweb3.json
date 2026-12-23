@@ -321,6 +321,9 @@
   "https://hashtagweb3.com/variational?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/metr?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/okxgcsa?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/paribuhalt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/xpo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/sharebridge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -962,6 +965,12 @@
   "METR assessment finds Anthropic internal agents could evade oversight",
   "OKX Rejects Cybersecurity Group Claims of Ten System Flaws",
   "OKX disputes security group's claim of 10 high-severity flaws",
+  "Paribu resumes deposits while withdrawals remain shut after security incident",
+  "Paribu resumes lira and crypto deposits, keeps withdrawals shut after hot wallet incident",
+  "Virgo and Abra to Issue Tokenized Shares via Payward",
+  "Payward Names Virgo and Abra as First xPO Issuers",
+  "SEC grants relief for Bullish and Equiniti share conversion tool",
+  "SEC grants no-action relief for Bullish, Equiniti share conversion bridge",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1283,5 +1292,8 @@
   "fp:allianc|are|bitmin|bny|coinbas|comput|custody|develop|form|futur",
   "fp:300m|arc|blockchain|bring|circl|commit|derivativ|invest|mov|omni",
   "fp:anthropic|assessment|audit|bypass|covertly|detection|evad|evaluation|find|had",
-  "fp:are|cit|claim|cybersecurity|disput|exchang|flaw|group|high|historical"
+  "fp:are|cit|claim|cybersecurity|disput|exchang|flaw|group|high|historical",
+  "fp:affect|amount|breach|deposit|exchang|follow|hot|incident|keep|limit",
+  "fp:2027|abra|both|capital|issu|issuer|jan4|nam|payward|privat",
+  "fp:action|allow|bridg|bullish|conversion|early2027|enforcement|equiniti|grant|program"
 ]

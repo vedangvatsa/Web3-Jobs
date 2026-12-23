@@ -3557,7 +3557,7 @@
     "sentAt": "2026-12-23T14:46:14.120Z"
   },
   "49491358-e85b-478c-b481-d9507e03100a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-23T20:36:23.322Z",
     "stories": [
       {
@@ -3585,6 +3585,8 @@
         "originalTitle": "SEC grants no-action relief for Bullish, Equiniti share conversion bridge"
       }
     ],
-    "slotKey": "2026-12-23:evening"
+    "slotKey": "2026-12-23:evening",
+    "messageId": 156855,
+    "sentAt": "2026-12-23T20:36:26.064Z"
   }
 }
