@@ -316951,9 +316951,9 @@
         "Unchained"
       ],
       "id": "6df9ab6e3d92df00764f",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T03:48:38.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
       "articleSlug": "okxgcsa",
@@ -316983,7 +316983,29 @@
         "updatedAt": "2026-12-23T03:45:18.882Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the dispute using GCSA's primary notice, Unchained and PANews; The Defiant returned 403. Drafted 667 words with the data center hero image.",
+      "sourceChecks": [
+        {
+          "url": "https://media.gcsa.com/en-US/news-3732632",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/okx-says-most-of-10-high-severity-flaws-reported-by-security-group-arent-its-own/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.panews.io/articles/01a29be2-477b-7189-b440-7f555f070246",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-23T03:46:42.878Z",
+      "lastReviewedDay": "2026-12-23"
     },
     "b747384cccea3a17d2ac": {
       "source": "The Defiant",
@@ -620645,6 +620667,31 @@
           ],
           "reviewedAt": "2026-12-23T03:44:51.955Z",
           "articleSlug": "eclipsewinddown"
+        },
+        "6df9ab6e3d92df00764f": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the dispute using GCSA's primary notice, Unchained and PANews; The Defiant returned 403. Drafted 667 words with the data center hero image.",
+          "sourceChecks": [
+            {
+              "url": "https://media.gcsa.com/en-US/news-3732632",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/okx-says-most-of-10-high-severity-flaws-reported-by-security-group-arent-its-own/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.panews.io/articles/01a29be2-477b-7189-b440-7f555f070246",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-23T03:46:42.878Z",
+          "articleSlug": "okxgcsa"
         }
       },
       "baselineSlugs": [
