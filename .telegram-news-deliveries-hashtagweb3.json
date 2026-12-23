@@ -3555,5 +3555,36 @@
     "slotKey": "2026-12-23:afternoon",
     "messageId": 156854,
     "sentAt": "2026-12-23T14:46:14.120Z"
+  },
+  "49491358-e85b-478c-b481-d9507e03100a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-23T20:36:23.322Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Paribu resumes deposits while withdrawals remain shut after security incident",
+        "summary": "The Turkish exchange paused withdrawals following a breach that affected a limited amount of funds in hot wallets.",
+        "link": "https://hashtagweb3.com/paribuhalt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Paribu resumes lira and crypto deposits, keeps withdrawals shut after hot wallet incident"
+      },
+      {
+        "index": -1,
+        "headline": "Virgo and Abra to Issue Tokenized Shares via Payward",
+        "summary": "Payward selected both private companies for its capital platform, starting with Virgo's token sale on Jan. 4, 2027.",
+        "link": "https://hashtagweb3.com/xpo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Payward Names Virgo and Abra as First xPO Issuers"
+      },
+      {
+        "index": -1,
+        "headline": "SEC grants relief for Bullish and Equiniti share conversion tool",
+        "summary": "The program allows companies to swap traditional and tokenized shares starting in early 2027 without regulatory enforcement.",
+        "link": "https://hashtagweb3.com/sharebridge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SEC grants no-action relief for Bullish, Equiniti share conversion bridge"
+      }
+    ],
+    "slotKey": "2026-12-23:evening"
   }
 }
