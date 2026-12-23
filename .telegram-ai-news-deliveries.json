@@ -2469,7 +2469,7 @@
     "sentAt": "2026-12-22T21:08:17.876Z"
   },
   "25ab1fb1-701a-4a06-b2bd-b7479e34919a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-23T10:46:42.814Z",
     "stories": [
       {
@@ -2503,6 +2503,8 @@
         "originalTitle": "Routine errors can trigger AI agent 'meltdowns'"
       }
     ],
-    "slotKey": "2026-12-23:morning"
+    "slotKey": "2026-12-23:morning",
+    "messageId": 193693,
+    "sentAt": "2026-12-23T10:46:45.453Z"
   }
 }
