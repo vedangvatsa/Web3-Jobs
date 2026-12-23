@@ -2930,7 +2930,7 @@
     "sentAt": "2026-12-23T14:46:45.404Z"
   },
   "35975689-9331-4fc9-a9aa-6a931057ebeb": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-23T20:38:59.804Z",
     "stories": [
       {
@@ -2958,6 +2958,8 @@
         "originalTitle": "Bybit secures full VARA license for spot trading in Dubai"
       }
     ],
-    "slotKey": "2026-12-23:evening"
+    "slotKey": "2026-12-23:evening",
+    "messageId": 65916,
+    "sentAt": "2026-12-23T20:39:02.658Z"
   }
 }

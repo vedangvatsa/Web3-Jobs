@@ -259,6 +259,9 @@
   "https://hashtagweb3.com/okxgcsa?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/xpo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bitmax?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/anthropicmath?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/coindcxfutures?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bybitvara?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -776,6 +779,12 @@
   "Payward Names Virgo and Abra as First xPO Issuers",
   "Bitmax to sell 551.5 bitcoin treasury for USDT",
   "South Korea's Bitmax to sell all 551.5 BTC for USDT as shares hit 30% limit",
+  "AI models identify flaws in elliptic curve cryptography",
+  "NYT report says AI-found encryption weakness lies in elliptic curves",
+  "CoinDCX Limits Futures Trading After Binance Liquidity Disruption",
+  "CoinDCX Puts Futures Into Reduce-Only Mode After Binance Disruption",
+  "Bybit receives Dubai VARA license for spot trading",
+  "Bybit secures full VARA license for spot trading in Dubai",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1035,5 +1044,8 @@
   "fp:anthropic|assessment|avoid|bypass|can|detection|evad|find|internal|metr",
   "fp:affect|cit|claim|claiming10|disput|exchang|flaw|group|high|historical",
   "fp:2027|abra|beginn|both|capital|firm|issu|issuer|january4|nam",
-  "fp:all5515|approv|bitmax|board|btc|daily|december31|hit30|korea|limit"
+  "fp:all5515|approv|bitmax|board|btc|daily|december31|hit30|korea|limit",
+  "fp:anthropic|communication|cryptography|curv|digital|discover|elliptic|encryption|flaw|found",
+  "fp:binanc|coindcx|day|disruption|futur|later|limit|liquidity|mod|most",
+  "fp:authoriz|bybit|complet|dubai|exchang|final|full|licens|offer|onc"
 ]
