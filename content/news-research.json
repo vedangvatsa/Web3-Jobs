@@ -317342,9 +317342,9 @@
         "Unchained"
       ],
       "id": "dd3fcb7ec872f3b15dc4",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T16:28:39.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
       "articleSlug": "variational",
@@ -317366,7 +317366,25 @@
         "updatedAt": "2026-12-23T03:22:52.842Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Circle pressroom announcement, The Block and Unchained; verified 00M commitment, 00M Series B, 00M JV, Omni volume and Arc migration.",
+      "sourceChecks": [
+        {
+          "url": "https://www.circle.com/pressroom/variational-and-circle-announce-strategic-partnership-to-bring-derivatives-trading-to-arc",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/circle-backs-crypto-stock-and-commodity-derivatives-on-arc-with-300-million-commitment/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-23T03:32:52.718Z",
+      "lastReviewedDay": "2026-12-23"
     },
     "321b0bd4f2e6cf58346e": {
       "source": "BeInCrypto",
@@ -620418,6 +620436,27 @@
           ],
           "reviewedAt": "2026-12-23T03:22:04.737Z",
           "articleSlug": "kalshicali"
+        },
+        "dd3fcb7ec872f3b15dc4": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Circle pressroom announcement, The Block and Unchained; verified 00M commitment, 00M Series B, 00M JV, Omni volume and Arc migration.",
+          "sourceChecks": [
+            {
+              "url": "https://www.circle.com/pressroom/variational-and-circle-announce-strategic-partnership-to-bring-derivatives-trading-to-arc",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/circle-backs-crypto-stock-and-commodity-derivatives-on-arc-with-300-million-commitment/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-23T03:32:52.718Z",
+          "articleSlug": "variational"
         }
       },
       "baselineSlugs": [
