@@ -317664,11 +317664,31 @@
         "Bankless"
       ],
       "id": "3272149f3f2d075ad331",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T14:04:58.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "duplicate",
+      "note": "Same Circle-Variational 00M Arc partnership and Omni migration already reported by the ready /variational article; this Cointelegraph item adds no separate development.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.bankless.com/read/news/circle-commits-300m-to-variational-and-moves-omni-to-arc",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.circle.com/pressroom/variational-and-circle-announce-strategic-partnership-to-bring-derivatives-trading-to-arc",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-23T03:48:12.708Z",
+      "duplicateOf": "variational",
+      "mergedInto": "dd3fcb7ec872f3b15dc4",
+      "lastReviewedDay": "2026-12-23"
     },
     "e3a5983cc6ae993b19b2": {
       "source": "The Defiant",
@@ -620741,6 +620761,28 @@
           "retrySearches": [
             "Find independent coverage or an accessible DART filing confirming Bitmax's 551.5 BTC USDT sale and the share issuance to Taurus No. 1 Investment Association"
           ]
+        },
+        "3272149f3f2d075ad331": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same Circle-Variational 00M Arc partnership and Omni migration already reported by the ready /variational article; this Cointelegraph item adds no separate development.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bankless.com/read/news/circle-commits-300m-to-variational-and-moves-omni-to-arc",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.circle.com/pressroom/variational-and-circle-announce-strategic-partnership-to-bring-derivatives-trading-to-arc",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-23T03:48:12.708Z",
+          "duplicateOf": "variational",
+          "mergedInto": "dd3fcb7ec872f3b15dc4"
         }
       },
       "baselineSlugs": [
@@ -621410,7 +621452,9 @@
         "total": 126,
         "checkedAt": "2026-12-23T03:13:02.880Z"
       },
-      "validationErrors": []
+      "validationErrors": [
+        "Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/"
+      ]
     }
   }
 }
