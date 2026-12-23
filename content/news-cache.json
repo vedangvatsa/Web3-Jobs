@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-23T14:44:50.462Z",
+  "generatedAt": "2026-12-23T18:01:27.323Z",
   "items": [
+    {
+      "title": "Hamilton Lane's Tokenized Feeder Fund HLSCOPE Launches on Injective (INJ)",
+      "link": "https://blockchain.news/news/hamilton-lane-hlscope-launches-on-injective",
+      "pubDate": "Wed, 23 Dec 2026 17:58:16 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Hamilton Lane's $1.1T private markets firm launches HLSCOPE, a tokenized feeder fund, on Injective (INJ) for onchain trading and lending. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 23 Dec 2026 17:40:18 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin’s Attention Vacuum",
+      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+      "pubDate": "Wed, 23 Dec 2026 17:27:00 +0000",
+      "creator": "Ivan Wu and Bryan Samsoedin",
+      "contentSnippet": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surp...",
+      "source": "The Block"
+    },
+    {
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 23 Dec 2026 17:14:51 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Binance Expands to U.S. Stocks and ETFs with Stablecoin Settlement",
+      "link": "https://blockchain.news/news/binance-us-stocks-etfs-stablecoin-settlement",
+      "pubDate": "Wed, 23 Dec 2026 15:35:01 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Binance now offers over 7,000 U.S. stocks and ETFs alongside crypto, settling trades in stablecoins to enhance global financial access. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+      "pubDate": "Wed, 23 Dec 2026 14:55:49 +0000",
+      "creator": "Brian Danga",
+      "contentSnippet": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades.",
+      "source": "The Block"
+    },
     {
       "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
       "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
@@ -24,14 +72,6 @@
       "creator": "Blockchain.News",
       "contentSnippet": "EthBench, a new research benchmark from the Ethereum Foundation, measures AI systems' ability to implement Ethereum protocol specifications in clients...",
       "source": "Blockchain.News"
-    },
-    {
-      "title": "Live updates: Bitcoin trading near $47,000 as fresh inflation data will keep Fed on hawkish path",
-      "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-      "pubDate": "Wed, 23 Dec 2026 12:56:21 +0000",
-      "creator": "Stephen Alpher",
-      "contentSnippet": "Crypto was holding only part of its late Tuesday surge higher on hopes the AI/quantum threat to cryptography was on its way to being dealt with.",
-      "source": "Coindesk"
     },
     {
       "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
@@ -178,20 +218,20 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 19:09:44 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Five of the Best-Performing Crypto Stocks of 2026",
       "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
       "pubDate": "Tue, 22 Dec 2026 19:01:02 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternati...",
       "source": "Decrypt"
+    },
+    {
+      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 17:15:35 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+      "source": "Cointelegraph"
     },
     {
       "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
@@ -215,14 +255,6 @@
       "pubDate": "Tue, 22 Dec 2026 16:01:02 +0000",
       "creator": "Agent",
       "contentSnippet": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-      "pubDate": "Tue, 22 Dec 2026 15:18:13 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
       "source": "Decrypt"
     },
     {
@@ -298,14 +330,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-      "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 10:14:15 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day ...",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
       "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
       "pubDate": "Tue, 22 Dec 2026 10:05:07 +0000",
@@ -343,14 +367,6 @@
       "pubDate": "Tue, 22 Dec 2026 00:25:54 +0000",
       "creator": "Felix Ng",
       "contentSnippet": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and ad...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 21 Dec 2026 23:08:15 +0000",
-      "creator": "Isabelle Castro",
-      "contentSnippet": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
       "source": "Cointelegraph"
     },
     {
@@ -415,22 +431,6 @@
       "pubDate": "Mon, 21 Dec 2026 06:59:40 +0000",
       "creator": "Timmy Shen",
       "contentSnippet": "The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access.",
-      "source": "The Block"
-    },
-    {
-      "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
-      "pubDate": "Sun, 20 Dec 2026 21:48:21 +0000",
-      "creator": "Zack Abrams",
-      "contentSnippet": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
-      "source": "The Block"
-    },
-    {
-      "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-      "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-      "pubDate": "Sun, 20 Dec 2026 21:13:10 +0000",
-      "creator": "Zack Abrams",
-      "contentSnippet": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real cr...",
       "source": "The Block"
     },
     {
