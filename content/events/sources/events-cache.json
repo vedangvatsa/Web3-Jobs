@@ -6390,20 +6390,6 @@
     "month": "April 2027"
   },
   {
-    "id": "luma-evt-FTQ3BYRECGvF60J",
-    "name": "ISC Community Circle | Future Forward: Technology, Al & Entrepreneurship",
-    "description": "",
-    "startDate": "2026-11-22T22:00:00.000Z",
-    "endDate": "2026-11-23T02:00:00.000Z",
-    "city": "San Jose",
-    "country": "United States",
-    "location": "San Jose, United States",
-    "url": "https://lu.ma/6c9lqh8e",
-    "coverImage": "/events/luma-evt-ftq3byrecgvf60j-045fc894.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "mu-317292735",
     "name": "Bienvenidos a charla en Español.",
     "description": "Bienvenidos! Charlamos en Español. Somos buenas gente.",
@@ -16489,7 +16475,39 @@
     "location": "New York, US",
     "url": "https://blockworks.com/event/digital-asset-summit-nyc",
     "coverImage": "/events/w3v-digital-asset-summit-nyc-27-03-30-e326516a.webp",
-    "month": "March 2027"
+    "month": "March 2027",
+    "speakers": [
+      "Andrew Schlossberg",
+      "Michael S. Selig",
+      "Justin Sun",
+      "Matt Marcus",
+      "Manish Kohli",
+      "Dan Tapiero",
+      "Amit Cheela",
+      "Jason Yanowitz",
+      "Tom Lee",
+      "Michael Ippolito",
+      "Amy Oldenburg",
+      "David Schamis",
+      "Dennis Cristallo",
+      "David Mercer",
+      "Lasse Clausen",
+      "Yoshi Yokokawa",
+      "Konstantin Richter",
+      "Carlos Domingo",
+      "Eli Ben-Sasson",
+      "Joseph Chalom",
+      "Irena Turner",
+      "Loong Wang",
+      "Ben Forman",
+      "Nicola White",
+      "Josh Lim",
+      "Felipe Montealegre",
+      "Nate Holiday",
+      "Rob Hadick",
+      "Dan Mottice",
+      "Chaddy Huussin"
+    ]
   },
   {
     "id": "w3v-bitcoin-corporations-27-03-31",
@@ -17101,7 +17119,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/magickalfolk/events/317803608/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317803608-e781c186.webp",
     "source": "meetup",
     "month": "December 2026"
   },
@@ -17869,7 +17887,10 @@
     "url": "https://www.meetup.com/innovate-qa-seattle-meetup-group/events/317045834/",
     "coverImage": null,
     "source": "meetup",
-    "month": "January 2027"
+    "month": "January 2027",
+    "speakers": [
+      "Taran Agrawal"
+    ]
   },
   {
     "id": "mu-317704568",
@@ -20165,6 +20186,76 @@
     "url": "https://www.meetup.com/lfdt-seattle-chapter/events/317415635/",
     "coverImage": null,
     "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317743697",
+    "name": "Good Stocks.  Current Crypto strategy. Beginners welcome - ",
+    "description": "",
+    "startDate": "2026-12-27T21:00:00-05:00",
+    "endDate": "2026-12-27T21:00:00-05:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/boston_crypto-traders_and_investors/events/317743697/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "December 2026"
+  },
+  {
+    "id": "mu-317704494",
+    "name": "Blockchain Privacy for Institutions",
+    "description": "When two banks share a blockchain for settlement, which applications can submit a payment, and who can see the transaction details? We’ll use that example to introduce Tegaris, an LF Decentralized Tru",
+    "startDate": "2027-01-20T11:00:00-05:00",
+    "endDate": "2027-01-20T11:00:00-05:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/lfdt-montreal/events/317704494/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "luma-evt-UifGtKD8TGqupEF",
+    "name": "Aliento Líquido: performance + coloquio con Juliana Castro Duperly",
+    "description": "",
+    "startDate": "2027-01-21T18:00:00.000Z",
+    "endDate": "2027-01-21T20:00:00.000Z",
+    "city": "Barcelona",
+    "country": "Spain",
+    "location": "Barcelona, Spain",
+    "url": "https://lu.ma/lt2xvmxu",
+    "coverImage": "/events/luma-evt-uifgtkd8tgqupef-064a0e37.webp",
+    "source": "luma",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317415598",
+    "name": "Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano",
+    "description": "When people talk about decentralisation in blockchains, they usually mean who mines or validates blocks. A less-asked question is who decides how the rules change. In Bitcoin, Ethereum and Cardano, pr",
+    "startDate": "2027-01-26T11:00:00-05:00",
+    "endDate": "2027-01-26T11:00:00-05:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/lfdt-montreal/events/317415598/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "luma-evt-mAwrYdH3IiHarvN",
+    "name": "Buildathon · Crea una herramienta para tu empresa con IA",
+    "description": "",
+    "startDate": "2027-01-27T09:00:00.000Z",
+    "endDate": "2027-01-27T13:00:00.000Z",
+    "city": "Barcelona",
+    "country": "Spain",
+    "location": "Barcelona, Spain",
+    "url": "https://lu.ma/hg4tuyvc",
+    "coverImage": "/events/luma-evt-mawrydh3iiharvn-a4d976b9.webp",
+    "source": "luma",
     "month": "January 2027"
   }
 ]

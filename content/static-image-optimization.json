@@ -4221,10 +4221,6 @@
       "sha256": "a5c255848bbe627fb7c58d0e80e1ba701a4b71d34a281e4fbb8d6d7e8eb3e22f",
       "status": "optimized"
     },
-    "/events/luma-evt-ftq3byrecgvf60j-045fc894.webp": {
-      "sha256": "4aab7111d5f2c249d863670c70d3e8911cb276dc27043b86906e4119da98fecf",
-      "status": "optimized"
-    },
     "/events/luma-evt-g1c4zd50kbnaajk-41bb401c.webp": {
       "sha256": "3295960302d289e573e1174aa057ad692fcfd323582cab3feec2a3e11d360403",
       "status": "optimized"

@@ -24033,18 +24033,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-90a664524a7639d1"></a>
-
-## ISC Community Circle \| Future Forward: Technology, Al & Entrepreneurship
-
-- Record: `luma-evt-FTQ3BYRECGvF60J`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-22T22:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/6c9lqh8e>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-1428b95b756551f2"></a>
 
 ## The Future of Real Estate Is Here: Discover E-Estate & Tokenized Investing
@@ -34620,6 +34608,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-6bb884555c31e0b8"></a>
+
+## Good Stocks.  Current Crypto strategy. Beginners welcome -
+
+- Record: `mu-317743697`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-27T21:00:00-05:00
+- Description: Missing
+- Original page: <https://www.meetup.com/boston_crypto-traders_and_investors/events/317743697/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-5a7a00384781fe85"></a>
 
 ## HackerX - Lyon (AI) - Employer Ticket - 12/28
@@ -36540,6 +36540,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-e2d30b0d4f677b47"></a>
+
+## Blockchain Privacy for Institutions
+
+- Record: `mu-317704494`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20T11:00:00-05:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-montreal/events/317704494/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-18ffd0ff51ebda05"></a>
 
 ## Blockchain Privacy for Institutions
@@ -36597,6 +36609,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-21
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com.au/e/metaverse-virtual-real-estate-masterclass-zurich-tickets-1921707702469>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-6fee8a6ec0dac98d"></a>
+
+## Aliento Líquido: performance + coloquio con Juliana Castro Duperly
+
+- Record: `luma-evt-UifGtKD8TGqupEF`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-21T18:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/lt2xvmxu>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -36882,6 +36906,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-de0fe30bcc1d52bd"></a>
+
+## Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano
+
+- Record: `mu-317415598`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-26T11:00:00-05:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-montreal/events/317415598/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-e45c4724530e25c0"></a>
 
 ## Insider One Connect Zürich: Die Zukunft der Digital Customer Experience
@@ -36939,6 +36975,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-27T08:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://www.globalgamesshow.com/abu-dhabi/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-c292c18fb8a5f620"></a>
+
+## Buildathon · Crea una herramienta para tu empresa con IA
+
+- Record: `luma-evt-mAwrYdH3IiHarvN`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-27T09:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/hg4tuyvc>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
