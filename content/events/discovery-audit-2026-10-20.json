@@ -1097,42 +1097,6 @@
       }
     },
     {
-      "id": "curated-bitfest-2026-11-19",
-      "name": "Bitfest 2026",
-      "startDate": "2026-11-19",
-      "endDate": "2026-11-22",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://bitfest.uk/",
-      "lane": "europe",
-      "reason": "No matching name, primary URL or festival identity in runtime, sources, held rows or tombstones. Regional UK festival is within scope. Its hackathon and conference days are described within this single festival record.",
-      "evidence": [
-        {
-          "url": "https://bitfest.uk/",
-          "fetchedAt": "2026-10-20T08:09:47.066Z",
-          "excerpt": "Festival name: Bitfest 2026; startDate: 2026-11-19; endDate: 2026-11-22; location: Pendulum Hotel, Sackville Street, Manchester, Greater Manchester, M1 3BB, GB. Nostrshire 2026: 2026-11-20. Bitfest 2026 Main Day: 2026-11-21. Bitfest Hackathon 2026: startDate 2026-11-20; endDate 2026-11-21.",
-          "representation": "Public organizer Festival JSON-LD field selection, corroborated by visible 2026 programme"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:38.915Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://bitfest.uk/wp-content/uploads/2026/08/Bitfest-Banner-2026-1.png",
-        "fetchedAt": "2026-10-20T09:49:43.467Z",
-        "status": 200,
-        "local": "/events/curated-bitfest-2026-11-19-25f68545.webp",
-        "sourceSha256": "4f034134193a0391dcb93b614d860a31960827edc19f5a82d577cc8689b63749",
-        "sha256": "019ad8089668e9d40ab0192745973158100a1d42307ccbcccce2c2caa1fee584",
-        "originalWidth": 1280,
-        "originalHeight": 720,
-        "width": 1280,
-        "height": 720,
-        "bytes": 42338
-      }
-    },
-    {
       "id": "w3v-adopting-bitcoin-arnhem-27-05-28",
       "name": "Adopting Bitcoin Arnhem 2027",
       "startDate": "2027-05-28",
@@ -3336,12 +3300,6 @@
       "url": "https://www.satlantis.io/events/1002893/whitepaper-day-bbq",
       "result": "verified-linked-booking",
       "note": "Confirms Whitepaper Day BBQ and 14:00-17:00 CET; says location To be announced. Kept candidate city-only.",
-      "lane": "europe"
-    },
-    {
-      "url": "https://bitfest.uk/",
-      "result": "verified-new",
-      "note": "Organizer text and JSON-LD confirm November 19-22 in Manchester, including Bitcoin/Nostr hackathon November 20-21. Festival recorded once.",
       "lane": "europe"
     },
     {

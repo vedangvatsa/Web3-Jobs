@@ -14786,5 +14786,12 @@
       "premier-ibt-chandigarh-2026",
       "ibt-chandigarh-2026"
     ]
+  },
+  "curated-bitfest-2026-11-19": {
+    "until": "2027-12-23T00:05:18.782Z",
+    "slugs": [
+      "bitfest",
+      "curated-bitfest-2026-11-19"
+    ]
   }
 }
