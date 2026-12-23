@@ -317792,11 +317792,27 @@
         "The Block"
       ],
       "id": "10123954f3b487573976",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T12:58:36.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "duplicate",
+      "note": "The Block report and CoinDesk live blog cover price moves prompted by the same Anthropic cryptography-notes release already reported in /claudenotes; no separate event beyond the ZEC/BTC price reaction.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-23T03:48:26.417Z",
+      "duplicateOf": "claudenotes",
+      "mergedInto": "53eddcd724a9ccf27b08",
+      "lastReviewedDay": "2026-12-23"
     },
     "a57b66a1379a1665b3c5": {
       "source": "Cointelegraph",
@@ -620783,6 +620799,24 @@
           "reviewedAt": "2026-12-23T03:48:12.708Z",
           "duplicateOf": "variational",
           "mergedInto": "dd3fcb7ec872f3b15dc4"
+        },
+        "10123954f3b487573976": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "The Block report and CoinDesk live blog cover price moves prompted by the same Anthropic cryptography-notes release already reported in /claudenotes; no separate event beyond the ZEC/BTC price reaction.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-23T03:48:26.417Z",
+          "duplicateOf": "claudenotes",
+          "mergedInto": "53eddcd724a9ccf27b08"
         }
       },
       "baselineSlugs": [
