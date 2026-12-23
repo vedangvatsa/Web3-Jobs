@@ -20398,6 +20398,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-36032604c5876319"></a>
+
+## Paddle x PvX: 2027 Looking Forward VIP Founders Dinner
+
+- Record: `luma-crypto-FSI4DJJbzIFQXnj`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-20T18:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/paddle-kuec>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-b30509bf0ef00246"></a>
 
 ## Antidote Presents: News Night
@@ -24153,18 +24165,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-2c74a465a713b01d"></a>
-
-## Trustyfy: Redefining the Future of Finance
-
-- Record: `luma-evt-n2TV15fGlVm7qWN`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-23T07:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/x8ilsq7o>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-a2256abaf4399fc4"></a>
 
 ## P'tit déj' SPEED CALLING Patronne Club x JAB
@@ -24174,18 +24174,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-23T08:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/632cgrd4>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-19e9969dcd6b6d0a"></a>
-
-## Superteam Badminton Break
-
-- Record: `luma-host-evt-evt-Cgb4ubADD9CvanR`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-23T09:00:00.000Z
-- Description: Missing
-- Original page: <https://luma.com/8hwvdh60>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -36192,6 +36180,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-96b0c3aacfb9587a"></a>
+
+## Davos Innovation Week 2027
+
+- Record: `w3v-davos-innovation-week-2027-01-18`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-18T08:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <http://www.davosinnovationweek.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-1209b343f959e504"></a>
 
 ## The Hub Davos 2027
@@ -36705,6 +36705,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-22
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/frostbyte-meme-coin-launch-the-community-powered-crypto-revolution-tickets-2005480199262>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-cd939dae2e5ec4cd"></a>
+
+## LNMHACKS 9.0
+
+- Record: `w3v-lnmhacks-90`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-22T03:30:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://www.lnmhacks.com/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -39045,6 +39057,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-21c02c9bf4303681"></a>
+
+## Kaspa Conference 2027
+
+- Record: `w3v-kaspa-conference-2027`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-04-09T13:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://kaspabots.com/conference>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-a795f9429715ad03"></a>
 
 ## Sound Money Weekend 2027
@@ -39748,6 +39772,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-05-24T07:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://aibc.world/rome/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-ba5e33cd9c4f3437"></a>
+
+## Ethereum Institutional Forum 2027 New York
+
+- Record: `w3v-ethereum-institutional-forum-2027-05-25`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-05-25T14:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://forum.ethereuminstitutional.org/forum/new-york-2027>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

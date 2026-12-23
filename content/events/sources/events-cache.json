@@ -532,6 +532,7 @@
       "Paul Boots",
       "Tarik Erk",
       "Gordon Yao",
+      "Mohammed E. Al Fardan",
       "Vineet Budki",
       "Jeroen Gillekens",
       "Rich Robinson",
@@ -546,8 +547,7 @@
       "Jessica Alvarez",
       "Peter Anthony",
       "Fefe Demeny",
-      "Quynh Ho",
-      "Igor Biriukov"
+      "Quynh Ho"
     ]
   },
   {
@@ -1597,20 +1597,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-n2TV15fGlVm7qWN",
-    "name": "Trustyfy: Redefining the Future of Finance",
-    "description": "",
-    "startDate": "2026-11-23T07:30:00.000Z",
-    "endDate": "2026-11-23T10:30:00.000Z",
-    "city": "South Melbourne",
-    "country": "Australia",
-    "location": "South Melbourne, Australia",
-    "url": "https://lu.ma/x8ilsq7o",
-    "coverImage": "/events/luma-evt-n2tv15fglvm7qwn-b06f29cb.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-dNIZRCmQK2FCwJx",
     "name": "Bitcoin Minors Connect",
     "description": "",
@@ -1818,6 +1804,7 @@
       "Paul Boots",
       "Tarik Erk",
       "Gordon Yao",
+      "Mohammed E. Al Fardan",
       "Vineet Budki",
       "Jeroen Gillekens",
       "Rich Robinson",
@@ -1832,8 +1819,7 @@
       "Jessica Alvarez",
       "Peter Anthony",
       "Fefe Demeny",
-      "Quynh Ho",
-      "Igor Biriukov"
+      "Quynh Ho"
     ]
   },
   {
@@ -8146,20 +8132,6 @@
     "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
-  },
-  {
-    "id": "luma-host-evt-evt-Cgb4ubADD9CvanR",
-    "name": "Superteam Badminton Break",
-    "description": "",
-    "startDate": "2026-11-23T09:00:00.000Z",
-    "endDate": "2026-11-23T11:00:00.000Z",
-    "city": "",
-    "country": "Thailand",
-    "location": "Thailand",
-    "url": "https://luma.com/8hwvdh60",
-    "coverImage": "/events/luma-host-evt-evt-cgb4ubadd9cvanr-be13dc74.webp",
-    "source": "luma-trusted",
-    "month": "November 2026"
   },
   {
     "id": "luma-evt-odwqkx0Eaw6tgfU",
@@ -17092,7 +17064,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/philadelphia-bitcoin-club/events/316047416/",
-    "coverImage": "/events/mu-316047416-0ba9d6f6.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
   },
@@ -17119,7 +17091,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/magickalfolk/events/317803608/",
-    "coverImage": "/events/mu-317803608-e781c186.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
   },
@@ -17160,7 +17132,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/dcblockchain/events/317830485/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317830485-45fc11d2.webp",
     "source": "meetup",
     "month": "January 2027"
   },
@@ -17887,10 +17859,7 @@
     "url": "https://www.meetup.com/innovate-qa-seattle-meetup-group/events/317045834/",
     "coverImage": null,
     "source": "meetup",
-    "month": "January 2027",
-    "speakers": [
-      "Taran Agrawal"
-    ]
+    "month": "January 2027"
   },
   {
     "id": "mu-317704568",
@@ -20257,5 +20226,57 @@
     "coverImage": "/events/luma-evt-mawrydh3iiharvn-a4d976b9.webp",
     "source": "luma",
     "month": "January 2027"
+  },
+  {
+    "id": "w3v-davos-innovation-week-2027-01-18",
+    "name": "Davos Innovation Week 2027",
+    "description": "Davos Innovation Week 2027: a two-day conference covering startup investment, AI, quantum computing, blockchain and digital assets.",
+    "startDate": "2027-01-18T08:00:00.000Z",
+    "endDate": "2027-01-19T19:00:00.000Z",
+    "city": "Davos",
+    "country": "CH",
+    "location": "Davos, CH",
+    "url": "http://www.davosinnovationweek.com/",
+    "coverImage": null,
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-lnmhacks-90",
+    "name": "LNMHACKS 9.0",
+    "description": "LNMHACKS 9.0: a 48-hour hackathon in Jaipur covering AI, Web3 and cybersecurity, with a $15,000+ prize pool.",
+    "startDate": "2027-01-22T03:30:00.000Z",
+    "endDate": "2027-01-24T15:30:00.000Z",
+    "city": "Jaipur",
+    "country": "IN",
+    "location": "Jaipur, IN",
+    "url": "https://www.lnmhacks.com/",
+    "coverImage": "/events/w3v-lnmhacks-90-f0eec3f4.webp",
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-kaspa-conference-2027",
+    "name": "Kaspa Conference 2027",
+    "description": "Kaspa Conference 2027: a three-day crypto conference aboard Norwegian Joy, featuring workshops, networking and the KaspaBots Accelerator.",
+    "startDate": "2027-04-09T13:00:00.000Z",
+    "endDate": "2027-04-13T01:00:00.000Z",
+    "city": "Miami",
+    "country": "US",
+    "location": "Miami, US",
+    "url": "https://kaspabots.com/conference",
+    "coverImage": "/events/w3v-kaspa-conference-2027-d97ae5ac.webp",
+    "month": "April 2027"
+  },
+  {
+    "id": "w3v-ethereum-institutional-forum-2027-05-25",
+    "name": "Ethereum Institutional Forum 2027 New York",
+    "description": "Ethereum Institutional Forum 2027 New York: an invitation-only conference on institutional Ethereum adoption, tokenization and onchain finance.",
+    "startDate": "2027-05-25T14:00:00.000Z",
+    "endDate": "2027-05-26T00:00:00.000Z",
+    "city": "New York",
+    "country": "US",
+    "location": "New York, US",
+    "url": "https://forum.ethereuminstitutional.org/forum/new-york-2027",
+    "coverImage": "/events/w3v-ethereum-institutional-forum-2027-05-25-da860b50.webp",
+    "month": "May 2027"
   }
 ]

@@ -4413,10 +4413,6 @@
       "sha256": "4f1046f97f5b0ab40d906b3c0889625c0f576cfd04ba485c1b81e539b3ac2b03",
       "status": "optimized"
     },
-    "/events/luma-evt-n2tv15fglvm7qwn-b06f29cb.webp": {
-      "sha256": "7a685f70906f6dc9d34d339f8249b20b2dd3c40aa4bb051f65a4bdbafe78c4a2",
-      "status": "optimized"
-    },
     "/events/luma-evt-n3qxvzsgeqafb4v-19e259da.webp": {
       "sha256": "4ebc80b197e460e8c10814ec7e9aac0834c4d3b498541519b2bf19f9ac26200d",
       "status": "optimized"
@@ -4771,10 +4767,6 @@
     },
     "/events/luma-host-evt-evt-bwpgcoejzfemelz-a71f5207.webp": {
       "sha256": "4845a316c9577077ba9950fb45c8a82042863cf775b14459b827b1e51d2e15a9",
-      "status": "optimized"
-    },
-    "/events/luma-host-evt-evt-cgb4ubadd9cvanr-be13dc74.webp": {
-      "sha256": "9c1dfec1235e801a528621c31d16886946f52c5ce003c46b0bd030c9ab600099",
       "status": "optimized"
     },
     "/events/luma-host-evt-evt-cnwhgaalihimykq-f8e761dd.webp": {
