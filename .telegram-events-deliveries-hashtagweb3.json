@@ -3883,5 +3883,48 @@
     "slotKey": "2026-12-22:evening",
     "messageId": 156847,
     "sentAt": "2026-12-22T21:07:56.531Z"
+  },
+  "d93590e1-3c3a-46ef-843d-6f9b1c47a16c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-23T10:45:07.974Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-money2020-asia",
+        "slug": "money2020-asia-2027",
+        "name": "Money2020 Asia 2027",
+        "startDate": "2027-04-27T09:00:00.000Z",
+        "keys": [
+          "premier-money2020-asia",
+          "page:money2020-asia-2027:2027-04-27",
+          "url:bit.ly/m2020asia:2027-04-27",
+          "event:money2020asia2027:2027-04-27:"
+        ]
+      },
+      {
+        "id": "premier-africa-blockchain-defi-web3-summit",
+        "slug": "africa-blockchain-defi-web3-summit-lagos",
+        "name": "The Africa Blockchain DeFi and Web3 Summit",
+        "startDate": "2027-04-28T09:00:00.000Z",
+        "keys": [
+          "premier-africa-blockchain-defi-web3-summit",
+          "page:africa-blockchain-defi-web3-summit-lagos:2027-04-28",
+          "event:theafricablockchaindefiandweb3summit:2027-04-28:lagos"
+        ]
+      },
+      {
+        "id": "premier-west-africa-gaming-convention",
+        "slug": "west-africa-gaming-convention-lagos",
+        "name": "West Africa Gaming Convention 2027",
+        "startDate": "2027-04-28T09:00:00.000Z",
+        "keys": [
+          "premier-west-africa-gaming-convention",
+          "page:west-africa-gaming-convention-lagos:2027-04-28",
+          "event:westafricagamingconvention2027:2027-04-28:lagos"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-23:morning"
   }
 }
