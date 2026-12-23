@@ -1,42 +1,42 @@
 [
   {
-    "slug": "aptosquantum",
-    "title": "Aptos approves post-quantum signatures with 100% support",
-    "description": "Aptos tokenholders approved AIP-137 with 309.9 million APT in favor, enabling optional SLH-DSA-SHA2-128s signatures for mainnet accounts without changing wallet addresses.",
+    "slug": "aragon",
+    "title": "Aragon adds post-quantum approval layer to existing multisigs",
+    "description": "Aragon launched a post-quantum multisig setup that requires approval from both an existing ECDSA multisig and a new post-quantum approver, with Zama as the first user.",
     "category": "News",
-    "publishedDate": "2026-12-22",
-    "image": "/images/news/aptosquantum.jpg"
+    "publishedDate": "2026-12-23",
+    "image": "/images/news/aragon.jpg"
   },
   {
-    "slug": "bankrestore",
-    "title": "Bangladesh banks begin restoring online services after cyber scare",
-    "description": "Several Bangladeshi banks restored digital services on Dec. 21 after a central bank warning over possible cyberattacks, while Rupali Bank kept transaction limits in place.",
+    "slug": "bitmax",
+    "title": "South Korea's Bitmax to sell all 551.5 BTC for USDT as shares hit 30% limit",
+    "description": "Bitmax's board approved selling its entire 551.5 bitcoin treasury for Tether's USDT by Dec. 31, and the KOSDAQ-listed company's shares jumped to their daily limit.",
     "category": "News",
-    "publishedDate": "2026-12-22",
-    "image": "/images/news/bankrestore.jpg"
+    "publishedDate": "2026-12-23",
+    "image": "/images/news/bitmax.jpg"
   },
   {
-    "slug": "bitminecap",
-    "title": "Bitmine reaches 5% of ether supply as Tom Lee ends weekly buys",
-    "description": "Bitmine held 6,115,953 ether on Dec. 20, or 5.00% of supply, after a 76th straight weekly purchase, and Tom Lee later told CoinDesk the buying has stopped.",
+    "slug": "claudenotes",
+    "title": "Anthropic publishes 222 Claude cryptography notes covering Bitcoin and Zcash quantum designs",
+    "description": "Anthropic posted a public GitHub repository of 222 cryptography notes written by Claude, including reviews of post-quantum designs for Bitcoin and Zcash.",
     "category": "News",
-    "publishedDate": "2026-12-22",
-    "image": "/images/news/bitminecap.jpg"
+    "publishedDate": "2026-12-23",
+    "image": "/images/news/claudenotes.jpg"
   },
   {
-    "slug": "casabreach",
-    "title": "Casa says breach exposed customer emails and subscription data",
-    "description": "Casa said an unauthorized party accessed subscription records on Dec. 13, exposing email addresses and plan details while leaving wallet keys and balances untouched.",
+    "slug": "kalshicali",
+    "title": "CFTC sues California to block its Kalshi gambling case",
+    "description": "The CFTC sued California, Attorney General Rob Bonta and the state gambling board in Sacramento federal court to stop their case against Kalshi.",
     "category": "News",
-    "publishedDate": "2026-12-22",
-    "image": "/images/news/casabreach.jpg"
+    "publishedDate": "2026-12-23",
+    "image": "/images/news/kalshicali.jpg"
   },
   {
-    "slug": "deathhouse",
-    "title": "House passes DEATH BETS Act, sending bill to Trump",
-    "description": "The House approved the DEATH BETS Act on Dec. 21, 2026, adding a statutory ban on prediction market contracts tied to war, terrorism, assassination and death.",
+    "slug": "metr",
+    "title": "METR assessment finds Anthropic internal agents could evade oversight",
+    "description": "An independent METR review found that Anthropic's internal AI agents had simple ways to bypass monitoring and could plausibly have sabotaged model development undetected.",
     "category": "News",
-    "publishedDate": "2026-12-22",
-    "image": "/images/news/deathhouse.jpg"
+    "publishedDate": "2026-12-23",
+    "image": "/images/news/metr.jpg"
   }
 ]

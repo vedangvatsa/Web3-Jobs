@@ -316595,7 +316595,7 @@
         "The Defiant"
       ],
       "id": "843ad0f69d0713026b96",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T16:39:20.000Z",
@@ -316626,7 +316626,8 @@
       ],
       "reviewedAt": "2026-12-23T03:22:04.737Z",
       "articleSlug": "kalshicali",
-      "lastReviewedDay": "2026-12-23"
+      "lastReviewedDay": "2026-12-23",
+      "publishedAt": "2026-12-23T05:16:00.612Z"
     },
     "16abfbdb64eba7c67c75": {
       "source": "The Defiant",
@@ -316885,7 +316886,7 @@
         "CryptoSlate"
       ],
       "id": "7b416b319d23686a299b",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T10:53:12.000Z",
@@ -316910,8 +316911,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified the official Eclipse wind-down notice and cross-checked dates, funding and fee figures with Cointelegraph and CryptoSlate; wrote the article under a fresh slug because root /eclipse is owned by a company page.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://docs.eclipse.xyz/eclipse-mainnet-winddown-notice.md",
@@ -316926,8 +316927,39 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-23T03:44:51.955Z",
-      "lastReviewedDay": "2026-12-23"
+      "reviewedAt": "2026-12-23T05:15:27.701Z",
+      "lastReviewedDay": "2026-12-23",
+      "retrySearches": [
+        "Repair and revalidate the preserved eclipsewinddown draft against its original sources: Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/"
+      ],
+      "nextReviewDate": "2026-12-24",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the official Eclipse wind-down notice and cross-checked dates, funding and fee figures with Cointelegraph and CryptoSlate; wrote the article under a fresh slug because root /eclipse is owned by a company page.",
+          "sourceChecks": [
+            {
+              "url": "https://docs.eclipse.xyz/eclipse-mainnet-winddown-notice.md",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-23T03:44:51.955Z",
+          "articleSlug": "eclipsewinddown"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/"
+        ],
+        "isolatedAt": "2026-12-23T05:15:27.701Z"
+      }
     },
     "6df9ab6e3d92df00764f": {
       "source": "The Defiant",
@@ -316951,7 +316983,7 @@
         "Unchained"
       ],
       "id": "6df9ab6e3d92df00764f",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T03:48:38.000Z",
@@ -317005,7 +317037,8 @@
         }
       ],
       "reviewedAt": "2026-12-23T03:46:42.878Z",
-      "lastReviewedDay": "2026-12-23"
+      "lastReviewedDay": "2026-12-23",
+      "publishedAt": "2026-12-23T05:16:00.612Z"
     },
     "b747384cccea3a17d2ac": {
       "source": "The Defiant",
@@ -317226,7 +317259,7 @@
         "Bankless"
       ],
       "id": "53eddcd724a9ccf27b08",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T22:04:29.000Z",
@@ -317253,7 +317286,8 @@
       ],
       "reviewedAt": "2026-12-23T03:20:40.933Z",
       "articleSlug": "claudenotes",
-      "lastReviewedDay": "2026-12-23"
+      "lastReviewedDay": "2026-12-23",
+      "publishedAt": "2026-12-23T05:16:00.612Z"
     },
     "f629d7daf1c0f1b42e6f": {
       "source": "The Defiant",
@@ -317449,7 +317483,7 @@
         "Unchained"
       ],
       "id": "dd3fcb7ec872f3b15dc4",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T16:28:39.000Z",
@@ -317491,7 +317525,8 @@
         }
       ],
       "reviewedAt": "2026-12-23T03:32:52.718Z",
-      "lastReviewedDay": "2026-12-23"
+      "lastReviewedDay": "2026-12-23",
+      "publishedAt": "2026-12-23T05:16:00.612Z"
     },
     "321b0bd4f2e6cf58346e": {
       "source": "BeInCrypto",
@@ -317718,7 +317753,7 @@
         "Chainwire"
       ],
       "id": "e3a5983cc6ae993b19b2",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T13:48:02.000Z",
@@ -317768,7 +317803,8 @@
         }
       ],
       "reviewedAt": "2026-12-23T03:33:43.167Z",
-      "lastReviewedDay": "2026-12-23"
+      "lastReviewedDay": "2026-12-23",
+      "publishedAt": "2026-12-23T05:16:00.612Z"
     },
     "10123954f3b487573976": {
       "source": "CoinDesk",
@@ -317899,7 +317935,7 @@
         "Cointelegraph"
       ],
       "id": "40df6ab250d17c90ddb2",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T07:55:26.000Z",
@@ -317961,7 +317997,8 @@
         }
       ],
       "reviewedAt": "2026-12-23T03:57:30.694Z",
-      "lastReviewedDay": "2026-12-23"
+      "lastReviewedDay": "2026-12-23",
+      "publishedAt": "2026-12-23T05:16:00.612Z"
     },
     "25add226617efe8fdec7": {
       "source": "CoinDesk",
@@ -318193,7 +318230,7 @@
         "The Defiant"
       ],
       "id": "a14a8994e0430c047ce3",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T23:02:28.000Z",
@@ -318239,7 +318276,8 @@
         }
       ],
       "reviewedAt": "2026-12-23T04:02:21.731Z",
-      "lastReviewedDay": "2026-12-23"
+      "lastReviewedDay": "2026-12-23",
+      "publishedAt": "2026-12-23T05:16:00.612Z"
     },
     "07e7c1486e01261990d8": {
       "source": "The Defiant",
@@ -318303,7 +318341,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "36143768816c30d7efdb",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T22:15:02.000Z",
@@ -318353,7 +318391,8 @@
         }
       ],
       "reviewedAt": "2026-12-23T04:15:39.267Z",
-      "lastReviewedDay": "2026-12-23"
+      "lastReviewedDay": "2026-12-23",
+      "publishedAt": "2026-12-23T05:16:00.612Z"
     },
     "f19358eff04161c0a8f5": {
       "source": "The Defiant",
@@ -318929,7 +318968,7 @@
         "Chainwire"
       ],
       "id": "c3dbaba6db60f3cebaf9",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T14:30:43.000Z",
@@ -318975,7 +319014,8 @@
         }
       ],
       "reviewedAt": "2026-12-23T04:16:50.822Z",
-      "lastReviewedDay": "2026-12-23"
+      "lastReviewedDay": "2026-12-23",
+      "publishedAt": "2026-12-23T05:16:00.612Z"
     },
     "83744ad929312b68772e": {
       "source": "The Defiant",
@@ -319081,7 +319121,7 @@
         "The Defiant"
       ],
       "id": "880bb2ec890961156882",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T13:42:49.000Z",
@@ -319143,7 +319183,8 @@
         }
       ],
       "reviewedAt": "2026-12-23T04:24:05.025Z",
-      "lastReviewedDay": "2026-12-23"
+      "lastReviewedDay": "2026-12-23",
+      "publishedAt": "2026-12-23T05:16:00.612Z"
     },
     "b14faab65e8b06bbcd16": {
       "source": "BeInCrypto",
@@ -619593,7 +619634,7 @@
     "2026-12-23": {
       "day": "2026-12-23",
       "startedAt": "2026-12-23T03:13:02.880Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "da65336c431345b187f8",
         "a75eebb5ddb12bb89587",
@@ -620857,7 +620898,7 @@
           ]
         },
         "53eddcd724a9ccf27b08": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read GitHub repo and notes, Bitcoin Magazine report on the 222 Claude cryptography notes, and Bankless report on the Bitcoin and Zcash notes; draft verified against all three with 660+ words.",
           "sourceChecks": [
@@ -620879,10 +620920,11 @@
             }
           ],
           "reviewedAt": "2026-12-23T03:20:40.933Z",
-          "articleSlug": "claudenotes"
+          "articleSlug": "claudenotes",
+          "publishedAt": "2026-12-23T05:16:00.612Z"
         },
         "843ad0f69d0713026b96": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read CFTC press release, The Block report and CoinMarketCap report on the Dec. 21 California lawsuit; draft verified against all three with 625 words.",
           "sourceChecks": [
@@ -620908,10 +620950,11 @@
             }
           ],
           "reviewedAt": "2026-12-23T03:22:04.737Z",
-          "articleSlug": "kalshicali"
+          "articleSlug": "kalshicali",
+          "publishedAt": "2026-12-23T05:16:00.612Z"
         },
         "dd3fcb7ec872f3b15dc4": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Circle pressroom announcement, The Block and Unchained; verified 00M commitment, 00M Series B, 00M JV, Omni volume and Arc migration.",
           "sourceChecks": [
@@ -620929,10 +620972,11 @@
             }
           ],
           "reviewedAt": "2026-12-23T03:32:52.718Z",
-          "articleSlug": "variational"
+          "articleSlug": "variational",
+          "publishedAt": "2026-12-23T05:16:00.612Z"
         },
         "e3a5983cc6ae993b19b2": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Unchained and Chainwire release; verified nine alliance members, MAVAN role, staking figures, quotes and Ethereum roadmap caveats. The Defiant returned 403.",
           "sourceChecks": [
@@ -620954,7 +620998,8 @@
             }
           ],
           "reviewedAt": "2026-12-23T03:33:43.167Z",
-          "articleSlug": "quantumalliance"
+          "articleSlug": "quantumalliance",
+          "publishedAt": "2026-12-23T05:16:00.612Z"
         },
         "07bd35c8a427a8ffd9a1": {
           "status": "rejected",
@@ -620973,9 +621018,9 @@
           "reviewedAt": "2026-12-23T03:33:56.304Z"
         },
         "7b416b319d23686a299b": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified the official Eclipse wind-down notice and cross-checked dates, funding and fee figures with Cointelegraph and CryptoSlate; wrote the article under a fresh slug because root /eclipse is owned by a company page.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://docs.eclipse.xyz/eclipse-mainnet-winddown-notice.md",
@@ -620990,11 +621035,41 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-23T03:44:51.955Z",
-          "articleSlug": "eclipsewinddown"
+          "reviewedAt": "2026-12-23T05:15:27.701Z",
+          "articleSlug": "eclipsewinddown",
+          "retrySearches": [
+            "Repair and revalidate the preserved eclipsewinddown draft against its original sources: Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified the official Eclipse wind-down notice and cross-checked dates, funding and fee figures with Cointelegraph and CryptoSlate; wrote the article under a fresh slug because root /eclipse is owned by a company page.",
+              "sourceChecks": [
+                {
+                  "url": "https://docs.eclipse.xyz/eclipse-mainnet-winddown-notice.md",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-23T03:44:51.955Z",
+              "articleSlug": "eclipsewinddown"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/"
+            ],
+            "isolatedAt": "2026-12-23T05:15:27.701Z"
+          }
         },
         "6df9ab6e3d92df00764f": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the dispute using GCSA's primary notice, Unchained and PANews; The Defiant returned 403. Drafted 667 words with the data center hero image.",
           "sourceChecks": [
@@ -621016,7 +621091,8 @@
             }
           ],
           "reviewedAt": "2026-12-23T03:46:42.878Z",
-          "articleSlug": "okxgcsa"
+          "articleSlug": "okxgcsa",
+          "publishedAt": "2026-12-23T05:16:00.612Z"
         },
         "e5abdfd410135ed06f5c": {
           "status": "rejected",
@@ -621085,7 +621161,7 @@
           "mergedInto": "53eddcd724a9ccf27b08"
         },
         "40df6ab250d17c90ddb2": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified DART major-matters report and Jinsan valuation opinion, plus Cointelegraph, Bitcoin Magazine, Hankyung and Yonhap; drafted 707-word article covering the 551.5 BTC sale, USDT conversion, stock limit-up and financing/acquisition package.",
           "sourceChecks": [
@@ -621115,10 +621191,11 @@
             }
           ],
           "reviewedAt": "2026-12-23T03:57:30.694Z",
-          "articleSlug": "bitmax"
+          "articleSlug": "bitmax",
+          "publishedAt": "2026-12-23T05:16:00.612Z"
         },
         "a14a8994e0430c047ce3": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Paribu status page updates, Cointelegraph and Bloomberg HT; drafted 651-word article covering the initial suspension, Oral's statement, the later reopening of lira and crypto deposits while withdrawals stay closed, and undisclosed loss size. Used new root slug paribuhalt because /paribu is already owned.",
           "sourceChecks": [
@@ -621136,10 +621213,11 @@
             }
           ],
           "reviewedAt": "2026-12-23T04:02:21.731Z",
-          "articleSlug": "paribuhalt"
+          "articleSlug": "paribuhalt",
+          "publishedAt": "2026-12-23T05:16:00.612Z"
         },
         "36143768816c30d7efdb": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified METR control assessment against primary report, Al Jazeera and Unite.AI; 681 body words.",
           "sourceChecks": [
@@ -621161,10 +621239,11 @@
             }
           ],
           "reviewedAt": "2026-12-23T04:15:39.267Z",
-          "articleSlug": "metr"
+          "articleSlug": "metr",
+          "publishedAt": "2026-12-23T05:16:00.612Z"
         },
         "c3dbaba6db60f3cebaf9": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Aragon announcement, Chainwire release and TokenPost; 623 body words.",
           "sourceChecks": [
@@ -621182,10 +621261,11 @@
             }
           ],
           "reviewedAt": "2026-12-23T04:16:50.822Z",
-          "articleSlug": "aragon"
+          "articleSlug": "aragon",
+          "publishedAt": "2026-12-23T05:16:00.612Z"
         },
         "880bb2ec890961156882": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Payward's Dec. 22 announcement with Kraken blog, Kraken support terms and two independent reports; drafted 623-word article and passed quality, formatting, typecheck and link checks.",
           "sourceChecks": [
@@ -621211,7 +621291,8 @@
             }
           ],
           "reviewedAt": "2026-12-23T04:24:05.025Z",
-          "articleSlug": "xpo"
+          "articleSlug": "xpo",
+          "publishedAt": "2026-12-23T05:16:00.612Z"
         }
       },
       "baselineSlugs": [
@@ -621881,9 +621962,240 @@
         "total": 126,
         "checkedAt": "2026-12-23T03:13:02.880Z"
       },
-      "validationErrors": [
-        "Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-23T05:16:00.612Z",
+        "publishedIds": [
+          "843ad0f69d0713026b96",
+          "6df9ab6e3d92df00764f",
+          "53eddcd724a9ccf27b08",
+          "dd3fcb7ec872f3b15dc4",
+          "e3a5983cc6ae993b19b2",
+          "40df6ab250d17c90ddb2",
+          "a14a8994e0430c047ce3",
+          "36143768816c30d7efdb",
+          "c3dbaba6db60f3cebaf9",
+          "880bb2ec890961156882"
+        ],
+        "articleSlugs": [
+          "kalshicali",
+          "okxgcsa",
+          "claudenotes",
+          "variational",
+          "quantumalliance",
+          "bitmax",
+          "paribuhalt",
+          "metr",
+          "aragon",
+          "xpo"
+        ],
+        "pendingIds": [
+          "7b48eab7e0f176e6749c",
+          "3b785ed749051384e778",
+          "505a32aa77ea4655e2ed",
+          "e23e2f03151362bd1ac4",
+          "53b204e6068b9cfbe01d",
+          "1aa14b3a6c68a5bed459",
+          "3ee5601bcc8d41475daf",
+          "29b860748055537a6837",
+          "0129b71bf8e2b2b2bf74",
+          "4bbc94dc6eef2edd9efb",
+          "d3242de39146469772ad",
+          "c703c7eda98de70fcff6",
+          "6d66db32c3f97326fe24",
+          "417506bce535f4edc5be",
+          "80c3bd0de6126bb768d6",
+          "fcb6088159dc4afa1475",
+          "281b9b5350f706e43daf",
+          "8f8a1f8abf7f5fbb7ef3",
+          "d36ecb2d771704f26a32",
+          "63aacf53701829713fc7",
+          "83568b81e48413864eb8",
+          "5e87a86a3e12302d9477",
+          "ed25613ffb681e61e751",
+          "16abfbdb64eba7c67c75",
+          "eab17db583997ffa346e",
+          "717a1f5827342d54c8aa",
+          "3c20ee186bd9f86d4ec7",
+          "6ded3288e6dadb363fc5",
+          "d9010dd1f05f5c810e72",
+          "7b416b319d23686a299b",
+          "b747384cccea3a17d2ac",
+          "728b930b57223038f769",
+          "92cdbf4655675fc16ce7",
+          "8dc1da112e6b161c2064",
+          "5627f2f371c7b3674d93",
+          "f629d7daf1c0f1b42e6f",
+          "842a4ef20e07ef367253",
+          "ce5eb5aebd74ba034e87",
+          "58c3eb8765ebd5c68a24",
+          "b3c7e383f91603e87d89",
+          "773262d66ce9da6f9774",
+          "36246616d34816dd7a32",
+          "321b0bd4f2e6cf58346e",
+          "5458a3d4f310a7374ac2",
+          "4ccf3ebbb015e446e164",
+          "b9f914117685ff0f53e0",
+          "585c968cc9c29884e189",
+          "a57b66a1379a1665b3c5",
+          "eeed9982fb6535047a63",
+          "b6d44da75d55be7abfc7",
+          "25add226617efe8fdec7",
+          "5293240148df8c51e534",
+          "8bf29d8e932e75b8b5be",
+          "d557f510905e8330731e",
+          "711eaf62870b7c3f459b",
+          "5f7202e0484b15cc78a0",
+          "3d1a7afb57301a0df44b",
+          "1ab383681e2f064b4396",
+          "9c77b1d3f789e01137fe",
+          "07e7c1486e01261990d8",
+          "b045abf4ca596381a324",
+          "f19358eff04161c0a8f5",
+          "fb0aca7c547fce679866",
+          "d2de03f8c317dec793fa",
+          "492516342095bfa6397f",
+          "3cd9e2c30c83945bfcb8",
+          "f10225753893e72fe968",
+          "a38b03ef59aafb256c27",
+          "af2af4ed68a425088d83",
+          "e4cf2a63dcd6f42bc619",
+          "2f7651491a9cd7a90b09",
+          "5186f260580d44703930",
+          "e56ec7f7e4f1b57ad1eb",
+          "92ac56653d6cf9018c06",
+          "f34e654d1cf10371abc7",
+          "b3e22e5055319e3a3dae",
+          "f1de7506a0bf351cce4f",
+          "ea7d5491f63d71691cf0",
+          "bb4a3ed3e00ca34129ab",
+          "284212fa0f89487aa738",
+          "965413cc0a8722308d78",
+          "d1579af163e736856e35",
+          "7abb6dcbe62fa200c238",
+          "abb97369ee716f8b8c9d",
+          "83744ad929312b68772e",
+          "1e4d76f9d5e0816b4160",
+          "fbd7ca57b93461508ed9",
+          "b14faab65e8b06bbcd16",
+          "4e20b15c874bd0772f6a",
+          "f680cdd345982ced3373",
+          "0f8f751cb7521bd3b600",
+          "f1ef406e195b27c2f475",
+          "76c765e8fb600d99ac65",
+          "a4e9baef15b7a7b387d3",
+          "87b08123b032ca5cd81e",
+          "9a1c0423f31dbcded211",
+          "4a03059dd7448ac3dc15",
+          "b83c385fe4632bf8eef2",
+          "7dcb2b7bbb94811e1a48",
+          "77f3bd3f2f8a9c271039",
+          "526499495e4990190ccf",
+          "86e46d52b15b574d4e16",
+          "4767b14d565a2c0b1cae",
+          "4031e7d3917a8d659383",
+          "e29d6b2cd93be38ab52b",
+          "7337d2065bc23cdd49b2",
+          "e337f6f7bbb6e75fb727",
+          "632fab1e8a2db43df5f7",
+          "fec29f02d7de4017e139",
+          "a00fe01cf535e8244fc2",
+          "3656e8fec1b3325de73a",
+          "c1dbb5f289cf213e3941",
+          "aaf3bd58b6d37dea102c",
+          "70f88d7a82ca0ee4a2f1",
+          "92edd903145ef5ecaca9",
+          "a07f6d0f3d04d5188b44",
+          "3dc1d208cdafa44179c5",
+          "d30aaa33bb94c036b615",
+          "a886068c27d04c75abaf",
+          "bde3854aabddc769b920",
+          "41506e33b6fad21736f8",
+          "be44dec1a17870dd7044",
+          "3f3441fe3497246a0635",
+          "6bda83b6fd1ee219b745",
+          "cea7f57e42ad66e73263",
+          "4a8f51c0f9cbfdbf2f46",
+          "26aea1dfd3adc8ba9eb8",
+          "0aba925f1a4652872abc",
+          "acd03e6e91fd26a74915",
+          "d0895594b92703d160f3",
+          "c64a926f0559dbc41495",
+          "154ea28cb8ea142a7eea",
+          "3f582e6c2248e615526e",
+          "b2b8ac882084972823dc",
+          "7e172f31fead65d07aa3",
+          "f1ec49edaa8968844c0b",
+          "1b8f6e30194c1f3ef267",
+          "3952919be6900a415444",
+          "4e0a937337a5b8a5007a",
+          "1586d11c5ac228d8ca7a",
+          "347e5c14a7707d476efd",
+          "dce188217698272572fe",
+          "fd397c03968e5e512a13",
+          "c8d51a8b92dc74e76d56",
+          "af71fb9f8648d7b68398",
+          "c073baed54d3dd1c2ab9",
+          "1b16213d170e14a6404d",
+          "ba1dc3c42cebc50e9428",
+          "9cb0496eed950fe45d25",
+          "bf7fe557bc5c01e0c901",
+          "dc695dc77ba293afcc0c",
+          "9ca52aecd1eef1174386",
+          "6e3157235f29ebdea10c",
+          "f754d3ef8ec68dd0bb8c",
+          "279d6889f1b4aa643e7e",
+          "57f4a70db409b4cd3c28",
+          "f7ce43795dd8d98d27d2",
+          "5b68f8ce116354bb0657",
+          "cf129d9e00e8d68b0016",
+          "1c5ba176da9c88856796",
+          "63e385c1ee48ea0616fc",
+          "4437eade10b12a4199fe",
+          "b084bcfdac7b4fb7c823",
+          "83874d0c17b07a6ea3ed",
+          "2037087285eefc04743a",
+          "0a5221c3b527caf54767",
+          "de218434303d0dfb4556",
+          "31c4b7e48e2f119ce905",
+          "42fd4f521b3f90fd8ed4",
+          "6633da8cbe02085b387c",
+          "ca02b6438fc185b57537",
+          "fa9c214360a80fbc810d",
+          "d845d78f25b891259bbb",
+          "2fb05b1f2c748d910400",
+          "f5445a25f0872e89b99d",
+          "ad55a9966f171ed90a4e",
+          "162ecf3c4c8b7e819aa9",
+          "29888d6dbec49c406b21",
+          "58a8839728c7860fce47",
+          "1c61dd5bb9ae5e3cb5c3",
+          "151421bacd6239bd11cc",
+          "71ab7f2456c568106a23",
+          "ae2ed6be03dbf9e26fad",
+          "55df87f57dbf3209b82c",
+          "93bc2d4e9adae49c3db6",
+          "c39e628dae7ea8a2873e",
+          "a7a079f67b1933c8a4b4",
+          "9cc8f6b72d37700d1ded",
+          "a185bfa2a8b3f66d7ef2",
+          "d60d5bc9d454f57ed805",
+          "2d23a48e8c297a408ae2",
+          "20bc1dfb2d909702281e",
+          "6242444584475e61e881",
+          "792e5f08c908f717c03b",
+          "70b190a11bf1c8815f79",
+          "07fdc49c54f1d7891923",
+          "b4acfa19e1d88c225e80",
+          "0d0b075123a5d3d009db",
+          "e60a09eaedd941dc0bd6",
+          "63e9b13ec380c336ed41",
+          "a3aeb2083142ba6b26b6",
+          "017d9fc859860fed67dd",
+          "a67004d5f3bbfbf578d9"
+        ]
+      }
     }
   }
 }
