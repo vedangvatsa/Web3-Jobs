@@ -2547,7 +2547,7 @@
     "sentAt": "2026-12-23T14:45:24.938Z"
   },
   "fa14df33-e15d-46c7-957e-2ccda382898c": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-23T20:36:35.617Z",
     "stories": [
       {
@@ -2581,6 +2581,8 @@
         "originalTitle": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research"
       }
     ],
-    "slotKey": "2026-12-23:evening"
+    "slotKey": "2026-12-23:evening",
+    "messageId": 193695,
+    "sentAt": "2026-12-23T20:36:37.951Z"
   }
 }

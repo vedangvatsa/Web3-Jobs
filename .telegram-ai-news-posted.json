@@ -194,6 +194,9 @@
   "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
   "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
   "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+  "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
+  "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+  "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -584,6 +587,12 @@
   "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
   "Meta faces antitrust challenge in India over WhatsApp AI assistant",
   "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+  "OpenAI mandates safety cases for all frontier AI research",
+  "OpenAI makes safety cases mandatory for all frontier AI research projects",
+  "OpenAI releases GPT-6.2 Cyber model for automated security analysis",
+  "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+  "Fortytwo launches Laser Blue AI model for research tasks",
+  "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -778,5 +787,8 @@
   "fp:access|autonomous|behavior|bypass|can|caus|cornell|error|found|identify",
   "fp:000|automat|automatic|business|central|city|cloud|comput|credit|microbusiness",
   "fp:35m|agr|assistant|author|claim|dollar|expert|grammarly|impersonation|lawsuit",
-  "fp:access|allow|antitrust|are|ask|assistant|block|challeng|competition|exclusiv"
+  "fp:access|allow|antitrust|are|ask|assistant|block|challeng|competition|exclusiv",
+  "fp:advanc|all|any|cas|documentation|formal|frontier|mandat|mandatory|now",
+  "fp:almost|analysis|automat|compil|crack|cyber|firmwar|fix|gpt62|hack",
+  "fp:approach|beat|benchmark|blu|exist|fortytwo|frontier|laser|learn|machin"
 ]
