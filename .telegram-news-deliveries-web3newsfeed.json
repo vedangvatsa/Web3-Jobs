@@ -2895,5 +2895,36 @@
     "slotKey": "2026-12-23:morning",
     "messageId": 65914,
     "sentAt": "2026-12-23T10:47:06.335Z"
+  },
+  "7c588acb-ab2e-4ddf-b9e7-cb2c45083ccf": {
+    "status": "reserved",
+    "reservedAt": "2026-12-23T14:46:42.754Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "OKX Rejects Report Claiming 10 High-Severity Security Flaws",
+        "summary": "The exchange stated most reported flaws do not affect its systems, though researchers cited unresolved historical risks.",
+        "link": "https://hashtagweb3.com/okxgcsa?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "OKX disputes security group's claim of 10 high-severity flaws"
+      },
+      {
+        "index": -1,
+        "headline": "Virgo and Abra to issue tokenized shares via Payward",
+        "summary": "Both firms will raise capital using the xPO platform, with Virgo's sale beginning on January 4, 2027.",
+        "link": "https://hashtagweb3.com/xpo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Payward Names Virgo and Abra as First xPO Issuers"
+      },
+      {
+        "index": -1,
+        "headline": "Bitmax to sell 551.5 bitcoin treasury for USDT",
+        "summary": "The board approved the sale by December 31 while the company's stock price reached its daily trading limit.",
+        "link": "https://hashtagweb3.com/bitmax?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "South Korea's Bitmax to sell all 551.5 BTC for USDT as shares hit 30% limit"
+      }
+    ],
+    "slotKey": "2026-12-23:afternoon"
   }
 }
