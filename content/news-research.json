@@ -316885,12 +316885,12 @@
         "CryptoSlate"
       ],
       "id": "7b416b319d23686a299b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T10:53:12.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "articleSlug": "eclipse",
+      "articleSlug": "eclipsewinddown",
       "draftProgress": {
         "id": "7b416b319d23686a299b",
         "day": "2026-12-23",
@@ -316909,7 +316909,25 @@
         "updatedAt": "2026-12-23T03:34:08.455Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the official Eclipse wind-down notice and cross-checked dates, funding and fee figures with Cointelegraph and CryptoSlate; wrote the article under a fresh slug because root /eclipse is owned by a company page.",
+      "sourceChecks": [
+        {
+          "url": "https://docs.eclipse.xyz/eclipse-mainnet-winddown-notice.md",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-23T03:44:51.955Z",
+      "lastReviewedDay": "2026-12-23"
     },
     "6df9ab6e3d92df00764f": {
       "source": "The Defiant",
@@ -620578,6 +620596,27 @@
             }
           ],
           "reviewedAt": "2026-12-23T03:33:56.304Z"
+        },
+        "7b416b319d23686a299b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the official Eclipse wind-down notice and cross-checked dates, funding and fee figures with Cointelegraph and CryptoSlate; wrote the article under a fresh slug because root /eclipse is owned by a company page.",
+          "sourceChecks": [
+            {
+              "url": "https://docs.eclipse.xyz/eclipse-mainnet-winddown-notice.md",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-23T03:44:51.955Z",
+          "articleSlug": "eclipsewinddown"
         }
       },
       "baselineSlugs": [
