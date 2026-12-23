@@ -317573,9 +317573,9 @@
         "Chainwire"
       ],
       "id": "e3a5983cc6ae993b19b2",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T13:48:02.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
       "articleSlug": "quantumalliance",
@@ -317601,7 +317601,29 @@
         "updatedAt": "2026-12-23T03:33:03.401Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Unchained and Chainwire release; verified nine alliance members, MAVAN role, staking figures, quotes and Ethereum roadmap caveats. The Defiant returned 403.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/bny-coinbase-join-bitmine-alliance-to-ready-ethereum-validators-for-quantum-safe-keys/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://chainwire.org/2026/12/22/bitmine-immersion-technologies-bmnr-announces-the-post-quantum-institutional-alliance-with-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-fireblocks-and-kraken-by-payward/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/infrastructure/bitmine-unveils-post-quantum-alliance-for-ethereum",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/infrastructure/bitmine-unveils-post-quantum-alliance-for-ethereum",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-23T03:33:43.167Z",
+      "lastReviewedDay": "2026-12-23"
     },
     "10123954f3b487573976": {
       "source": "CoinDesk",
@@ -620481,6 +620503,31 @@
           ],
           "reviewedAt": "2026-12-23T03:32:52.718Z",
           "articleSlug": "variational"
+        },
+        "e3a5983cc6ae993b19b2": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Unchained and Chainwire release; verified nine alliance members, MAVAN role, staking figures, quotes and Ethereum roadmap caveats. The Defiant returned 403.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/bny-coinbase-join-bitmine-alliance-to-ready-ethereum-validators-for-quantum-safe-keys/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://chainwire.org/2026/12/22/bitmine-immersion-technologies-bmnr-announces-the-post-quantum-institutional-alliance-with-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-fireblocks-and-kraken-by-payward/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/infrastructure/bitmine-unveils-post-quantum-alliance-for-ethereum",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/infrastructure/bitmine-unveils-post-quantum-alliance-for-ethereum",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-23T03:33:43.167Z",
+          "articleSlug": "quantumalliance"
         }
       },
       "baselineSlugs": [
