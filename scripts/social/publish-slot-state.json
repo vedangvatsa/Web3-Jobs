@@ -2301,10 +2301,12 @@
           "aragon",
           "xpo"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-23T05:17:27.237Z",
         "buildId": "daily-20261223-51233144204-1",
-        "rolloutId": "daily-20261223-51233144204-1"
+        "rolloutId": "daily-20261223-51233144204-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-23T05:31:46.337Z"
       }
     ]
   }
