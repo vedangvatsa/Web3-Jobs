@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-23T18:01:27.323Z",
+  "generatedAt": "2026-12-23T20:34:45.113Z",
   "items": [
+    {
+      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+      "pubDate": "Wed, 23 Dec 2026 20:01:02 +0000",
+      "creator": "Ryan Gladwin",
+      "contentSnippet": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+      "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+      "pubDate": "Wed, 23 Dec 2026 19:31:02 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.",
+      "source": "The Block"
+    },
+    {
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 23 Dec 2026 19:00:13 +0000",
+      "creator": "Isabelle Castro",
+      "contentSnippet": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 23 Dec 2026 18:08:28 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ pro...",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Hamilton Lane's Tokenized Feeder Fund HLSCOPE Launches on Injective (INJ)",
       "link": "https://blockchain.news/news/hamilton-lane-hlscope-launches-on-injective",
@@ -362,20 +394,20 @@
       "source": "The Block"
     },
     {
-      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 00:25:54 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and ad...",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
       "link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
       "pubDate": "Mon, 21 Dec 2026 20:33:31 +0000",
       "creator": "Sarah Wynn",
       "contentSnippet": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
       "source": "The Block"
+    },
+    {
+      "title": "Coinbase Cutting Ties With Third-Party Identity Platform After Vendor Data Breach Hits Customer Info",
+      "link": "https://dailyhodl.com/2026/12/21/coinbase-cutting-ties-with-third-party-identity-platform-after-vendor-data-breach-hits-customer-info/",
+      "pubDate": "Mon, 21 Dec 2026 17:03:21 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Coinbase has terminated its relationship with third-party identity verification provider Au10tix following a security incident limited to the vendor's...",
+      "source": "Daily Hodl"
     },
     {
       "title": "Strategy Boosts Weekly Bitcoin Purchases, Accumulating 1,500 BTC for $68,300,000",
@@ -424,14 +456,6 @@
       "creator": "Agent",
       "contentSnippet": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
       "source": "Decrypt"
-    },
-    {
-      "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
-      "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
-      "pubDate": "Mon, 21 Dec 2026 06:59:40 +0000",
-      "creator": "Timmy Shen",
-      "contentSnippet": "The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access.",
-      "source": "The Block"
     },
     {
       "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
