@@ -256,6 +256,9 @@
   "https://hashtagweb3.com/quantumalliance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/variational?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/metr?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/okxgcsa?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/xpo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bitmax?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -767,6 +770,12 @@
   "Circle Commits $300 Million to Variational Deal Bringing Omni to Arc",
   "METR report says Anthropic agents can bypass internal oversight",
   "METR assessment finds Anthropic internal agents could evade oversight",
+  "OKX Rejects Report Claiming 10 High-Severity Security Flaws",
+  "OKX disputes security group's claim of 10 high-severity flaws",
+  "Virgo and Abra to issue tokenized shares via Payward",
+  "Payward Names Virgo and Abra as First xPO Issuers",
+  "Bitmax to sell 551.5 bitcoin treasury for USDT",
+  "South Korea's Bitmax to sell all 551.5 BTC for USDT as shares hit 30% limit",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1023,5 +1032,8 @@
   "fp:200m|25m|below|blockchain|call|collateral|com|fell|follow|index",
   "fp:against|allianc|are|bitmin|bny|coinbas|comput|custody|develop|form",
   "fp:300m|arc|blockchain|bring|circl|commit|derivativ|invest|migrat|mov",
-  "fp:anthropic|assessment|avoid|bypass|can|detection|evad|find|internal|metr"
+  "fp:anthropic|assessment|avoid|bypass|can|detection|evad|find|internal|metr",
+  "fp:affect|cit|claim|claiming10|disput|exchang|flaw|group|high|historical",
+  "fp:2027|abra|beginn|both|capital|firm|issu|issuer|january4|nam",
+  "fp:all5515|approv|bitmax|board|btc|daily|december31|hit30|korea|limit"
 ]
