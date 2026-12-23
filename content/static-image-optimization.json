@@ -3177,10 +3177,6 @@
       "sha256": "cb4aba58e6cd9779bd2c7853c2ae446f5100e36ced13a341e8b7d9f09410b46a",
       "status": "optimized"
     },
-    "/events/luma-crypto-muxtrpmb2mez2yd-2e2c7c43.webp": {
-      "sha256": "c0983d7f3d27c6089ef7a00416cfc69fa33d2f153e5b07e047c6b9fdbb4a3bb7",
-      "status": "optimized"
-    },
     "/events/luma-crypto-mvwdrg3qhudizvf-0406c335.webp": {
       "sha256": "b83960caeaf8c4e6c623c6924c89c289ea0acdb62a125f1ddea7d44e4ec90f7b",
       "status": "retained"
@@ -4261,10 +4257,6 @@
       "sha256": "e23800f671d6b3b11bccec057b78d788bb91dd0d2e304339100599d8dd3b2f2e",
       "status": "optimized"
     },
-    "/events/luma-evt-h8si2c1pmih6clk-24b9255b.webp": {
-      "sha256": "6594b43d11d3e302beb29a6f14c5db46b371c44ac24df618047093db2ac759e5",
-      "status": "optimized"
-    },
     "/events/luma-evt-h9yibmt0w1icgyl-b7d60faa.webp": {
       "sha256": "2bb1a9c8bd98ead9f273407bc2587fa40751650c6f5ed2c0068aa51a05b6e313",
       "status": "optimized"
@@ -4279,10 +4271,6 @@
     },
     "/events/luma-evt-hja6h7mhro8lnp8-c1f6a5b9.webp": {
       "sha256": "b164417b8c98ed154c3849560df9f3e2cc088d501c19e41935c41c3fb41e0a14",
-      "status": "optimized"
-    },
-    "/events/luma-evt-hpupsd0hftwf8li-c2488740.webp": {
-      "sha256": "4df63c9183961568d287f3254e39a9810dab4b5ea10c05163d2e4315917ca602",
       "status": "optimized"
     },
     "/events/luma-evt-ht1bjh6hvqrzezx-ef1fa4c2.webp": {
@@ -4384,10 +4372,6 @@
     "/events/luma-evt-lzw5tzmp8pamew5-84d0eced.webp": {
       "sha256": "1ac3aaadb4cfea23071d8a7786040722f36e8b4f85ac0d9fbcf9e8456692827f",
       "status": "retained"
-    },
-    "/events/luma-evt-memnmmbg0nnhzgz-cf86f084.webp": {
-      "sha256": "051707aa2efb9326327d0845c16ed6b301c1df6405f20eb872519d2e66df7d9d",
-      "status": "optimized"
     },
     "/events/luma-evt-mgdsez2soajuw7g-8e98ae0f.webp": {
       "sha256": "ccfa2ff057c8d5e78789d36b1d1fbe385c66df26cba1babfd911623416f3799d",
@@ -4743,10 +4727,6 @@
     },
     "/events/luma-host-evt-evt-1kclyugjywbxoqv-b7a4f09c.webp": {
       "sha256": "dc478565ca5aaf3dc21ca03b63f727990f15b878925e44122732c9ad9a0e1f08",
-      "status": "optimized"
-    },
-    "/events/luma-host-evt-evt-1ksbcfhxzs2gmpr-36000b90.webp": {
-      "sha256": "4a5c5acae256cbda49fbfd4123d4ea7848a7d5fc6efe5ecc56e351666811e59f",
       "status": "optimized"
     },
     "/events/luma-host-evt-evt-715cjjefvcfvz5w-f266e540.webp": {
@@ -6328,10 +6308,6 @@
     "/events/w3v-heatpunk-summit-2027-19e21f82.webp": {
       "sha256": "9e88abc82923a7e5ca0185b5d6a8ea5d94f3738c0e18801ea9a44f93e9ec813c",
       "status": "optimized"
-    },
-    "/events/w3v-herhack-2026-f1a1d345.webp": {
-      "sha256": "da1d9fe0d81419f1012cfb0fc9378e695be6e0bd49af830689f3fd94581baefd",
-      "status": "retained"
     },
     "/events/w3v-hong-kong-web3-festival-27-04-19-385575bf.webp": {
       "sha256": "432cdd6edccb3c53242b67a2947446599f6a541c8504b09336a4c234b68d0895",

@@ -5336,28 +5336,6 @@ The summit brings together industry leaders to explore how blockchain networks, 
 - **Location:** New York City (Venue details provided to registered attendees)
 - **Host:** Global Startup Ecosystem
 
-<a id="event-8946a011ea03af0d"></a>
-
-## 第八次社課 VC 憑什麼說 Yes？ — Web3 早期投資的爐邊對談｜NTU FC 115-1
-
-- Record: `luma-crypto-muxTrPMb2MEZ2YD`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-23T11:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ugrxlbs4>
-
-### About the event
-
-每年有上千個 Web3 專案找上創投,最後拿到投資的只有少數。同樣是一份白皮書、一份 pitch deck,為什麼有的被秒拒,有的能拿到投資意向書? 這次我們邀請 Comma3 Ventures 的 Ivan Li 來到社團。他將以爐邊對談的方式,跟大家分享早期投資人實際怎麼做判斷。 在說 Yes 之前 好案子從哪裡來?
-
-VC 怎麼在專案爆紅前就注意到它? 說 Yes 的理由 團隊、技術、代幣經濟、鏈上數據,哪些是真正的訊號,哪些只是包裝好的敘事? 說 Yes 之後 投股權還是投代幣?牛熊週期怎麼改變下注邏輯?穩定幣、跨境支付這些熱門賽道,在投資人眼中長什麼樣子? 也歡迎問職涯,例如學生怎麼走進 Web3 VC、技術和商管背景各自有什麼優勢。 講者|Ivan Li Founding Partner @ Comma3 Ventures & Red Building Capital 活動資訊 主題|VC 憑什麼說 Yes? - - Web3 早期投資的爐邊對談 時間|11 月 23 日(一) 19:00 - 21:00 地點|台大新生教學館 303 教室(3 樓) 報名方式 已繳納社費的社員享有免費參加資格!若不是社員但對本次課程主題非常感興趣,也歡迎前往主頁 Linktree 裡的社課 Luma 報名單堂社課(有名額上限,先搶先贏!) 學生費用:300 元 社會人士費用:400 元 如有任何問題,歡迎私訊粉專!
-
-### Event details
-
-Date: Nov 23, 2026, 19:00 (Asia/Taipei) Venue: NTU Freshman Classroom Building Hosts: 台大金融科技研究社 Tickets: Free
-
-Registration: requires approval from the organiser Event page:
-
 <a id="event-273338a7b19b6d60"></a>
 
 ## 4 top Speaker updates ...EcoX Network Block Mondays - One of Dubai s Most Famous Network Tech
@@ -24033,18 +24011,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-17999a20d13df500"></a>
-
-## HERHACK 2026
-
-- Record: `w3v-herhack-2026`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-21T03:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://herhack.devpost.com>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-1428b95b756551f2"></a>
 
 ## The Future of Real Estate Is Here: Discover E-Estate & Tokenized Investing
@@ -24150,54 +24116,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-23
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.co.uk/e/the-digital-assets-collective-banking-fintech-crypto-tickets-2005148021710>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-48e192c26fe3038f"></a>
-
-## IndiaAnalytics & AIConference 2026
-
-- Record: `luma-evt-hpuPSd0hfTwf8li`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-23T02:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/n9kntr1j>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-a2256abaf4399fc4"></a>
-
-## P'tit déj' SPEED CALLING Patronne Club x JAB
-
-- Record: `luma-evt-H8si2C1PMiH6CLK`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-23T08:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/632cgrd4>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-2735863c2dc8f9c2"></a>
-
-## TLI CONNECT × LIGHT DAO SALON · 人本智能經濟 Intelligent Economy for Humanity (Taipei)
-
-- Record: `luma-host-evt-evt-1ksbCFHXZS2gMPr`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-23T10:30:00.000Z
-- Description: Missing
-- Original page: <https://luma.com/jv9n40a3>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-b316265d31084bd7"></a>
-
-## 《Bitcoin 變種加密牛市天書》｜期間限定 李奧年度講座
-
-- Record: `luma-evt-meMNMMbg0nNhzGZ`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-23T11:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/5vvv3k1y>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -35916,6 +35834,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-b5173d40e489a0de"></a>
+
+## Paris Bitcoin Meetup - Le N'Importe Quoi
+
+- Record: `luma-evt-70Vz5v1SC2erAjj`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-13T18:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/ey8rd97w>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-9b3924a9728fd9e9"></a>
 
 ## Jersey City Bitcoin Meetup
@@ -36585,6 +36515,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-20T16:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/us0rtp4u>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-9847092e8be1b4c7"></a>
+
+## Bitcoin Actu à Paris
+
+- Record: `luma-evt-coFNIISJYkU1iSH`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20T17:30:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/klq6mdv3>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
