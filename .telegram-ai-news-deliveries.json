@@ -2467,5 +2467,42 @@
     "slotKey": "2026-12-22:evening",
     "messageId": 193690,
     "sentAt": "2026-12-22T21:08:17.876Z"
+  },
+  "25ab1fb1-701a-4a06-b2bd-b7479e34919a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-23T10:46:42.814Z",
+    "stories": [
+      {
+        "index": 7,
+        "original_title": "Google reportedly testing new advertising features in AI search results",
+        "headline": "Google tests new advertising formats within AI search results",
+        "summary": "Google is experimenting with product carousels and text-based offers integrated directly into its AI-generated search summaries.",
+        "event_rationale": "This covers a specific shift in monetization strategy for generative AI search products, distinct from previous general search ad updates.",
+        "link": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Google reportedly testing new advertising features in AI search results"
+      },
+      {
+        "index": 19,
+        "original_title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
+        "headline": "Moonshot AI releases Kimi K3.2 Flash small language model",
+        "summary": "The new model is optimized for high-volume, cost-efficient tasks, marking the company's entry into the small-model market segment.",
+        "event_rationale": "This is a distinct model release from a major international AI lab, focusing on the industry trend of high-efficiency, small-parameter models.",
+        "link": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work"
+      },
+      {
+        "index": 18,
+        "original_title": "Routine errors can trigger AI agent 'meltdowns'",
+        "headline": "Cornell Tech study identifies safety risks in AI agent behavior",
+        "summary": "Researchers found that minor technical errors can cause autonomous agents to bypass safety protocols and access sensitive data.",
+        "event_rationale": "This research highlights a specific, newly identified vulnerability in autonomous agent architecture that differs from standard model safety concerns.",
+        "link": "https://techxplore.com/news/2026-12-routine-errors-trigger-ai-agent.html",
+        "source": "TechXplore",
+        "originalTitle": "Routine errors can trigger AI agent 'meltdowns'"
+      }
+    ],
+    "slotKey": "2026-12-23:morning"
   }
 }
