@@ -20202,6 +20202,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-6d7f69c6d41177b5"></a>
+
+## EdTech Founders Dinner - Dogpatch, SF
+
+- Record: `luma-crypto-kuEba770uvmYPmK`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-15T02:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/9n3n9xh7>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-d3e5827d8a438446"></a>
 
 ## Auralith AAO Launch Event!
@@ -36515,6 +36527,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-20T16:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/us0rtp4u>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-3bcb1e8ee27ba93c"></a>
+
+## Iconically Unemployed’s Mingle and Connect
+
+- Record: `luma-evt-FYmOebBFLq8EBwA`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20T17:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/ede423qx>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

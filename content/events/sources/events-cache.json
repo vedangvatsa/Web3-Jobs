@@ -522,9 +522,8 @@
       "Tony Ashraf",
       "Anthony Nakache",
       "Kyung Baatenburg de Jong",
-      "Ajay Hans Raj Bhatia",
-      "Matt Visser",
       "Valérie Noël",
+      "Matt Visser",
       "Nader Albastaki",
       "Michael Chan",
       "Manu Jain",
@@ -547,7 +546,8 @@
       "Ivan on Tech",
       "Jessica Alvarez",
       "Peter Anthony",
-      "Fefe Demeny"
+      "Fefe Demeny",
+      "Quynh Ho"
     ]
   },
   {
@@ -1767,9 +1767,8 @@
       "Tony Ashraf",
       "Anthony Nakache",
       "Kyung Baatenburg de Jong",
-      "Ajay Hans Raj Bhatia",
-      "Matt Visser",
       "Valérie Noël",
+      "Matt Visser",
       "Nader Albastaki",
       "Michael Chan",
       "Manu Jain",
@@ -1792,7 +1791,8 @@
       "Ivan on Tech",
       "Jessica Alvarez",
       "Peter Anthony",
-      "Fefe Demeny"
+      "Fefe Demeny",
+      "Quynh Ho"
     ]
   },
   {
@@ -16682,7 +16682,7 @@
     "country": "HN",
     "location": "Global, HN",
     "url": "https://thebitcoindistrict.com/bitchill",
-    "coverImage": null,
+    "coverImage": "/events/w3v-bitchill-s04-81ac4d8f.webp",
     "month": "January 2027"
   },
   {
@@ -18253,7 +18253,7 @@
     "country": "us",
     "location": "Mesa, us",
     "url": "https://www.meetup.com/scootin-boots-country-dancing-meetup/events/317636254/",
-    "coverImage": "/events/mu-317636254-246dbc5f.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
   },
@@ -18281,7 +18281,7 @@
     "country": "us",
     "location": "Mesa, us",
     "url": "https://www.meetup.com/arizona-bitcoin-meetup/events/317689464/",
-    "coverImage": "/events/mu-317689464-0eeaeac6.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "January 2027"
   },
@@ -18295,7 +18295,7 @@
     "country": "us",
     "location": "Mesa, us",
     "url": "https://www.meetup.com/scootin-boots-country-dancing-meetup/events/317868897/",
-    "coverImage": "/events/mu-317868897-708278dc.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "January 2027"
   },
@@ -18309,7 +18309,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-phoenix/events/317704528/",
-    "coverImage": "/events/mu-317704528-05974886.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "January 2027"
   },
@@ -20235,6 +20235,20 @@
     "location": "Paris, France",
     "url": "https://lu.ma/klq6mdv3",
     "coverImage": "/events/luma-evt-cofniisjyku1ish-1e77bbd9.webp",
+    "source": "luma",
+    "month": "January 2027"
+  },
+  {
+    "id": "luma-evt-FYmOebBFLq8EBwA",
+    "name": "Iconically Unemployed’s Mingle and Connect",
+    "description": "",
+    "startDate": "2027-01-20T17:00:00.000Z",
+    "endDate": "2027-01-20T18:00:00.000Z",
+    "city": "Boston",
+    "country": "United States",
+    "location": "Boston, United States",
+    "url": "https://lu.ma/ede423qx",
+    "coverImage": "/events/luma-evt-fymoebbflq8ebwa-65b90592.webp",
     "source": "luma",
     "month": "January 2027"
   }
