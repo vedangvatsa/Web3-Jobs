@@ -316595,11 +316595,38 @@
         "The Defiant"
       ],
       "id": "843ad0f69d0713026b96",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T16:39:20.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "verified-event",
+      "note": "Read CFTC press release, The Block report and CoinMarketCap report on the Dec. 21 California lawsuit; draft verified against all three with 625 words.",
+      "sourceChecks": [
+        {
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+          "outcome": "read"
+        },
+        {
+          "url": "https://coinmarketcap.com/academy/article/cftc-sues-california-kalshi-sports-contracts",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/regulation/cftc-sues-california-over-bid-to-block-kalshi-sports-trades",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-23T03:22:04.737Z",
+      "articleSlug": "kalshicali",
+      "lastReviewedDay": "2026-12-23"
     },
     "16abfbdb64eba7c67c75": {
       "source": "The Defiant",
@@ -620342,6 +620369,35 @@
           ],
           "reviewedAt": "2026-12-23T03:20:40.933Z",
           "articleSlug": "claudenotes"
+        },
+        "843ad0f69d0713026b96": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read CFTC press release, The Block report and CoinMarketCap report on the Dec. 21 California lawsuit; draft verified against all three with 625 words.",
+          "sourceChecks": [
+            {
+              "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+              "outcome": "read"
+            },
+            {
+              "url": "https://coinmarketcap.com/academy/article/cftc-sues-california-kalshi-sports-contracts",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/regulation/cftc-sues-california-over-bid-to-block-kalshi-sports-trades",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-23T03:22:04.737Z",
+          "articleSlug": "kalshicali"
         }
       },
       "baselineSlugs": [
