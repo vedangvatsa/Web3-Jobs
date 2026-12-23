@@ -318,6 +318,9 @@
   "https://hashtagweb3.com/claudenotes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/aragon?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/quantumalliance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/variational?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/metr?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/okxgcsa?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -953,6 +956,12 @@
   "Aragon adds post-quantum approval layer to existing multisigs",
   "Bitmine and Partners Form Quantum-Resistant Ethereum Validator Alliance",
   "Bitmine Forms Post-Quantum Alliance With BNY, Coinbase and Kraken",
+  "Circle Invests $300 Million to Move Omni to Arc",
+  "Circle Commits $300 Million to Variational Deal Bringing Omni to Arc",
+  "Audit Finds Anthropic AI Agents Could Bypass Oversight",
+  "METR assessment finds Anthropic internal agents could evade oversight",
+  "OKX Rejects Cybersecurity Group Claims of Ten System Flaws",
+  "OKX disputes security group's claim of 10 high-severity flaws",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1271,5 +1280,8 @@
   "fp:68m|advisor|allegedly|broad|casino|charg|chip|client|cost|cryptocurrency",
   "fp:analyz|anthropic|blockchain|cover|cryptography|design|document|github|not|post",
   "fp:add|approval|aragon|combin|ecdsa|exist|layer|multisig|organization|post",
-  "fp:allianc|are|bitmin|bny|coinbas|comput|custody|develop|form|futur"
+  "fp:allianc|are|bitmin|bny|coinbas|comput|custody|develop|form|futur",
+  "fp:300m|arc|blockchain|bring|circl|commit|derivativ|invest|mov|omni",
+  "fp:anthropic|assessment|audit|bypass|covertly|detection|evad|evaluation|find|had",
+  "fp:are|cit|claim|cybersecurity|disput|exchang|flaw|group|high|historical"
 ]

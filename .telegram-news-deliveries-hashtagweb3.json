@@ -3524,7 +3524,7 @@
     "sentAt": "2026-12-23T10:45:56.467Z"
   },
   "2531c510-005b-4fcc-a085-2ea34faf0c08": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-23T14:46:10.858Z",
     "stories": [
       {
@@ -3552,6 +3552,8 @@
         "originalTitle": "OKX disputes security group's claim of 10 high-severity flaws"
       }
     ],
-    "slotKey": "2026-12-23:afternoon"
+    "slotKey": "2026-12-23:afternoon",
+    "messageId": 156854,
+    "sentAt": "2026-12-23T14:46:14.120Z"
   }
 }
