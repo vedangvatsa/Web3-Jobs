@@ -319091,7 +319091,7 @@
         "id": "880bb2ec890961156882",
         "day": "2026-12-23",
         "articleSlug": "xpo",
-        "note": "Read Kraken blog, Payward release and TokenPost; drafting.",
+        "note": "Re-read Kraken blog, Payward release, TokenPost, Kraken support and CoinMarketCap; drafting.",
         "sourceChecks": [
           {
             "url": "https://blog.kraken.com/product/xstocks/first-xpos-coming-soon-virgo-and-abra",
@@ -319104,9 +319104,17 @@
           {
             "url": "https://www.tokenpost.com/news/business/80436",
             "outcome": "read"
+          },
+          {
+            "url": "https://coinmarketcap.com/academy/article/kraken-xpo-virgo-abra-tokenized-private-shares",
+            "outcome": "read"
+          },
+          {
+            "url": "https://support.kraken.com/articles/virgo-xpo",
+            "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-23T04:17:04.675Z",
+        "updatedAt": "2026-12-23T04:18:47.214Z",
         "approved": false,
         "mustReview": true
       }
