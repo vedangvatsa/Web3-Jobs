@@ -14800,5 +14800,19 @@
       "vc-yes-web",
       "luma-crypto-muxtrpmb2mez2yd"
     ]
+  },
+  "luma-crypto-49FvYrNvtvPO5pu": {
+    "until": "2027-12-23T20:45:32.442Z",
+    "slugs": [
+      "4-top-spea",
+      "luma-crypto-49fvyrnvtvpo5pu"
+    ]
+  },
+  "luma-crypto-Z1Qjj1BbdXwFky4": {
+    "until": "2027-12-23T20:45:32.442Z",
+    "slugs": [
+      "real-asset",
+      "luma-crypto-z1qjj1bbdxwfky4"
+    ]
   }
 }

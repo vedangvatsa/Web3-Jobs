@@ -5336,68 +5336,6 @@ The summit brings together industry leaders to explore how blockchain networks, 
 - **Location:** New York City (Venue details provided to registered attendees)
 - **Host:** Global Startup Ecosystem
 
-<a id="event-273338a7b19b6d60"></a>
-
-## 4 top Speaker updates ...EcoX Network Block Mondays - One of Dubai s Most Famous Network Tech
-
-- Record: `luma-crypto-49FvYrNvtvPO5pu`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-23T14:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ecox-b6u2>
-
-### About the event
-
-DATE: 23th November TIME: 6:30 PM. 11:00 PM
-
-### CONNECT. LEARN. BUILD. GET FUNDED. GROW
-
-Special Fireside Chat Guest
-
-María Paula Jiménez CEO FUTURE PHYGITAL
-
-Dr. Johnny Mendola Director-General of the WERO International Education Committee
-
-DeLaTrap Marin Marinov Crypto - Trader
-
-HOSTED BY Franco Fiore. Co-Founder, EcoX Jorge Sebastiao. Co-Founder, EcoX
-
-Powered by Momoka. WeConnect Best Global Deals DM Now +971562883048
-
-### 6:30 PM. 8:00 PM |
-
-- Welcome networking session
-- Expert insights on AI workflows, automation, prompt architecture, and UAE tech business setup.
-
-8:30 PM. 9:15 PM | Fireside Chat
-
-9:30 PM. 11:00 PM | Open Networking
-
-- High-level networking
-- Business matchmaking
-- Partnership opportunities
-- Community Conversation
-
-### HAVE QUESTIONS ABOUT YOUR BUSINESS? ASK OUR PROFESSIONALS!
-
-- Tec, Ai, Web3, Crypto & Blockchain community. the past, the present, and the future
-- Market predictions
-- what's coming next
-
-This is more than an event. It's community. It's connection. It's a lifestyle.
-
-Bring your questions. Meet the right people. Take the next step toward your business goals.
-
-VENUE: Tacenda Dubai JW Marquess Hotel, 68th Floor FREE VALET PARKING
-
-For information and enquiries: +971 56 288 3048
-
-Whether you're an aspiring entrepreneur, a startup founder seeking investment, or an established company looking to expand, connect with professionals, exchange ideas, and discover opportunities to move your business forward.
-
-### ECOX NETWORK DUBAI - NETWORK - GROW
-
-Don't just build your network. Build your business!
-
 <a id="event-3f897dd6ddfbbe0f"></a>
 
 ## proof of gratitude: co-work creativo de BAF × Stellar en CABA solo por invitación
@@ -5435,22 +5373,6 @@ Traé tu compu, tus proyectos, tus ideas y muchas ganas de compartir. Nosotros p
 Un par de cosas importantes
 
 Este es un encuentro pensado especialmente para las personas que están construyendo activamente el ecosistema Stellar. Queremos que sea un espacio cercano, donde podamos compartir, colaborar y conectar con quienes están haciendo que las cosas pasen. El evento es exclusivamente por invitación y con registro aprobado. No se permiten acompañantes (+1) y únicamente podrán ingresar las personas que hayan recibido la confirmación de su registro. Si tu inscripción no fue aprobada, no podremos darte acceso al evento.
-
-<a id="event-43b4b02dabfd0728"></a>
-
-## From Real Assets to Digital Tokens: RWA Tokenisation
-
-- Record: `luma-crypto-Z1Qjj1BbdXwFky4`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-23T16:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/r5kqfaz0>
-
-### About the event
-
-Hello Everyone, On behalf of ComTech Switzerland, in collaboration with XDC Network, we would like to invite you to Halal Finance Meets Tokenisation: Building the Next Generation of Real-World Assets. Date: 23 November 2026 Time: 4:30-8:30 PM; formal programme begins at 5:00 PM The forum will focus on practical opportunities for halal tokenisation across gold, sukuk, real estate and funds, drawing on perspectives from finance, investment, law and digital assets. The programme will feature a keynote, three 40-minute panel discussions and a closing fireside chat, covering: * Halal principles, Ownership and Investor Trust * Tokenisation in Practice.
-
-Gold, Bonds, Real Estate and Funds * Regulation, Infrastructure and Cross-Border Growth * From Pilots to Commercial Adoption Would you be interested and available to join us as a speaker? Please let us know by 15th November 2026. We would be happy to discuss the session and share a brief outline of the proposed discussion. You're Welcome!
 
 <a id="event-5e5bc18f0fe9ae1e"></a>
 
@@ -24131,42 +24053,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-1e39c11de4e41f39"></a>
-
-## From Real Assets to Digital Tokens: RWA Tokenisation
-
-- Record: `luma-evt-Z1Qjj1BbdXwFky4`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-23T16:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/r5kqfaz0>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-0087118ffbd54687"></a>
-
-## Longevity Lounge: Strong Tendons, Fewer Injuries — Jump, Hold and Recover Smarter ⚕️ 🏋️‍♂️
-
-- Record: `luma-evt-1vuZIck4HTIEkEq`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-23T17:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/kbcqtxv1>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-282241adb613420b"></a>
-
-## UXPA España: Creando agentes de IA éticos con Claude Code
-
-- Record: `luma-evt-ojcF5SjIBRSNACL`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-23T17:45:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/4md8swos>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-a9616f6f5d05e3d0"></a>
 
 ## From sequence to insight: Exploring Bioinformatics
@@ -34142,6 +34028,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-8116158c4665d786"></a>
+
+## Open Bitcoin Discussion
+
+- Record: `mu-316047243`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-23T20:00:00-05:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/meetup-group-cttlfnfm/events/316047243/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-aa22281ec92400ae"></a>
 
 ## Open Bitcoin Q&A chat!
@@ -34439,6 +34337,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-26T05:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://www.realevent.ae/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-254a1fb524dede37"></a>
+
+## South Side Spanish (Bridgeport)
+
+- Record: `mu-315621746`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-26T15:00:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/chicago-spanish-language/events/315621746/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -34742,6 +34652,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-d8012d67460131e2"></a>
+
+## 🟠🎄BTC & BEERS Xmas Holiday Party🧑🏻‍🎄🍺
+
+- Record: `mu-317900255`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30T18:00:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/chicago-western-suburbs-bitcoin-meetup/events/317900255/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-ef14e7776f220d75"></a>
 
 ## BUZOKU \| AI & Crypto Meetup
@@ -34874,6 +34796,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-3f1854500fe7fc6f"></a>
+
+## Bitcoin and Coffee
+
+- Record: `mu-316884600`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-01T08:00:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/bitcoin-open-blockchain-community-chicago/events/316884600/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-30eb672d6121bf6b"></a>
 
 ## Build Live, Build Together: Serverpod Hackathon
@@ -34883,6 +34817,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-02
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/build-live-build-together-serverpod-hackathon-tickets-2006182524937>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-8dd586d0da6507bc"></a>
+
+## Family and Fractal Cosmology (Reprise)
+
+- Record: `mu-317552931`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-03T12:00:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/thesymposium/events/317552931/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -35600,7 +35546,7 @@ An organizer description has not been verified for this record. Any previous cop
 
 - Record: `luma-evt-XKLFm64arfRnOGt`
 - Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2027-01-11T18:00:00.000Z
+- Starts: 2027-01-11T18:30:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/pnpsv-iji8>
 
@@ -36479,6 +36425,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-20T09:00:00-07:00
 - Description: Unverified stored copy
 - Original page: <https://www.meetup.com/lfdt-phoenix/events/317704528/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-c7a0de89358d668b"></a>
+
+## Blockchain Privacy for Institutions
+
+- Record: `mu-317704554`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20T10:00:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-chicago/events/317704554/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
