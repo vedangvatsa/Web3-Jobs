@@ -317119,11 +317119,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "e5abdfd410135ed06f5c",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T22:58:17.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "price-chatter",
+      "note": "The candidate is a daily bitcoin and ether price range update from The Defiant, and both cited links are market-price stories from the same outlet rather than a concrete event.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-23T03:46:54.381Z",
+      "lastReviewedDay": "2026-12-23"
     },
     "92cdbf4655675fc16ce7": {
       "source": "CryptoSlate",
@@ -620692,6 +620697,13 @@
           ],
           "reviewedAt": "2026-12-23T03:46:42.878Z",
           "articleSlug": "okxgcsa"
+        },
+        "e5abdfd410135ed06f5c": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "The candidate is a daily bitcoin and ether price range update from The Defiant, and both cited links are market-price stories from the same outlet rather than a concrete event.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-23T03:46:54.381Z"
         }
       },
       "baselineSlugs": [
