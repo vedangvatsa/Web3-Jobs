@@ -316955,7 +316955,35 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T03:48:38.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "articleSlug": "okxgcsa",
+      "draftProgress": {
+        "id": "6df9ab6e3d92df00764f",
+        "day": "2026-12-23",
+        "articleSlug": "okxgcsa",
+        "note": "Read Unchained, PANews and the GCSA notice; The Defiant returned 403. Drafting the OKX dispute with two independent sites plus the primary notice.",
+        "sourceChecks": [
+          {
+            "url": "https://unchainedcrypto.com/okx-says-most-of-10-high-severity-flaws-reported-by-security-group-arent-its-own/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.panews.io/articles/01a29be2-477b-7189-b440-7f555f070246",
+            "outcome": "read"
+          },
+          {
+            "url": "https://media.gcsa.com/en-US/news-3732632",
+            "outcome": "read"
+          },
+          {
+            "url": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-23T03:45:18.882Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "b747384cccea3a17d2ac": {
       "source": "The Defiant",
