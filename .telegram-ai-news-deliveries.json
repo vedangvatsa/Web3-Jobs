@@ -2506,5 +2506,42 @@
     "slotKey": "2026-12-23:morning",
     "messageId": 193693,
     "sentAt": "2026-12-23T10:46:45.453Z"
+  },
+  "783f6f5e-61cd-42d4-8177-032c5d584fa6": {
+    "status": "reserved",
+    "reservedAt": "2026-12-23T14:45:21.504Z",
+    "stories": [
+      {
+        "index": 4,
+        "original_title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+        "headline": "Shanghai subsidizes AI tokens for small businesses",
+        "summary": "The city provides microbusinesses with up to 5,000 yuan monthly in automated compute credits through a central cloud platform.",
+        "event_rationale": "Covers Shanghai's new municipal government AI token subsidy program, which is distinct from previously posted national initiatives or infrastructure projects.",
+        "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+        "source": "The Decoder",
+        "originalTitle": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses"
+      },
+      {
+        "index": 15,
+        "original_title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "headline": "Grammarly settles AI author impersonation lawsuit for three million dollars",
+        "summary": "The writing assistant company agreed to pay up to $3.5 million to resolve claims over unauthorized name usage.",
+        "event_rationale": "Covers a finalized legal settlement regarding unauthorized attribution in AI tools, distinct from past copyright and regulatory news.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "source": "The Verge",
+        "originalTitle": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature"
+      },
+      {
+        "index": 26,
+        "original_title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "headline": "Meta faces antitrust challenge in India over WhatsApp AI assistant",
+        "summary": "A local nonprofit petitioned competition regulators to block exclusive integration of the company's assistant unless rival tools receive access.",
+        "event_rationale": "Covers a new antitrust petition filed in India against Meta's AI deployment, distinct from any previously posted regulatory stories.",
+        "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "source": "TechCrunch",
+        "originalTitle": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+      }
+    ],
+    "slotKey": "2026-12-23:afternoon"
   }
 }
