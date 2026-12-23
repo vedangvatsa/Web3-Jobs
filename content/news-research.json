@@ -319085,7 +319085,31 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T13:42:49.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "articleSlug": "xpo",
+      "draftProgress": {
+        "id": "880bb2ec890961156882",
+        "day": "2026-12-23",
+        "articleSlug": "xpo",
+        "note": "Read Kraken blog, Payward release and TokenPost; drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://blog.kraken.com/product/xstocks/first-xpos-coming-soon-virgo-and-abra",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.payward.com/press-release/payward-virgo-abra-xpo",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.tokenpost.com/news/business/80436",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-23T04:17:04.675Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "b14faab65e8b06bbcd16": {
       "source": "BeInCrypto",
