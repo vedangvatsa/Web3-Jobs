@@ -318929,9 +318929,9 @@
         "Chainwire"
       ],
       "id": "c3dbaba6db60f3cebaf9",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T14:30:43.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
       "articleSlug": "aragon",
@@ -318957,7 +318957,25 @@
         "updatedAt": "2026-12-23T04:15:54.489Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Aragon announcement, Chainwire release and TokenPost; 623 body words.",
+      "sourceChecks": [
+        {
+          "url": "https://blog.aragon.org/post-quantum-multisig",
+          "outcome": "read"
+        },
+        {
+          "url": "https://chainwire.org/2026/12/22/aragons-post-quantum-multisig-solution-secures-onchain-assets-now/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/technology/80537",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-23T04:16:50.822Z",
+      "lastReviewedDay": "2026-12-23"
     },
     "83744ad929312b68772e": {
       "source": "The Defiant",
@@ -621066,6 +621084,27 @@
           ],
           "reviewedAt": "2026-12-23T04:15:39.267Z",
           "articleSlug": "metr"
+        },
+        "c3dbaba6db60f3cebaf9": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Aragon announcement, Chainwire release and TokenPost; 623 body words.",
+          "sourceChecks": [
+            {
+              "url": "https://blog.aragon.org/post-quantum-multisig",
+              "outcome": "read"
+            },
+            {
+              "url": "https://chainwire.org/2026/12/22/aragons-post-quantum-multisig-solution-secures-onchain-assets-now/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/technology/80537",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-23T04:16:50.822Z",
+          "articleSlug": "aragon"
         }
       },
       "baselineSlugs": [
