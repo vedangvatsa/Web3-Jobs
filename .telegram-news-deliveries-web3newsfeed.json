@@ -2928,5 +2928,36 @@
     "slotKey": "2026-12-23:afternoon",
     "messageId": 65915,
     "sentAt": "2026-12-23T14:46:45.404Z"
+  },
+  "35975689-9331-4fc9-a9aa-6a931057ebeb": {
+    "status": "reserved",
+    "reservedAt": "2026-12-23T20:38:59.804Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "AI models identify flaws in elliptic curve cryptography",
+        "summary": "Systems from Anthropic and OpenAI discovered vulnerabilities in the mathematical methods used to secure digital data and communications.",
+        "link": "https://hashtagweb3.com/anthropicmath?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NYT report says AI-found encryption weakness lies in elliptic curves"
+      },
+      {
+        "index": -1,
+        "headline": "CoinDCX Limits Futures Trading After Binance Liquidity Disruption",
+        "summary": "The platform restricted new positions on October 30 and resumed normal operations for most markets later that day.",
+        "link": "https://hashtagweb3.com/coindcxfutures?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CoinDCX Puts Futures Into Reduce-Only Mode After Binance Disruption"
+      },
+      {
+        "index": -1,
+        "headline": "Bybit receives Dubai VARA license for spot trading",
+        "summary": "The exchange is authorized to offer spot trading services in Dubai once it completes final regulatory requirements.",
+        "link": "https://hashtagweb3.com/bybitvara?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bybit secures full VARA license for spot trading in Dubai"
+      }
+    ],
+    "slotKey": "2026-12-23:evening"
   }
 }
