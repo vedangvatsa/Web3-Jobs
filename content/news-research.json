@@ -317899,9 +317899,9 @@
         "Cointelegraph"
       ],
       "id": "40df6ab250d17c90ddb2",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T07:55:26.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
       "articleSlug": "bitmax",
@@ -317931,7 +317931,37 @@
         "updatedAt": "2026-12-23T03:49:47.911Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified DART major-matters report and Jinsan valuation opinion, plus Cointelegraph, Bitcoin Magazine, Hankyung and Yonhap; drafted 707-word article covering the 551.5 BTC sale, USDT conversion, stock limit-up and financing/acquisition package.",
+      "sourceChecks": [
+        {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000342",
+          "outcome": "read"
+        },
+        {
+          "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261221000342&dcmNo=11715585&eleId=0&offset=0&length=5000&dtd=dart3.xsd",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.hankyung.com/article/2026122244556",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261221160700008",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-23T03:57:30.694Z",
+      "lastReviewedDay": "2026-12-23"
     },
     "25add226617efe8fdec7": {
       "source": "CoinDesk",
@@ -620845,6 +620875,39 @@
           "reviewedAt": "2026-12-23T03:48:26.417Z",
           "duplicateOf": "claudenotes",
           "mergedInto": "53eddcd724a9ccf27b08"
+        },
+        "40df6ab250d17c90ddb2": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified DART major-matters report and Jinsan valuation opinion, plus Cointelegraph, Bitcoin Magazine, Hankyung and Yonhap; drafted 707-word article covering the 551.5 BTC sale, USDT conversion, stock limit-up and financing/acquisition package.",
+          "sourceChecks": [
+            {
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000342",
+              "outcome": "read"
+            },
+            {
+              "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261221000342&dcmNo=11715585&eleId=0&offset=0&length=5000&dtd=dart3.xsd",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.hankyung.com/article/2026122244556",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.yna.co.kr/view/AKR20261221160700008",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-23T03:57:30.694Z",
+          "articleSlug": "bitmax"
         }
       },
       "baselineSlugs": [
