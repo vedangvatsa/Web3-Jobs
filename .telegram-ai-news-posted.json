@@ -191,6 +191,9 @@
   "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/",
   "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
   "https://techxplore.com/news/2026-12-routine-errors-trigger-ai-agent.html",
+  "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+  "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+  "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -575,6 +578,12 @@
   "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
   "Cornell Tech study identifies safety risks in AI agent behavior",
   "Routine errors can trigger AI agent 'meltdowns'",
+  "Shanghai subsidizes AI tokens for small businesses",
+  "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+  "Grammarly settles AI author impersonation lawsuit for three million dollars",
+  "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+  "Meta faces antitrust challenge in India over WhatsApp AI assistant",
+  "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -766,5 +775,8 @@
   "fp:although|are|ask|awareness|can|consciousness|conversation|despit|emotion|feel",
   "fp:advertis|bas|carousel|directly|experiment|format|generat|googl|integrat|offer",
   "fp:cost|efficient|entry|everyday|flash|high|kimi|mark|moonshot|optimiz",
-  "fp:access|autonomous|behavior|bypass|can|caus|cornell|error|found|identify"
+  "fp:access|autonomous|behavior|bypass|can|caus|cornell|error|found|identify",
+  "fp:000|automat|automatic|business|central|city|cloud|comput|credit|microbusiness",
+  "fp:35m|agr|assistant|author|claim|dollar|expert|grammarly|impersonation|lawsuit",
+  "fp:access|allow|antitrust|are|ask|assistant|block|challeng|competition|exclusiv"
 ]

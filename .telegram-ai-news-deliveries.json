@@ -2508,7 +2508,7 @@
     "sentAt": "2026-12-23T10:46:45.453Z"
   },
   "783f6f5e-61cd-42d4-8177-032c5d584fa6": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-23T14:45:21.504Z",
     "stories": [
       {
@@ -2542,6 +2542,8 @@
         "originalTitle": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
       }
     ],
-    "slotKey": "2026-12-23:afternoon"
+    "slotKey": "2026-12-23:afternoon",
+    "messageId": 193694,
+    "sentAt": "2026-12-23T14:45:24.938Z"
   }
 }
