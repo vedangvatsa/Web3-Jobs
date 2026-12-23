@@ -316843,11 +316843,25 @@
         "Chainwire"
       ],
       "id": "07bd35c8a427a8ffd9a1",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-25T12:09:34.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "promotional",
+      "note": "Chainwire item is a Bitrue campaign press release for the Bitrue AI Trading Challenge with signup bonuses, fee discounts and prize pool; no independent reporting. BeInCrypto URL returned 403.",
+      "sourceChecks": [
+        {
+          "url": "https://chainwire.org/2026/12/22/gpt-powered-bitrue-ai-bot-celebrates-gpt-ada-launch-with-special-rewards-for-crypto-traders/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/gpt-powered-bitrue-ai-bot/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-23T03:33:56.304Z",
+      "lastReviewedDay": "2026-12-23"
     },
     "7b416b319d23686a299b": {
       "source": "Cointelegraph",
@@ -620528,6 +620542,22 @@
           ],
           "reviewedAt": "2026-12-23T03:33:43.167Z",
           "articleSlug": "quantumalliance"
+        },
+        "07bd35c8a427a8ffd9a1": {
+          "status": "rejected",
+          "reason": "promotional",
+          "note": "Chainwire item is a Bitrue campaign press release for the Bitrue AI Trading Challenge with signup bonuses, fee discounts and prize pool; no independent reporting. BeInCrypto URL returned 403.",
+          "sourceChecks": [
+            {
+              "url": "https://chainwire.org/2026/12/22/gpt-powered-bitrue-ai-bot-celebrates-gpt-ada-launch-with-special-rewards-for-crypto-traders/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/gpt-powered-bitrue-ai-bot/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-23T03:33:56.304Z"
         }
       },
       "baselineSlugs": [
