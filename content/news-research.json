@@ -317903,7 +317903,35 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T07:55:26.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "articleSlug": "bitmax",
+      "draftProgress": {
+        "id": "40df6ab250d17c90ddb2",
+        "day": "2026-12-23",
+        "articleSlug": "bitmax",
+        "note": "Read DART valuation opinion, Cointelegraph, Bitcoin Magazine and Hankyung; verifying image and final draft.",
+        "sourceChecks": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261221000342&dcmNo=11715585&eleId=0&offset=0&length=5000&dtd=dart3.xsd",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
+            "outcome": "read"
+          },
+          {
+            "url": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.hankyung.com/article/2026122244556",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-23T03:49:47.911Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "25add226617efe8fdec7": {
       "source": "CoinDesk",
