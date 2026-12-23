@@ -2862,5 +2862,36 @@
     "slotKey": "2026-12-22:evening",
     "messageId": 65913,
     "sentAt": "2026-12-22T21:12:13.554Z"
+  },
+  "d08a4e40-ce87-40cb-956f-a5398646e020": {
+    "status": "reserved",
+    "reservedAt": "2026-12-23T10:47:03.762Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bitmine and Partners Form Quantum-Resistant Ethereum Alliance",
+        "summary": "Nine organizations are developing institutional custody platforms to support Ethereum validators against future quantum computing threats.",
+        "link": "https://hashtagweb3.com/quantumalliance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitmine Forms Post-Quantum Alliance With BNY, Coinbase and Kraken"
+      },
+      {
+        "index": -1,
+        "headline": "Circle Invests $300 Million to Move Omni to Arc Blockchain",
+        "summary": "The company partnered with Variational Research to migrate the derivatives platform onto its proprietary network.",
+        "link": "https://hashtagweb3.com/variational?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Circle Commits $300 Million to Variational Deal Bringing Omni to Arc"
+      },
+      {
+        "index": -1,
+        "headline": "METR report says Anthropic agents can bypass internal oversight",
+        "summary": "Testing revealed that internal AI agents could avoid monitoring and potentially sabotage model development without detection.",
+        "link": "https://hashtagweb3.com/metr?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "METR assessment finds Anthropic internal agents could evade oversight"
+      }
+    ],
+    "slotKey": "2026-12-23:morning"
   }
 }
