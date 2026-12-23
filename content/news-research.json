@@ -317346,7 +317346,27 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T16:28:39.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "articleSlug": "variational",
+      "draftProgress": {
+        "id": "dd3fcb7ec872f3b15dc4",
+        "day": "2026-12-23",
+        "articleSlug": "variational",
+        "note": "Read The Block and Unchained; fetch Circle pressroom and SEC filing next.",
+        "sourceChecks": [
+          {
+            "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/circle-backs-crypto-stock-and-commodity-derivatives-on-arc-with-300-million-commitment/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-23T03:22:52.842Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "321b0bd4f2e6cf58346e": {
       "source": "BeInCrypto",
@@ -621066,7 +621086,8 @@
         ],
         "total": 126,
         "checkedAt": "2026-12-23T03:13:02.880Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
