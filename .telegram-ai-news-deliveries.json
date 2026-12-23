@@ -2545,5 +2545,42 @@
     "slotKey": "2026-12-23:afternoon",
     "messageId": 193694,
     "sentAt": "2026-12-23T14:45:24.938Z"
+  },
+  "fa14df33-e15d-46c7-957e-2ccda382898c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-23T20:36:35.617Z",
+    "stories": [
+      {
+        "index": 22,
+        "original_title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
+        "headline": "OpenAI mandates safety cases for all frontier AI research",
+        "summary": "The company now requires formal safety documentation before starting any new research projects on advanced artificial intelligence models.",
+        "event_rationale": "This covers a significant shift in internal safety governance and operational requirements for frontier AI development.",
+        "link": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
+        "source": "SiliconANGLE",
+        "originalTitle": "OpenAI makes safety cases mandatory for all frontier AI research projects"
+      },
+      {
+        "index": 27,
+        "original_title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+        "headline": "OpenAI releases GPT-6.2 Cyber model for automated security analysis",
+        "summary": "The new model identifies and fixes vulnerabilities in compiled software and firmware with minimal human intervention.",
+        "event_rationale": "This is a major release of a specialized model for cybersecurity, distinct from general-purpose LLM updates or agentic research.",
+        "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+        "source": "The Decoder",
+        "originalTitle": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help"
+      },
+      {
+        "index": 9,
+        "original_title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
+        "headline": "Fortytwo launches Laser Blue AI model for research tasks",
+        "summary": "The new model utilizes a test-time scaling approach to outperform existing frontier systems in machine learning research benchmarks.",
+        "event_rationale": "This represents a new model release from a startup claiming performance breakthroughs in the specific domain of AI research.",
+        "link": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research"
+      }
+    ],
+    "slotKey": "2026-12-23:evening"
   }
 }
