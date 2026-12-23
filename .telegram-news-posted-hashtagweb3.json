@@ -315,6 +315,9 @@
   "https://hashtagweb3.com/deathhouse?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/fundrating?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/etffraud?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/claudenotes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/aragon?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/quantumalliance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -944,6 +947,12 @@
   "Particula rates 12 tokenized funds in Project Harmonia",
   "SEC sues Broad Street and SRN for $68 million fraud",
   "SEC charges Broad Street and SRN Advisors in $68 million ETF fraud",
+  "Anthropic releases 222 Claude cryptography notes on GitHub",
+  "Anthropic publishes 222 Claude cryptography notes covering Bitcoin and Zcash quantum designs",
+  "Aragon adds post-quantum security layer to multisig wallets",
+  "Aragon adds post-quantum approval layer to existing multisigs",
+  "Bitmine and Partners Form Quantum-Resistant Ethereum Validator Alliance",
+  "Bitmine Forms Post-Quantum Alliance With BNY, Coinbase and Kraken",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1259,5 +1268,8 @@
   "fp:broker|control|directiv|fix|follow|four|hong|incident|kong|order",
   "fp:act|approv|assassination|ban|bann|bet|bill|contract|creat|death",
   "fp:aaa|all12|assign|bbb|blackrock|earn|harmonia|higher|particula|project",
-  "fp:68m|advisor|allegedly|broad|casino|charg|chip|client|cost|cryptocurrency"
+  "fp:68m|advisor|allegedly|broad|casino|charg|chip|client|cost|cryptocurrency",
+  "fp:analyz|anthropic|blockchain|cover|cryptography|design|document|github|not|post",
+  "fp:add|approval|aragon|combin|ecdsa|exist|layer|multisig|organization|post",
+  "fp:allianc|are|bitmin|bny|coinbas|comput|custody|develop|form|futur"
 ]
