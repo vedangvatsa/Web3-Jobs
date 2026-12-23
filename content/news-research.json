@@ -317577,7 +317577,31 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T13:48:02.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "articleSlug": "quantumalliance",
+      "draftProgress": {
+        "id": "e3a5983cc6ae993b19b2",
+        "day": "2026-12-23",
+        "articleSlug": "quantumalliance",
+        "note": "Read Unchained and Chainwire; The Defiant returned 403. Drafting next.",
+        "sourceChecks": [
+          {
+            "url": "https://unchainedcrypto.com/bny-coinbase-join-bitmine-alliance-to-ready-ethereum-validators-for-quantum-safe-keys/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://chainwire.org/2026/12/22/bitmine-immersion-technologies-bmnr-announces-the-post-quantum-institutional-alliance-with-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-fireblocks-and-kraken-by-payward/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://thedefiant.io/news/infrastructure/bitmine-unveils-post-quantum-alliance-for-ethereum",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-23T03:33:03.401Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "10123954f3b487573976": {
       "source": "CoinDesk",
