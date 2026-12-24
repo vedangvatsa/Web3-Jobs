@@ -343303,7 +343303,8 @@
       },
       "account": "profile",
       "attemptId": "d8de4f8f-856a-47dd-8243-84c2a1bce45a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1b46b896643e3a742b14ebf044a795ed7e43a6d9"
     }
   ]
 }
