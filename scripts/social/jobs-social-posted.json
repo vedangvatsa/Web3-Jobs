@@ -342180,7 +342180,8 @@
       },
       "account": "channel:solana",
       "attemptId": "89cea09f-e622-48e8-aa02-eff10fba940b",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x779bfcf23226eae791f34875f743c5c92c351664"
     }
   ]
 }
