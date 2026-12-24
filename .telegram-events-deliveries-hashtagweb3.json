@@ -3928,5 +3928,50 @@
     "slotKey": "2026-12-23:morning",
     "messageId": 156852,
     "sentAt": "2026-12-23T10:45:11.440Z"
+  },
+  "7c5a06eb-f4f6-44b4-9aa8-bf1ac3c8c45d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-24T22:39:27.715Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-sigma-euro-med",
+        "slug": "sigma-euro-med-attard",
+        "name": "SiGMA Euro Med 2027",
+        "startDate": "2027-05-03T12:51:00.000Z",
+        "keys": [
+          "premier-sigma-euro-med",
+          "page:sigma-euro-med-attard:2027-05-03",
+          "url:sigma.world/euro-med:2027-05-03",
+          "event:sigmaeuromed2027:2027-05-03:attard"
+        ]
+      },
+      {
+        "id": "premier-6th-fintech-week-expo",
+        "slug": "fintech-week-expo-paris-2027",
+        "name": "6th FinTech Week and Expo 2027",
+        "startDate": "2027-05-04T09:00:00.000Z",
+        "keys": [
+          "premier-6th-fintech-week-expo",
+          "6th-fintech-week-expo-tille",
+          "page:fintech-week-expo-paris-2027:2027-05-04",
+          "event:6thfintechweekandexpo2027:2027-05-04:paris"
+        ]
+      },
+      {
+        "id": "premier-consensus-miami-2027",
+        "slug": "consensusmi",
+        "name": "Consensus Miami 2027",
+        "startDate": "2027-05-04T09:00:00-04:00",
+        "keys": [
+          "premier-consensus-miami-2027",
+          "consensus-miami",
+          "page:consensusmi:2027-05-04",
+          "event:consensusmiami2027:2027-05-04:miami beach"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-24:evening"
   }
 }
