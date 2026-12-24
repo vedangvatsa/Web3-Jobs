@@ -320100,9 +320100,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "2703f3332717a3fb51d7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T21:01:03.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "ethbench",
@@ -320128,7 +320128,17 @@
         "updatedAt": "2026-12-24T03:30:44.265Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "out-of-scope",
+      "note": "Year-in-review retrospective covering Ethereum's 2026 roadmap, price and personnel, not a single concrete news event. Both listed sources are Decrypt year-end pieces, not independent coverage.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:32:55.891Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "21ce43949b1f1055e540": {
       "source": "CryptoSlate",
@@ -626013,6 +626023,18 @@
           ],
           "reviewedAt": "2026-12-24T03:32:45.949Z",
           "articleSlug": "rigban"
+        },
+        "2703f3332717a3fb51d7": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Year-in-review retrospective covering Ethereum's 2026 roadmap, price and personnel, not a single concrete news event. Both listed sources are Decrypt year-end pieces, not independent coverage.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:32:55.891Z"
         }
       },
       "baselineSlugs": [
