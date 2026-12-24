@@ -320968,9 +320968,9 @@
         "The Defiant"
       ],
       "id": "4610ece89bb6bb54d21f",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T19:00:13.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "cielo",
@@ -320992,7 +320992,21 @@
         "updatedAt": "2026-12-24T03:12:06.286Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 23 shutdown announcement details across Cointelegraph and crypto.news: Dec. 31 wind-down, Jan. 20, 2027 withdrawal deadline, Dec. 28 exports and crypto refund claims for prepaid Pro and Whale plans.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/cielo-shutdown-withdrawal-deadline/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:19:35.076Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "7bdf1bc4df378beeaad0": {
       "source": "BeInCrypto",
@@ -625698,6 +625712,23 @@
           "retrySearches": [
             "Find independent news reporting on Network Broker opening XRP and RLUSD vault capacity on XRPL Lending Network"
           ]
+        },
+        "4610ece89bb6bb54d21f": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 23 shutdown announcement details across Cointelegraph and crypto.news: Dec. 31 wind-down, Jan. 20, 2027 withdrawal deadline, Dec. 28 exports and crypto refund claims for prepaid Pro and Whale plans.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/cielo-shutdown-withdrawal-deadline/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:19:35.076Z",
+          "articleSlug": "cielo"
         }
       },
       "baselineSlugs": [
