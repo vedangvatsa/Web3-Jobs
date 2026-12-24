@@ -343843,7 +343843,8 @@
       },
       "account": "channel:design",
       "attemptId": "e101e3c8-3792-4b49-ba3d-8abde8b930f2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb7370eed715ce7a37229d15007bfa622852b6586"
     }
   ]
 }
