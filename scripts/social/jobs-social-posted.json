@@ -343133,6 +343133,46 @@
       "attemptId": "499494da-fb90-4db2-958a-7ae52ca218da",
       "verification": "verified",
       "postId": "0x45129425e13f1e458d186bb39bcfcc20b7d56b46"
+    },
+    {
+      "slug": "eng1094",
+      "company": "Venice AI",
+      "title": "Token Engineer",
+      "platform": "linkedin",
+      "postedAt": "2026-12-24T16:35:53.288Z",
+      "expectedText": "Venice AI is hiring Token Engineer: https://hashtagweb3.com/eng1094/li",
+      "snapshot": {
+        "id": "4486219009",
+        "title": "Token Engineer",
+        "company": "Venice AI",
+        "link": "https://job-boards.greenhouse.io/veniceai/jobs/4486219009",
+        "date": "2026-12-10T13:06:29-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Venice AI [veniceai]",
+        "location": "Remote- International",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1094"
+      },
+      "payload": {
+        "text": "Venice AI is hiring Token Engineer: https://hashtagweb3.com/eng1094/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng1094/li",
+          "title": "Token Engineer at Venice AI | Hashtag Web3",
+          "description": "Join Venice AI as Token Engineer. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng1094.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "dc08ce23-4628-4689-8d37-cb87876bd3a5",
+      "verification": "creating"
     }
   ]
 }
