@@ -320002,7 +320002,27 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T10:44:56.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "articleSlug": "paristoken",
+      "draftProgress": {
+        "id": "24938c9e69d116a9b506",
+        "day": "2026-12-24",
+        "articleSlug": "paristoken",
+        "note": "Read Cointelegraph and Coinspeaker; found primary AMF/Banque de France release. Draft pending.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.coinspeaker.com/france-gsit-paris-tokenized-equities-hub-2030/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-24T03:24:19.257Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "baaee37b43845b384d80": {
       "source": "Cointelegraph",
@@ -626526,7 +626546,10 @@
         ],
         "total": 93,
         "checkedAt": "2026-12-24T03:10:21.574Z"
-      }
+      },
+      "validationErrors": [
+        "Source link HTTP 403: https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/"
+      ]
     }
   }
 }
