@@ -3656,7 +3656,7 @@
     "sentAt": "2026-12-24T16:36:34.061Z"
   },
   "b99f04d4-ee9e-4cde-8ea8-23e57cb1c521": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-24T22:40:45.735Z",
     "stories": [
       {
@@ -3684,6 +3684,8 @@
         "originalTitle": "Singapore police and Tether recover $3.84 million in stolen crypto within six hours"
       }
     ],
-    "slotKey": "2026-12-24:evening"
+    "slotKey": "2026-12-24:evening",
+    "messageId": 156872,
+    "sentAt": "2026-12-24T22:40:49.197Z"
   }
 }

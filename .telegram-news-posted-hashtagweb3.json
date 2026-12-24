@@ -330,6 +330,9 @@
   "https://hashtagweb3.com/ethbench?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/evernode?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/paristoken?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/izar?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/holidaylockdown?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/tetherrecover?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -989,6 +992,12 @@
   "Evernode to shut down and relaunch with new token after host server hack",
   "French Group Proposes Paris Tokenized Stock Hub by 2030",
   "French working group sets 2030 goal for Paris as tokenized stock hub",
+  "Ethereum Core Developers Choose PQ Orbit for Izar Upgrade",
+  "Ethereum Developers Schedule PQ Orbit as Izar Headline Feature",
+  "Australia, Switzerland, and Japan Limit Holiday Online Services",
+  "Governments restrict online services over holidays, citing AI hacking risk",
+  "Singapore police and Tether recover $3.84 million in stolen funds",
+  "Singapore police and Tether recover $3.84 million in stolen crypto within six hours",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1319,5 +1328,8 @@
   "fp:aryam|back|charitabl|charity|donat|emirati|financial|firm|former|gives49",
   "fp:benchmark|client|cod|consensus|ethbench|evaluat|execution|foundation|handl|how",
   "fp:asset|attack|compromis|digital|down|evernod|follow|hack|hacker|host",
-  "fp:advisory|by2030|develop|equity|european|french|goal|group|hub|panel"
+  "fp:advisory|by2030|develop|equity|european|french|goal|group|hub|panel",
+  "fp:choos|cor|draft|finality|headlin|izar|larg|limit|network|orbit",
+  "fp:agency|are|assist|australia|cit|cyber|digital|due|government|hack",
+  "fp:384m|asset|authority|hour|loss|multipl|polic|recover|retrieve96|singapor"
 ]
