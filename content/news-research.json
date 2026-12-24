@@ -321023,9 +321023,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "0de01dfec18f070c794f",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T06:02:31.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "izar",
@@ -321055,7 +321055,29 @@
         "updatedAt": "2026-12-24T04:04:35.573Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 22 ACDC #194 decision to adopt and SFI EIP-8558 PQ Orbit as the Izar headliner, distinct from the earlier draft-revision article pqorbit.md; wrote izar.md with 783 body words, server-racks hero image, all source links HTTP 200, formatting audit and tsc clean.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/ethereum-devs-schedule-post-quantum-plan-limiting-votes-to-about-8000-validators-at-a-time/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://eips.ethereum.org/EIPS/eip-8558",
+          "outcome": "read"
+        },
+        {
+          "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-194-december-2026/30736",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T04:07:56.017Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "c61dc4ded388b1361707": {
       "source": "CoinDesk",
@@ -626848,6 +626870,31 @@
             }
           ],
           "reviewedAt": "2026-12-24T04:03:29.839Z"
+        },
+        "0de01dfec18f070c794f": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 22 ACDC #194 decision to adopt and SFI EIP-8558 PQ Orbit as the Izar headliner, distinct from the earlier draft-revision article pqorbit.md; wrote izar.md with 783 body words, server-racks hero image, all source links HTTP 200, formatting audit and tsc clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/ethereum-devs-schedule-post-quantum-plan-limiting-votes-to-about-8000-validators-at-a-time/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://eips.ethereum.org/EIPS/eip-8558",
+              "outcome": "read"
+            },
+            {
+              "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-194-december-2026/30736",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T04:07:56.017Z",
+          "articleSlug": "izar"
         }
       },
       "baselineSlugs": [
