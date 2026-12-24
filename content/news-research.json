@@ -319642,11 +319642,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "47f1ffdbff0f77726c70",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T21:10:00.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "not-a-concrete-event",
+      "note": "This is an analysis of one Beaconchain queue snapshot (consolidation vs exit queues) rather than a discrete event, and only CryptoSlate covers it.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:40:35.157Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "9bfeb155bcd88e659eed": {
       "source": "Chainwire",
@@ -626220,6 +626230,18 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:39:54.190Z"
+        },
+        "47f1ffdbff0f77726c70": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "This is an analysis of one Beaconchain queue snapshot (consolidation vs exit queues) rather than a discrete event, and only CryptoSlate covers it.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:40:35.157Z"
         }
       },
       "baselineSlugs": [
