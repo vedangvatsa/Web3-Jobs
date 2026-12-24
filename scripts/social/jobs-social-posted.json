@@ -341922,7 +341922,8 @@
       },
       "account": "channel:dev",
       "attemptId": "e96009a6-8512-4a3a-8a7a-5f7d6104a3e4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3451f028dec35516b966a2d64f9ea20968943a89"
     }
   ]
 }
