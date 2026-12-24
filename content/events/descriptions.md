@@ -33751,6 +33751,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-54792754368fa142"></a>
+
+## Web3 and AI networking at The Rose & Crown
+
+- Record: `mu-317757249`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-28T18:30:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/palo-alto-cryptomondays-meetup/events/317757249/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-5d7141d3fa60afb6"></a>
 
 ## CryptoMondays NYC - The Quantum Threats & Solutions
@@ -34687,6 +34699,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-9a13c3063255b80c"></a>
+
+## Rando & resto @ a definir
+
+- Record: `mu-317893711`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-09T10:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lesgaulois/events/317893711/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-c353c866e23d4dd3"></a>
 
 ## Aligned & Strong
@@ -35311,6 +35335,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-d32c9fbcdfbf2139"></a>
+
+## Berkeley - Bitcoin Meetup
+
+- Record: `mu-317777047`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-16T14:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/bay-area-bitcoiners/events/317777047/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-27e693c7439b27d6"></a>
 
 ## BitChill S04
@@ -35731,6 +35767,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-015eed4da1470224"></a>
+
+## Blockchain Privacy for Institutions
+
+- Record: `mu-317704610`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20T08:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-silicon-valley/events/317704610/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-9bf25d90e48adf3f"></a>
 
 ## Blockchain Privacy for Institutions
@@ -35848,6 +35896,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-21
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com.au/e/metaverse-virtual-real-estate-masterclass-zurich-tickets-1921707702469>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-80731a5845858c2d"></a>
+
+## Post Quantum Cryptography Learning Group: Kickoff
+
+- Record: `mu-317840813`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-21T09:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-sf/events/317840813/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

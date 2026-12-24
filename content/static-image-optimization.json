@@ -5033,10 +5033,6 @@
       "sha256": "d92702b18e15a29ed283666b14c053c53e987e79c765f7b7e00a7f2be935144b",
       "status": "retained"
     },
-    "/events/mu-317049329-37faed72.webp": {
-      "sha256": "85ae13c3ff72cb55a10951ef05537ea5f3424994d92a16b8851fb1b050d761c9",
-      "status": "optimized"
-    },
     "/events/mu-317049329-6b5c3759.webp": {
       "sha256": "2acc77b3d2bc36a2f2b6c622df6d0461aa779bccf95ad8b3be521ddcf5e4cff2",
       "status": "optimized"

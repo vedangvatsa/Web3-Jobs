@@ -1731,7 +1731,7 @@
     "country": "US",
     "location": "Oakland, US",
     "url": "https://www.meetup.com/bay-area-bitcoiners/events/317049329/",
-    "coverImage": "/events/mu-317049329-37faed72.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "January 2027"
   },
@@ -17428,10 +17428,7 @@
     "url": "https://www.meetup.com/innovate-qa-seattle-meetup-group/events/317045834/",
     "coverImage": "/events/mu-317045834-f62fd867.webp",
     "source": "meetup",
-    "month": "January 2027",
-    "speakers": [
-      "Taran Agrawal"
-    ]
+    "month": "January 2027"
   },
   {
     "id": "mu-317704568",
@@ -20152,6 +20149,76 @@
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-seattle-chapter/events/317840819/",
     "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317757249",
+    "name": "Web3 and AI networking at The Rose & Crown",
+    "description": "Professional Networking, AI and Web3 Chat\n-Meet other people in AI and Web3\n-Discuss current trends and pitch your ideas\n-Come and join us at The Rose and Crown!",
+    "startDate": "2026-12-28T18:30:00-08:00",
+    "endDate": "2026-12-28T18:30:00-08:00",
+    "city": "Palo Alto",
+    "country": "us",
+    "location": "Palo Alto, us",
+    "url": "https://www.meetup.com/palo-alto-cryptomondays-meetup/events/317757249/",
+    "coverImage": "/events/mu-317757249-ed667dd3.webp",
+    "source": "meetup",
+    "month": "December 2026"
+  },
+  {
+    "id": "mu-317893711",
+    "name": "Rando & resto @ [a definir]",
+    "description": "🕸️ [a definir]\nLoop : la forêt des séquoias hantés 🕸️\n\n🕘 Rendez-vous : 11h au Skeggs Point Parking\n👣 Distance : 6,8 km en boucle (et on revient tous, promis)\n⛰️ Dénivelé : 219 m de D+, jusqu'à 722",
+    "startDate": "2027-01-09T10:00:00-08:00",
+    "endDate": "2027-01-09T10:00:00-08:00",
+    "city": "Redwood City",
+    "country": "us",
+    "location": "Redwood City, us",
+    "url": "https://www.meetup.com/lesgaulois/events/317893711/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317777047",
+    "name": "Berkeley - Bitcoin Meetup",
+    "description": "Come meet us at Espresso Roma Cafe for tea with other bitcoiners! This is a casual event to meet other local bitcoiners on the weekend (Saturday",
+    "startDate": "2027-01-16T14:00:00-08:00",
+    "endDate": "2027-01-16T14:00:00-08:00",
+    "city": "Berkeley",
+    "country": "us",
+    "location": "Berkeley, us",
+    "url": "https://www.meetup.com/bay-area-bitcoiners/events/317777047/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317704610",
+    "name": "Blockchain Privacy for Institutions",
+    "description": "When two banks share a blockchain for settlement, which applications can submit a payment, and who can see the transaction details? We’ll use that example to introduce Tegaris, an LF Decentralized Tru",
+    "startDate": "2027-01-20T08:00:00-08:00",
+    "endDate": "2027-01-20T08:00:00-08:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/lfdt-silicon-valley/events/317704610/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317840813",
+    "name": "Post Quantum Cryptography Learning Group: Kickoff",
+    "description": "A learning group for post quantum cryptography (PQC), quantum threat analysis and PQC migrations.\n\nDuring the year we will systematically explore different aspects of post quantum cryptography and qua",
+    "startDate": "2027-01-21T09:00:00-08:00",
+    "endDate": "2027-01-21T09:00:00-08:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/lfdt-sf/events/317840813/",
+    "coverImage": "/events/mu-317840813-580cf2f3.webp",
     "source": "meetup",
     "month": "January 2027"
   }
