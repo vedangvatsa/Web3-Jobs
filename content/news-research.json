@@ -320104,7 +320104,31 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T21:01:03.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "articleSlug": "ethbench",
+      "draftProgress": {
+        "id": "2703f3332717a3fb51d7",
+        "day": "2026-12-24",
+        "articleSlug": "ethbench",
+        "note": "Read The Block, Unchained, and EF blog post for EthBench; drafting pending.",
+        "sourceChecks": [
+          {
+            "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/ethereum-foundation-tests-ai-models-on-protocol-code-with-a-high-score-of-68-5-out-of-100/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://blog.ethereum.org/2026/12/23/ethbench",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-24T03:30:44.265Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "21ce43949b1f1055e540": {
       "source": "CryptoSlate",
