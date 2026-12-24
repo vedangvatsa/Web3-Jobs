@@ -1,6 +1,70 @@
 {
-  "generatedAt": "2026-12-24T10:33:27.581Z",
+  "generatedAt": "2026-12-24T16:34:48.787Z",
   "items": [
+    {
+      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+      "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+      "pubDate": "Thu, 24 Dec 2026 16:01:02 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a ...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Binance Expands to Stock and ETF Trading With Tokenized Securities",
+      "link": "https://blockchain.news/news/binance-stock-etf-trading-tokenized-securities",
+      "pubDate": "Thu, 24 Dec 2026 15:35:52 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Binance integrates 7,000 U.S. stocks and ETFs into its platform, enabling 24/5 trading alongside crypto and tokenized securities. (Read More)",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+      "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+      "pubDate": "Thu, 24 Dec 2026 14:01:03 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+      "pubDate": "Thu, 24 Dec 2026 14:01:02 +0000",
+      "creator": "Timmy Shen",
+      "contentSnippet": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
+      "source": "The Block"
+    },
+    {
+      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "pubDate": "Thu, 24 Dec 2026 13:17:43 +0000",
+      "creator": "Stephen Alpher",
+      "contentSnippet": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 24 Dec 2026 12:24:16 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
+      "link": "https://dailyhodl.com/2026/12/24/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
+      "pubDate": "Thu, 24 Dec 2026 12:09:27 +0000",
+      "creator": "Chainwire",
+      "contentSnippet": "Des Moines, Iowa, 24th December 2026, Chainwire\nThe post Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement appeared fi...",
+      "source": "Daily Hodl"
+    },
+    {
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 24 Dec 2026 10:56:22 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
       "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -378,22 +442,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-      "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 12:21:50 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the ba...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-      "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 12:01:57 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
       "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
       "pubDate": "Tue, 22 Dec 2026 10:05:07 +0000",
@@ -543,14 +591,6 @@
       "pubDate": "Thu, 17 Dec 2026 22:41:13 +0000",
       "creator": "Staff",
       "contentSnippet": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows ...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-      "pubDate": "Thu, 17 Dec 2026 20:05:41 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
       "source": "Decrypt"
     },
     {
