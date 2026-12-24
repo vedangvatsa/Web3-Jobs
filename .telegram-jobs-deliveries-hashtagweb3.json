@@ -12793,7 +12793,7 @@
     "sentAt": "2026-12-24T16:35:04.613Z"
   },
   "f992b7df-8a78-45be-a147-2841a5ea5e06": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-24T22:39:50.144Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -12909,6 +12909,8 @@
       }
     ],
     "message": "- Block is hiring <a href=\"https://hashtagweb3.com/pm502?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Partnerships Manager</a>\n- Flow Traders is hiring <a href=\"https://hashtagweb3.com/tc3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Tech Lead</a>\n- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/sec144?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security Operations Manager</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/bifc4?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Blockchain Investigator, Financial Crimes, US</a>\n- Public is hiring <a href=\"https://hashtagweb3.com/des27?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Brand Designer</a>",
-    "slotKey": "2026-12-24:evening"
+    "slotKey": "2026-12-24:evening",
+    "messageId": 156871,
+    "sentAt": "2026-12-24T22:39:53.089Z"
   }
 }
