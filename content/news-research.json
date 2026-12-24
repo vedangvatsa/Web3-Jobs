@@ -319829,11 +319829,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "9b65d5c8ab00c575d871",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T15:50:25.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "not-a-concrete-event",
+      "note": "Analysis of Birdeye wallet-concentration snapshots for Solana tokenized Treasuries, not a discrete event; sourced only to CryptoSlate and a Birdeye analyst note.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:41:06.560Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "d7238cf5182739107096": {
       "source": "The Defiant",
@@ -626286,6 +626296,18 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:40:56.726Z"
+        },
+        "9b65d5c8ab00c575d871": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Analysis of Birdeye wallet-concentration snapshots for Solana tokenized Treasuries, not a discrete event; sourced only to CryptoSlate and a Birdeye analyst note.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:41:06.560Z"
         }
       },
       "baselineSlugs": [
