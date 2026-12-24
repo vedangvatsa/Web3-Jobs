@@ -321118,9 +321118,9 @@
         "Unchained"
       ],
       "id": "ae097863b8a94acfe765",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T18:08:28.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "cryptolaw",
@@ -321146,7 +321146,25 @@
         "updatedAt": "2026-12-24T03:20:16.941Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 23 signature, July 1 2027 effective date, 23% net-profit rate, 10% gross-sale transitional option, licensing roles and IMF March 2027 amendment commitment across Cointelegraph, Bitcoin Magazine and Unchained.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/zelenskyy-signs-law-taxing-crypto-profits-at-23-or-10-of-sales-for-existing-holders/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:21:08.154Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "93a61c12b438378e5813": {
       "source": "The Defiant",
@@ -625753,6 +625771,27 @@
           ],
           "reviewedAt": "2026-12-24T03:19:35.076Z",
           "articleSlug": "cielo"
+        },
+        "ae097863b8a94acfe765": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 23 signature, July 1 2027 effective date, 23% net-profit rate, 10% gross-sale transitional option, licensing roles and IMF March 2027 amendment commitment across Cointelegraph, Bitcoin Magazine and Unchained.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/zelenskyy-signs-law-taxing-crypto-profits-at-23-or-10-of-sales-for-existing-holders/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:21:08.154Z",
+          "articleSlug": "cryptolaw"
         }
       },
       "baselineSlugs": [
