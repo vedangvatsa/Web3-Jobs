@@ -342094,7 +342094,8 @@
       },
       "account": "channel:base",
       "attemptId": "3e03e629-20b0-4d5c-b5d0-fe15f76e0f0a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb5793479cfa4de8f28ffaac9576aa54fbe0ed57b"
     }
   ]
 }
