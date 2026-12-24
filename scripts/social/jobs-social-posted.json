@@ -342818,6 +342818,40 @@
       "attemptId": "7368b88e-1951-496d-b120-d9d876d3db0d",
       "verification": "verified",
       "postId": "0xc925ae88f5116b2dedb93ca87941932bcad5a193"
+    },
+    {
+      "slug": "eng1094",
+      "company": "Venice AI",
+      "title": "Token Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-24T16:35:53.288Z",
+      "expectedText": "Venice AI is hiring Token Engineer\n\nhttps://hashtagweb3.com/eng1094/fc",
+      "snapshot": {
+        "id": "4486219009",
+        "title": "Token Engineer",
+        "company": "Venice AI",
+        "link": "https://job-boards.greenhouse.io/veniceai/jobs/4486219009",
+        "date": "2026-12-10T13:06:29-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Venice AI [veniceai]",
+        "location": "Remote- International",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1094"
+      },
+      "payload": {
+        "text": "Venice AI is hiring Token Engineer\n\nhttps://hashtagweb3.com/eng1094/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng1094/fc"
+          }
+        ],
+        "channel_id": "founders"
+      },
+      "account": "channel:founders",
+      "attemptId": "98a10327-2719-45b6-9b31-61f66590ceac",
+      "verification": "creating"
     }
   ]
 }
