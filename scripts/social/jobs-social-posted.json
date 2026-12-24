@@ -341965,7 +341965,8 @@
       },
       "account": "channel:developers",
       "attemptId": "2dc726b9-7b39-4d56-8ecf-386bfb183d19",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x72b4f7a3b505815d346a540081532f66ab29197b"
     }
   ]
 }
