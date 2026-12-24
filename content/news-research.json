@@ -320606,11 +320606,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "a7c2931d35ea718c2cef",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T17:40:18.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "price-chatter",
+      "note": "Read the article: it is a Bitcoin price and ETF-flow market wrap pegged to the November PCE reading, reporting BTC near $47,000 and liquidation/options data. Price movement and rate-expectation trading commentary, not a standalone concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T04:01:51.949Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "34e7e1aaa46e0cb06965": {
       "source": "The Block",
@@ -320627,11 +320637,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "34e7e1aaa46e0cb06965",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T17:27:00.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "opinion",
+      "note": "Read the newsletter: The Block's Data & Insights column is a chart-driven analysis/commentary piece on prediction-market volume, Bitcoin spot dominance, equity perpetuals, Kalshi open interest and tokenized Treasuries. No single concrete news event is being reported.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T04:01:51.949Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "f09df5f116b96b7b08a6": {
       "source": "Bitcoin Magazine",
@@ -320648,11 +320668,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "f09df5f116b96b7b08a6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T17:15:00.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "opinion",
+      "note": "Read the article: it relays Morgan Stanley strategist Felix Stratmann's podcast remarks and opinions comparing Bitcoin's quantum readiness with Ethereum and Solana. Strategist commentary and outlook, not a concrete event such as a filing, vote, ruling, launch or upgrade.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T04:01:51.949Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "46c5a1a04bb58d4b6a4c": {
       "source": "Bitcoin Magazine",
@@ -320669,11 +320699,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "46c5a1a04bb58d4b6a4c",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T16:46:36.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "price-chatter",
+      "note": "Read the article: it tracks intraday Bitcoin price moves before and after the November PCE release, including minute-by-minute levels, equity moves and miner stocks. Market-price reaction coverage rather than a concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T04:01:51.949Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "b5d37b8541003891ee65": {
       "source": "Bitcoin Magazine",
@@ -626666,6 +626706,54 @@
             }
           ],
           "reviewedAt": "2026-12-24T04:00:33.354Z"
+        },
+        "a7c2931d35ea718c2cef": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the article: it is a Bitcoin price and ETF-flow market wrap pegged to the November PCE reading, reporting BTC near $47,000 and liquidation/options data. Price movement and rate-expectation trading commentary, not a standalone concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T04:01:51.949Z"
+        },
+        "34e7e1aaa46e0cb06965": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Read the newsletter: The Block's Data & Insights column is a chart-driven analysis/commentary piece on prediction-market volume, Bitcoin spot dominance, equity perpetuals, Kalshi open interest and tokenized Treasuries. No single concrete news event is being reported.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T04:01:51.949Z"
+        },
+        "f09df5f116b96b7b08a6": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Read the article: it relays Morgan Stanley strategist Felix Stratmann's podcast remarks and opinions comparing Bitcoin's quantum readiness with Ethereum and Solana. Strategist commentary and outlook, not a concrete event such as a filing, vote, ruling, launch or upgrade.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T04:01:51.949Z"
+        },
+        "46c5a1a04bb58d4b6a4c": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the article: it tracks intraday Bitcoin price moves before and after the November PCE release, including minute-by-minute levels, equity moves and miner stocks. Market-price reaction coverage rather than a concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T04:01:51.949Z"
         }
       },
       "baselineSlugs": [
