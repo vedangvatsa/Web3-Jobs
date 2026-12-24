@@ -319673,11 +319673,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "9bfeb155bcd88e659eed",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T20:30:30.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "stale",
+      "note": "Chainwire press release dated Dec 23 recaps a Nov 19, 2026 event (CFTC deemed Binance.US DCM/DCO applications materially complete), outside the fresh-news window and promotional PR re-dated a month later.",
+      "sourceChecks": [
+        {
+          "url": "https://chainwire.org/2026/12/23/binance-us-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:40:48.451Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "de49df48524377021ded": {
       "source": "BeInCrypto",
@@ -626242,6 +626252,18 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:40:35.157Z"
+        },
+        "9bfeb155bcd88e659eed": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Chainwire press release dated Dec 23 recaps a Nov 19, 2026 event (CFTC deemed Binance.US DCM/DCO applications materially complete), outside the fresh-news window and promotional PR re-dated a month later.",
+          "sourceChecks": [
+            {
+              "url": "https://chainwire.org/2026/12/23/binance-us-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:40:48.451Z"
         }
       },
       "baselineSlugs": [
