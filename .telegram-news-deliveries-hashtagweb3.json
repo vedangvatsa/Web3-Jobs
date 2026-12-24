@@ -3588,5 +3588,36 @@
     "slotKey": "2026-12-23:evening",
     "messageId": 156855,
     "sentAt": "2026-12-23T20:36:26.064Z"
+  },
+  "76948682-5fcb-4edd-98ef-b636a7ca9ad5": {
+    "status": "reserved",
+    "reservedAt": "2026-12-24T10:35:08.030Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "China Proposes Banning Crypto Mining Hardware Production",
+        "summary": "A draft notice from China's NDRC includes equipment production, sales, repair, and pools under forbidden crypto mining activities.",
+        "link": "https://hashtagweb3.com/rigban?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "China proposes extending crypto mining ban to rig production"
+      },
+      {
+        "index": -1,
+        "headline": "Cielo Finance Closing Wallet Tracking and Trading Services",
+        "summary": "Users have until January 20, 2027, to withdraw funds and export their account data.",
+        "link": "https://hashtagweb3.com/cielo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Cielo to shut down wallet tracker and trading platform by Dec. 31"
+      },
+      {
+        "index": -1,
+        "headline": "UAE-Backed Firm Donates World Liberty Stake to US Charity",
+        "summary": "Aryam Investment 1 transferred a 49% stake in World Liberty Financial to former Senator Tom Harkin's charity trust.",
+        "link": "https://hashtagweb3.com/harkintrust?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Emirati-backed firm gives 49% World Liberty stake to Harkin-run charitable trust"
+      }
+    ],
+    "slotKey": "2026-12-24:morning"
   }
 }
