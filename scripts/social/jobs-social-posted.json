@@ -341879,7 +341879,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "6d38f929-a3e5-408f-bd05-ea9a6a318f6f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6aadbace5fdad4af3cfd52e9dcbfa3a74f67ba02"
     }
   ]
 }
