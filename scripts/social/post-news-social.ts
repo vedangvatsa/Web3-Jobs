@@ -375,15 +375,24 @@ export async function queuePostToBuffer(params: {
   `;
 
   const fetcher = params.fetchFn || fetch;
-  const res = await fetcher('https://api.buffer.com/graphql', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Authorization: `Bearer ${params.token}`,
-    },
-    body: JSON.stringify({ query, variables: { input } }),
-    signal: AbortSignal.timeout(30000),
-  });
+  let res!: Response;
+  for (let attempt = 0; attempt <= 3; attempt++) {
+    res = await fetcher('https://api.buffer.com/graphql', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${params.token}`,
+      },
+      body: JSON.stringify({ query, variables: { input } }),
+      signal: AbortSignal.timeout(30000),
+    });
+    if (res.status !== 429 || attempt === 3) break;
+    const retryAfterSec = Number(res.headers?.get?.('retry-after'));
+    const waitMs = Number.isFinite(retryAfterSec) && retryAfterSec > 0
+      ? Math.min(retryAfterSec * 1000, 30000)
+      : 3000 * Math.pow(2, attempt);
+    await new Promise((resolve) => setTimeout(resolve, waitMs));
+  }
 
   if (!res.ok) throw new Error(`Buffer API request failed: HTTP ${res.status}`);
   const data = (await res.json()) as {
