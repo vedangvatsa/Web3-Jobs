@@ -8,7 +8,7 @@
     "afternoon": "2026-12-06",
     "evening": "2026-10-31"
   },
-  "deployed": "2026-12-23",
+  "deployed": "2026-12-24",
   "ingested": "2026-12-21",
   "dailyDeployments": {
     "2026-10-23": [
@@ -2332,12 +2332,14 @@
           "harkintrust",
           "holidaylockdown"
         ],
-        "phase": "rolling-out",
+        "phase": "succeeded",
         "startedAt": "2026-12-24T05:14:57.961Z",
         "buildId": "daily-20261224-51495992616-1",
         "rolloutId": "daily-20261224-51495992616-1",
         "buildState": "READY",
-        "observedAt": "2026-12-24T05:35:49.929Z"
+        "observedAt": "2026-12-24T05:36:24.402Z",
+        "rolloutState": "SUCCEEDED",
+        "confirmedAt": "2026-12-24T05:36:24.402Z"
       }
     ]
   }
