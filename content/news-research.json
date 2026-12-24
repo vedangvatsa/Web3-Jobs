@@ -320730,11 +320730,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "b5d37b8541003891ee65",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T15:59:00.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "not-a-concrete-event",
+      "note": "Bitcoin Magazine TV interview discussion with Lyn Alden and Nic Carter offering opinions and predictions on quantum upgrade timelines and a possible coin freeze; no concrete event, launch, vote, or filing.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T04:02:43.596Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "86fb4126c47bae11c0fe": {
       "source": "BeInCrypto",
@@ -626754,6 +626764,18 @@
             }
           ],
           "reviewedAt": "2026-12-24T04:01:51.949Z"
+        },
+        "b5d37b8541003891ee65": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Bitcoin Magazine TV interview discussion with Lyn Alden and Nic Carter offering opinions and predictions on quantum upgrade timelines and a possible coin freeze; no concrete event, launch, vote, or filing.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T04:02:43.596Z"
         }
       },
       "baselineSlugs": [
