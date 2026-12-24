@@ -48,7 +48,7 @@ function pushFailureDetail(error) {
 
 export function persistTelegramState({ cwd = process.cwd(), syncOnly = false, attempts = 8, validateRemote = (_remote) => {}, pattern = statePattern, mergeState = mergeNewsState, kind = 'news' } = {}) {
   const git = (args, options = {}) => execFileSync('git', args, {
-    cwd, encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'], ...options,
+    cwd, encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'], maxBuffer: 64 * 1024 * 1024, ...options,
   }).trim();
   // Retry from the original receipts, never from files rewritten while merging a fetched main.
   const local = new Map(fs.readdirSync(cwd).filter(name => pattern.test(name))
