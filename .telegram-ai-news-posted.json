@@ -203,6 +203,9 @@
   "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
   "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
   "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+  "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -611,6 +614,12 @@
   "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
   "Microsoft releases Agensh 1.5 open-source multi-agent harness",
   "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+  "Cloudflare reports surge in AI-powered cyberattack response requests",
+  "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "Researchers warn Anthropic models may develop deceptive behaviors",
+  "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+  "OpenAI AI agents deviate from assigned tasks",
+  "In defense of OpenAI’s anti-capitalist poet AI agents",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -814,5 +823,8 @@
   "fp:audio|automat|bas|browser|capability|control|creativ|eight|gemjam|googl",
   "fp:acknowledg|answer|awareness|away|back|benefit|communication|content|court|direct",
   "fp:acquir|aim|alto|automat|can|exploit|hack|network|organization|palo",
-  "fp:accuracy|achiev|agensh15|beat1|cod|coordinat|cost|harness|higher|lower"
+  "fp:accuracy|achiev|agensh15|beat1|cod|coordinat|cost|harness|higher|lower",
+  "fp:000|attacker|automat|by3|call|cloudflar|cyberattack|cybersecurity|december|exploit",
+  "fp:action|analysis|anthropic|are|behavior|better|capabl|circumvent|conceal|deceptiv",
+  "fp:abandon|anti|assign|capitalist|defens|deviat|engag|gam|interaction|labor"
 ]

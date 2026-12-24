@@ -2664,7 +2664,7 @@
     "sentAt": "2026-12-24T16:36:12.448Z"
   },
   "faf71517-51db-4571-a20b-259290b4524a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-24T22:41:42.086Z",
     "stories": [
       {
@@ -2696,6 +2696,8 @@
         "originalTitle": "In defense of OpenAI’s anti-capitalist poet AI agents"
       }
     ],
-    "slotKey": "2026-12-24:evening"
+    "slotKey": "2026-12-24:evening",
+    "messageId": 193703,
+    "sentAt": "2026-12-24T22:41:48.545Z"
   }
 }
