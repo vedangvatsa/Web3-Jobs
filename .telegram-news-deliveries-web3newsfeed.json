@@ -3029,7 +3029,7 @@
     "sentAt": "2026-12-24T16:36:26.989Z"
   },
   "65ce2b7e-d91a-4464-905d-b62e54dbde7a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-24T22:41:39.052Z",
     "stories": [
       {
@@ -3057,6 +3057,8 @@
         "originalTitle": "Zelenskyy signs Ukraine crypto tax and licensing law"
       }
     ],
-    "slotKey": "2026-12-24:evening"
+    "slotKey": "2026-12-24:evening",
+    "messageId": 65919,
+    "sentAt": "2026-12-24T22:41:42.783Z"
   }
 }
