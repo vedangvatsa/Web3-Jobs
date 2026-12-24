@@ -2586,7 +2586,7 @@
     "sentAt": "2026-12-23T20:36:37.951Z"
   },
   "b6782a83-5cd9-47f3-bc61-6fb22c66dd7a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-24T10:34:00.644Z",
     "stories": [
       {
@@ -2620,6 +2620,8 @@
         "originalTitle": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio"
       }
     ],
-    "slotKey": "2026-12-24:morning"
+    "slotKey": "2026-12-24:morning",
+    "messageId": 193699,
+    "sentAt": "2026-12-24T10:34:03.997Z"
   }
 }

@@ -197,6 +197,9 @@
   "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
   "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
   "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
+  "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+  "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+  "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -593,6 +596,12 @@
   "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
   "Fortytwo launches Laser Blue AI model for research tasks",
   "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
+  "OpenAI calls for federal agency to regulate frontier AI",
+  "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+  "Google releases Gemini Helium model for developer tasks",
+  "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+  "Google open-sources GemJam toolkit for music AI agents",
+  "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -790,5 +799,8 @@
   "fp:access|allow|antitrust|are|ask|assistant|block|challeng|competition|exclusiv",
   "fp:advanc|all|any|cas|documentation|formal|frontier|mandat|mandatory|now",
   "fp:almost|analysis|automat|compil|crack|cyber|firmwar|fix|gpt62|hack",
-  "fp:approach|beat|benchmark|blu|exist|fortytwo|frontier|laser|learn|machin"
+  "fp:approach|beat|benchmark|blu|exist|fortytwo|frontier|laser|learn|machin",
+  "fp:agency|authority|call|capabl|caus|demonstration|enforc|federal|frontier|harm",
+  "fp:automat|cod|context|fast|gemini|googl|helium|one|tailor|task",
+  "fp:audio|automat|bas|browser|capability|control|creativ|eight|gemjam|googl"
 ]
