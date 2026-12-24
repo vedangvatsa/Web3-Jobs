@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-24T17:52:13.067Z",
+  "generatedAt": "2026-12-24T22:39:21.684Z",
   "items": [
+    {
+      "title": "The year in data: 5 charts that show how crypto changed in 2026",
+      "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+      "pubDate": "Thu, 24 Dec 2026 20:01:02 +0000",
+      "creator": "James Hunt",
+      "contentSnippet": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+      "source": "The Block"
+    },
     {
       "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
       "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -66,7 +74,7 @@
       "source": "The Block"
     },
     {
-      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
       "pubDate": "Thu, 24 Dec 2026 13:17:43 +0000",
       "creator": "Stephen Alpher",
@@ -506,14 +514,6 @@
       "source": "Daily Hodl"
     },
     {
-      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-      "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
-      "pubDate": "Mon, 21 Dec 2026 16:30:54 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.",
-      "source": "The Block"
-    },
-    {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
       "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
       "pubDate": "Mon, 21 Dec 2026 13:35:36 +0000",
@@ -607,14 +607,6 @@
       "pubDate": "Fri, 18 Dec 2026 11:40:30 +0000",
       "creator": "Agent",
       "contentSnippet": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-      "pubDate": "Thu, 17 Dec 2026 22:41:13 +0000",
-      "creator": "Staff",
-      "contentSnippet": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows ...",
       "source": "Decrypt"
     },
     {
