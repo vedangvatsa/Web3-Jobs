@@ -321987,9 +321987,9 @@
         "BeInCrypto"
       ],
       "id": "3daeae41cbcbb052968f",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T04:07:23.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "holidaylockdown",
@@ -322019,7 +322019,29 @@
         "updatedAt": "2026-12-24T03:38:45.250Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified holiday service restrictions from Cointelegraph and primary notices from Basel-Stadt and Japan PMDA. Cross-checked ASIC suspension, Western Australia Dental Health Services, Basel geoblocking dates and AI-agent rationale, PMDA system shutdown dates and Oct. 26 security policy. BeInCrypto URL returned HTTP 403 but two primary sources plus Cointelegraph were read. Audits clean, image self-hosted, links 200.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.bs.ch/medienmitteilungen/2026-kanton-basel-stadt-schraenkt-ueber-die-festtage-den-zugriff-auf-online-dienste-aus-dem-ausland-ein",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.pmda.go.jp/about-pmda/news-release/0110.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/governments-online-services-ai-cyberattacks/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:39:41.105Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "a0ffce70ff5a46d4b2e9": {
       "source": "Cointelegraph",
@@ -626151,6 +626173,31 @@
           ],
           "reviewedAt": "2026-12-24T03:38:21.478Z",
           "articleSlug": "harkintrust"
+        },
+        "3daeae41cbcbb052968f": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified holiday service restrictions from Cointelegraph and primary notices from Basel-Stadt and Japan PMDA. Cross-checked ASIC suspension, Western Australia Dental Health Services, Basel geoblocking dates and AI-agent rationale, PMDA system shutdown dates and Oct. 26 security policy. BeInCrypto URL returned HTTP 403 but two primary sources plus Cointelegraph were read. Audits clean, image self-hosted, links 200.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bs.ch/medienmitteilungen/2026-kanton-basel-stadt-schraenkt-ueber-die-festtage-den-zugriff-auf-online-dienste-aus-dem-ausland-ein",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.pmda.go.jp/about-pmda/news-release/0110.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/governments-online-services-ai-cyberattacks/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:39:41.105Z",
+          "articleSlug": "holidaylockdown"
         }
       },
       "baselineSlugs": [
