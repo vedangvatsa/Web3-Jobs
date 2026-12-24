@@ -319556,7 +319556,31 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-27T01:00:50.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "articleSlug": "driftsuit",
+      "draftProgress": {
+        "id": "2765c3b90d64dd69f9dd",
+        "day": "2026-12-24",
+        "articleSlug": "driftsuit",
+        "note": "Read CryptoSlate and TokenPost on Dec 21 ruling; verified certified questions and Oct 29 dismissal signal. The Defiant returned 403.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.tokenpost.com/news/regulation/81612",
+            "outcome": "read"
+          },
+          {
+            "url": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-24T03:21:52.435Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "bd23dcc4f99a058c10c2": {
       "source": "Bitcoin Magazine",
