@@ -14814,5 +14814,35 @@
       "real-asset",
       "luma-crypto-z1qjj1bbdxwfky4"
     ]
+  },
+  "luma-crypto-8TMR5xYEEOuewCO": {
+    "until": "2027-12-24T05:15:14.243Z",
+    "slugs": [
+      "proof-grat",
+      "luma-crypto-8tmr5xyeeouewco"
+    ]
+  },
+  "luma-crypto-4p9ABFWpQNTMXhb": {
+    "until": "2027-12-24T05:15:14.243Z",
+    "slugs": [
+      "cryptomond",
+      "cryptomondays-institutional-featuring-fireside-chat-w-franklin-templetons-chris-perkins",
+      "luma-crypto-4p9abfwpqntmxhb"
+    ]
+  },
+  "luma-crypto-lvHz1Hk41yT1Y5p": {
+    "until": "2027-12-24T05:15:14.243Z",
+    "slugs": [
+      "crypto-pol",
+      "luma-crypto-lvhz1hk41yt1y5p"
+    ]
+  },
+  "luma-crypto-IQ2Mi8LkobyYVRb": {
+    "until": "2027-12-24T05:15:14.243Z",
+    "slugs": [
+      "cryptomondays-philly-session-25",
+      "cryptomondtxm",
+      "luma-crypto-iq2mi8lkobyyvrb"
+    ]
   }
 }
