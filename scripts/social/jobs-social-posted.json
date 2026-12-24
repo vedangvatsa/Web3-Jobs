@@ -343807,7 +343807,8 @@
       },
       "account": "channel:product",
       "attemptId": "ba71ee97-59a9-48ba-9b81-e42be9135e54",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe59602c0702d31d9fb97d27b36c520bbeae2c9b7"
     }
   ]
 }
