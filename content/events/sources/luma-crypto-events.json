@@ -41,49 +41,6 @@
     "locationHidden": true
   },
   {
-    "id": "luma-crypto-UNPvQOsHiGBJYQh",
-    "slug": "cena-de-fu",
-    "name": "🚀 CENA DE FUNDADORES: IA & CRIPTO",
-    "description": "Ideas, conexiones y oportunidades alrededor de una mesa\n\nMartes 24 de noviembre - 20:00-22:00 h Madrid - Almagro Plazas limitadas - Acceso bajo aprobación\n\n¿Qué ocurre cuando reunimos alrededor de una mesa a personas que están construyendo el futuro de la Inteligencia Artificial, Blockchain y Cripto?\n\nEl próximo 24 de noviembre organizamos una nueva experiencia presencial de SuperPioneros en Madrid: una cena de fundadores, emprendedores y builders que están desarrollando ideas, proyectos y empresas alrededor de las tecnologías disruptivas.\n\nEsta vez cambiamos el escenario.\n\nSin escenario, sin ponencias y sin presentaciones comerciales.\n\nSolo una mesa, buenas conversaciones y personas con ganas de construir.\n\n## ¿CÓMO FUNCIONARÁ?\n\nQueremos que todos los participantes tengan la oportunidad de conocerse y descubrir posibles sinergias.\n\nConoce a los demás fundadores. Cada participante compartirá brevemente quién es, qué está construyendo y qué necesita para avanzar.\n\nDescubre proyectos e ideas. Conoceremos iniciativas relacionadas con IA, Blockchain, Cripto y otras tecnologías emergentes.\n\nEncuentra oportunidades. Buscaremos conexiones entre talento, proyectos, empresas e inversores que puedan ayudarse mutuamente.\n\nConecta con los VIP de SuperPioneros. Participarán miembros de nuestra Comunidad que ya están impulsando sus propios desafíos y construyendo nuevas soluciones.\n\n## ¿A QUIÉN VA DIRIGIDA?\n\nA fundadores, emprendedores, profesionales e inversores interesados en participar activamente en el ecosistema de innovación.\n\nEspecialmente a quienes:\n\n- Están construyendo una startup o desarrollando una idea.\n- Trabajan en proyectos de Inteligencia Artificial, Blockchain o Cripto.\n- Buscan talento, colaboradores, clientes o socios.\n- Quieren conocer a otros fundadores y compartir experiencias.\n- Forman parte de SuperPioneros y desean acelerar sus desafíos.\n\nNo importa tanto el tamaño de tu proyecto como tus ganas de construir y colaborar.\n\n## UNA CENA, MUCHAS OPORTUNIDADES\n\nEn SuperPioneros creemos que las mejores conexiones aparecen cuando compartimos nuestros desafíos con las personas adecuadas.\n\nPor eso organizamos este encuentro en un formato reducido, donde todos puedan conversar y participar.\n\nQueremos que cada asistente termine la cena habiendo conocido a nuevas personas y descubierto al menos una oportunidad para avanzar en su proyecto.\n\n## INSCRIPCIONES\n\nMiembros VIP SuperPioneros: 35 €\n\nNo miembros: 55 €\n\nLas plazas son muy limitadas y todas las solicitudes estarán sujetas a aprobación, buscando reunir perfiles complementarios y favorecer las oportunidades de colaboración.\n\nMartes 24 de noviembre de 2026 20:00-22:00 h Madrid - Almagro\n\n¿Con quién te gustaría sentarte a cenar para acelerar tu próximo gran proyecto?\n\n¡GANAS DE CONSTRUIR JUNTOS!",
-    "descriptionSource": {
-      "url": "https://luma.com/2ucf8g9k",
-      "fetchedAt": "2026-11-23T12:40:02.974Z",
-      "method": "official-section",
-      "pageTitle": "🚀 CENA DE FUNDADORES: IA &amp; CRIPTO · Luma",
-      "sha256": "03b2817bfbb3a1cf8dae662d941cecc37d1d8b7c06c86c3eeb732b41a06f2ee5"
-    },
-    "sourceVerification": {
-      "url": "https://luma.com/2ucf8g9k",
-      "eventId": "evt-UNPvQOsHiGBJYQh",
-      "fetchedAt": "2026-11-23T12:40:02.974Z",
-      "method": "luma-page"
-    },
-    "startDate": "2026-11-24T19:00:00.000Z",
-    "endDate": "2026-11-24T21:00:00.000Z",
-    "city": "Madrid",
-    "country": "Spain",
-    "location": "Madrid, Spain",
-    "timezone": "Europe/Madrid",
-    "url": "https://luma.com/2ucf8g9k",
-    "registrationUrl": "https://luma.com/2ucf8g9k",
-    "coverImage": "/events/luma-crypto-unpvqoshigbjyqh-03107b92.webp",
-    "source": "luma-crypto",
-    "hosts": [
-      "SuperPioneros NWC10",
-      "Clara García"
-    ],
-    "organizer": {
-      "type": "Organization",
-      "name": "SuperPioneros NWC10",
-      "url": "https://www.nwc10lab.com"
-    },
-    "approvalRequired": true,
-    "registrationAvailability": "open",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true
-  },
-  {
     "id": "luma-crypto-8YXV681EWPlTCYl",
     "slug": "appreciati",
     "name": "Appreciation Social",

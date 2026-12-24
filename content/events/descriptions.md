@@ -5371,78 +5371,6 @@ Toronto Blockchain Week 2026 is one of Canada's premier gatherings for digital a
 
 Toronto Blockchain Week provides an essential forum for builders, institutional investors, and policymakers navigating Canada's evolving digital financial landscape. Attendees gain direct access to regulatory dialogues, high-signal developer networking, and emerging technology showcases across Canadian and global ecosystems.
 
-<a id="event-47d30c3c761f3720"></a>
-
-## 🚀 CENA DE FUNDADORES: IA & CRIPTO
-
-- Record: `luma-crypto-UNPvQOsHiGBJYQh`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-24T19:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/2ucf8g9k>
-
-### About the event
-
-Ideas, conexiones y oportunidades alrededor de una mesa
-
-Martes 24 de noviembre - 20:00-22:00 h Madrid - Almagro Plazas limitadas - Acceso bajo aprobación
-
-¿Qué ocurre cuando reunimos alrededor de una mesa a personas que están construyendo el futuro de la Inteligencia Artificial, Blockchain y Cripto?
-
-El próximo 24 de noviembre organizamos una nueva experiencia presencial de SuperPioneros en Madrid: una cena de fundadores, emprendedores y builders que están desarrollando ideas, proyectos y empresas alrededor de las tecnologías disruptivas.
-
-Esta vez cambiamos el escenario.
-
-Sin escenario, sin ponencias y sin presentaciones comerciales.
-
-Solo una mesa, buenas conversaciones y personas con ganas de construir.
-
-### ¿CÓMO FUNCIONARÁ?
-
-Queremos que todos los participantes tengan la oportunidad de conocerse y descubrir posibles sinergias.
-
-Conoce a los demás fundadores. Cada participante compartirá brevemente quién es, qué está construyendo y qué necesita para avanzar.
-
-Descubre proyectos e ideas. Conoceremos iniciativas relacionadas con IA, Blockchain, Cripto y otras tecnologías emergentes.
-
-Encuentra oportunidades. Buscaremos conexiones entre talento, proyectos, empresas e inversores que puedan ayudarse mutuamente.
-
-Conecta con los VIP de SuperPioneros. Participarán miembros de nuestra Comunidad que ya están impulsando sus propios desafíos y construyendo nuevas soluciones.
-
-### ¿A QUIÉN VA DIRIGIDA?
-
-A fundadores, emprendedores, profesionales e inversores interesados en participar activamente en el ecosistema de innovación.
-
-Especialmente a quienes:
-
-- Están construyendo una startup o desarrollando una idea.
-- Trabajan en proyectos de Inteligencia Artificial, Blockchain o Cripto.
-- Buscan talento, colaboradores, clientes o socios.
-- Quieren conocer a otros fundadores y compartir experiencias.
-- Forman parte de SuperPioneros y desean acelerar sus desafíos.
-
-No importa tanto el tamaño de tu proyecto como tus ganas de construir y colaborar.
-
-### UNA CENA, MUCHAS OPORTUNIDADES
-
-En SuperPioneros creemos que las mejores conexiones aparecen cuando compartimos nuestros desafíos con las personas adecuadas.
-
-Por eso organizamos este encuentro en un formato reducido, donde todos puedan conversar y participar.
-
-Queremos que cada asistente termine la cena habiendo conocido a nuevas personas y descubierto al menos una oportunidad para avanzar en su proyecto.
-
-### INSCRIPCIONES
-
-Miembros VIP SuperPioneros: 35 €
-
-No miembros: 55 €
-
-Las plazas son muy limitadas y todas las solicitudes estarán sujetas a aprobación, buscando reunir perfiles complementarios y favorecer las oportunidades de colaboración.
-
-Martes 24 de noviembre de 2026 20:00-22:00 h Madrid - Almagro
-
-¿Con quién te gustaría sentarte a cenar para acelerar tu próximo gran proyecto?
-
 <a id="event-b74185ff83cb87a7"></a>
 
 ## Appreciation Social
@@ -23631,42 +23559,6 @@ Toronto Blockchain Week 2026 is one of Canada's premier gatherings for digital a
 
 Toronto Blockchain Week provides an essential forum for builders, institutional investors, and policymakers navigating Canada's evolving digital financial landscape. Attendees gain direct access to regulatory dialogues, high-signal developer networking, and emerging technology showcases across Canadian and global ecosystems.
 
-<a id="event-d055cc96ff63850f"></a>
-
-## ETH Investor Connect: Pre-Crunch Dinner
-
-- Record: `luma-evt-jpAqAg3DFZjToBp`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T17:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/s0yxxmjb>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-dd869774d8dc1632"></a>
-
-## Técnico Spin-Off Community Gathering
-
-- Record: `luma-evt-yJeNmR4kL0fF0te`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T17:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/h3kccyyl>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-310f94fe3a82a5cb"></a>
-
-## Digital Asset Crowd: Madrid Meet-up
-
-- Record: `luma-evt-vTVIOQLCTYHk28O`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T18:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/y32s7dcb>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-6ae1fdb093126c73"></a>
 
 ## Bienvenidos a charla en Español.
@@ -23712,18 +23604,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-24T19:00:00-08:00
 - Description: Unverified stored copy
 - Original page: <https://www.meetup.com/portland-underwater-hockey/events/317294578/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-81d4cacb3393815d"></a>
-
-## Two Clocks - dinner by Kaleidoscope
-
-- Record: `luma-evt-3LdBlL0aQGEgCYl`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T19:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/y5ngmxql>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -33583,6 +33463,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-3ff2b523c1282d02"></a>
+
+## Latin × Electronic
+
+- Record: `luma-evt-7SsZxgv4crIAbjF`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-26T18:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/nomad-3i5r>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-7cce50fc9c77727f"></a>
 
 ## Latin × Electronic
@@ -35524,6 +35416,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-19
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com.au/e/talk-and-trade-keeping-your-crypto-safe-tickets-2007695099087>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-50b4f73ef4988d42"></a>
+
+## Claude para pymes · Taller práctico de IA
+
+- Record: `luma-evt-gPVO3QnYeXAqkd1`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-19T08:30:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/o3cbojq5>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

@@ -2019,20 +2019,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-jpAqAg3DFZjToBp",
-    "name": "ETH Investor Connect: Pre-Crunch Dinner",
-    "description": "",
-    "startDate": "2026-11-24T17:00:00.000Z",
-    "endDate": "2026-11-24T21:00:00.000Z",
-    "city": "Zürich",
-    "country": "Switzerland",
-    "location": "Zürich, Switzerland",
-    "url": "https://lu.ma/s0yxxmjb",
-    "coverImage": "/events/luma-evt-jpaqag3dfzjtobp-f4a44906.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-dZO5GWVAa3YJEVG",
     "name": "Bessere Ergebnisse mit generativer KI: Advanced Prompting für die öffentliche Verwaltung",
     "description": "",
@@ -2391,20 +2377,6 @@
     "location": "London, United Kingdom",
     "url": "https://lu.ma/6im7wujt",
     "coverImage": "/events/luma-evt-f5dyvmhqx3gmqut-9c940701.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-yJeNmR4kL0fF0te",
-    "name": "Técnico Spin-Off Community Gathering",
-    "description": "",
-    "startDate": "2026-11-24T17:00:00.000Z",
-    "endDate": "2026-11-24T20:00:00.000Z",
-    "city": "Lisboa",
-    "country": "Portugal",
-    "location": "Lisboa, Portugal",
-    "url": "https://lu.ma/h3kccyyl",
-    "coverImage": "/events/luma-evt-yjenmr4kl0ff0te-2f4ad21d.webp",
     "source": "luma",
     "month": "November 2026"
   },
@@ -8852,20 +8824,6 @@
     "month": "January 2027"
   },
   {
-    "id": "luma-evt-vTVIOQLCTYHk28O",
-    "name": "Digital Asset Crowd: Madrid Meet-up",
-    "description": "",
-    "startDate": "2026-11-24T18:00:00.000Z",
-    "endDate": "2026-11-24T20:30:00.000Z",
-    "city": "Madrid",
-    "country": "Spain",
-    "location": "Madrid, Spain",
-    "url": "https://lu.ma/y32s7dcb",
-    "coverImage": "/events/luma-evt-vtvioqlctyhk28o-f428ebf2.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "dev-events-deai-summit",
     "name": "DEAI Summit",
     "description": "Web3 conference in Valletta, Malta",
@@ -10455,20 +10413,6 @@
     "url": "https://chiangmai.devfolio.co/overview",
     "coverImage": "/events/w3v-ethchiangmai-longevity-hackathon-2026-a067ba54.webp",
     "month": "December 2026"
-  },
-  {
-    "id": "luma-evt-3LdBlL0aQGEgCYl",
-    "name": "Two Clocks - dinner by Kaleidoscope",
-    "description": "",
-    "startDate": "2026-11-24T19:00:00.000Z",
-    "endDate": "2026-11-24T21:30:00.000Z",
-    "city": "London",
-    "country": "United Kingdom",
-    "location": "London, United Kingdom",
-    "url": "https://lu.ma/y5ngmxql",
-    "coverImage": "/events/luma-evt-3ldbll0aqgegcyl-6b5ac93f.webp",
-    "source": "luma",
-    "month": "November 2026"
   },
   {
     "id": "w3v-road-to-ethprague-lido-staking-meetup",
@@ -17919,7 +17863,7 @@
     "country": "us",
     "location": "Mesa, us",
     "url": "https://www.meetup.com/arizona-bitcoin-meetup/events/317689464/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317689464-0eeaeac6.webp",
     "source": "meetup",
     "month": "January 2027"
   },
@@ -20220,6 +20164,34 @@
     "url": "https://www.meetup.com/lfdt-sf/events/317840813/",
     "coverImage": "/events/mu-317840813-580cf2f3.webp",
     "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "luma-evt-7SsZxgv4crIAbjF",
+    "name": "Latin × Electronic",
+    "description": "",
+    "startDate": "2026-12-26T18:00:00.000Z",
+    "endDate": "2026-12-26T23:00:00.000Z",
+    "city": "Barcelona",
+    "country": "Spain",
+    "location": "Barcelona, Spain",
+    "url": "https://lu.ma/nomad-3i5r",
+    "coverImage": "/events/luma-evt-7sszxgv4criabjf-3c281812.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-gPVO3QnYeXAqkd1",
+    "name": "Claude para pymes · Taller práctico de IA",
+    "description": "",
+    "startDate": "2027-01-19T08:30:00.000Z",
+    "endDate": "2027-01-19T11:30:00.000Z",
+    "city": "Barcelona",
+    "country": "Spain",
+    "location": "Barcelona, Spain",
+    "url": "https://lu.ma/o3cbojq5",
+    "coverImage": "/events/luma-evt-gpvo3qnyexaqkd1-022c1464.webp",
+    "source": "luma",
     "month": "January 2027"
   }
 ]
