@@ -320436,9 +320436,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "b81d5f8e683a07d4eb83",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T18:25:07.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "validatorlocation",
@@ -320464,7 +320464,33 @@
         "updatedAt": "2026-12-24T03:53:55.716Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified merge commit and PR #674, read primary SIMD-0674 text plus Bankless and TokenPost coverage; drafted and passed article quality, formatting and tsc checks for validatorlocation.",
+      "sourceChecks": [
+        {
+          "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0674-validator-location-registration.md",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/674",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.bankless.com/read/news/draft-proposal-would-put-solana-validator-locations-onchain",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/technology/81103",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:58:43.437Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "f52a25d2b8ce42fddcbf": {
       "source": "CryptoSlate",
@@ -626480,6 +626506,35 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:52:23.424Z"
+        },
+        "b81d5f8e683a07d4eb83": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified merge commit and PR #674, read primary SIMD-0674 text plus Bankless and TokenPost coverage; drafted and passed article quality, formatting and tsc checks for validatorlocation.",
+          "sourceChecks": [
+            {
+              "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0674-validator-location-registration.md",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/674",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bankless.com/read/news/draft-proposal-would-put-solana-validator-locations-onchain",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/technology/81103",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:58:43.437Z",
+          "articleSlug": "validatorlocation"
         }
       },
       "baselineSlugs": [
