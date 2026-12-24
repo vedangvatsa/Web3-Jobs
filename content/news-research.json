@@ -321122,7 +321122,31 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T18:08:28.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "articleSlug": "cryptolaw",
+      "draftProgress": {
+        "id": "ae097863b8a94acfe765",
+        "day": "2026-12-24",
+        "articleSlug": "cryptolaw",
+        "note": "Read Cointelegraph, Bitcoin Magazine and Unchained; verified signing Dec 23, July 1 2027 start, 23% rate and 10% transitional option, IMF changes due March 2027.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
+            "outcome": "read"
+          },
+          {
+            "url": "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/zelenskyy-signs-law-taxing-crypto-profits-at-23-or-10-of-sales-for-existing-holders/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-24T03:20:16.941Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "93a61c12b438378e5813": {
       "source": "The Defiant",
