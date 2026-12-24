@@ -341793,7 +341793,8 @@
       },
       "account": "channel:web3",
       "attemptId": "ef221fa3-7725-48a0-87d5-f0d4d05907a9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3fbda6aae79fbc623646b679970420e5e78de569"
     }
   ]
 }
