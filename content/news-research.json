@@ -320289,11 +320289,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "21ce43949b1f1055e540",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T20:00:56.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate's report is an options-market analysis of XRP open interest and put quotes at Deribit and Derive from Optionly data, not a discrete launch, ruling, filing or event. It falls under price and derivatives commentary.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/xrp-has-52-million-in-christmas-options-and-just-206000-for-new-years-day/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:52:23.424Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "7aceebb7536a54cc2ff8": {
       "source": "CryptoSlate",
@@ -626434,6 +626444,18 @@
           ],
           "reviewedAt": "2026-12-24T03:51:55.951Z",
           "articleSlug": "tetherrecover"
+        },
+        "21ce43949b1f1055e540": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate's report is an options-market analysis of XRP open interest and put quotes at Deribit and Derive from Optionly data, not a discrete launch, ruling, filing or event. It falls under price and derivatives commentary.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/xrp-has-52-million-in-christmas-options-and-just-206000-for-new-years-day/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:52:23.424Z"
         }
       },
       "baselineSlugs": [
