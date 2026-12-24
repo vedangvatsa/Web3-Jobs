@@ -343809,6 +343809,41 @@
       "attemptId": "ba71ee97-59a9-48ba-9b81-e42be9135e54",
       "verification": "verified",
       "postId": "0xe59602c0702d31d9fb97d27b36c520bbeae2c9b7"
+    },
+    {
+      "slug": "ops307",
+      "company": "Index Industries",
+      "title": "Operations Associate",
+      "platform": "farcaster",
+      "postedAt": "2026-12-24T22:40:54.038Z",
+      "expectedText": "Index Industries is hiring Operations Associate\n\nhttps://hashtagweb3.com/ops307/fc",
+      "snapshot": {
+        "id": "4735450006",
+        "title": "Operations Associate",
+        "company": "Index Industries",
+        "link": "https://job-boards.greenhouse.io/indexindustries/jobs/4735450006",
+        "date": "2026-12-10T10:15:51-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Index Industries [indexindustries]",
+        "location": "Chicago, IL",
+        "department": "Operations",
+        "active": true,
+        "salary": "$80k – $130k/yr",
+        "dateVerified": true,
+        "slug": "ops307"
+      },
+      "payload": {
+        "text": "Index Industries is hiring Operations Associate\n\nhttps://hashtagweb3.com/ops307/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ops307/fc"
+          }
+        ],
+        "channel_id": "design"
+      },
+      "account": "channel:design",
+      "attemptId": "e101e3c8-3792-4b49-ba3d-8abde8b930f2",
+      "verification": "creating"
     }
   ]
 }
