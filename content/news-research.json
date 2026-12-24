@@ -320149,7 +320149,31 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-27T02:53:07.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "articleSlug": "tetherrecover",
+      "draftProgress": {
+        "id": "baaee37b43845b384d80",
+        "day": "2026-12-24",
+        "articleSlug": "tetherrecover",
+        "note": "Read Singapore Police release, AsiaOne report and Tether year-end release; drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261224_police_recover_more_than_usd_3.8_million_in_stolen_cryptocurrency_within_six_hours_through_close_collaboration_with_industry_partner_tether",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.asiaone.com/singapore/police-49-million-stolen-cryptocurrency-tether",
+            "outcome": "read"
+          },
+          {
+            "url": "https://tether.io/news/tether-froze-more-than-3-7-billion-in-illicit-assets-in-2026-from-north-koreas-binance-hack-to-irans-sanctioned-wallets/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-24T03:51:24.785Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "0d81b696c24f903d89bf": {
       "source": "Bitcoin Magazine",
