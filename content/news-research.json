@@ -319611,11 +319611,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "bd23dcc4f99a058c10c2",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T23:15:20.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "not-a-concrete-event",
+      "note": "Opened the Bitcoin Magazine video page. It is a sponsored interview segment in which Bitcoin for Corporations director Allen Helm shares a 2027 outlook and market predictions for treasury companies (Strategy, Strive, Metaplanet). It reports no concrete event and has only one source.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:39:54.190Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "47f1ffdbff0f77726c70": {
       "source": "CryptoSlate",
@@ -626198,6 +626208,18 @@
           ],
           "reviewedAt": "2026-12-24T03:39:41.105Z",
           "articleSlug": "holidaylockdown"
+        },
+        "bd23dcc4f99a058c10c2": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Opened the Bitcoin Magazine video page. It is a sponsored interview segment in which Bitcoin for Corporations director Allen Helm shares a 2027 outlook and market predictions for treasury companies (Strategy, Strive, Metaplanet). It reports no concrete event and has only one source.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:39:54.190Z"
         }
       },
       "baselineSlugs": [
