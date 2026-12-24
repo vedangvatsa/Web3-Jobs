@@ -321741,9 +321741,9 @@
         "Unchained"
       ],
       "id": "9b1b00a363c76e99fffe",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T11:38:12.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "harkintrust",
@@ -321765,7 +321765,21 @@
         "updatedAt": "2026-12-24T03:34:45.965Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the 49% World Liberty stake donation to the U.S. Health and Education Trust from Decrypt and Unchained. Cross-checked donor Aryam Investment 1, the 00 million Jan. 16, 2025 agreement, Harkin quote, four beneficiaries, the separate WLTC stake, and the ProPublica findings. Article quality and formatting audits clean; image self-hosted and compressed; links return 200.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/tahnoon-backed-firm-gives-its-49-world-liberty-stake-to-a-trust-run-by-ex-sen-tom-harkin/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:38:21.478Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "1c0fdefb4bfda82dc636": {
       "source": "The Defiant",
@@ -626092,6 +626106,23 @@
           "retrySearches": [
             "Find independent reporting on Zcash's recent outperformance and confirm whether the story reports a concrete event or only price movement"
           ]
+        },
+        "9b1b00a363c76e99fffe": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the 49% World Liberty stake donation to the U.S. Health and Education Trust from Decrypt and Unchained. Cross-checked donor Aryam Investment 1, the 00 million Jan. 16, 2025 agreement, Harkin quote, four beneficiaries, the separate WLTC stake, and the ProPublica findings. Article quality and formatting audits clean; image self-hosted and compressed; links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/tahnoon-backed-firm-gives-its-49-world-liberty-stake-to-a-trust-run-by-ex-sen-tom-harkin/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:38:21.478Z",
+          "articleSlug": "harkintrust"
         }
       },
       "baselineSlugs": [
