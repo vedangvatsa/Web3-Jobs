@@ -5336,31 +5336,6 @@ The summit brings together industry leaders to explore how blockchain networks, 
 - **Location:** New York City (Venue details provided to registered attendees)
 - **Host:** Global Startup Ecosystem
 
-<a id="event-82345f6906aed37a"></a>
-
-## Trust Infrastructure for the Tokenization Era : Travel Rule and AML
-
-- Record: `luma-crypto-2Bki5QkhXLyiKsg`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-24T05:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/9szg4i77>
-
-### About the event
-
-As digital assets transition from pilot experiments (STOs and RWAs) into institutional finance, KYC and AML compliance are no longer merely back-office burdens - they are the core trust infrastructure and prerequisites for new business. Ahead of South Korea's full implementation of the Travel Rule (effective February 2027) - which lowers exemption thresholds and tightens rules on unhosted wallets and cross-border transfers - this seminar brings together regulators, law enforcement, financial institutions, and global tech leaders to bridge statutory requirements with operational industry practice. Event Highlights
-
-Legislative Challenges & Risk Control
-
-Legal issues in the full implementation of the Travel Rule and risk-based control practices for strengthening financial governance
-
-Global Infrastructure & Tech Demonstration
-
-- Sumsub's compliance model supporting 2,000+ global clients and a remittance PoC case study integrating foreign national KYC
-- Public-Private Joint Panel Discussion
-
-Strategies for operationalizing regulatory requirements into industry practice, featuring regulatory authorities, law enforcement, Korean financial institutions, and global experts
-
 <a id="event-4ce24be7d5aac31d"></a>
 
 ## 実用の先へ、安全とともに。ーAI・デジタルアセット・サイバーセキュリティの現在地ー
@@ -20156,6 +20131,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-8a3132cea6b0527a"></a>
+
+## The Way Forward for Digital Assets - Hong Kong & Singapore, Risk and Resilience & Networking with Snacks
+
+- Record: `luma-crypto-mDF3HBim7Fw2STb`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-20T07:30:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/4ux7xxfa>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-0bc18ed2f9395368"></a>
 
 ## Pre-Seed to Series A Founders Dinner
@@ -23944,18 +23931,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-24
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/iii-forum-inovacao-na-promocao-da-integridade-e-transparencia-tickets-2004814433940>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-12f999e5d297aa09"></a>
-
-## Tuesday Build Club
-
-- Record: `w3v-tuesday-build-club-26-11-24`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T04:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/gmtr8mn7>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -34318,6 +34293,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-0e365af9c25bade1"></a>
+
+## Open Bitcoin Q&A chat!
+
+- Record: `mu-316047419`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30T20:00:00-05:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/philadelphia-bitcoin-club/events/316047419/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-f5d01a236ebc05e2"></a>
 
 ## Seminar: Getting  Started with Blockchain and Cryptocurrencies
@@ -34906,6 +34893,18 @@ Got questions? Bring 'em on! Want to get more involved? This is your chance!
 
 Can't wait to see you there!
 
+<a id="event-68a54a5f25f9d626"></a>
+
+## Cryptographic Agility, Preparing for Post-Quantum and Post-AI Era
+
+- Record: `luma-evt-3wToZyGAoxCPOFG`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-08T01:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/dtw0xy77>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-ea08585f3ac05f91"></a>
 
 ## Creator Night Paris - Compound x Swanbase
@@ -35035,6 +35034,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-09T03:30:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://defy-27.devpost.com>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-c42f7331a46468d6"></a>
+
+## BLOCKCHAIN 360 Dubai 2027
+
+- Record: `w3v-blockchain-360-dubai-2027-01-09`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-09T05:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://blockchain360.ae>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -36046,6 +36057,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-e86415e9e8508000"></a>
+
+## Bitcoin & Brews Port Moody
+
+- Record: `luma-evt-eTDYnG1kwiBkWBr`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20T02:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/jzyqs6xs>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-5b1ff63297d93f92"></a>
 
 ## Blockchain Privacy for Institutions
@@ -36505,6 +36528,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-26T11:00:00-05:00
 - Description: Unverified stored copy
 - Original page: <https://www.meetup.com/lfdt-montreal/events/317415598/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-f17faebd5608f15b"></a>
+
+## Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano
+
+- Record: `mu-317415603`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-26T11:00:00-05:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-north-carolina/events/317415603/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -37165,6 +37200,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-7802c144d3abfbe4"></a>
+
+## LONGITUDE Hong Kong 2027
+
+- Record: `w3v-longitude-hong-kong-2027-02-03`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-03T08:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/conmoag0>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-120895029d53cbdf"></a>
 
 ## ORAK Hong Kong 2027
@@ -37342,6 +37389,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-02-15T10:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://hackathons.solana.com/hackathons/quantum-solana>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-ce350243f29a35b5"></a>
+
+## ICON NETWORK KICK OFF WHITE PARTY
+
+- Record: `luma-evt-09Ksrrhk8CQ8Qav`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-16T04:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/lhaqjz4u>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -40478,6 +40537,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-faa6d488bf6e3f2d"></a>
+
+## Ripple Swell 2027
+
+- Record: `w3v-ripple-swell-2027`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-09-28T13:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://swell.ripple.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-2fa27804ee322058"></a>
 
 ## Stablecon USA 2027
@@ -40708,6 +40779,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-11-03T00:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://www.fintechfestival.sg/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-fd453ecc47522f72"></a>
+
+## Bluechip27: The Crypto Safety Conference
+
+- Record: `w3v-bluechip27`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-11-03T08:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://conference.bluechip.org/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

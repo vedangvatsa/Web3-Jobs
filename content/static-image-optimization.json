@@ -2141,10 +2141,6 @@
       "sha256": "bdd302e8b7f02a5f26b7020ee9a1c69af4b7ff038fa0a0fcef8109cbdeada871",
       "status": "optimized"
     },
-    "/events/luma-crypto-2bki5qkhxlyiksg-43916088.webp": {
-      "sha256": "2538b152bdf486cb74c4185c6096e38473b5c13e40445a5c54b7adafdf13589c",
-      "status": "optimized"
-    },
     "/events/luma-crypto-2dncqwwxqtcjqnq-f7ee5fcc.webp": {
       "sha256": "00a357ca1fd21eb671dc3a6e1c3a365b0f6749f1d470e10f4e53bacb26434624",
       "status": "optimized"
@@ -5825,10 +5821,6 @@
       "sha256": "8246970e06b6f7b5c46cb6f3fa7f177fe4ff86555cac8a9605bfcdec25d15b64",
       "status": "retained"
     },
-    "/events/w3v-bitcoin-sterreich-2027-cb897d11.webp": {
-      "sha256": "4442dc6c7361bb1913a8b425fc22eefd1bb02c8dddd5a789673a1c207d7cd619",
-      "status": "optimized"
-    },
     "/events/w3v-bitcoin-thailand-conference-2026-4222799d.webp": {
       "sha256": "1748ae23010e1e57149eeb0d2618c92bf1422826e88cc08414425ff5ee584424",
       "status": "optimized"
@@ -6511,10 +6503,6 @@
     },
     "/events/w3v-tron-global-friends-thailand-5-laser-26-11-27-d8ec1d27.webp": {
       "sha256": "78ab7d0ec7aecdb924e7949ecfff86ca2ab3f7039f40e27033e7656340e23925",
-      "status": "retained"
-    },
-    "/events/w3v-tuesday-build-club-26-11-24-8a15b22a.webp": {
-      "sha256": "1b38c0182c2487a6c4e4b503dee6113de284dfa2c81f3e4d8c88802440b47e75",
       "status": "retained"
     },
     "/events/w3v-ultra-connect-bangkok-26-11-27-7163aac6.webp": {

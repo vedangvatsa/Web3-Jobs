@@ -1,44 +1,5 @@
 [
   {
-    "id": "luma-crypto-2Bki5QkhXLyiKsg",
-    "slug": "trust-infr",
-    "name": "Trust Infrastructure for the Tokenization Era : Travel Rule and AML",
-    "description": "As digital assets transition from pilot experiments (STOs and RWAs) into institutional finance, KYC and AML compliance are no longer merely back-office burdens - they are the core trust infrastructure and prerequisites for new business. Ahead of South Korea's full implementation of the Travel Rule (effective February 2027) - which lowers exemption thresholds and tightens rules on unhosted wallets and cross-border transfers - this seminar brings together regulators, law enforcement, financial institutions, and global tech leaders to bridge statutory requirements with operational industry practice. Event Highlights\nLegislative Challenges & Risk Control\nLegal issues in the full implementation of the Travel Rule and risk-based control practices for strengthening financial governance\nGlobal Infrastructure & Tech Demonstration\n- Sumsub's compliance model supporting 2,000+ global clients and a remittance PoC case study integrating foreign national KYC\n- Public-Private Joint Panel Discussion\nStrategies for operationalizing regulatory requirements into industry practice, featuring regulatory authorities, law enforcement, Korean financial institutions, and global experts",
-    "descriptionSource": {
-      "url": "https://luma.com/9szg4i77",
-      "fetchedAt": "2026-11-10T22:14:26.058Z",
-      "method": "official-section",
-      "pageTitle": "Trust Infrastructure for the Tokenization Era : Travel Rule and AML · Luma",
-      "sha256": "287a3d87046f7ac77492bf8bfc512badb86717db2f2f4d107ae3dbcd5b5225a0"
-    },
-    "sourceVerification": {
-      "url": "https://luma.com/9szg4i77",
-      "eventId": "evt-2Bki5QkhXLyiKsg",
-      "fetchedAt": "2026-11-10T22:14:26.058Z",
-      "method": "luma-page"
-    },
-    "startDate": "2026-11-24T05:00:00.000Z",
-    "endDate": "2026-11-24T08:00:00.000Z",
-    "country": "South Korea",
-    "location": "National Assembly Library, 1 Uisadang-daero, Yeongdeungpo District, Seoul, South Korea",
-    "timezone": "Asia/Seoul",
-    "url": "https://luma.com/9szg4i77",
-    "registrationUrl": "https://luma.com/9szg4i77",
-    "coverImage": "/events/luma-crypto-2bki5qkhxlyiksg-43916088.webp",
-    "source": "luma-crypto",
-    "hosts": [
-      "김승필"
-    ],
-    "price": "Free",
-    "registrationAvailability": "open",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "streetAddress": "1 Uisadang-daero, Yeongdeungpo District",
-    "addressRegion": "Seoul",
-    "addressCountry": "KR",
-    "neighborhood": "Uisadang-daero"
-  },
-  {
     "id": "luma-crypto-xCccOa2soSw9tOX",
     "slug": "giwa-gasok",
     "name": "GIWA GASOK NIGHT by [ LOCALHOST : WEB3 ]",
@@ -14959,6 +14920,21 @@
     "url": "https://luma.com/sprintoflex-dinnerparty",
     "registrationUrl": "https://luma.com/sprintoflex-dinnerparty",
     "coverImage": "/events/luma-crypto-amst34byr4s4bnm-0318788b.webp",
+    "source": "luma-crypto"
+  },
+  {
+    "id": "luma-crypto-mDF3HBim7Fw2STb",
+    "slug": "way-forwar",
+    "name": "The Way Forward for Digital Assets - Hong Kong & Singapore, Risk and Resilience & Networking with Snacks",
+    "description": "The Way Forward for Digital Assets - Hong Kong & Singapore, Risk and Resilience & Networking with Snacks. Web3 community event in Singapore.",
+    "startDate": "2027-01-20T07:30:00.000Z",
+    "endDate": "2027-01-20T11:30:00.000Z",
+    "city": "Singapore",
+    "country": "Singapore",
+    "location": "Singapore, Singapore",
+    "url": "https://luma.com/4ux7xxfa",
+    "registrationUrl": "https://luma.com/4ux7xxfa",
+    "coverImage": "/events/luma-crypto-mdf3hbim7fw2stb-3497db29.webp",
     "source": "luma-crypto"
   },
   {

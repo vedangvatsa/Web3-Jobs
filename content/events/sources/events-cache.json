@@ -6485,19 +6485,6 @@
     "month": "November 2026"
   },
   {
-    "id": "w3v-tuesday-build-club-26-11-24",
-    "name": "Tuesday Build Club",
-    "description": "Tuesday Build Club: A free weekly co-working day at Superteam Thailand in Bangkok for builders, founders and developers across Web2 and Web3.",
-    "startDate": "2026-11-24T04:30:00.000Z",
-    "endDate": "2026-11-24T10:30:00.000Z",
-    "city": "Bangkok",
-    "country": "TH",
-    "location": "Bangkok, TH",
-    "url": "https://luma.com/gmtr8mn7",
-    "coverImage": "/events/w3v-tuesday-build-club-26-11-24-8a15b22a.webp",
-    "month": "November 2026"
-  },
-  {
     "id": "w3v-loy-krathong-superteamth-26-11-24",
     "name": "Loy Krathong with SuperteamTH",
     "description": "Loy Krathong with SuperteamTH: Free Bangkok meetup on November 24 with a Loy Krathong story session, krathong workshop, and floating ceremony.",
@@ -16518,7 +16505,7 @@
     "country": "AT",
     "location": "Neufeld an der Leitha, AT",
     "url": "https://www.rettedeingeld.at/bitcoin-oesterreich-2027",
-    "coverImage": "/events/w3v-bitcoin-sterreich-2027-cb897d11.webp",
+    "coverImage": null,
     "month": "April 2027"
   },
   {
@@ -16728,7 +16715,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/magickalfolk/events/317803608/",
-    "coverImage": "/events/mu-317803608-e781c186.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
   },
@@ -16769,7 +16756,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/dcblockchain/events/317830485/",
-    "coverImage": "/events/mu-317830485-45fc11d2.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "January 2027"
   },
@@ -17496,7 +17483,10 @@
     "url": "https://www.meetup.com/innovate-qa-seattle-meetup-group/events/317045834/",
     "coverImage": "/events/mu-317045834-f62fd867.webp",
     "source": "meetup",
-    "month": "January 2027"
+    "month": "January 2027",
+    "speakers": [
+      "Taran Agrawal"
+    ]
   },
   {
     "id": "mu-317704568",
@@ -20055,5 +20045,127 @@
     "coverImage": "/events/mu-317751171-3da1dde4.webp",
     "source": "meetup",
     "month": "January 2027"
+  },
+  {
+    "id": "mu-316047419",
+    "name": "Open Bitcoin Q&A chat!",
+    "description": "Open Bitcoin Q&A Chat!\n\nAll are Welcome! This week is \"Intro to Bitcoin with Q&A discussion\". Bring your questions!\n*Link below*\n\nResources:\n\n* Bitcoin.rocks\n* Bitcoin-Only.com\n* Bitcoiner.Guide\n* The",
+    "startDate": "2026-12-30T20:00:00-05:00",
+    "endDate": "2026-12-30T20:00:00-05:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/philadelphia-bitcoin-club/events/316047419/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-3wToZyGAoxCPOFG",
+    "name": "Cryptographic Agility, Preparing for Post-Quantum and Post-AI Era",
+    "description": "",
+    "startDate": "2027-01-08T01:00:00.000Z",
+    "endDate": "2027-01-08T04:00:00.000Z",
+    "city": "Denver",
+    "country": "United States",
+    "location": "Denver, United States",
+    "url": "https://lu.ma/dtw0xy77",
+    "coverImage": "/events/luma-evt-3wtozygaoxcpofg-dd1c0df5.webp",
+    "source": "luma",
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-blockchain-360-dubai-2027-01-09",
+    "name": "BLOCKCHAIN 360 Dubai 2027",
+    "description": "BLOCKCHAIN 360 Dubai 2027: blockchain business conference featuring 1,000+ attendees, exhibitions, networking and a private VIP summit.",
+    "startDate": "2027-01-09T05:00:00.000Z",
+    "endDate": "2027-01-09T16:00:00.000Z",
+    "city": "Dubai",
+    "country": "AE",
+    "location": "Dubai, AE",
+    "url": "https://blockchain360.ae",
+    "coverImage": "/events/w3v-blockchain-360-dubai-2027-01-09-01034c85.webp",
+    "month": "January 2027"
+  },
+  {
+    "id": "luma-evt-eTDYnG1kwiBkWBr",
+    "name": "Bitcoin & Brews Port Moody",
+    "description": "",
+    "startDate": "2027-01-20T02:00:00.000Z",
+    "endDate": "2027-01-20T04:00:00.000Z",
+    "city": "Port Moody",
+    "country": "Canada",
+    "location": "Port Moody, Canada",
+    "url": "https://lu.ma/jzyqs6xs",
+    "coverImage": "/events/luma-evt-etdyng1kwibkwbr-8d0a8355.webp",
+    "source": "luma",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317415603",
+    "name": "Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano",
+    "description": "When people talk about decentralisation in blockchains, they usually mean who mines or validates blocks. A less-asked question is who decides how the rules change. In Bitcoin, Ethereum and Cardano, pr",
+    "startDate": "2027-01-26T11:00:00-05:00",
+    "endDate": "2027-01-26T11:00:00-05:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/lfdt-north-carolina/events/317415603/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-longitude-hong-kong-2027-02-03",
+    "name": "LONGITUDE Hong Kong 2027",
+    "description": "LONGITUDE Hong Kong 2027: Cointelegraph's institutional gathering focused on digital assets, tokenization and financial markets.",
+    "startDate": "2027-02-03T08:00:00.000Z",
+    "endDate": "2027-02-03T13:00:00.000Z",
+    "city": "Global",
+    "country": "HK",
+    "location": "Global, HK",
+    "url": "https://luma.com/conmoag0",
+    "coverImage": null,
+    "month": "February 2027"
+  },
+  {
+    "id": "luma-evt-09Ksrrhk8CQ8Qav",
+    "name": "ICON NETWORK KICK OFF WHITE PARTY",
+    "description": "",
+    "startDate": "2027-02-16T04:00:00.000Z",
+    "endDate": "2027-02-16T08:00:00.000Z",
+    "city": "Westminster",
+    "country": "United States",
+    "location": "Westminster, United States",
+    "url": "https://lu.ma/lhaqjz4u",
+    "coverImage": "/events/luma-evt-09ksrrhk8cq8qav-c179522d.webp",
+    "source": "luma",
+    "month": "February 2027"
+  },
+  {
+    "id": "w3v-ripple-swell-2027",
+    "name": "Ripple Swell 2027",
+    "description": "Ripple Swell 2027: Ripple's flagship New York conference covering XRP Ledger, institutional finance, payments and digital assets.",
+    "startDate": "2027-09-28T13:00:00.000Z",
+    "endDate": "2027-10-01T01:00:00.000Z",
+    "city": "New York",
+    "country": "US",
+    "location": "New York, US",
+    "url": "https://swell.ripple.com/",
+    "coverImage": "/events/w3v-ripple-swell-2027-53c9eb28.webp",
+    "month": "September 2027"
+  },
+  {
+    "id": "w3v-bluechip27",
+    "name": "Bluechip27: The Crypto Safety Conference",
+    "description": "Bluechip27: Vienna's Crypto Safety Conference covering digital asset security, stablecoin risks, institutional finance and regulation.",
+    "startDate": "2027-11-03T08:00:00.000Z",
+    "endDate": "2027-11-04T20:00:00.000Z",
+    "city": "Wien",
+    "country": "AT",
+    "location": "Wien, AT",
+    "url": "https://conference.bluechip.org/",
+    "coverImage": "/events/w3v-bluechip27-ad53b6ca.webp",
+    "month": "November 2027"
   }
 ]

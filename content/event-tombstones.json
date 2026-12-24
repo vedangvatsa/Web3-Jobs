@@ -14844,5 +14844,12 @@
       "cryptomondtxm",
       "luma-crypto-iq2mi8lkobyyvrb"
     ]
+  },
+  "luma-crypto-2Bki5QkhXLyiKsg": {
+    "until": "2027-12-24T10:45:16.745Z",
+    "slugs": [
+      "trust-infr",
+      "luma-crypto-2bki5qkhxlyiksg"
+    ]
   }
 }
