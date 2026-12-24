@@ -342477,6 +342477,34 @@
       "attemptId": "0db5378e-e8cf-47df-b569-ba1d4b2c52fb",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "eng1094",
+      "company": "Venice AI",
+      "title": "Token Engineer",
+      "platform": "threads",
+      "postedAt": "2026-12-24T16:35:53.288Z",
+      "expectedText": "Venice AI is hiring Token Engineer: https://hashtagweb3.com/eng1094/th",
+      "snapshot": {
+        "id": "4486219009",
+        "title": "Token Engineer",
+        "company": "Venice AI",
+        "link": "https://job-boards.greenhouse.io/veniceai/jobs/4486219009",
+        "date": "2026-12-10T13:06:29-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Venice AI [veniceai]",
+        "location": "Remote- International",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1094"
+      },
+      "payload": {
+        "text": "Venice AI is hiring Token Engineer: https://hashtagweb3.com/eng1094/th",
+        "link_attachment": "https://hashtagweb3.com/eng1094/th"
+      },
+      "attemptId": "550f07e6-0a6d-4867-ab12-b467048e94d8",
+      "verification": "creating"
     }
   ]
 }
