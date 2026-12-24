@@ -265,6 +265,9 @@
   "https://hashtagweb3.com/rigban?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cielo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/harkintrust?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/evernode?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/paristoken?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/holidaylockdown?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -794,6 +797,12 @@
   "Cielo to shut down wallet tracker and trading platform by Dec. 31",
   "Emirati firm donates 49% World Liberty stake to US charity",
   "Emirati-backed firm gives 49% World Liberty stake to Harkin-run charitable trust",
+  "Evernode to relaunch with new token following server hack",
+  "Evernode to shut down and relaunch with new token after host server hack",
+  "French Group Proposes Paris Tokenized Stock Hub by 2030",
+  "French working group sets 2030 goal for Paris as tokenized stock hub",
+  "Australia, Switzerland, and Japan limit holiday online services",
+  "Governments restrict online services over holidays, citing AI hacking risk",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1059,5 +1068,8 @@
   "fp:authoriz|bybit|complet|dubai|exchang|final|full|licens|offer|onc",
   "fp:ban|china|draft|extend|hardwar|import|includ|min|national|notic",
   "fp:2027|account|cielo|dec31|down|export|financ|jan20|shut|track",
-  "fp:back|charitabl|charity|donates49|emirati|firm|former|gives49|harkin|investment"
+  "fp:back|charitabl|charity|donates49|emirati|firm|former|gives49|harkin|investment",
+  "fp:account|attack|down|drain|evernod|evr|follow|forc|hack|host",
+  "fp:by2030|develop|equity|european|french|goal|group|hub|infrastructur|outlin",
+  "fp:access|agency|assist|australia|cit|cyber|digital|end|government|hack"
 ]
