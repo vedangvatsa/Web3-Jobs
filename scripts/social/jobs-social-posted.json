@@ -343026,7 +343026,8 @@
       },
       "account": "channel:ai",
       "attemptId": "188c5be6-71c2-4e28-9ddf-eaec6d3c5658",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x50141ced2bcd21faf6f3ecb16092b70e3a656a90"
     }
   ]
 }
