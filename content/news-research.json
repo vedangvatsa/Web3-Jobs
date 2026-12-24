@@ -320151,11 +320151,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "444c9b168cbaea95d2ff",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T19:09:43.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "needs-corroboration",
+      "note": "Read the Chainwire release and located the project's own Dec 22 blog post, but all queue sources are Chainwire syndications of the same press release and no independent outlet reporting was found.",
+      "sourceChecks": [
+        {
+          "url": "https://chainwire.org/2026/12/23/network-broker-expands-xrp-and-rlusd-vault-capacity-on-xrpl-lending-network/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:11:43.995Z",
+      "retrySearches": [
+        "Find independent news reporting on Network Broker opening XRP and RLUSD vault capacity on XRPL Lending Network"
+      ],
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-25"
     },
     "b81d5f8e683a07d4eb83": {
       "source": "Bankless",
@@ -625648,6 +625662,21 @@
             "Find a readable primary announcement or filing for: Zoomex Users And Partners Share Their Stories As Platform Turns Five",
             "Find independent reporting confirming the event in: Zoomex Users And Partners Share Their Stories As Platform Turns Five",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "444c9b168cbaea95d2ff": {
+          "status": "deferred",
+          "reason": "needs-corroboration",
+          "note": "Read the Chainwire release and located the project's own Dec 22 blog post, but all queue sources are Chainwire syndications of the same press release and no independent outlet reporting was found.",
+          "sourceChecks": [
+            {
+              "url": "https://chainwire.org/2026/12/23/network-broker-expands-xrp-and-rlusd-vault-capacity-on-xrpl-lending-network/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:11:43.995Z",
+          "retrySearches": [
+            "Find independent news reporting on Network Broker opening XRP and RLUSD vault capacity on XRPL Lending Network"
           ]
         }
       },
