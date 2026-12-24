@@ -2961,5 +2961,36 @@
     "slotKey": "2026-12-23:evening",
     "messageId": 65916,
     "sentAt": "2026-12-23T20:39:02.658Z"
+  },
+  "ccfcc5c7-3753-4a63-b804-4961f70593ba": {
+    "status": "reserved",
+    "reservedAt": "2026-12-24T10:34:47.221Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "China Proposes Expanding Crypto Ban to Mining Hardware",
+        "summary": "A draft notice includes the import, production, sale, repair, and storage of hardware under national mining restrictions.",
+        "link": "https://hashtagweb3.com/rigban?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "China proposes extending crypto mining ban to rig production"
+      },
+      {
+        "index": -1,
+        "headline": "Cielo Finance to Shut Down Wallet Tracking and Trading Platform",
+        "summary": "Platform users have until Jan. 20, 2027, to withdraw their funds and export account data.",
+        "link": "https://hashtagweb3.com/cielo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Cielo to shut down wallet tracker and trading platform by Dec. 31"
+      },
+      {
+        "index": -1,
+        "headline": "Emirati firm donates 49% World Liberty stake to US charity",
+        "summary": "UAE official Sheikh Tahnoon's investment firm transferred its holding to former Senator Tom Harkin's charitable trust.",
+        "link": "https://hashtagweb3.com/harkintrust?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Emirati-backed firm gives 49% World Liberty stake to Harkin-run charitable trust"
+      }
+    ],
+    "slotKey": "2026-12-24:morning"
   }
 }
