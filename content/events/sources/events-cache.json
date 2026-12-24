@@ -4062,20 +4062,6 @@
     "month": "November 2034"
   },
   {
-    "id": "luma-evt-BzjuGshelKBgWmV",
-    "name": "Ethereum Meetup Tokyo Vol.27",
-    "description": "",
-    "startDate": "2026-11-24T10:30:00.000Z",
-    "endDate": "2026-11-24T12:30:00.000Z",
-    "city": "Bunkyo City",
-    "country": "Japan",
-    "location": "Bunkyo City, Japan",
-    "url": "https://lu.ma/z3zijxwg",
-    "coverImage": "/events/luma-evt-bzjugshelkbgwmv-583ad4b2.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-yOhFA3vdjqVQNNk",
     "name": "[KIC Silicon Valley] 제2차 K-AI 파트너스 데이 | US Entry Playbook",
     "description": "",
@@ -5243,20 +5229,6 @@
     "location": "Mississauga, Canada",
     "url": "https://lu.ma/74s656li",
     "coverImage": "/events/luma-evt-apc7728mmqkkbb4-59c9ce1f.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-nRK3YhyDzarRRIo",
-    "name": "Loy Krathong with SuperteamTH",
-    "description": "",
-    "startDate": "2026-11-24T09:00:00.000Z",
-    "endDate": "2026-11-24T11:00:00.000Z",
-    "city": "",
-    "country": "Thailand",
-    "location": "Thailand",
-    "url": "https://lu.ma/h4t4dgwq",
-    "coverImage": "/events/luma-evt-nrk3yhydzarrrio-990adf56.webp",
     "source": "luma",
     "month": "November 2026"
   },
@@ -6482,19 +6454,6 @@
     "url": "https://www.eventbrite.com/e/ann-arbor-bitcoin-tickets-2003261021642",
     "coverImage": "/events/eb-2003261021642-33a6aa4c.webp",
     "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-loy-krathong-superteamth-26-11-24",
-    "name": "Loy Krathong with SuperteamTH",
-    "description": "Loy Krathong with SuperteamTH: Free Bangkok meetup on November 24 with a Loy Krathong story session, krathong workshop, and floating ceremony.",
-    "startDate": "2026-11-24T09:00:00.000Z",
-    "endDate": "2026-11-24T11:00:00.000Z",
-    "city": "Bangkok",
-    "country": "TH",
-    "location": "Bangkok, TH",
-    "url": "https://luma.com/h4t4dgwq",
-    "coverImage": "/events/w3v-loy-krathong-superteamth-26-11-24-2a4fdf53.webp",
     "month": "November 2026"
   },
   {
@@ -7854,20 +7813,6 @@
     "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
-  },
-  {
-    "id": "luma-host-evt-evt-nRK3YhyDzarRRIo",
-    "name": "Loy Krathong with SuperteamTH",
-    "description": "",
-    "startDate": "2026-11-24T09:00:00.000Z",
-    "endDate": "2026-11-24T11:00:00.000Z",
-    "city": "",
-    "country": "Thailand",
-    "location": "Thailand",
-    "url": "https://luma.com/h4t4dgwq",
-    "coverImage": "/events/luma-host-evt-evt-nrk3yhydzarrrio-dfad126e.webp",
-    "source": "luma-trusted",
-    "month": "November 2026"
   },
   {
     "id": "luma-evt-TZMnwEbnnSYCCxn",
@@ -16505,7 +16450,7 @@
     "country": "AT",
     "location": "Neufeld an der Leitha, AT",
     "url": "https://www.rettedeingeld.at/bitcoin-oesterreich-2027",
-    "coverImage": null,
+    "coverImage": "/events/w3v-bitcoin-sterreich-2027-cb897d11.webp",
     "month": "April 2027"
   },
   {
@@ -20167,5 +20112,47 @@
     "url": "https://conference.bluechip.org/",
     "coverImage": "/events/w3v-bluechip27-ad53b6ca.webp",
     "month": "November 2027"
+  },
+  {
+    "id": "luma-evt-ILT8Ktiht033wAH",
+    "name": "Preuvas en UMusic Rooftop Casa Chicote🥂 Vistas a Sol.",
+    "description": "",
+    "startDate": "2026-12-30T19:00:00.000Z",
+    "endDate": "2026-12-30T23:00:00.000Z",
+    "city": "Madrid",
+    "country": "Spain",
+    "location": "Madrid, Spain",
+    "url": "https://lu.ma/b3cn1m22",
+    "coverImage": "/events/luma-evt-ilt8ktiht033wah-1acbe394.webp",
+    "source": "luma",
+    "month": "December 2026"
+  },
+  {
+    "id": "mu-317938692",
+    "name": "Decision Models: Jev, Clef, NVIDIA Nemotron Decision & More - AI Build & Learn",
+    "description": "Decision Models: Jev, Clef, NVIDIA Nemotron Decision & More\n​Welcome to AI Build & Learn, a weekly AI engineering stream where we pick a new topic and learn by building together.\n\n​This event is about",
+    "startDate": "2027-01-08T12:00:00-08:00",
+    "endDate": "2027-01-08T12:00:00-08:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/ai-builders-and-learners-seattle/events/317938692/",
+    "coverImage": "/events/mu-317938692-21c110e6.webp",
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317840819",
+    "name": "Post Quantum Cryptography Learning Group: Kickoff",
+    "description": "A learning group for post quantum cryptography (PQC), quantum threat analysis and PQC migrations.\n\nDuring the year we will systematically explore different aspects of post quantum cryptography and qua",
+    "startDate": "2027-01-21T09:00:00-08:00",
+    "endDate": "2027-01-21T09:00:00-08:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/lfdt-seattle-chapter/events/317840819/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
   }
 ]

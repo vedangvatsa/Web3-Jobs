@@ -5336,320 +5336,6 @@ The summit brings together industry leaders to explore how blockchain networks, 
 - **Location:** New York City (Venue details provided to registered attendees)
 - **Host:** Global Startup Ecosystem
 
-<a id="event-4ce24be7d5aac31d"></a>
-
-## 実用の先へ、安全とともに。ーAI・デジタルアセット・サイバーセキュリティの現在地ー
-
-- Record: `luma-crypto-JlHFGGlCJBXuLZW`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-24T09:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/pdeq8uen>
-
-### ーAI・デジタルアセット・サイバーセキュリティの現在地ー
-
-AIやデジタルアセットの活用が加速する中、テクノロジーの進化を支える「サイバーセキュリティ」の重要性が改めて問われています。
-
-利便性や効率性、新たなビジネス機会を追求する一方で、サイバーリスクへの対応、デジタル資産の保護、そして社会やユーザーからの信頼をどのように確保していくのか。これらは、テクノロジーを実社会で活用していくうえで避けては通れないテーマです。
-
-本イベントでは、AIとデジタルアセットの最前線を見据え、サイバーセキュリティを取り巻く現状や課題、今後求められる考え方について議論します。
-
-技術の進化を一過性のトレンドで終わらせず、安全で持続可能な活用へ。
-
-そのために必要な視点を共有する機会をお届けします。
-
-◾イベント概要
-
-- 主催: Gate Japan株式会社
-- 共催: Amazon Web Services (AWS)
-- 日時：11月24日(火)18:00-20:30 （開場は17:45）
-- 会場: Gate Japan オフィス (東京)
-- 形式: Keynote speech/パネルディスカッション
-- 完全招待制 (事前登録および当日に本人確認あり)
-- 運営ポリシー: 発言内容の引用は可能ですが、発言者及び所属組織を特定できる形での引用は禁止します。録画・録音・ライブ配信は行いません。
-
-◾共催企業について
-
-Amazon Web Services（AWS）は、世界で最も包括的かつ幅広く採用されているクラウドサービスです。世界有数の取引所、ブロックチェーンプロトコル、Web3分野の開発者から信頼され、安全性、拡張性、可用性に優れたインフラストラクチャを提供しています。
-
-ノードのホスティングやブロックチェーンデータの管理から、生成AIや自律型AIエージェントまで、AWSはWeb3分野のイノベーターが開発を加速し、グローバルに事業を拡大するとともに、最高水準のセキュリティおよびコンプライアンス基準を満たせるよう支援しています。
-
-◾タイムテーブル
-
-17:45-18:15　受付・ウェルカムドリンク
-
-18:15-18:25　開会挨拶(Gate JapanおよびAWS)
-
-18:25-18:45　メインセッション：信頼できるエージェンティックAIの構築 - Dayuan Jiang（姜 大原）／Sr. Machine Learning Engineer in AWS FDE
-
-18:45-19:00　セッション①：「AIの矛」に対抗する「AIの盾」――非対称な攻防の時代における決済セキュリティ／Netstars - Chuck Chen - CTO
-
-19:00-19:15　セッション②：63億ドル規模のハッキング事件の全貌：国家支援型のサイバー脅威への防御／Fireblocks - 牧野剛 - Sales Director
-
-19:15-19:30　セッション③：エージェンティックAI時代におけるオンチェーン金融の安全性確保／Elliptic - Derek Koh - Senior Solution Consultant
-
-19:30-20:30　ネットワーキング & ディナー
-
-◾ネットワーキングタイム
-
-セッション終了後には、ご参加の皆さま同士の交流をお楽しみいただけるネットワーキングタイムをご用意しております。
-
-厳選したワインをはじめ、Thanksgiving Dayにちなんだローストチキンや彩り豊かなオードブルなど、さまざまなお料理やお飲み物をご用意いたします。
-
-美味しいお食事とともに、登壇者や参加者の皆さまと交流を深め、新たなつながりやビジネスの可能性が生まれるひとときをお楽しみください。
-
-※本イベントは、個別事業者による日本市場での事業展開や取引サービスの提供を目的とするものではなく、AIや暗号資産業界の動向や制度環境に関する情報提供・意見交換を目的としたものです。
-
-### ーThe State of AI, Digital Assets, and Securityー
-
-As the adoption of AI and digital assets continues to accelerate, the importance of security as a foundation for technological progress is coming increasingly into focus.
-
-While businesses pursue greater convenience, efficiency, and new opportunities, critical questions remain: How can we address evolving cyber risks, safeguard digital assets, and maintain the trust of society and users? These are essential challenges that cannot be overlooked as emerging technologies become part of our everyday lives and business operations.
-
-In this event, we will explore the forefront of AI and digital assets, examining the current security landscape, the challenges we face, and the perspectives needed to navigate the future.
-
-Moving beyond technological trends toward safe and sustainable adoption.
-
-Join us as we share insights and perspectives on what it takes to build a more secure digital future.
-
-◾ Event Overview
-
-- Organizer: Gate Japan K.K.
-- Co-host: Amazon Web Services (AWS)
-- Date & Time: Tuesday, November 24, 18:00 - 20:30 (Doors open at 17:45)
-- Venue: Gate Japan Office (Tokyo)
-- Format: Keynote Speech / Panel Discussions
-- Admission: Invitation only (Advance registration and ID verification required upon entry)
-- Event Policy: Non-attribution policy (Quotations of remarks are permitted, but speakers' identities and affiliations must not be disclosed). No recording, live streaming, or broadcasting will be conducted.
-
-◾Co-host Introduction
-
-Amazon Web Services (AWS) is the world's most comprehensive and broadly adopted cloud, trusted by leading exchanges, blockchain protocols, and Web3 builders to run secure, scalable, and highly available infrastructure. From node hosting and blockchain data to generative and agentic AI, AWS helps Web3 innovators build faster, scale globally, and meet the highest standards of security and compliance.
-
-◾ Event Schedule
-
-17:45-18:15　Registration & Welcome Drinks
-
-18:15-18:25　Opening Remarks (Gate Japan & AWS)
-
-18:25-18:45　Keynote Session: Building Trustworthy Agentic AI
-
-AWS - Dayuan Jiang, Sr. Machine Learning Engineer in AWS FDE
-
-18:45-19:00　Session 1: An AI Shield Against the AI Spear: Payment Security in an Era of Asymmetric Attack and Defense
-
-Netstars - Chuck Chen, CTO
-
-19:00-19:15　Session 2: Anatomy of a $6.3B hack.Defending Against Nation State Threads
-
-Fireblocks - Go Makino, Sales Director
-
-19:15-19:30　Session 3: Trust by Design: Securing On-Chain Finance in the Age of Agentic AI
-
-Elliptic - Derek Koh, Senior Solution Consultant
-
-19:30-20:30　Networking & Dinner
-
-◾ Networking Reception
-
-Following the sessions, we invite you to join us for a networking reception, offering an opportunity to connect and exchange ideas with fellow attendees.
-
-Guests will be treated to a selection of fine wines, a Thanksgiving-inspired roast chicken, and a variety of delicious dishes, along with other refreshments.
-
-Enjoy great food and drinks while connecting with our speakers and fellow attendees, building new relationships, and exploring potential business opportunities.
-
-*This event is not intended to facilitate business expansion or the provision of trading services in the Japanese market by individual business operators; rather, its purpose is to provide information and exchange views regarding trends and the regulatory environment within the AI and crypto-asset industries.
-
-◾ 会場写真/Venue pictures
-
-<a id="event-7a504a5ebad15ee4"></a>
-
-## GIWA GASOK NIGHT by  LOCALHOST : WEB3
-
-- Record: `luma-crypto-xCccOa2soSw9tOX`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-24T09:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/4k9ifwt7>
-
-### GIWA GASOK NIGHT
-
-Five Projects. One Ecosystem. One Night.
-
-GIWA 생태계를 만들어가는 다섯 프로젝트가 한자리에 모입니다!
-
-### CALLPUT × GIWATER × AMMORA × STEPUP × GIWA ECO
-
-트레이딩부터 DeFi, 온체인 유동성, Web3 라이프스타일, 생태계 커뮤니티까지.
-
-GIWA 위에서 새로운 가능성을 만들어가는 다섯 팀이 GIWA GASOK NIGHT에서 여러분을 만납니다.
-
-프로젝트를 직접 만든 빌더들의 이야기, 현장에서 즐기는 인터랙티브 프로그램, 그리고 GIWA 커뮤니티와 함께하는 네트워킹까지!
-
-GIWA의 현재를 만나고, 다음을 함께 만들어갈 밤.
-
-Whether you're a builder, trader, degen, or simply curious about Web3, join us for a night celebrating the growing GIWA ecosystem.
-
-### CALLPUT
-
-CALLPUT은 주식, ETF, 암호화폐 등 다양한 자산을 대상으로 온체인 옵션 및 예측 거래 경험을 제공하는 트레이딩 플랫폼입니다.
-
-복잡한 금융시장에 보다 직관적으로 접근할 수 있도록 설계된 CALLPUT을 통해, 기존 금융자산과 온체인 트레이딩이 만나는 새로운 방식을 만나보세요.
-
-Official X:
-
-### GIWATER
-
-GIWATER는 GIWA 생태계의 온체인 유동성 인프라를 구축하는 DeFi 플랫폼입니다.
-
-자산 스왑부터 유동성 공급, 수익 전략, 포트폴리오 관리까지 하나의 플랫폼에서 연결하며, GIWA에서 자산이 더욱 자유롭고 효율적으로 움직이는 환경을 만들어갑니다.
-
-Official X:
-
-### AMMORA
-
-Ammora는 GIWA 생태계에서 토큰 발행과 거래, 유동성 공급을 지원하는 DeFi 프로젝트입니다.
-
-개발자와 프로젝트는 Ammora SDK로 토큰을 발행하거나 런치패드-거래 서비스를 구축할 수 있으며, 이용자는 토큰 거래와 유동성 공급에 참여할 수 있습니다.
-
-Official X:
-
-### STEPUP
-
-STEPUP은 일상 속 움직임과 블록체인을 연결하는 GIWA 기반 Web3 러닝 플랫폼입니다.
-
-사용자의 달리기 활동을 디지털 리워드 경험으로 연결하며, 누구나 일상생활에서 자연스럽게 Web3를 경험할 수 있는 서비스를 만들어갑니다.
-
-DeFi와 트레이딩을 넘어, 블록체인이 우리의 일상 속으로 들어오는 새로운 방식을 STEPUP과 함께 만나보세요.
-
-Official X:
-
-### GIWA ECO
-
-GIWA ECO는 GIWA 생태계의 프로젝트와 활동을 한곳에서 발견할 수 있도록 돕는 커뮤니티 플랫폼입니다.
-
-GIWA에서 활동하는 다양한 프로젝트의 정보와 소식을 연결하고, 사용자와 빌더들이 생태계의 흐름을 보다 쉽게 이해하고 참여할 수 있도록 돕습니다.
-
-GIWA 생태계의 새로운 프로젝트를 발견하고, 다음 기회를 찾아보세요.
-
-Official X:
-
-### What's Happening at GIWA GASOK NIGHT?
-
-1⃣ GIWA Builders Talk
-
-다섯 프로젝트가 직접 들려주는 GIWA 이야기
-
-CALLPUT, GIWATER, AMMORA, STEPUP, GIWA ECO의 빌더들이 한자리에 모여 각자의 프로젝트를 소개합니다.
-
-왜 GIWA를 선택했을까요? 지금 어떤 서비스를 만들고 있을까요? 그리고 앞으로 GIWA 생태계는 어디로 향하게 될까요?
-
-프로젝트를 만드는 팀들의 실제 경험과 비전을 함께 나누는 시간입니다.
-
-2⃣ GIWA Ecosystem Experience
-
-직접 경험하는 GIWA 생태계
-
-프로젝트의 서비스를 알아보고, 현장에서 빌더들과 직접 대화해보세요.
-
-트레이딩, DeFi, 라이프스타일 등 서로 다른 다섯 프로젝트를 통해 GIWA가 만들어가고 있는 다양한 온체인 경험을 발견할 수 있습니다.
-
-세부 체험 프로그램은 추후 안내됩니다.
-
-3⃣ Networking & Lucky Draw
-
-GIWA 생태계를 만드는 사람들과 연결되는 밤
-
-프로젝트 빌더, 개발자, 트레이더, 크리에이터, 그리고 GIWA 커뮤니티가 한자리에서 자유롭게 교류합니다.
-
-행사 마지막에는 특별한 럭키드로우 이벤트도 예정되어 있습니다.
-
-### Event Schedule
-
-18:00 - 19:00 체크인 / 웰컴 네트워킹
-
-### 19:00 - 19:10 오프닝 - GIWA GASOK NIGHT
-
-19:10 - 20:00 프로젝트 소개
-
-20:00 - 22:00 네트워킹 및 LUCKY DRAW
-
-### Special Rewards
-
-GIWA GASOK NIGHT 현장에서만 만날 수 있는 특별한 이벤트와 리워드를 준비하고 있습니다.
-
-Lucky Draw. 행사 참여자를 위한 특별 경품 추첨
-
-Community Rewards. 현장 프로그램 참여자를 위한 리워드
-
-Project Specials. 참여 프로젝트별 특별 혜택
-
-구체적인 경품, 참여 조건 및 지급 방식은 추후 안내됩니다.
-
-### Event Information
-
-- Event: GIWA GASOK NIGHT
-- Date: 2026-11-24
-- Time: 18:00 - 22:00
-- Location: 서울
-- Featuring: CALLPUT, GIWATER, AMMORA, STEPUP, GIWA.
-
-ECO
-
-- Registration: Luma 사전등록
-
-### Ready to GASOK?
-
-Five Projects. One Ecosystem. Endless Possibilities.
-
-GIWA 위에서 새로운 가능성을 만들어가는 사람들을 만나보세요.
-
-See you at GIWA GASOK NIGHT!
-
-<a id="event-50e5c4aee5ae4546"></a>
-
-## 零Code 建立你的第一個AI Trading Bot雙軌現金流：主動收入 x 被動收入
-
-- Record: `luma-crypto-i6is3ZhdZD5sK4s`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-24T11:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/gezicay0>
-
-### About the event
-
-想利用 AI 打造 24/7 不斷運作嘅自動化賺錢系統，但又完全唔識寫 Code？
-
-呢個 Workshop 將會手把手帶你由零開始，利用 AI Agent 建立屬於你嘅主動交易信號系統與「錢錢收租術」！
-
-適合邊個？
-
-- 想搞懂 AI 賺錢應用方法： 想將 AI 融入日常交易，但不知從何入手。
-- 冇程式底子但想建立自己第一個Bot： 用白話 Prompt 指令，簡單易上手。
-- 想解放雙手的投資者： 想透過自動化系統幫手捕捉市場機會/ 令閒置資金錢滾錢。
-
-重點內容
-
-Part 1：零 Code 建立你的 AI Trading Bot
-
-- 資料與執行交畀 AI：使用AI Agent 建立異動股票掃瞄器
-- 實戰回測（Backtest）：現場示範如何利用 Alpaca 進行參數回測，用歷史數據去驗證策略
-- 每日Telegram 提示：串連 AI Agent 自動化輸出交易信號
-
-Part 2：AI x 被動現金流
-
-- 解密 Bitfinex Funding Market：善用閒置資金（USD / USDT）每日收租。
-- 規則式 vs 全自動 AI 模式：比較手動 與 AI 自動調控策略分別，釋放雙手，實現真正嘅被動收入。
-
-講者介紹
-
-Regen Au
-
-- GenMax Lab 及Genia Money 創辦人
-- Spotitalk 主持人
-- 2017 年入 Crypto 圈，協助香港一線金融機構及國際知名交易所落地亞洲市場
-- 處理超過 1,000 萬美金資產
-
 <a id="event-5c1223411281093b"></a>
 
 ## Toronto Blockchain Week 2026
@@ -5684,30 +5370,6 @@ Toronto Blockchain Week 2026 is one of Canada's premier gatherings for digital a
 ### Why Attend
 
 Toronto Blockchain Week provides an essential forum for builders, institutional investors, and policymakers navigating Canada's evolving digital financial landscape. Attendees gain direct access to regulatory dialogues, high-signal developer networking, and emerging technology showcases across Canadian and global ecosystems.
-
-<a id="event-54978bdb704a8eb3"></a>
-
-## Kryptosprechstunde - Fragen stellen, Wissen mitnehmen, Menschen treffen
-
-- Record: `luma-crypto-LvS2yEnFzFnDXPO`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-24T14:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/wvlbamwj>
-
-### About the event
-
-Austausch auf Augenhöhe zu Digital Assets, Krypto & Blockchain. im Private Members Club "Am Hof 8". Offenes Forum mit Kurzimpuls, Q&A und Networking. Verständlich, fundiert, ohne Hype. Für Einsteiger:innen bis Fortgeschrittene. Teilnahme nur mit Zusage. Die Kryptosprechstunde ist ein kuratierter Austausch für geladene Gäste, die Digitale Assets und Krypto verstehen, einordnen und verantwortungsvoll nutzen wollen. In zwei fokussierten Stunden verbinden wir Kurzimpuls, offene Fragerunde und Networking im Private Members Club Am Hof 8. Was dich erwartet:
-
-Klarheit statt Jargon: Aktuelle Themen verständlich und präzise.
-
-Praxis statt Theorie: Digital Assets: von Krypto-Grundlagen bis Einordnung.
-
-Dialog statt Pitch: Keine Shilling-Runden, keine Verkaufspräsentationen
-
-Gastgeber Dietmar Schantl-Ransdorf, CFP®, CDAA® Ich helfe Menschen und Unternehmen, Digital Assets und Krypto verständlich zu nutzen. mit Fokus auf Aufklärung, Methodik und Orientierung
-
-Hinweise & Compliance Keine Anlageberatung. Inhalte dienen ausschließlich Informations- und Bildungszwecken. Entscheidungen zu Investments triffst du eigenverantwortlich; Risiken bis hin zum Totalverlust sind möglich. Es gelten Hausordnung und Ethik-Kodex des Clubs: respektvoller Umgang, keine aggressiven Vertriebsaktivitäten. Sprache: Deutsch und Englisch Format: Präsenz, begrenzte Plätze, Gästeliste mit Bestätigung Einlass: Nur mit bestätigter Anmeldung (Gästeliste) Dresscode: Smart Casual / Business Casual Mitbringen: Neugier, optional Smartphone / Wallet für Demo-Zwecke
 
 <a id="event-47d30c3c761f3720"></a>
 
@@ -23934,54 +23596,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-0c14a84eae11e08b"></a>
-
-## Loy Krathong with SuperteamTH
-
-- Record: `luma-evt-nRK3YhyDzarRRIo`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T09:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/h4t4dgwq>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-a324f0fefafd9684"></a>
-
-## Loy Krathong with SuperteamTH
-
-- Record: `luma-host-evt-evt-nRK3YhyDzarRRIo`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T09:00:00.000Z
-- Description: Missing
-- Original page: <https://luma.com/h4t4dgwq>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-de767d5453221013"></a>
-
-## Loy Krathong with SuperteamTH
-
-- Record: `w3v-loy-krathong-superteamth-26-11-24`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T09:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/h4t4dgwq>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-4f1043712c90b71f"></a>
-
-## Ethereum Meetup Tokyo Vol.27
-
-- Record: `luma-evt-BzjuGshelKBgWmV`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T10:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/z3zijxwg>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-b4c58fd6ec41a00c"></a>
 
 ## Toronto Blockchain Week 2026
@@ -34293,6 +33907,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-09359eb007d25752"></a>
+
+## Preuvas en UMusic Rooftop Casa Chicote🥂 Vistas a Sol.
+
+- Record: `luma-evt-ILT8Ktiht033wAH`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30T19:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/b3cn1m22>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-0e365af9c25bade1"></a>
 
 ## Open Bitcoin Q&A chat!
@@ -34902,6 +34528,18 @@ Can't wait to see you there!
 - Starts: 2027-01-08T01:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/dtw0xy77>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-f85e5e4393efeb68"></a>
+
+## Decision Models: Jev, Clef, NVIDIA Nemotron Decision & More - AI Build & Learn
+
+- Record: `mu-317938692`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-08T12:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/ai-builders-and-learners-seattle/events/317938692/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -36210,6 +35848,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-21
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com.au/e/metaverse-virtual-real-estate-masterclass-zurich-tickets-1921707702469>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-502c8d658ee6e269"></a>
+
+## Post Quantum Cryptography Learning Group: Kickoff
+
+- Record: `mu-317840819`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-21T09:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-seattle-chapter/events/317840819/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

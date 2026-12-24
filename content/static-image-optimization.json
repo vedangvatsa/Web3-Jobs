@@ -2885,10 +2885,6 @@
       "sha256": "032f3d8aeae7b61fda167b97930fb88d00312f4f18ed86efc2df829e4ab0189e",
       "status": "optimized"
     },
-    "/events/luma-crypto-i6is3zhdzd5sk4s-2bd3a7f5.webp": {
-      "sha256": "5613b33a4428dfe36afaca1a27446f501b4bd9acfadc7c07b43890be8f656626",
-      "status": "optimized"
-    },
     "/events/luma-crypto-i7aoclcb6isv6cn-63052410.webp": {
       "sha256": "75e06d725b86f3fda7ec84e365ec4d817e05ef399595d341a5b1b303789e8b0f",
       "status": "optimized"
@@ -2979,10 +2975,6 @@
     },
     "/events/luma-crypto-jkejhkim9eet4yg-89787150.webp": {
       "sha256": "2c051eaa3068eaba39c301df7cfb9452b51af3f3884a706158f1cb71d34449b1",
-      "status": "optimized"
-    },
-    "/events/luma-crypto-jlhfgglcjbxulzw-c6274f4a.webp": {
-      "sha256": "2db91428ac983b58397cdfd35e31e6831dccdb5d4e171740255ef659c557ea3d",
       "status": "optimized"
     },
     "/events/luma-crypto-jof1u5vns21279t-a3a2dbdb.webp": {
@@ -3091,10 +3083,6 @@
     },
     "/events/luma-crypto-luyqxtoabhtzjnk-5ec706a1.webp": {
       "sha256": "71853473d7641ed3d14f2926bebf659d66c9f9b1169085946b5930b275d930cc",
-      "status": "optimized"
-    },
-    "/events/luma-crypto-lvs2yenfzfndxpo-06c095d0.webp": {
-      "sha256": "b6ec28023456381bc63a8b0ff9953ab16c8927e6f45f12d829789332e656f15c",
       "status": "optimized"
     },
     "/events/luma-crypto-lxpznsa70snnqma-54f066a7.webp": {
@@ -3653,10 +3641,6 @@
       "sha256": "a8ad8f333e8b162a40b8e925c8654a64a4af54bb6d32facdde89c38c34decfd8",
       "status": "optimized"
     },
-    "/events/luma-crypto-xcccoa2sosw9tox-674d3db4.webp": {
-      "sha256": "96e811830d303519713c3c97f5ddba6c1ebeb06abca608f4b19f9ea79280fd15",
-      "status": "optimized"
-    },
     "/events/luma-crypto-xghppcd1pwphpun-6e20c485.webp": {
       "sha256": "750dc88298bbca119174ece67b1a75b6f8379fd3e6fe0291d0ff72e92c1b68f1",
       "status": "optimized"
@@ -4009,10 +3993,6 @@
       "sha256": "b6c7c2303141d247e586a04dcbccb800e489099dff2e44a35ae585c9f7adc730",
       "status": "optimized"
     },
-    "/events/luma-evt-bzjugshelkbgwmv-583ad4b2.webp": {
-      "sha256": "720845f927f2d748e7b58c4935e694dd9d12b42f369ee31332f00ab3e78424f4",
-      "status": "retained"
-    },
     "/events/luma-evt-c7z1dfqxe05t5lz-1cdea8b0.webp": {
       "sha256": "3686a6ed9d26c69d7e1ae03abba11f1c03accb715586ca6f7d71275f67446bb9",
       "status": "optimized"
@@ -4311,10 +4291,6 @@
     },
     "/events/luma-evt-n3qxvzsgeqafb4v-19e259da.webp": {
       "sha256": "4ebc80b197e460e8c10814ec7e9aac0834c4d3b498541519b2bf19f9ac26200d",
-      "status": "optimized"
-    },
-    "/events/luma-evt-nrk3yhydzarrrio-990adf56.webp": {
-      "sha256": "2958de8b0b943dc2c6a1ce730747e74e40b434408cae9f23bf08d59f74239f7d",
       "status": "optimized"
     },
     "/events/luma-evt-nrxhjdiwz0yksdt-17de8ba9.webp": {
@@ -4675,10 +4651,6 @@
     },
     "/events/luma-host-evt-evt-noftu0wntbspmpr-e15d0a06.webp": {
       "sha256": "167fe2eb039f49a89f8c6cad790d346200c18f97875b5b165fd0f9db66b770e5",
-      "status": "optimized"
-    },
-    "/events/luma-host-evt-evt-nrk3yhydzarrrio-dfad126e.webp": {
-      "sha256": "2958de8b0b943dc2c6a1ce730747e74e40b434408cae9f23bf08d59f74239f7d",
       "status": "optimized"
     },
     "/events/luma-host-evt-evt-odgqwd66nt3btrz-eb81cf6e.webp": {
@@ -6239,10 +6211,6 @@
     },
     "/events/w3v-longitude-abu-dhabi-26-12-10-eb2d9ace.webp": {
       "sha256": "c26bf7535b1322cff6a26a0aaed6b3b481325341ed8d946ab380c98e7e23238a",
-      "status": "retained"
-    },
-    "/events/w3v-loy-krathong-superteamth-26-11-24-2a4fdf53.webp": {
-      "sha256": "aa8c28fa813e709794b777ea86969408e513b4438d4fc35a3d9300ac071089bf",
       "status": "retained"
     },
     "/events/w3v-lugano-summit-27-04-28-bd2f01f3.webp": {
