@@ -12675,7 +12675,7 @@
     "sentAt": "2026-12-24T10:33:20.131Z"
   },
   "9d14f7e1-6cbd-4965-9285-478b43c6a122": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-24T16:35:01.812Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -12788,6 +12788,8 @@
       }
     ],
     "message": "- Ondo Finance is hiring <a href=\"https://hashtagweb3.com/cm18?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Chinese Community &amp; Content Manager</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/dt8?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Discover DRW Trading</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm948?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Manager, Wallet as a Service</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/do26?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">DevOps Engineer</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm813?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Designer, Prediction Markets</a>",
-    "slotKey": "2026-12-24:afternoon"
+    "slotKey": "2026-12-24:afternoon",
+    "messageId": 156864,
+    "sentAt": "2026-12-24T16:35:04.613Z"
   }
 }
