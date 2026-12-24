@@ -320212,7 +320212,39 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T22:15:30.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "articleSlug": "utexomainnet",
+      "draftProgress": {
+        "id": "0d81b696c24f903d89bf",
+        "day": "2026-12-24",
+        "articleSlug": "utexomainnet",
+        "note": "Read Bitcoin Magazine interview, Live Bitcoin News report, TokenPost report and Utexo mainnet docs; confirming slug and image before drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.livebitcoinnews.com/utexo-usdt-bitcoin-mainnet-issuance-rgb/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.tokenpost.com/news/technology/81576",
+            "outcome": "read"
+          },
+          {
+            "url": "https://docs.utexo.com/usdt-on-bitcoin/overview",
+            "outcome": "read"
+          },
+          {
+            "url": "https://docs.utexo.com/usdt-on-bitcoin/rgb-reference",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-24T03:59:03.613Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "2703f3332717a3fb51d7": {
       "source": "Decrypt",
