@@ -319552,9 +319552,9 @@
         "The Defiant"
       ],
       "id": "2765c3b90d64dd69f9dd",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T01:00:50.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "driftsuit",
@@ -319580,7 +319580,21 @@
         "updatedAt": "2026-12-24T03:21:52.435Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 21 denial and three certified questions plus USDC terms across CryptoSlate and TokenPost. The Defiant URL returned HTTP 403.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/regulation/81612",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:23:12.109Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "bd23dcc4f99a058c10c2": {
       "source": "Bitcoin Magazine",
@@ -625816,6 +625830,23 @@
           ],
           "reviewedAt": "2026-12-24T03:21:08.154Z",
           "articleSlug": "cryptolaw"
+        },
+        "2765c3b90d64dd69f9dd": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 21 denial and three certified questions plus USDC terms across CryptoSlate and TokenPost. The Defiant URL returned HTTP 403.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/regulation/81612",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:23:12.109Z",
+          "articleSlug": "driftsuit"
         }
       },
       "baselineSlugs": [
