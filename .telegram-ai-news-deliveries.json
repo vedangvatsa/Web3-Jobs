@@ -2625,7 +2625,7 @@
     "sentAt": "2026-12-24T10:34:03.997Z"
   },
   "47f7f382-afb5-424e-aa82-9e42c11df486": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-24T16:36:09.219Z",
     "stories": [
       {
@@ -2659,6 +2659,8 @@
         "originalTitle": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost"
       }
     ],
-    "slotKey": "2026-12-24:afternoon"
+    "slotKey": "2026-12-24:afternoon",
+    "messageId": 193701,
+    "sentAt": "2026-12-24T16:36:12.448Z"
   }
 }

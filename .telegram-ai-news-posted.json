@@ -200,6 +200,9 @@
   "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
   "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
   "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -602,6 +605,12 @@
   "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
   "Google open-sources GemJam toolkit for music AI agents",
   "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+  "Meta court filings show awareness of AI publisher impact",
+  "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "Palo Alto Networks acquires Terra Security for AI protection",
+  "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+  "Microsoft releases Agensh 1.5 open-source multi-agent harness",
+  "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -802,5 +811,8 @@
   "fp:approach|beat|benchmark|blu|exist|fortytwo|frontier|laser|learn|machin",
   "fp:agency|authority|call|capabl|caus|demonstration|enforc|federal|frontier|harm",
   "fp:automat|cod|context|fast|gemini|googl|helium|one|tailor|task",
-  "fp:audio|automat|bas|browser|capability|control|creativ|eight|gemjam|googl"
+  "fp:audio|automat|bas|browser|capability|control|creativ|eight|gemjam|googl",
+  "fp:acknowledg|answer|awareness|away|back|benefit|communication|content|court|direct",
+  "fp:acquir|aim|alto|automat|can|exploit|hack|network|organization|palo",
+  "fp:accuracy|achiev|agensh15|beat1|cod|coordinat|cost|harness|higher|lower"
 ]
