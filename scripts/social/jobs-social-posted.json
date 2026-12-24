@@ -343771,7 +343771,8 @@
       },
       "account": "channel:ai",
       "attemptId": "28900e14-86d4-4599-b9aa-5e3cfc3fd7f2",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa6bd50a8360523c4e7e0b6d685b48c3ecb3dbe7c"
     }
   ]
 }
