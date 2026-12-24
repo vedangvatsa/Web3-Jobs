@@ -320888,11 +320888,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "5e6fc04d93432c1f9dd0",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T11:05:30.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "price-chatter",
+      "note": "CoinDesk markets piece on bitcoin options hedges and price levels ahead of a 0.6 billion expiry; derivatives positioning and price commentary rather than a concrete event. Source returned HTTP 429 on direct access.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-24T04:03:14.159Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "ca38571f8c889fa395de": {
       "source": "Cointelegraph",
@@ -626776,6 +626786,18 @@
             }
           ],
           "reviewedAt": "2026-12-24T04:02:43.596Z"
+        },
+        "5e6fc04d93432c1f9dd0": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "CoinDesk markets piece on bitcoin options hedges and price levels ahead of a 0.6 billion expiry; derivatives positioning and price commentary rather than a concrete event. Source returned HTTP 429 on direct access.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-24T04:03:14.159Z"
         }
       },
       "baselineSlugs": [
