@@ -3623,7 +3623,7 @@
     "sentAt": "2026-12-24T10:35:17.613Z"
   },
   "fd79e736-17e5-4448-80cc-95e7ffc2e661": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-24T16:36:25.099Z",
     "stories": [
       {
@@ -3651,6 +3651,8 @@
         "originalTitle": "French working group sets 2030 goal for Paris as tokenized stock hub"
       }
     ],
-    "slotKey": "2026-12-24:afternoon"
+    "slotKey": "2026-12-24:afternoon",
+    "messageId": 156865,
+    "sentAt": "2026-12-24T16:36:34.061Z"
   }
 }

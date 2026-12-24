@@ -327,6 +327,9 @@
   "https://hashtagweb3.com/rigban?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cielo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/harkintrust?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/ethbench?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/evernode?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/paristoken?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -980,6 +983,12 @@
   "Cielo to shut down wallet tracker and trading platform by Dec. 31",
   "UAE-Backed Firm Donates World Liberty Stake to US Charity",
   "Emirati-backed firm gives 49% World Liberty stake to Harkin-run charitable trust",
+  "Ethereum Foundation releases AI coding agent benchmark",
+  "Ethereum Foundation releases EthBench benchmark for AI coding agents",
+  "Evernode to relaunch with new token following server hack",
+  "Evernode to shut down and relaunch with new token after host server hack",
+  "French Group Proposes Paris Tokenized Stock Hub by 2030",
+  "French working group sets 2030 goal for Paris as tokenized stock hub",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1307,5 +1316,8 @@
   "fp:action|allow|bridg|bullish|conversion|early2027|enforcement|equiniti|grant|program",
   "fp:activity|ban|bann|china|draft|equipment|extend|forbidden|hardwar|includ",
   "fp:2027|account|cielo|dec31|down|export|financ|january20|shut|track",
-  "fp:aryam|back|charitabl|charity|donat|emirati|financial|firm|former|gives49"
+  "fp:aryam|back|charitabl|charity|donat|emirati|financial|firm|former|gives49",
+  "fp:benchmark|client|cod|consensus|ethbench|evaluat|execution|foundation|handl|how",
+  "fp:asset|attack|compromis|digital|down|evernod|follow|hack|hacker|host",
+  "fp:advisory|by2030|develop|equity|european|french|goal|group|hub|panel"
 ]
