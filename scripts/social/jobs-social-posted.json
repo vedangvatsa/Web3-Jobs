@@ -342008,7 +342008,8 @@
       },
       "account": "channel:build",
       "attemptId": "24e17d88-65c2-46ae-9e21-0bfd389396f6",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf951cea40d3b4d148f10403840004ad0bc1a3a82"
     }
   ]
 }
