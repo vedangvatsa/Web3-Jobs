@@ -3027,5 +3027,36 @@
     "slotKey": "2026-12-24:afternoon",
     "messageId": 65918,
     "sentAt": "2026-12-24T16:36:26.989Z"
+  },
+  "65ce2b7e-d91a-4464-905d-b62e54dbde7a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-24T22:41:39.052Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Solana Draft Proposal Adds Validator Locations Onchain",
+        "summary": "The December 23 submission lets validators store physical coordinates, requiring future feature gates to activate.",
+        "link": "https://hashtagweb3.com/validatorlocation?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Solana proposal repo merges draft to register validator locations onchain"
+      },
+      {
+        "index": -1,
+        "headline": "Utexo issues zero-supply bridged USDT on Bitcoin mainnet",
+        "summary": "The RGB asset launched on December 23 with no initial supply and restricted minting.",
+        "link": "https://hashtagweb3.com/utexomainnet?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Utexo issues zero-supply USDT genesis on Bitcoin mainnet"
+      },
+      {
+        "index": -1,
+        "headline": "Ukraine Enacts Crypto Licensing and Tax Law",
+        "summary": "President Volodymyr Zelenskyy approved Law No. 5085-IX, establishing virtual asset regulations starting July 1, 2027.",
+        "link": "https://hashtagweb3.com/cryptolaw?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Zelenskyy signs Ukraine crypto tax and licensing law"
+      }
+    ],
+    "slotKey": "2026-12-24:evening"
   }
 }
