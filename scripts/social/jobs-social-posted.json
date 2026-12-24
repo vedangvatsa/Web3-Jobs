@@ -342397,6 +342397,54 @@
       "attemptId": "b69f345b-a47f-49d9-a371-40bebba1302c",
       "verification": "verified",
       "postId": "0xed29fba378751b2be152309db9a324634a20d893"
+    },
+    {
+      "slug": "an252",
+      "company": "Alliance DAO",
+      "title": "Portfolio Analyst",
+      "platform": "linkedin",
+      "postedAt": "2026-12-24T10:33:44.457Z",
+      "expectedText": "Alliance DAO is hiring Portfolio Analyst: https://hashtagweb3.com/an252/li",
+      "snapshot": {
+        "id": "81a36617ae1c",
+        "title": "Portfolio Analyst",
+        "company": "Alliance DAO",
+        "link": "https://alliance.breezy.hr/p/81a36617ae1c-portfolio-analyst",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Breezy.JobPosting.datePosted",
+        "source": "Breezy: Alliance DAO [alliance]",
+        "location": "New York, NY",
+        "isRemote": false,
+        "department": null,
+        "active": true,
+        "dateEvidence": {
+          "url": "https://alliance.breezy.hr/p/81a36617ae1c-portfolio-analyst",
+          "checkedAt": "2026-12-12T00:21:52.383Z",
+          "bodySha256": "0df937b62ccdd0c0c3161746007b2344c300cfce7ea7749818c984a005fd9ea0",
+          "provider": "breezy",
+          "datePosted": "2026-12-11"
+        },
+        "slug": "an252"
+      },
+      "payload": {
+        "text": "Alliance DAO is hiring Portfolio Analyst: https://hashtagweb3.com/an252/li",
+        "link": {
+          "url": "https://hashtagweb3.com/an252/li",
+          "title": "Portfolio Analyst at Alliance DAO | Hashtag Web3",
+          "description": "Join Alliance DAO as Portfolio Analyst. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/an252.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "ab533c28-7161-4940-9cc8-c2caeaf58b70",
+      "verification": "creating"
     }
   ]
 }
