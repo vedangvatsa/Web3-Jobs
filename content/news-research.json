@@ -319980,9 +319980,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "19983b6a3956b1878aeb",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T01:28:26.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "evernode",
@@ -320008,7 +320008,25 @@
         "updatedAt": "2026-12-24T03:42:08.253Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Evernode shutdown and relaunch announcement across Cointelegraph, Coinlive and TokenPost, including stolen key figures, registry hook payouts and the pre-attack snapshot plan. Audits and source links passed.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coinlive.com/news/evernode-to-shut-down-compromised-network-and-launch-new-token",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/technology/81618",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:50:44.395Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "373548a81192bac60a98": {
       "source": "The Defiant",
@@ -626332,6 +626350,27 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:41:06.560Z"
+        },
+        "19983b6a3956b1878aeb": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Evernode shutdown and relaunch announcement across Cointelegraph, Coinlive and TokenPost, including stolen key figures, registry hook payouts and the pre-attack snapshot plan. Audits and source links passed.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coinlive.com/news/evernode-to-shut-down-compromised-network-and-launch-new-token",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/technology/81618",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:50:44.395Z",
+          "articleSlug": "evernode"
         }
       },
       "baselineSlugs": [
