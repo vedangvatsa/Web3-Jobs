@@ -12673,5 +12673,121 @@
     "slotKey": "2026-12-24:morning",
     "messageId": 156856,
     "sentAt": "2026-12-24T10:33:20.131Z"
+  },
+  "9d14f7e1-6cbd-4965-9285-478b43c6a122": {
+    "status": "reserved",
+    "reservedAt": "2026-12-24T16:35:01.812Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "4528502009",
+          "title": "Chinese Community & Content Manager",
+          "company": "Ondo Finance",
+          "link": "https://job-boards.greenhouse.io/ondofinance/jobs/4528502009",
+          "date": "2026-12-01T08:27:50-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ondo Finance [ondofinance]",
+          "location": "APAC",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cm18"
+        },
+        "key": "4528502009",
+        "slug": "cm18",
+        "url": "https://hashtagweb3.com/cm18?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ondo Finance",
+        "title": "Chinese Community & Content Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8474234",
+          "title": "Discover DRW Trading",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8474234",
+          "date": "2026-12-14T09:34:30-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "Singapore",
+          "department": "Campus",
+          "active": true,
+          "dateVerified": true,
+          "slug": "dt8"
+        },
+        "key": "8474234",
+        "slug": "dt8",
+        "url": "https://hashtagweb3.com/dt8?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Discover DRW Trading"
+      },
+      {
+        "snapshot": {
+          "id": "8239897003",
+          "title": "(Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8239897003",
+          "date": "2026-12-21T03:14:23-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Singapore",
+          "department": "Product Management",
+          "active": true,
+          "slug": "pm948",
+          "dateVerified": true
+        },
+        "key": "8239897003",
+        "slug": "pm948",
+        "url": "https://hashtagweb3.com/pm948?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "(Senior) Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "48c6cabf-8e58-4226-a89b-38176f61d7e5",
+          "title": "DevOps Engineer (Security)",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/48c6cabf-8e58-4226-a89b-38176f61d7e5",
+          "date": "2026-12-17",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Hong Kong)",
+          "workplaceType": "hybrid",
+          "department": "Security",
+          "active": true,
+          "slug": "do26"
+        },
+        "key": "48c6cabf-8e58-4226-a89b-38176f61d7e5",
+        "slug": "do26",
+        "url": "https://hashtagweb3.com/do26?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "DevOps Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8333782",
+          "title": "Senior Product Designer, Prediction Markets",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8333782?t=gh_src=&gh_jid=8333782",
+          "date": "2026-12-17T13:20:42-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Menlo Park, CA; New York, NY",
+          "department": "Brokerage Design",
+          "active": true,
+          "salary": "$166k – $195k/yr",
+          "dateVerified": true,
+          "slug": "pm813"
+        },
+        "key": "8333782",
+        "slug": "pm813",
+        "url": "https://hashtagweb3.com/pm813?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Senior Product Designer"
+      }
+    ],
+    "message": "- Ondo Finance is hiring <a href=\"https://hashtagweb3.com/cm18?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Chinese Community &amp; Content Manager</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/dt8?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Discover DRW Trading</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm948?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Manager, Wallet as a Service</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/do26?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">DevOps Engineer</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm813?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Designer, Prediction Markets</a>",
+    "slotKey": "2026-12-24:afternoon"
   }
 }
