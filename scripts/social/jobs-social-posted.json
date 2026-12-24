@@ -343061,7 +343061,8 @@
       },
       "account": "channel:product",
       "attemptId": "c08c5bb0-d495-4a08-b557-9b6d3ee6cacb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe784c2f6b9a5fc93024e3ccb1014a9f78891ea0a"
     }
   ]
 }
