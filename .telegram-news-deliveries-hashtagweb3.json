@@ -3654,5 +3654,36 @@
     "slotKey": "2026-12-24:afternoon",
     "messageId": 156865,
     "sentAt": "2026-12-24T16:36:34.061Z"
+  },
+  "b99f04d4-ee9e-4cde-8ea8-23e57cb1c521": {
+    "status": "reserved",
+    "reservedAt": "2026-12-24T22:40:45.735Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Ethereum Core Developers Choose PQ Orbit for Izar Upgrade",
+        "summary": "The draft post-quantum proposal limits network finality voting rights to large validators.",
+        "link": "https://hashtagweb3.com/izar?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum Developers Schedule PQ Orbit as Izar Headline Feature"
+      },
+      {
+        "index": -1,
+        "headline": "Australia, Switzerland, and Japan Limit Holiday Online Services",
+        "summary": "Government agencies are pausing digital portals due to AI-assisted cyber threats and reduced holiday staffing levels.",
+        "link": "https://hashtagweb3.com/holidaylockdown?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Governments restrict online services over holidays, citing AI hacking risk"
+      },
+      {
+        "index": -1,
+        "headline": "Singapore police and Tether recover $3.84 million in stolen funds",
+        "summary": "Authorities traced the assets across multiple wallets to retrieve 96% of the victim's losses within six hours.",
+        "link": "https://hashtagweb3.com/tetherrecover?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Singapore police and Tether recover $3.84 million in stolen crypto within six hours"
+      }
+    ],
+    "slotKey": "2026-12-24:evening"
   }
 }
