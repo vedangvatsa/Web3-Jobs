@@ -342182,6 +342182,48 @@
       "attemptId": "89cea09f-e622-48e8-aa02-eff10fba940b",
       "verification": "verified",
       "postId": "0x779bfcf23226eae791f34875f743c5c92c351664"
+    },
+    {
+      "slug": "an252",
+      "company": "Alliance DAO",
+      "title": "Portfolio Analyst",
+      "platform": "farcaster",
+      "postedAt": "2026-12-24T10:33:44.457Z",
+      "expectedText": "Alliance DAO is hiring Portfolio Analyst\n\nhttps://hashtagweb3.com/an252/fc",
+      "snapshot": {
+        "id": "81a36617ae1c",
+        "title": "Portfolio Analyst",
+        "company": "Alliance DAO",
+        "link": "https://alliance.breezy.hr/p/81a36617ae1c-portfolio-analyst",
+        "date": "2026-12-11",
+        "dateVerified": true,
+        "dateSource": "Breezy.JobPosting.datePosted",
+        "source": "Breezy: Alliance DAO [alliance]",
+        "location": "New York, NY",
+        "isRemote": false,
+        "department": null,
+        "active": true,
+        "dateEvidence": {
+          "url": "https://alliance.breezy.hr/p/81a36617ae1c-portfolio-analyst",
+          "checkedAt": "2026-12-12T00:21:52.383Z",
+          "bodySha256": "0df937b62ccdd0c0c3161746007b2344c300cfce7ea7749818c984a005fd9ea0",
+          "provider": "breezy",
+          "datePosted": "2026-12-11"
+        },
+        "slug": "an252"
+      },
+      "payload": {
+        "text": "Alliance DAO is hiring Portfolio Analyst\n\nhttps://hashtagweb3.com/an252/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/an252/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "3edf33d0-ccaf-4886-b298-5d61a3e2bc72",
+      "verification": "creating"
     }
   ]
 }
