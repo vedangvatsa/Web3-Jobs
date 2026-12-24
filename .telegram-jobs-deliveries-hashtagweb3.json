@@ -12791,5 +12791,124 @@
     "slotKey": "2026-12-24:afternoon",
     "messageId": 156864,
     "sentAt": "2026-12-24T16:35:04.613Z"
+  },
+  "f992b7df-8a78-45be-a147-2841a5ea5e06": {
+    "status": "reserved",
+    "reservedAt": "2026-12-24T22:39:50.144Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5499748008",
+          "title": "Product Partnerships Manager",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5499748008?gh_jid=5499748008",
+          "date": "2026-12-02T19:05:03-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Bay Area, CA, United States of America",
+          "department": "20244 S&M - Marketing - Square Partnerships",
+          "active": true,
+          "salary": "$198k – $297k/yr",
+          "dateVerified": true,
+          "slug": "pm502"
+        },
+        "key": "5499748008",
+        "slug": "pm502",
+        "url": "https://hashtagweb3.com/pm502?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Product Partnerships Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8476452",
+          "title": "Tech Lead - C++",
+          "company": "Flow Traders",
+          "link": "https://job-boards.greenhouse.io/flowtraders/jobs/8476452",
+          "date": "2026-12-11T09:45:50-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Flow Traders [flowtraders]",
+          "location": "London, England, United Kingdom",
+          "department": "Product Development",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tc3"
+        },
+        "key": "8476452",
+        "slug": "tc3",
+        "url": "https://hashtagweb3.com/tc3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Flow Traders",
+        "title": "Tech Lead"
+      },
+      {
+        "snapshot": {
+          "id": "3b776b36-2184-4cd8-a7b4-fa7d61cba7cf",
+          "title": "Security Operations Manager",
+          "company": "Coins.ph",
+          "link": "https://jobs.lever.co/coins/3b776b36-2184-4cd8-a7b4-fa7d61cba7cf",
+          "date": "2026-12-01",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Coins.ph [coins]",
+          "location": "Hybrid (Taguig City, Metro Manila, Philippines)",
+          "workplaceType": "hybrid",
+          "department": "Security",
+          "active": true,
+          "slug": "sec144"
+        },
+        "key": "3b776b36-2184-4cd8-a7b4-fa7d61cba7cf",
+        "slug": "sec144",
+        "url": "https://hashtagweb3.com/sec144?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Coins.ph",
+        "title": "Security Operations Manager"
+      },
+      {
+        "snapshot": {
+          "id": "01d75a3c-8456-4013-b827-f5df9a317c36",
+          "title": "Blockchain Investigator, Financial Crimes, US",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/01d75a3c-8456-4013-b827-f5df9a317c36",
+          "date": "2026-12-08",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Chicago,IL)",
+          "workplaceType": "hybrid",
+          "department": "Compliance",
+          "salary": "USD 100,000 - USD 165,000 per year",
+          "active": true,
+          "slug": "bifc4"
+        },
+        "key": "01d75a3c-8456-4013-b827-f5df9a317c36",
+        "slug": "bifc4",
+        "url": "https://hashtagweb3.com/bifc4?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Blockchain Investigator"
+      },
+      {
+        "snapshot": {
+          "id": "8222011003",
+          "title": "Senior Brand Designer (Contract)",
+          "company": "Public",
+          "link": "https://job-boards.greenhouse.io/public/jobs/8222011003",
+          "date": "2026-12-02T01:58:51-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Public [public]",
+          "location": "New York, NY",
+          "department": "Marketing",
+          "active": true,
+          "salary": "$95 – $135/hr",
+          "dateVerified": true,
+          "slug": "des27"
+        },
+        "key": "8222011003",
+        "slug": "des27",
+        "url": "https://hashtagweb3.com/des27?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Public",
+        "title": "Senior Brand Designer"
+      }
+    ],
+    "message": "- Block is hiring <a href=\"https://hashtagweb3.com/pm502?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Partnerships Manager</a>\n- Flow Traders is hiring <a href=\"https://hashtagweb3.com/tc3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Tech Lead</a>\n- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/sec144?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security Operations Manager</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/bifc4?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Blockchain Investigator, Financial Crimes, US</a>\n- Public is hiring <a href=\"https://hashtagweb3.com/des27?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Brand Designer</a>",
+    "slotKey": "2026-12-24:evening"
   }
 }
