@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-24T02:58:53.589Z",
+  "generatedAt": "2026-12-24T10:33:27.581Z",
   "items": [
+    {
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 24 Dec 2026 09:08:08 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+      "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+      "pubDate": "Thu, 24 Dec 2026 07:41:12 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+      "pubDate": "Thu, 24 Dec 2026 06:12:18 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+      "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+      "pubDate": "Thu, 24 Dec 2026 05:59:43 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis’s assumptions, disproportionately affect...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+      "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+      "pubDate": "Thu, 24 Dec 2026 05:28:15 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 30...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 24 Dec 2026 04:27:05 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 24 Dec 2026 02:53:07 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Tether froze more than $3.7 billion in illicit assets this year.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
       "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -18,14 +74,6 @@
       "source": "The Block"
     },
     {
-      "title": "Uniswap (UNI) Achieves $690 Billion in 2026 Trading Volume, Expands Market Leadership",
-      "link": "https://blockchain.news/news/uniswap-2026-trading-volume-market-leadership",
-      "pubDate": "Wed, 23 Dec 2026 21:20:26 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Uniswap (UNI)'s trading volume reached $690 billion in 2026, solidifying its dominance in decentralized finance with growth in stablecoins, tokenized ...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
       "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
       "pubDate": "Wed, 23 Dec 2026 21:12:47 +0000",
@@ -40,14 +88,6 @@
       "creator": "Agent",
       "contentSnippet": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Glassnode's Strategy Watch #11 Highlights Record Crypto Outflows",
-      "link": "https://blockchain.news/news/glassnode-strategy-watch-11-december-2026",
-      "pubDate": "Wed, 23 Dec 2026 20:48:40 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Glassnode's Strategy Watch #11 reveals record outflows in bitcoin and ether ETFs, alongside insights into fund performance and institutional trends. (...",
-      "source": "Blockchain.News"
     },
     {
       "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
@@ -82,14 +122,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Hamilton Lane's Tokenized Feeder Fund HLSCOPE Launches on Injective (INJ)",
-      "link": "https://blockchain.news/news/hamilton-lane-hlscope-launches-on-injective",
-      "pubDate": "Wed, 23 Dec 2026 17:58:16 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Hamilton Lane's $1.1T private markets firm launches HLSCOPE, a tokenized feeder fund, on Injective (INJ) for onchain trading and lending. (Read More)",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
       "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 23 Dec 2026 17:40:18 +0000",
@@ -114,14 +146,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Binance Expands to U.S. Stocks and ETFs with Stablecoin Settlement",
-      "link": "https://blockchain.news/news/binance-us-stocks-etfs-stablecoin-settlement",
-      "pubDate": "Wed, 23 Dec 2026 15:35:01 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Binance now offers over 7,000 U.S. stocks and ETFs alongside crypto, settling trades in stablecoins to enhance global financial access. (Read More)",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
       "pubDate": "Wed, 23 Dec 2026 14:55:49 +0000",
@@ -144,14 +168,6 @@
       "creator": "Tyler Warner",
       "contentSnippet": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
       "source": "Decrypt"
-    },
-    {
-      "title": "Ethereum Foundation Launches EthBench to Evaluate AI Understanding of Ethereum",
-      "link": "https://blockchain.news/news/ethereum-foundation-ethbench-ai-benchmark",
-      "pubDate": "Wed, 23 Dec 2026 12:57:39 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "EthBench, a new research benchmark from the Ethereum Foundation, measures AI systems' ability to implement Ethereum protocol specifications in clients...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
@@ -208,14 +224,6 @@
       "creator": "Yohan Yun",
       "contentSnippet": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "WorkX AI Assistant Balances Privacy, Cost, and Performance",
-      "link": "https://blockchain.news/news/workx-ai-privacy-cost-performance",
-      "pubDate": "Wed, 23 Dec 2026 10:35:41 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "WorkX integrates on-device and cloud inference to reduce costs by 38% and cloud token usage by 42%, while maintaining task performance. (Read More)",
-      "source": "Blockchain.News"
     },
     {
       "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
@@ -370,14 +378,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-      "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-      "pubDate": "Tue, 22 Dec 2026 12:23:21 +0000",
-      "creator": "Krisztian Sandor",
-      "contentSnippet": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to ma...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
       "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 22 Dec 2026 12:21:50 +0000",
@@ -394,36 +394,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 11:40:44 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Eclipse announces wind-down 2 years after mainnet launch",
-      "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 10:53:12 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
       "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
       "pubDate": "Tue, 22 Dec 2026 10:05:07 +0000",
       "creator": "Agent",
       "contentSnippet": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
-      "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
-      "pubDate": "Tue, 22 Dec 2026 09:32:09 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine us...",
-      "source": "Coindesk"
     },
     {
       "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
@@ -466,14 +442,6 @@
       "source": "The Block"
     },
     {
-      "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
-      "link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
-      "pubDate": "Mon, 21 Dec 2026 14:00:00 +0000",
-      "creator": "Yogita Khatri",
-      "contentSnippet": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
-      "source": "The Block"
-    },
-    {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
       "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
       "pubDate": "Mon, 21 Dec 2026 13:35:36 +0000",
@@ -495,6 +463,14 @@
       "pubDate": "Mon, 21 Dec 2026 12:48:18 +0000",
       "creator": "Agent",
       "contentSnippet": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+      "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+      "pubDate": "Mon, 21 Dec 2026 10:37:09 +0000",
+      "creator": "Agent",
+      "contentSnippet": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
       "source": "Decrypt"
     },
     {
