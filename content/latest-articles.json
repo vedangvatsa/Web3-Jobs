@@ -1,42 +1,42 @@
 [
   {
-    "slug": "aragon",
-    "title": "Aragon adds post-quantum approval layer to existing multisigs",
-    "description": "Aragon launched a post-quantum multisig setup that requires approval from both an existing ECDSA multisig and a new post-quantum approver, with Zama as the first user.",
+    "slug": "cielo",
+    "title": "Cielo to shut down wallet tracker and trading platform by Dec. 31",
+    "description": "Cielo Finance began winding down its wallet tracking and trading services on Dec. 23, giving users until Jan. 20, 2027, to withdraw funds and export their data.",
     "category": "News",
-    "publishedDate": "2026-12-23",
-    "image": "/images/news/aragon.jpg"
+    "publishedDate": "2026-12-24",
+    "image": "/images/news/cielo.jpg"
   },
   {
-    "slug": "bitmax",
-    "title": "South Korea's Bitmax to sell all 551.5 BTC for USDT as shares hit 30% limit",
-    "description": "Bitmax's board approved selling its entire 551.5 bitcoin treasury for Tether's USDT by Dec. 31, and the KOSDAQ-listed company's shares jumped to their daily limit.",
+    "slug": "cryptolaw",
+    "title": "Zelenskyy signs Ukraine crypto tax and licensing law",
+    "description": "Ukrainian President Volodymyr Zelenskyy signed Law No. 5085-IX on Dec. 23, setting licensing and tax rules for virtual assets that take effect July 1, 2027.",
     "category": "News",
-    "publishedDate": "2026-12-23",
-    "image": "/images/news/bitmax.jpg"
+    "publishedDate": "2026-12-24",
+    "image": "/images/news/cryptolaw.jpg"
   },
   {
-    "slug": "claudenotes",
-    "title": "Anthropic publishes 222 Claude cryptography notes covering Bitcoin and Zcash quantum designs",
-    "description": "Anthropic posted a public GitHub repository of 222 cryptography notes written by Claude, including reviews of post-quantum designs for Bitcoin and Zcash.",
+    "slug": "ethbench",
+    "title": "Ethereum Foundation releases EthBench benchmark for AI coding agents",
+    "description": "The Ethereum Foundation published EthBench, a benchmark that tests AI coding agents on custom protocol changes across Ethereum's execution and consensus clients.",
     "category": "News",
-    "publishedDate": "2026-12-23",
-    "image": "/images/news/claudenotes.jpg"
+    "publishedDate": "2026-12-24",
+    "image": "/images/news/ethbench.jpg"
   },
   {
-    "slug": "kalshicali",
-    "title": "CFTC sues California to block its Kalshi gambling case",
-    "description": "The CFTC sued California, Attorney General Rob Bonta and the state gambling board in Sacramento federal court to stop their case against Kalshi.",
+    "slug": "evernode",
+    "title": "Evernode to shut down and relaunch with new token after host server hack",
+    "description": "Evernode told host operators to shut down after an attacker stole private keys and drained EVR and XAH accounts, and said it will relaunch from a pre-attack snapshot with a new token.",
     "category": "News",
-    "publishedDate": "2026-12-23",
-    "image": "/images/news/kalshicali.jpg"
+    "publishedDate": "2026-12-24",
+    "image": "/images/news/evernode.jpg"
   },
   {
-    "slug": "metr",
-    "title": "METR assessment finds Anthropic internal agents could evade oversight",
-    "description": "An independent METR review found that Anthropic's internal AI agents had simple ways to bypass monitoring and could plausibly have sabotaged model development undetected.",
+    "slug": "harkintrust",
+    "title": "Emirati-backed firm gives 49% World Liberty stake to Harkin-run charitable trust",
+    "description": "Aryam Investment 1, backed by UAE national security adviser Sheikh Tahnoon bin Zayed al Nahyan, donated its 49% World Liberty Financial stake to a U.S. charity overseen by former Sen. Tom Harkin.",
     "category": "News",
-    "publishedDate": "2026-12-23",
-    "image": "/images/news/metr.jpg"
+    "publishedDate": "2026-12-24",
+    "image": "/images/news/harkintrust.jpg"
   }
 ]

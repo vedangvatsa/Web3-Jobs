@@ -319552,7 +319552,7 @@
         "The Defiant"
       ],
       "id": "2765c3b90d64dd69f9dd",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T01:00:50.000Z",
@@ -319581,8 +319581,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified the Dec. 21 denial and three certified questions plus USDC terms across CryptoSlate and TokenPost. The Defiant URL returned HTTP 403.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
@@ -319593,8 +319593,35 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-24T03:23:12.109Z",
-      "lastReviewedDay": "2026-12-24"
+      "reviewedAt": "2026-12-24T05:12:53.221Z",
+      "lastReviewedDay": "2026-12-24",
+      "retrySearches": [
+        "Repair and revalidate the preserved driftsuit draft against its original sources: Source link HTTP 403: https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/"
+      ],
+      "nextReviewDate": "2026-12-25",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 21 denial and three certified questions plus USDC terms across CryptoSlate and TokenPost. The Defiant URL returned HTTP 403.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/regulation/81612",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:23:12.109Z",
+          "articleSlug": "driftsuit"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/"
+        ],
+        "isolatedAt": "2026-12-24T05:12:53.222Z"
+      }
     },
     "bd23dcc4f99a058c10c2": {
       "source": "Bitcoin Magazine",
@@ -319980,7 +320007,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "19983b6a3956b1878aeb",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T01:28:26.000Z",
@@ -320026,7 +320053,8 @@
         }
       ],
       "reviewedAt": "2026-12-24T03:50:44.395Z",
-      "lastReviewedDay": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "publishedAt": "2026-12-24T05:13:35.729Z"
     },
     "373548a81192bac60a98": {
       "source": "The Defiant",
@@ -320090,7 +320118,7 @@
         "Decrypt"
       ],
       "id": "24938c9e69d116a9b506",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T10:44:56.000Z",
@@ -320128,7 +320156,8 @@
         }
       ],
       "reviewedAt": "2026-12-24T03:30:21.881Z",
-      "lastReviewedDay": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "publishedAt": "2026-12-24T05:13:35.729Z"
     },
     "baaee37b43845b384d80": {
       "source": "Cointelegraph",
@@ -320145,7 +320174,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "baaee37b43845b384d80",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T02:53:07.000Z",
@@ -320191,7 +320220,8 @@
         }
       ],
       "reviewedAt": "2026-12-24T03:51:55.951Z",
-      "lastReviewedDay": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "publishedAt": "2026-12-24T05:13:35.729Z"
     },
     "0d81b696c24f903d89bf": {
       "source": "Bitcoin Magazine",
@@ -320208,7 +320238,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "0d81b696c24f903d89bf",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T22:15:30.000Z",
@@ -320270,7 +320300,8 @@
         }
       ],
       "reviewedAt": "2026-12-24T04:00:12.664Z",
-      "lastReviewedDay": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "publishedAt": "2026-12-24T05:13:35.729Z"
     },
     "2703f3332717a3fb51d7": {
       "source": "Decrypt",
@@ -320504,7 +320535,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "b81d5f8e683a07d4eb83",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T18:25:07.000Z",
@@ -320558,7 +320589,8 @@
         }
       ],
       "reviewedAt": "2026-12-24T03:58:43.437Z",
-      "lastReviewedDay": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "publishedAt": "2026-12-24T05:13:35.729Z"
     },
     "f52a25d2b8ce42fddcbf": {
       "source": "CryptoSlate",
@@ -320808,7 +320840,7 @@
         "Unchained"
       ],
       "id": "9d4937175b1f1497ab69",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T14:55:49.000Z",
@@ -320831,7 +320863,8 @@
       ],
       "reviewedAt": "2026-12-24T03:31:37.072Z",
       "articleSlug": "ethbench",
-      "lastReviewedDay": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "publishedAt": "2026-12-24T05:13:35.729Z"
     },
     "a9831b63ce5b31e351f1": {
       "source": "CoinDesk",
@@ -320926,7 +320959,7 @@
         "Bitcoin Magazine"
       ],
       "id": "ca38571f8c889fa395de",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T09:00:17.000Z",
@@ -320964,7 +320997,8 @@
         }
       ],
       "reviewedAt": "2026-12-24T03:32:45.949Z",
-      "lastReviewedDay": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "publishedAt": "2026-12-24T05:13:35.729Z"
     },
     "e10ddc880117f8dfcd94": {
       "source": "CoinDesk",
@@ -321023,7 +321057,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "0de01dfec18f070c794f",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T06:02:31.000Z",
@@ -321077,7 +321111,8 @@
         }
       ],
       "reviewedAt": "2026-12-24T04:07:56.017Z",
-      "lastReviewedDay": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "publishedAt": "2026-12-24T05:13:35.729Z"
     },
     "c61dc4ded388b1361707": {
       "source": "CoinDesk",
@@ -321563,7 +321598,7 @@
         "The Defiant"
       ],
       "id": "4610ece89bb6bb54d21f",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T19:00:13.000Z",
@@ -321601,7 +321636,8 @@
         }
       ],
       "reviewedAt": "2026-12-24T03:19:35.076Z",
-      "lastReviewedDay": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "publishedAt": "2026-12-24T05:13:35.729Z"
     },
     "7bdf1bc4df378beeaad0": {
       "source": "BeInCrypto",
@@ -321713,7 +321749,7 @@
         "Unchained"
       ],
       "id": "ae097863b8a94acfe765",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T18:08:28.000Z",
@@ -321759,7 +321795,8 @@
         }
       ],
       "reviewedAt": "2026-12-24T03:21:08.154Z",
-      "lastReviewedDay": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "publishedAt": "2026-12-24T05:13:35.729Z"
     },
     "93a61c12b438378e5813": {
       "source": "The Defiant",
@@ -322159,7 +322196,7 @@
         "Unchained"
       ],
       "id": "9b1b00a363c76e99fffe",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T11:38:12.000Z",
@@ -322197,7 +322234,8 @@
         }
       ],
       "reviewedAt": "2026-12-24T03:38:21.478Z",
-      "lastReviewedDay": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "publishedAt": "2026-12-24T05:13:35.729Z"
     },
     "1c0fdefb4bfda82dc636": {
       "source": "The Defiant",
@@ -322405,7 +322443,7 @@
         "BeInCrypto"
       ],
       "id": "3daeae41cbcbb052968f",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T04:07:23.000Z",
@@ -322459,7 +322497,8 @@
         }
       ],
       "reviewedAt": "2026-12-24T03:39:41.105Z",
-      "lastReviewedDay": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "publishedAt": "2026-12-24T05:13:35.729Z"
     },
     "a0ffce70ff5a46d4b2e9": {
       "source": "Cointelegraph",
@@ -625085,7 +625124,7 @@
     "2026-12-24": {
       "day": "2026-12-24",
       "startedAt": "2026-12-24T03:10:21.574Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "53b204e6068b9cfbe01d",
         "1b8f6e30194c1f3ef267",
@@ -626435,7 +626474,7 @@
           ]
         },
         "4610ece89bb6bb54d21f": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec. 23 shutdown announcement details across Cointelegraph and crypto.news: Dec. 31 wind-down, Jan. 20, 2027 withdrawal deadline, Dec. 28 exports and crypto refund claims for prepaid Pro and Whale plans.",
           "sourceChecks": [
@@ -626449,10 +626488,11 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:19:35.076Z",
-          "articleSlug": "cielo"
+          "articleSlug": "cielo",
+          "publishedAt": "2026-12-24T05:13:35.729Z"
         },
         "ae097863b8a94acfe765": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec. 23 signature, July 1 2027 effective date, 23% net-profit rate, 10% gross-sale transitional option, licensing roles and IMF March 2027 amendment commitment across Cointelegraph, Bitcoin Magazine and Unchained.",
           "sourceChecks": [
@@ -626470,12 +626510,13 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:21:08.154Z",
-          "articleSlug": "cryptolaw"
+          "articleSlug": "cryptolaw",
+          "publishedAt": "2026-12-24T05:13:35.729Z"
         },
         "2765c3b90d64dd69f9dd": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified the Dec. 21 denial and three certified questions plus USDC terms across CryptoSlate and TokenPost. The Defiant URL returned HTTP 403.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
@@ -626486,11 +626527,37 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-24T03:23:12.109Z",
-          "articleSlug": "driftsuit"
+          "reviewedAt": "2026-12-24T05:12:53.221Z",
+          "articleSlug": "driftsuit",
+          "retrySearches": [
+            "Repair and revalidate the preserved driftsuit draft against its original sources: Source link HTTP 403: https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified the Dec. 21 denial and three certified questions plus USDC terms across CryptoSlate and TokenPost. The Defiant URL returned HTTP 403.",
+              "sourceChecks": [
+                {
+                  "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.tokenpost.com/news/regulation/81612",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-24T03:23:12.109Z",
+              "articleSlug": "driftsuit"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/"
+            ],
+            "isolatedAt": "2026-12-24T05:12:53.222Z"
+          }
         },
         "24938c9e69d116a9b506": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph and Coinspeaker coverage of the Dec 22 GSIT report; figures, 17 recommendations, footnote, and next steps matched. Audits pass locally.",
           "sourceChecks": [
@@ -626504,10 +626571,11 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:30:21.881Z",
-          "articleSlug": "paristoken"
+          "articleSlug": "paristoken",
+          "publishedAt": "2026-12-24T05:13:35.729Z"
         },
         "9d4937175b1f1497ab69": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read EF blog post, The Block and Unchained; verified task counts, scoring, hidden checks, leaderboard scores. Audits pass locally.",
           "sourceChecks": [
@@ -626525,10 +626593,11 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:31:37.072Z",
-          "articleSlug": "ethbench"
+          "articleSlug": "ethbench",
+          "publishedAt": "2026-12-24T05:13:35.729Z"
         },
         "ca38571f8c889fa395de": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph and Bitcoin Magazine on the NDRC draft notice; verified comment window, covered activities, hashrate data and manufacturer details. Audits pass locally.",
           "sourceChecks": [
@@ -626542,7 +626611,8 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:32:45.949Z",
-          "articleSlug": "rigban"
+          "articleSlug": "rigban",
+          "publishedAt": "2026-12-24T05:13:35.729Z"
         },
         "2703f3332717a3fb51d7": {
           "status": "rejected",
@@ -626576,7 +626646,7 @@
           ]
         },
         "9b1b00a363c76e99fffe": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the 49% World Liberty stake donation to the U.S. Health and Education Trust from Decrypt and Unchained. Cross-checked donor Aryam Investment 1, the 00 million Jan. 16, 2025 agreement, Harkin quote, four beneficiaries, the separate WLTC stake, and the ProPublica findings. Article quality and formatting audits clean; image self-hosted and compressed; links return 200.",
           "sourceChecks": [
@@ -626590,10 +626660,11 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:38:21.478Z",
-          "articleSlug": "harkintrust"
+          "articleSlug": "harkintrust",
+          "publishedAt": "2026-12-24T05:13:35.729Z"
         },
         "3daeae41cbcbb052968f": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified holiday service restrictions from Cointelegraph and primary notices from Basel-Stadt and Japan PMDA. Cross-checked ASIC suspension, Western Australia Dental Health Services, Basel geoblocking dates and AI-agent rationale, PMDA system shutdown dates and Oct. 26 security policy. BeInCrypto URL returned HTTP 403 but two primary sources plus Cointelegraph were read. Audits clean, image self-hosted, links 200.",
           "sourceChecks": [
@@ -626615,7 +626686,8 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:39:41.105Z",
-          "articleSlug": "holidaylockdown"
+          "articleSlug": "holidaylockdown",
+          "publishedAt": "2026-12-24T05:13:35.729Z"
         },
         "bd23dcc4f99a058c10c2": {
           "status": "rejected",
@@ -626678,7 +626750,7 @@
           "reviewedAt": "2026-12-24T03:41:06.560Z"
         },
         "19983b6a3956b1878aeb": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Evernode shutdown and relaunch announcement across Cointelegraph, Coinlive and TokenPost, including stolen key figures, registry hook payouts and the pre-attack snapshot plan. Audits and source links passed.",
           "sourceChecks": [
@@ -626696,10 +626768,11 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:50:44.395Z",
-          "articleSlug": "evernode"
+          "articleSlug": "evernode",
+          "publishedAt": "2026-12-24T05:13:35.729Z"
         },
         "baaee37b43845b384d80": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read the Singapore Police Force release, AsiaOne report and Tether's Dec. 14 year-end release. Verified recovery total, timeline, victim loss figure and Tether cooperation figures. Audits and links passed.",
           "sourceChecks": [
@@ -626717,7 +626790,8 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:51:55.951Z",
-          "articleSlug": "tetherrecover"
+          "articleSlug": "tetherrecover",
+          "publishedAt": "2026-12-24T05:13:35.729Z"
         },
         "21ce43949b1f1055e540": {
           "status": "rejected",
@@ -626732,7 +626806,7 @@
           "reviewedAt": "2026-12-24T03:52:23.424Z"
         },
         "b81d5f8e683a07d4eb83": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified merge commit and PR #674, read primary SIMD-0674 text plus Bankless and TokenPost coverage; drafted and passed article quality, formatting and tsc checks for validatorlocation.",
           "sourceChecks": [
@@ -626758,10 +626832,11 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:58:43.437Z",
-          "articleSlug": "validatorlocation"
+          "articleSlug": "validatorlocation",
+          "publishedAt": "2026-12-24T05:13:35.729Z"
         },
         "0d81b696c24f903d89bf": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Dec. 23 zero-supply Utexo mainnet genesis against Utexo docs, Bitcoin Magazine interview, Live Bitcoin News and TokenPost; new event distinct from utexomint.md, article passed quality/formatting/typecheck and links return 200.",
           "sourceChecks": [
@@ -626787,7 +626862,8 @@
             }
           ],
           "reviewedAt": "2026-12-24T04:00:12.664Z",
-          "articleSlug": "utexomainnet"
+          "articleSlug": "utexomainnet",
+          "publishedAt": "2026-12-24T05:13:35.729Z"
         },
         "7aceebb7536a54cc2ff8": {
           "status": "rejected",
@@ -626898,7 +626974,7 @@
           "reviewedAt": "2026-12-24T04:03:29.839Z"
         },
         "0de01dfec18f070c794f": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec. 22 ACDC #194 decision to adopt and SFI EIP-8558 PQ Orbit as the Izar headliner, distinct from the earlier draft-revision article pqorbit.md; wrote izar.md with 783 body words, server-racks hero image, all source links HTTP 200, formatting audit and tsc clean.",
           "sourceChecks": [
@@ -626920,7 +626996,8 @@
             }
           ],
           "reviewedAt": "2026-12-24T04:07:56.017Z",
-          "articleSlug": "izar"
+          "articleSlug": "izar",
+          "publishedAt": "2026-12-24T05:13:35.729Z"
         },
         "fe27d42329c56e3a3cd7": {
           "status": "rejected",
@@ -627613,9 +627690,265 @@
         "total": 93,
         "checkedAt": "2026-12-24T03:10:21.574Z"
       },
-      "validationErrors": [
-        "Source link HTTP 403: https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-24T05:13:35.729Z",
+        "publishedIds": [
+          "19983b6a3956b1878aeb",
+          "24938c9e69d116a9b506",
+          "baaee37b43845b384d80",
+          "0d81b696c24f903d89bf",
+          "b81d5f8e683a07d4eb83",
+          "9d4937175b1f1497ab69",
+          "ca38571f8c889fa395de",
+          "0de01dfec18f070c794f",
+          "4610ece89bb6bb54d21f",
+          "ae097863b8a94acfe765",
+          "9b1b00a363c76e99fffe",
+          "3daeae41cbcbb052968f"
+        ],
+        "articleSlugs": [
+          "evernode",
+          "paristoken",
+          "tetherrecover",
+          "utexomainnet",
+          "validatorlocation",
+          "ethbench",
+          "rigban",
+          "izar",
+          "cielo",
+          "cryptolaw",
+          "harkintrust",
+          "holidaylockdown"
+        ],
+        "pendingIds": [
+          "53b204e6068b9cfbe01d",
+          "1b8f6e30194c1f3ef267",
+          "347e5c14a7707d476efd",
+          "281b9b5350f706e43daf",
+          "d36ecb2d771704f26a32",
+          "16abfbdb64eba7c67c75",
+          "5f7202e0484b15cc78a0",
+          "2765c3b90d64dd69f9dd",
+          "de49df48524377021ded",
+          "de10da47ec9c2853c1c2",
+          "d7238cf5182739107096",
+          "48d7d1b70310c1a812a8",
+          "358908d4ddd802b17e5c",
+          "373548a81192bac60a98",
+          "79b0090116ae19c70bf8",
+          "444c9b168cbaea95d2ff",
+          "86fb4126c47bae11c0fe",
+          "a9831b63ce5b31e351f1",
+          "c61dc4ded388b1361707",
+          "09f1f2c5d097e31fdaf9",
+          "541702021063f9449bca",
+          "fe27f98bc02f6949f565",
+          "8492786b4c05559efdc0",
+          "b3ee1629dcb39622a6f6",
+          "5596ed8e09ac1e8730e6",
+          "e79f55e0b37da6e8f3fb",
+          "8511d754b0f8b34a5204",
+          "196817623d685e97ce9c",
+          "7bdf1bc4df378beeaad0",
+          "353924ba9afb6bea61c2",
+          "6021911d13d89c2b581c",
+          "93a61c12b438378e5813",
+          "0dfe44a65e9ba64a8204",
+          "dab4e97ae6286bf68375",
+          "61c9ea0ab6d0d1168ce0",
+          "1675551c40708f4d3f8c",
+          "96817ae4a648176d5033",
+          "f6aa0cc9b6bd1b9651fe",
+          "6722b33106ca1efcf869",
+          "e228d8ba999da22ad8e4",
+          "908516149e37c7ed8f8d",
+          "d7d18734ac40044a80d2",
+          "a27f91e9edbb62aba661",
+          "1c0fdefb4bfda82dc636",
+          "3c029f78f325be1a2598",
+          "b44a0d280d4f11618389",
+          "2b5e34a5c5d84ce73ad7",
+          "9c95807376d290da99df",
+          "aecec02b8ae7a69c3cab",
+          "a0ffce70ff5a46d4b2e9",
+          "be44dec1a17870dd7044",
+          "3f3441fe3497246a0635",
+          "6bda83b6fd1ee219b745",
+          "cea7f57e42ad66e73263",
+          "505a32aa77ea4655e2ed",
+          "4a8f51c0f9cbfdbf2f46",
+          "26aea1dfd3adc8ba9eb8",
+          "e23e2f03151362bd1ac4",
+          "1aa14b3a6c68a5bed459",
+          "acd03e6e91fd26a74915",
+          "d0895594b92703d160f3",
+          "c64a926f0559dbc41495",
+          "154ea28cb8ea142a7eea",
+          "3f582e6c2248e615526e",
+          "b2b8ac882084972823dc",
+          "7e172f31fead65d07aa3",
+          "f1ec49edaa8968844c0b",
+          "3952919be6900a415444",
+          "4e0a937337a5b8a5007a",
+          "1586d11c5ac228d8ca7a",
+          "3ee5601bcc8d41475daf",
+          "dce188217698272572fe",
+          "fd397c03968e5e512a13",
+          "29b860748055537a6837",
+          "0129b71bf8e2b2b2bf74",
+          "c8d51a8b92dc74e76d56",
+          "af71fb9f8648d7b68398",
+          "c073baed54d3dd1c2ab9",
+          "1b16213d170e14a6404d",
+          "ba1dc3c42cebc50e9428",
+          "9cb0496eed950fe45d25",
+          "bf7fe557bc5c01e0c901",
+          "dc695dc77ba293afcc0c",
+          "9ca52aecd1eef1174386",
+          "6e3157235f29ebdea10c",
+          "f754d3ef8ec68dd0bb8c",
+          "279d6889f1b4aa643e7e",
+          "57f4a70db409b4cd3c28",
+          "f7ce43795dd8d98d27d2",
+          "5b68f8ce116354bb0657",
+          "4bbc94dc6eef2edd9efb",
+          "cf129d9e00e8d68b0016",
+          "d3242de39146469772ad",
+          "1c5ba176da9c88856796",
+          "63e385c1ee48ea0616fc",
+          "4437eade10b12a4199fe",
+          "b084bcfdac7b4fb7c823",
+          "83874d0c17b07a6ea3ed",
+          "2037087285eefc04743a",
+          "0a5221c3b527caf54767",
+          "de218434303d0dfb4556",
+          "31c4b7e48e2f119ce905",
+          "42fd4f521b3f90fd8ed4",
+          "6633da8cbe02085b387c",
+          "c703c7eda98de70fcff6",
+          "ca02b6438fc185b57537",
+          "fa9c214360a80fbc810d",
+          "6d66db32c3f97326fe24",
+          "d845d78f25b891259bbb",
+          "2fb05b1f2c748d910400",
+          "f5445a25f0872e89b99d",
+          "ad55a9966f171ed90a4e",
+          "162ecf3c4c8b7e819aa9",
+          "29888d6dbec49c406b21",
+          "58a8839728c7860fce47",
+          "1c61dd5bb9ae5e3cb5c3",
+          "151421bacd6239bd11cc",
+          "71ab7f2456c568106a23",
+          "ae2ed6be03dbf9e26fad",
+          "55df87f57dbf3209b82c",
+          "93bc2d4e9adae49c3db6",
+          "c39e628dae7ea8a2873e",
+          "a7a079f67b1933c8a4b4",
+          "9cc8f6b72d37700d1ded",
+          "a185bfa2a8b3f66d7ef2",
+          "d60d5bc9d454f57ed805",
+          "2d23a48e8c297a408ae2",
+          "20bc1dfb2d909702281e",
+          "6242444584475e61e881",
+          "792e5f08c908f717c03b",
+          "70b190a11bf1c8815f79",
+          "07fdc49c54f1d7891923",
+          "b4acfa19e1d88c225e80",
+          "0d0b075123a5d3d009db",
+          "e60a09eaedd941dc0bd6",
+          "417506bce535f4edc5be",
+          "63e9b13ec380c336ed41",
+          "a3aeb2083142ba6b26b6",
+          "017d9fc859860fed67dd",
+          "a67004d5f3bbfbf578d9",
+          "80c3bd0de6126bb768d6",
+          "fcb6088159dc4afa1475",
+          "8f8a1f8abf7f5fbb7ef3",
+          "63aacf53701829713fc7",
+          "83568b81e48413864eb8",
+          "5e87a86a3e12302d9477",
+          "ed25613ffb681e61e751",
+          "eab17db583997ffa346e",
+          "717a1f5827342d54c8aa",
+          "3c20ee186bd9f86d4ec7",
+          "6ded3288e6dadb363fc5",
+          "d9010dd1f05f5c810e72",
+          "7b416b319d23686a299b",
+          "b747384cccea3a17d2ac",
+          "728b930b57223038f769",
+          "92cdbf4655675fc16ce7",
+          "8dc1da112e6b161c2064",
+          "5627f2f371c7b3674d93",
+          "f629d7daf1c0f1b42e6f",
+          "842a4ef20e07ef367253",
+          "ce5eb5aebd74ba034e87",
+          "58c3eb8765ebd5c68a24",
+          "b3c7e383f91603e87d89",
+          "773262d66ce9da6f9774",
+          "36246616d34816dd7a32",
+          "321b0bd4f2e6cf58346e",
+          "5458a3d4f310a7374ac2",
+          "4ccf3ebbb015e446e164",
+          "585c968cc9c29884e189",
+          "a57b66a1379a1665b3c5",
+          "eeed9982fb6535047a63",
+          "b6d44da75d55be7abfc7",
+          "25add226617efe8fdec7",
+          "5293240148df8c51e534",
+          "8bf29d8e932e75b8b5be",
+          "d557f510905e8330731e",
+          "711eaf62870b7c3f459b",
+          "3d1a7afb57301a0df44b",
+          "1ab383681e2f064b4396",
+          "9c77b1d3f789e01137fe",
+          "07e7c1486e01261990d8",
+          "b045abf4ca596381a324",
+          "f19358eff04161c0a8f5",
+          "fb0aca7c547fce679866",
+          "d2de03f8c317dec793fa",
+          "492516342095bfa6397f",
+          "3cd9e2c30c83945bfcb8",
+          "f10225753893e72fe968",
+          "a38b03ef59aafb256c27",
+          "af2af4ed68a425088d83",
+          "e4cf2a63dcd6f42bc619",
+          "2f7651491a9cd7a90b09",
+          "5186f260580d44703930",
+          "e56ec7f7e4f1b57ad1eb",
+          "92ac56653d6cf9018c06",
+          "f34e654d1cf10371abc7",
+          "b3e22e5055319e3a3dae",
+          "f1de7506a0bf351cce4f",
+          "ea7d5491f63d71691cf0",
+          "bb4a3ed3e00ca34129ab",
+          "284212fa0f89487aa738",
+          "965413cc0a8722308d78",
+          "d1579af163e736856e35",
+          "7abb6dcbe62fa200c238",
+          "abb97369ee716f8b8c9d",
+          "83744ad929312b68772e",
+          "1e4d76f9d5e0816b4160",
+          "fbd7ca57b93461508ed9",
+          "b14faab65e8b06bbcd16",
+          "4e20b15c874bd0772f6a",
+          "f680cdd345982ced3373",
+          "0f8f751cb7521bd3b600",
+          "f1ef406e195b27c2f475",
+          "76c765e8fb600d99ac65",
+          "a4e9baef15b7a7b387d3",
+          "87b08123b032ca5cd81e",
+          "9a1c0423f31dbcded211",
+          "4a03059dd7448ac3dc15",
+          "b83c385fe4632bf8eef2",
+          "7dcb2b7bbb94811e1a48",
+          "77f3bd3f2f8a9c271039",
+          "526499495e4990190ccf",
+          "86e46d52b15b574d4e16",
+          "4767b14d565a2c0b1cae"
+        ]
+      }
     }
   }
 }
