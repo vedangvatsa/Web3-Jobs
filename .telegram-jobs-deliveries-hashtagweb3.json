@@ -12554,5 +12554,122 @@
     "slotKey": "2026-12-22:evening",
     "messageId": 156848,
     "sentAt": "2026-12-22T21:07:59.343Z"
+  },
+  "43d76446-788d-4d48-bb35-608712761d8a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-24T10:33:16.449Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "cb29f0f0-cd09-4c0a-a33d-8de3670a663d",
+          "title": "Business Development Executive, US Defense",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/cb29f0f0-cd09-4c0a-a33d-8de3670a663d",
+          "date": "2026-12-08T18:44:58.690+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (Washington D.C.)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Go-To-Market",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls596"
+        },
+        "key": "cb29f0f0-cd09-4c0a-a33d-8de3670a663d",
+        "slug": "sls596",
+        "url": "https://hashtagweb3.com/sls596?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Business Development Executive"
+      },
+      {
+        "snapshot": {
+          "id": "8970376002",
+          "title": "Campus Recruiter, Technology",
+          "company": "Jane Street",
+          "link": "https://www.janestreet.com/join-jane-street/apply/8970376002?gh_jid=8970376002",
+          "date": "2026-12-04T11:10:21-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Jane Street [janestreet]",
+          "location": "London, England, United Kingdom",
+          "department": "Recruiting",
+          "active": true,
+          "dateVerified": true,
+          "slug": "rec58"
+        },
+        "key": "8970376002",
+        "slug": "rec58",
+        "url": "https://hashtagweb3.com/rec58?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Jane Street",
+        "title": "Campus Recruiter"
+      },
+      {
+        "snapshot": {
+          "id": "8974579002",
+          "title": "Business Solutions - Summer 2027 Intern",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002",
+          "date": "2026-12-09T09:22:17-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Business Solutions",
+          "active": true,
+          "dateVerified": true,
+          "slug": "int103"
+        },
+        "key": "8974579002",
+        "slug": "int103",
+        "url": "https://hashtagweb3.com/int103?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Business Solutions"
+      },
+      {
+        "snapshot": {
+          "id": "4736191006",
+          "title": "AMER Regional Marketing Manager",
+          "company": "Fireblocks",
+          "link": "https://www.fireblocks.com/careers/position?gh_jid=4736191006",
+          "date": "2026-12-14T11:14:33-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Fireblocks [fireblocks]",
+          "location": "New York",
+          "department": "Marketing",
+          "active": true,
+          "salary": "$123k – $162k/yr",
+          "dateVerified": true,
+          "slug": "mkt304"
+        },
+        "key": "4736191006",
+        "slug": "mkt304",
+        "url": "https://hashtagweb3.com/mkt304?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fireblocks",
+        "title": "AMER Regional Marketing Manager"
+      },
+      {
+        "snapshot": {
+          "id": "9ddcf0b9-e91d-48ee-9ae7-4363fd024a51",
+          "title": "Manager Engineering, Aggregation & Search",
+          "company": "Chainalysis",
+          "link": "https://jobs.ashbyhq.com/chainalysis-careers/9ddcf0b9-e91d-48ee-9ae7-4363fd024a51",
+          "date": "2026-11-30T13:28:02.530+00:00",
+          "source": "Ashby: Chainalysis [chainalysis-careers]",
+          "location": "Remote (Denmark)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "R&D",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng875"
+        },
+        "key": "9ddcf0b9-e91d-48ee-9ae7-4363fd024a51",
+        "slug": "eng875",
+        "url": "https://hashtagweb3.com/eng875?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainalysis",
+        "title": "Manager Engineering"
+      }
+    ],
+    "message": "- TRM Labs is hiring <a href=\"https://hashtagweb3.com/sls596?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Executive, US Defense</a>\n- Jane Street is hiring <a href=\"https://hashtagweb3.com/rec58?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Campus Recruiter, Technology</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/int103?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Solutions</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/mkt304?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AMER Regional Marketing Manager</a>\n- Chainalysis is hiring <a href=\"https://hashtagweb3.com/eng875?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager Engineering, Aggregation &amp; Search</a>",
+    "slotKey": "2026-12-24:morning"
   }
 }
