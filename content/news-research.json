@@ -319798,11 +319798,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "0cd6c7c683dcbebe1e9e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T19:31:02.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "not-a-concrete-event",
+      "note": "Outlook/analysis feature about SEC and CFTC political headwinds and pending 2027 rulemaking, not a single fresh concrete event, and only one outlet covers it.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:40:56.726Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "9b65d5c8ab00c575d871": {
       "source": "CryptoSlate",
@@ -626264,6 +626274,18 @@
             }
           ],
           "reviewedAt": "2026-12-24T03:40:48.451Z"
+        },
+        "0cd6c7c683dcbebe1e9e": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Outlook/analysis feature about SEC and CFTC political headwinds and pending 2027 rulemaking, not a single fresh concrete event, and only one outlet covers it.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:40:56.726Z"
         }
       },
       "baselineSlugs": [
