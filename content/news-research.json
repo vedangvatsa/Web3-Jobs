@@ -320575,11 +320575,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "f52a25d2b8ce42fddcbf",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T18:00:06.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "price-chatter",
+      "note": "Read the full Analysis-tagged CryptoSlate piece; it is derivatives-market commentary on Bitcoin put premium, skew and options expiration positioning, with no concrete qualifying news event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoins-weekly-put-premium-eased-while-january-protection-stayed-expensive/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T04:00:33.354Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "a7c2931d35ea718c2cef": {
       "source": "Cointelegraph",
@@ -626644,6 +626654,18 @@
             }
           ],
           "reviewedAt": "2026-12-24T04:00:24.583Z"
+        },
+        "f52a25d2b8ce42fddcbf": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the full Analysis-tagged CryptoSlate piece; it is derivatives-market commentary on Bitcoin put premium, skew and options expiration positioning, with no concrete qualifying news event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoins-weekly-put-premium-eased-while-january-protection-stayed-expensive/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T04:00:33.354Z"
         }
       },
       "baselineSlugs": [
