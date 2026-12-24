@@ -321435,7 +321435,23 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T22:30:03.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "articleSlug": "pjmauction",
+      "draftProgress": {
+        "id": "5596ed8e09ac1e8730e6",
+        "day": "2026-12-24",
+        "articleSlug": "pjmauction",
+        "note": "Read CryptoSlate report on PJM Dec 22 capacity auction; need independent second outlet and primary PJM filing read.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/us-power-grid-faces-a-16300-mw-capacity-shortfall-as-data-center-demand-grows/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-24T04:08:47.858Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "e79f55e0b37da6e8f3fb": {
       "source": "The Block",
