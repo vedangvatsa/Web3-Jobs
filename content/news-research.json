@@ -320972,7 +320972,27 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T19:00:13.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "articleSlug": "cielo",
+      "draftProgress": {
+        "id": "4610ece89bb6bb54d21f",
+        "day": "2026-12-24",
+        "articleSlug": "cielo",
+        "note": "Read Cointelegraph and crypto.news shutdown reports; details agree on Dec 31 wind-down, Jan 20 deadline, Dec 28 exports/refunds.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition",
+            "outcome": "read"
+          },
+          {
+            "url": "https://crypto.news/cielo-shutdown-withdrawal-deadline/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-24T03:12:06.286Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "7bdf1bc4df378beeaad0": {
       "source": "BeInCrypto",
