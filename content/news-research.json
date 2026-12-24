@@ -320584,9 +320584,9 @@
         "Bitcoin Magazine"
       ],
       "id": "ca38571f8c889fa395de",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T09:00:17.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "rigban",
@@ -320608,7 +320608,21 @@
         "updatedAt": "2026-12-24T03:31:56.418Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph and Bitcoin Magazine on the NDRC draft notice; verified comment window, covered activities, hashrate data and manufacturer details. Audits pass locally.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:32:45.949Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "e10ddc880117f8dfcd94": {
       "source": "CoinDesk",
@@ -625982,6 +625996,23 @@
           ],
           "reviewedAt": "2026-12-24T03:31:37.072Z",
           "articleSlug": "ethbench"
+        },
+        "ca38571f8c889fa395de": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph and Bitcoin Magazine on the NDRC draft notice; verified comment window, covered activities, hashrate data and manufacturer details. Audits pass locally.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:32:45.949Z",
+          "articleSlug": "rigban"
         }
       },
       "baselineSlugs": [
