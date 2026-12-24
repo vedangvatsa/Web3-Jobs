@@ -343447,7 +343447,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "eb332962-f504-43e3-8a9c-88068c9c9cea",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbad098f0659d0f23d296d10d05614c85a4e5a5f5"
     }
   ]
 }
