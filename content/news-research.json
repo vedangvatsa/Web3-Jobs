@@ -320588,7 +320588,27 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T09:00:17.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "articleSlug": "rigban",
+      "draftProgress": {
+        "id": "ca38571f8c889fa395de",
+        "day": "2026-12-24",
+        "articleSlug": "rigban",
+        "note": "Read Cointelegraph and Bitcoin Magazine on NDRC draft notice; drafting pending.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
+            "outcome": "read"
+          },
+          {
+            "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-24T03:31:56.418Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "e10ddc880117f8dfcd94": {
       "source": "CoinDesk",
