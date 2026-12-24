@@ -320145,9 +320145,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "baaee37b43845b384d80",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T02:53:07.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "tetherrecover",
@@ -320173,7 +320173,25 @@
         "updatedAt": "2026-12-24T03:51:24.785Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the Singapore Police Force release, AsiaOne report and Tether's Dec. 14 year-end release. Verified recovery total, timeline, victim loss figure and Tether cooperation figures. Audits and links passed.",
+      "sourceChecks": [
+        {
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261224_police_recover_more_than_usd_3.8_million_in_stolen_cryptocurrency_within_six_hours_through_close_collaboration_with_industry_partner_tether",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.asiaone.com/singapore/police-49-million-stolen-cryptocurrency-tether",
+          "outcome": "read"
+        },
+        {
+          "url": "https://tether.io/news/tether-froze-more-than-3-7-billion-in-illicit-assets-in-2026-from-north-koreas-binance-hack-to-irans-sanctioned-wallets/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:51:55.951Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "0d81b696c24f903d89bf": {
       "source": "Bitcoin Magazine",
@@ -626395,6 +626413,27 @@
           ],
           "reviewedAt": "2026-12-24T03:50:44.395Z",
           "articleSlug": "evernode"
+        },
+        "baaee37b43845b384d80": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the Singapore Police Force release, AsiaOne report and Tether's Dec. 14 year-end release. Verified recovery total, timeline, victim loss figure and Tether cooperation figures. Audits and links passed.",
+          "sourceChecks": [
+            {
+              "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261224_police_recover_more_than_usd_3.8_million_in_stolen_cryptocurrency_within_six_hours_through_close_collaboration_with_industry_partner_tether",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.asiaone.com/singapore/police-49-million-stolen-cryptocurrency-tether",
+              "outcome": "read"
+            },
+            {
+              "url": "https://tether.io/news/tether-froze-more-than-3-7-billion-in-illicit-assets-in-2026-from-north-koreas-binance-hack-to-irans-sanctioned-wallets/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:51:55.951Z",
+          "articleSlug": "tetherrecover"
         }
       },
       "baselineSlugs": [
