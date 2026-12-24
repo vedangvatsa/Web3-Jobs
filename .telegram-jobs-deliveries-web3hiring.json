@@ -22976,5 +22976,124 @@
     "slotKey": "2026-12-23:morning",
     "messageId": 16773,
     "sentAt": "2026-12-23T10:45:25.774Z"
+  },
+  "d3763e9e-cc1c-432e-a145-99699528e2f8": {
+    "status": "reserved",
+    "reservedAt": "2026-12-24T22:39:38.521Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "611472be-800f-4c85-907d-d864d515fbe2",
+          "title": "Bank Controller",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/611472be-800f-4c85-907d-d864d515fbe2",
+          "date": "2026-12-17T18:48:31.448+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Finance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "bc2"
+        },
+        "key": "611472be-800f-4c85-907d-d864d515fbe2",
+        "slug": "bc2",
+        "url": "https://hashtagweb3.com/bc2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Bank Controller"
+      },
+      {
+        "snapshot": {
+          "id": "5072029101",
+          "title": "Regulatory Compliance Senior Manager",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5072029101",
+          "date": "2026-12-09T08:18:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Hong Kong SAR",
+          "department": "Legal & Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp254"
+        },
+        "key": "5072029101",
+        "slug": "cmp254",
+        "url": "https://hashtagweb3.com/cmp254?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Regulatory Compliance Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8961442002",
+          "title": "Board and Governance - Assistant Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8961442002",
+          "date": "2026-12-11T17:29:24-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Product Development",
+          "active": true,
+          "salary": "$115k – $145k/yr",
+          "dateVerified": true,
+          "slug": "aso322"
+        },
+        "key": "8961442002",
+        "slug": "aso322",
+        "url": "https://hashtagweb3.com/aso322?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Board and Governance"
+      },
+      {
+        "snapshot": {
+          "id": "5b503949-2a41-42b7-9eb2-c503025a83d8",
+          "title": "Sales Director, Institutional Sales - Prediction and Digital Asset Markets",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/5b503949-2a41-42b7-9eb2-c503025a83d8",
+          "date": "2026-12-01",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Chicago,IL)",
+          "workplaceType": "hybrid",
+          "department": "Business Development",
+          "salary": "USD 225,000 - USD 300,000 per year",
+          "active": true,
+          "slug": "sls387"
+        },
+        "key": "5b503949-2a41-42b7-9eb2-c503025a83d8",
+        "slug": "sls387",
+        "url": "https://hashtagweb3.com/sls387?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Sales Director"
+      },
+      {
+        "snapshot": {
+          "id": "1e08664e-0a83-4c14-8674-d195d15559ec",
+          "title": "Lead Product Manager, Data Product & Integrations",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/1e08664e-0a83-4c14-8674-d195d15559ec",
+          "date": "2026-12-08T18:30:06.939+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "R&D",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm519"
+        },
+        "key": "1e08664e-0a83-4c14-8674-d195d15559ec",
+        "slug": "pm519",
+        "url": "https://hashtagweb3.com/pm519?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Lead Product Manager"
+      }
+    ],
+    "message": "- Ramp is hiring <a href=\"https://hashtagweb3.com/bc2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Bank Controller</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/cmp254?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Regulatory Compliance Senior Manager</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/aso322?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Board and Governance</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/sls387?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Director, Institutional Sales</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/pm519?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Lead Product Manager, Data Product &amp; Integrations</a>",
+    "slotKey": "2026-12-24:evening"
   }
 }
