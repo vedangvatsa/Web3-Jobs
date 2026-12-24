@@ -320378,11 +320378,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "7aceebb7536a54cc2ff8",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T19:30:01.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "price-chatter",
+      "note": "Read the full Analysis-tagged CryptoSlate piece; it is commentary on Bitcoin's price reaction to the November core PCE release and monetary outlook, not a concrete qualifying news event such as a launch, filing, ruling, hack, raise or upgrade.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T04:00:24.583Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "79b0090116ae19c70bf8": {
       "source": "The Defiant",
@@ -626622,6 +626632,18 @@
           ],
           "reviewedAt": "2026-12-24T04:00:12.664Z",
           "articleSlug": "utexomainnet"
+        },
+        "7aceebb7536a54cc2ff8": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the full Analysis-tagged CryptoSlate piece; it is commentary on Bitcoin's price reaction to the November core PCE release and monetary outlook, not a concrete qualifying news event such as a launch, filing, ruling, hack, raise or upgrade.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T04:00:24.583Z"
         }
       },
       "baselineSlugs": [
