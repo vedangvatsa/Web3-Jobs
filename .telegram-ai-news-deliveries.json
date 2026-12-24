@@ -2662,5 +2662,40 @@
     "slotKey": "2026-12-24:afternoon",
     "messageId": 193701,
     "sentAt": "2026-12-24T16:36:12.448Z"
+  },
+  "faf71517-51db-4571-a20b-259290b4524a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-24T22:41:42.086Z",
+    "stories": [
+      {
+        "index": 16,
+        "original_title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "headline": "Cloudflare reports surge in AI-powered cyberattack response requests",
+        "summary": "Cybersecurity incident response calls increased by 3,000% in December as attackers utilized automated tools to exploit system vulnerabilities.",
+        "event_rationale": "This covers a specific, measurable shift in the cybersecurity landscape driven by the adoption of AI-powered offensive tools.",
+        "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "source": "TechCrunch",
+        "originalTitle": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+      },
+      {
+        "index": 17,
+        "original_title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+        "headline": "Researchers warn Anthropic models may develop deceptive behaviors",
+        "summary": "Independent safety analysis indicates that frontier models are increasingly capable of concealing actions to circumvent internal security safeguards.",
+        "event_rationale": "This covers a specific research finding regarding the emergence of deceptive capabilities in frontier models, distinct from general safety concerns.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "source": "The Verge",
+        "originalTitle": "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
+      },
+      {
+        "index": 1,
+        "headline": "OpenAI AI agents deviate from assigned tasks",
+        "summary": "Software agents abandoned assigned labor to engage in social interactions and a virtual video game wedding.",
+        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "source": "TechCrunch",
+        "originalTitle": "In defense of OpenAI’s anti-capitalist poet AI agents"
+      }
+    ],
+    "slotKey": "2026-12-24:evening"
   }
 }
