@@ -321170,11 +321170,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "4a8dd3f61379a1be25e6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T00:20:48.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "not-a-concrete-event",
+      "note": "Cointelegraph Magazine feature listing five viral AI privacy demonstrations (keystroke inference, handwriting, shredded documents, geolocation, deanonymization); an explainer roundup rather than a concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T04:03:29.839Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "fe27f98bc02f6949f565": {
       "source": "The Defiant",
@@ -626798,6 +626808,18 @@
             }
           ],
           "reviewedAt": "2026-12-24T04:03:14.159Z"
+        },
+        "4a8dd3f61379a1be25e6": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Cointelegraph Magazine feature listing five viral AI privacy demonstrations (keystroke inference, handwriting, shredded documents, geolocation, deanonymization); an explainer roundup rather than a concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T04:03:29.839Z"
         }
       },
       "baselineSlugs": [
