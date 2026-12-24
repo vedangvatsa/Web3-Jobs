@@ -319998,9 +319998,9 @@
         "Decrypt"
       ],
       "id": "24938c9e69d116a9b506",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T10:44:56.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "paristoken",
@@ -320022,7 +320022,21 @@
         "updatedAt": "2026-12-24T03:24:19.257Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph and Coinspeaker coverage of the Dec 22 GSIT report; figures, 17 recommendations, footnote, and next steps matched. Audits pass locally.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coinspeaker.com/france-gsit-paris-tokenized-equities-hub-2030/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:30:21.881Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "baaee37b43845b384d80": {
       "source": "Cointelegraph",
@@ -625867,6 +625881,23 @@
           ],
           "reviewedAt": "2026-12-24T03:23:12.109Z",
           "articleSlug": "driftsuit"
+        },
+        "24938c9e69d116a9b506": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph and Coinspeaker coverage of the Dec 22 GSIT report; figures, 17 recommendations, footnote, and next steps matched. Audits pass locally.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coinspeaker.com/france-gsit-paris-tokenized-equities-hub-2030/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:30:21.881Z",
+          "articleSlug": "paristoken"
         }
       },
       "baselineSlugs": [
