@@ -342571,7 +342571,8 @@
       },
       "account": "profile",
       "attemptId": "f29cadf7-7caf-480d-aa0a-b1604fda2875",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x08690673638cfe06f66edeee5e79420c0e9c5dbf"
     }
   ]
 }
