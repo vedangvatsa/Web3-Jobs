@@ -320476,11 +320476,30 @@
         "Unchained"
       ],
       "id": "9d4937175b1f1497ab69",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T14:55:49.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "verified-event",
+      "note": "Read EF blog post, The Block and Unchained; verified task counts, scoring, hidden checks, leaderboard scores. Audits pass locally.",
+      "sourceChecks": [
+        {
+          "url": "https://blog.ethereum.org/2026/12/23/ethbench",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/ethereum-foundation-tests-ai-models-on-protocol-code-with-a-high-score-of-68-5-out-of-100/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T03:31:37.072Z",
+      "articleSlug": "ethbench",
+      "lastReviewedDay": "2026-12-24"
     },
     "a9831b63ce5b31e351f1": {
       "source": "CoinDesk",
@@ -625922,6 +625941,27 @@
           ],
           "reviewedAt": "2026-12-24T03:30:21.881Z",
           "articleSlug": "paristoken"
+        },
+        "9d4937175b1f1497ab69": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read EF blog post, The Block and Unchained; verified task counts, scoring, hidden checks, leaderboard scores. Audits pass locally.",
+          "sourceChecks": [
+            {
+              "url": "https://blog.ethereum.org/2026/12/23/ethbench",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/ethereum-foundation-tests-ai-models-on-protocol-code-with-a-high-score-of-68-5-out-of-100/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T03:31:37.072Z",
+          "articleSlug": "ethbench"
         }
       },
       "baselineSlugs": [
