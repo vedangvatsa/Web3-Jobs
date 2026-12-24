@@ -324,6 +324,9 @@
   "https://hashtagweb3.com/paribuhalt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/xpo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/sharebridge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/rigban?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cielo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/harkintrust?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -971,6 +974,12 @@
   "Payward Names Virgo and Abra as First xPO Issuers",
   "SEC grants relief for Bullish and Equiniti share conversion tool",
   "SEC grants no-action relief for Bullish, Equiniti share conversion bridge",
+  "China Proposes Banning Crypto Mining Hardware Production",
+  "China proposes extending crypto mining ban to rig production",
+  "Cielo Finance Closing Wallet Tracking and Trading Services",
+  "Cielo to shut down wallet tracker and trading platform by Dec. 31",
+  "UAE-Backed Firm Donates World Liberty Stake to US Charity",
+  "Emirati-backed firm gives 49% World Liberty stake to Harkin-run charitable trust",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1295,5 +1304,8 @@
   "fp:are|cit|claim|cybersecurity|disput|exchang|flaw|group|high|historical",
   "fp:affect|amount|breach|deposit|exchang|follow|hot|incident|keep|limit",
   "fp:2027|abra|both|capital|issu|issuer|jan4|nam|payward|privat",
-  "fp:action|allow|bridg|bullish|conversion|early2027|enforcement|equiniti|grant|program"
+  "fp:action|allow|bridg|bullish|conversion|early2027|enforcement|equiniti|grant|program",
+  "fp:activity|ban|bann|china|draft|equipment|extend|forbidden|hardwar|includ",
+  "fp:2027|account|cielo|dec31|down|export|financ|january20|shut|track",
+  "fp:aryam|back|charitabl|charity|donat|emirati|financial|firm|former|gives49"
 ]

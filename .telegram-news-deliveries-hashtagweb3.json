@@ -3590,7 +3590,7 @@
     "sentAt": "2026-12-23T20:36:26.064Z"
   },
   "76948682-5fcb-4edd-98ef-b636a7ca9ad5": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-24T10:35:08.030Z",
     "stories": [
       {
@@ -3618,6 +3618,8 @@
         "originalTitle": "Emirati-backed firm gives 49% World Liberty stake to Harkin-run charitable trust"
       }
     ],
-    "slotKey": "2026-12-24:morning"
+    "slotKey": "2026-12-24:morning",
+    "messageId": 156857,
+    "sentAt": "2026-12-24T10:35:17.613Z"
   }
 }
