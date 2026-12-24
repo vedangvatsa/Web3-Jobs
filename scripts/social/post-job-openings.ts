@@ -1227,7 +1227,7 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
     // Build OG image URL, passing the verified local logo when one exists so
     // the card uses high-res art. PNG twin is preferred because Satori embeds
     // it consistently across cold and warm renders.
-    const ogImageUrl = buildJobOgImageUrl({ ...currentJob, department: typeof currentJob.department === 'object' ? currentJob.department.name : currentJob.department });
+    const ogImageUrl = buildJobOgImageUrl({ ...currentJob, department: currentJob.department && typeof currentJob.department === 'object' ? currentJob.department.name : currentJob.department });
 
     // Formats strictly adhering to:
     //   Company is hiring role
