@@ -2332,10 +2332,12 @@
           "harkintrust",
           "holidaylockdown"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-24T05:14:57.961Z",
         "buildId": "daily-20261224-51495992616-1",
-        "rolloutId": "daily-20261224-51495992616-1"
+        "rolloutId": "daily-20261224-51495992616-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-24T05:35:49.929Z"
       }
     ]
   }
