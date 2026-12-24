@@ -2994,5 +2994,36 @@
     "slotKey": "2026-12-24:morning",
     "messageId": 65917,
     "sentAt": "2026-12-24T10:34:53.793Z"
+  },
+  "819cbc9f-0f57-4d8d-8a39-687ca234fc0c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-24T16:36:23.193Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Evernode to relaunch with new token following server hack",
+        "summary": "Stolen private keys drained EVR and XAH accounts, forcing the network to restore from a pre-attack snapshot.",
+        "link": "https://hashtagweb3.com/evernode?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Evernode to shut down and relaunch with new token after host server hack"
+      },
+      {
+        "index": -1,
+        "headline": "French Group Proposes Paris Tokenized Stock Hub by 2030",
+        "summary": "A new report outlines seventeen recommendations to develop European infrastructure for tokenized equities.",
+        "link": "https://hashtagweb3.com/paristoken?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "French working group sets 2030 goal for Paris as tokenized stock hub"
+      },
+      {
+        "index": -1,
+        "headline": "Australia, Switzerland, and Japan limit holiday online services",
+        "summary": "Agencies cite reduced year-end staffing and AI-assisted cyber threats for suspending digital access.",
+        "link": "https://hashtagweb3.com/holidaylockdown?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Governments restrict online services over holidays, citing AI hacking risk"
+      }
+    ],
+    "slotKey": "2026-12-24:afternoon"
   }
 }
