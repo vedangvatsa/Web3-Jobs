@@ -321745,7 +321745,27 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T11:38:12.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "articleSlug": "harkintrust",
+      "draftProgress": {
+        "id": "9b1b00a363c76e99fffe",
+        "day": "2026-12-24",
+        "articleSlug": "harkintrust",
+        "note": "Read Decrypt and Unchained reports on the 49% World Liberty stake donation to the U.S. Health and Education Trust. Verified beneficiary details and Harkin quote. Downloading image and drafting now.",
+        "sourceChecks": [
+          {
+            "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/tahnoon-backed-firm-gives-its-49-world-liberty-stake-to-a-trust-run-by-ex-sen-tom-harkin/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-24T03:34:45.965Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "1c0fdefb4bfda82dc636": {
       "source": "The Defiant",
