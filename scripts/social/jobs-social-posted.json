@@ -342886,7 +342886,8 @@
       },
       "account": "channel:base",
       "attemptId": "0bc3ec6e-716b-404a-941e-d1d20c6e024f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x107bcb6d0522a1c71ea70de01312309765dcf9b4"
     }
   ]
 }
