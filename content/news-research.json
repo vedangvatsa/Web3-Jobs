@@ -321991,7 +321991,35 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T04:07:23.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "articleSlug": "holidaylockdown",
+      "draftProgress": {
+        "id": "3daeae41cbcbb052968f",
+        "day": "2026-12-24",
+        "articleSlug": "holidaylockdown",
+        "note": "Read Cointelegraph report and primary Basel-Stadt and Japan PMDA notices. BeInCrypto URL returned HTTP 403. Gathering image and drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.bs.ch/medienmitteilungen/2026-kanton-basel-stadt-schraenkt-ueber-die-festtage-den-zugriff-auf-online-dienste-aus-dem-ausland-ein",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.pmda.go.jp/about-pmda/news-release/0110.html",
+            "outcome": "read"
+          },
+          {
+            "url": "https://beincrypto.com/governments-online-services-ai-cyberattacks/",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-24T03:38:45.250Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "a0ffce70ff5a46d4b2e9": {
       "source": "Cointelegraph",
