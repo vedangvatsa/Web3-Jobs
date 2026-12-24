@@ -789,7 +789,7 @@
       "firstSeenAt": "2026-10-05T03:31:38.041Z",
       "attempts": 1,
       "expiresAt": "2026-10-07T18:51:50.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "reason": "not-a-concrete-event",
       "note": "Daily three-item recap recycling the Clayton, El Salvador, and NEAR stories; roundup with no standalone event.",
       "sourceChecks": [],
@@ -310562,30 +310562,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "4031e7d3917a8d659383",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T22:42:17.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold\": https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-21T01:57:46.429Z"
-        }
-      ],
-      "reviewedAt": "2026-12-21T01:58:01.150Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold\": https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold",
         "Find independent reporting confirming the event in: XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-21",
-      "nextReviewDate": "2026-12-22"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-22",
+      "automatic": true
     },
     "e29d6b2cd93be38ab52b": {
       "source": "CryptoSlate",
@@ -310602,7 +310595,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "e29d6b2cd93be38ab52b",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T11:12:09.000Z",
@@ -310631,24 +310624,11 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "quality-gate",
-      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://farside.co.uk/btc/; Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/. Draft and original source checks are retained for repair; this article was not published.",
-      "sourceChecks": [
-        {
-          "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
-          "outcome": "read"
-        },
-        {
-          "url": "https://farside.co.uk/btc/",
-          "outcome": "read"
-        },
-        {
-          "url": "https://www.goodman-macro.com/en/articles/20261220-crypto-flows/",
-          "outcome": "read"
-        }
-      ],
-      "reviewedAt": "2026-12-21T09:29:41.865Z",
-      "lastReviewedDay": "2026-12-21",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://farside.co.uk/btc/; Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/. Draft and original source checks are retained for repair; this article was not published.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
+      "lastReviewedDay": "2026-12-24",
       "retrySearches": [
         "Repair and revalidate the preserved ibitflows draft against its original sources: Source link HTTP 403: https://farside.co.uk/btc/; Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/"
       ],
@@ -310680,7 +310660,8 @@
           "Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/"
         ],
         "isolatedAt": "2026-12-21T09:29:41.865Z"
-      }
+      },
+      "automatic": true
     },
     "7337d2065bc23cdd49b2": {
       "source": "CoinDesk",
@@ -310724,37 +310705,23 @@
         "The Block"
       ],
       "id": "7337d2065bc23cdd49b2",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T22:21:27.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules\": https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules -> HTTP 429; https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-          "outcome": "blocked",
-          "status": 429,
-          "method": "GET",
-          "checkedAt": "2026-12-21T01:57:46.942Z"
-        },
-        {
-          "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-21T01:57:46.963Z"
-        }
-      ],
-      "reviewedAt": "2026-12-21T01:58:01.150Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules\": https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules -> HTTP 429; https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
         "Find independent reporting confirming the event in: U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-21",
-      "nextReviewDate": "2026-12-22"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-22",
+      "automatic": true
     },
     "7b48eab7e0f176e6749c": {
       "source": "The Defiant",
@@ -310781,44 +310748,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "7b48eab7e0f176e6749c",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 2,
       "expiresAt": "2026-12-23T14:50:36.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Senate Passes Bill to Tighten AI Chip Exports to China\": https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china -> HTTP 403; https://thedefiant.io/frontier/regulation/trump-warns-chip-export-bill-could-hurt-us-chipmakers -> HTTP 403; https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:19.802Z"
-        },
-        {
-          "url": "https://thedefiant.io/frontier/regulation/trump-warns-chip-export-bill-could-hurt-us-chipmakers",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:19.841Z"
-        },
-        {
-          "url": "https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:19.915Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Senate Passes Bill to Tighten AI Chip Exports to China\": https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china -> HTTP 403; https://thedefiant.io/frontier/regulation/trump-warns-chip-export-bill-could-hurt-us-chipmakers -> HTTP 403; https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Senate Passes Bill to Tighten AI Chip Exports to China",
         "Find independent reporting confirming the event in: Senate Passes Bill to Tighten AI Chip Exports to China",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "e337f6f7bbb6e75fb727": {
       "source": "The Defiant",
@@ -310835,30 +310781,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "e337f6f7bbb6e75fb727",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T13:23:20.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Metaplanet Delays Capital Vote After Missing Quorum\": https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-21T01:57:46.489Z"
-        }
-      ],
-      "reviewedAt": "2026-12-21T01:58:01.151Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Metaplanet Delays Capital Vote After Missing Quorum\": https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Metaplanet Delays Capital Vote After Missing Quorum",
         "Find independent reporting confirming the event in: Metaplanet Delays Capital Vote After Missing Quorum",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-21",
-      "nextReviewDate": "2026-12-22"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-22",
+      "automatic": true
     },
     "2677ad6c680dd5369506": {
       "source": "CryptoSlate",
@@ -310938,30 +310877,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "632fab1e8a2db43df5f7",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T21:16:50.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Blockaid Flags DexFi Vault Exploit Across Three Chains\": https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-21T01:57:46.510Z"
-        }
-      ],
-      "reviewedAt": "2026-12-21T01:58:01.151Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Blockaid Flags DexFi Vault Exploit Across Three Chains\": https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Blockaid Flags DexFi Vault Exploit Across Three Chains",
         "Find independent reporting confirming the event in: Blockaid Flags DexFi Vault Exploit Across Three Chains",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-21",
-      "nextReviewDate": "2026-12-22"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-22",
+      "automatic": true
     },
     "7afcd1b4cbd05a96470e": {
       "source": "CryptoSlate",
@@ -311063,30 +310995,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "3b785ed749051384e778",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T00:47:05.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Michael Saylor Makes a Bold Bitcoin Quantum Claim\": https://beincrypto.com/michael-saylor-bitcoin-quantum-security/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/michael-saylor-bitcoin-quantum-security/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-21T01:57:47.356Z"
-        }
-      ],
-      "reviewedAt": "2026-12-21T01:58:01.151Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Michael Saylor Makes a Bold Bitcoin Quantum Claim\": https://beincrypto.com/michael-saylor-bitcoin-quantum-security/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Michael Saylor Makes a Bold Bitcoin Quantum Claim",
         "Find independent reporting confirming the event in: Michael Saylor Makes a Bold Bitcoin Quantum Claim",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-21",
-      "nextReviewDate": "2026-12-22"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-22",
+      "automatic": true
     },
     "fec29f02d7de4017e139": {
       "source": "CoinDesk",
@@ -311103,30 +311028,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "fec29f02d7de4017e139",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T00:22:02.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Adam Back sparks speculation with comment about Satoshi moving bitcoin\": https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-          "outcome": "blocked",
-          "status": 429,
-          "method": "GET",
-          "checkedAt": "2026-12-21T07:28:04.519Z"
-        }
-      ],
-      "reviewedAt": "2026-12-21T07:28:12.759Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Adam Back sparks speculation with comment about Satoshi moving bitcoin\": https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Adam Back sparks speculation with comment about Satoshi moving bitcoin",
         "Find independent reporting confirming the event in: Adam Back sparks speculation with comment about Satoshi moving bitcoin",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-21",
-      "nextReviewDate": "2026-12-22"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-22",
+      "automatic": true
     },
     "7040bf10b577f0a19cf3": {
       "source": "Cointelegraph",
@@ -311174,30 +311092,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "a00fe01cf535e8244fc2",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 3,
       "expiresAt": "2026-12-23T18:26:00.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points\": https://beincrypto.com/bitgo-beats-coinbase-top-crypto-custodian/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/bitgo-beats-coinbase-top-crypto-custodian/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.659Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points\": https://beincrypto.com/bitgo-beats-coinbase-top-crypto-custodian/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
         "Find independent reporting confirming the event in: BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "0829b62e6f4314c80510": {
       "source": "CryptoSlate",
@@ -311210,6 +311121,11 @@
           "name": "CryptoSlate",
           "url": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
           "published": "2026-12-20T18:18:22.000Z"
+        },
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories/",
+          "published": "2026-12-23T17:00:31.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -311218,7 +311134,7 @@
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T18:18:22.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "reason": "not-a-concrete-event",
       "note": "CryptoSlate piece is an explainer of France's existing DAC8 implementing decree and its 60-day/reminder blocking mechanics, not a new dated development; no fresh event to report.",
       "sourceChecks": [
@@ -311272,6 +311188,11 @@
           "name": "CryptoSlate",
           "url": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
           "published": "2026-12-20T15:00:50.000Z"
+        },
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+          "published": "2026-12-23T12:56:21.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -311280,7 +311201,7 @@
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T15:00:50.000Z",
-      "lastSeenAt": "2026-12-21T01:57:34.725Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "reason": "price-chatter",
       "note": "CryptoSlate Price Watch item tracks Bitcoin falling below $47,000 and spot taker flows on Dec. 20; market price movement and flow analysis, no concrete event.",
       "sourceChecks": [
@@ -311307,30 +311228,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "3656e8fec1b3325de73a",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 3,
       "expiresAt": "2026-12-23T10:16:14.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%\": https://beincrypto.com/bitcoin-quantum-exposure-record-migration-below-30/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/bitcoin-quantum-exposure-record-migration-below-30/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.727Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%\": https://beincrypto.com/bitcoin-quantum-exposure-record-migration-below-30/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
         "Find independent reporting confirming the event in: Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "5393e1b00d8578686a60": {
       "source": "CryptoSlate",
@@ -311450,30 +311364,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "c1dbb5f289cf213e3941",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 3,
       "expiresAt": "2026-12-23T06:30:29.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally\": https://beincrypto.com/bitcoin-cycle-pattern-christmas-relief-rally/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/bitcoin-cycle-pattern-christmas-relief-rally/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.805Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally\": https://beincrypto.com/bitcoin-cycle-pattern-christmas-relief-rally/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally",
         "Find independent reporting confirming the event in: Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "aaf3bd58b6d37dea102c": {
       "source": "BeInCrypto",
@@ -311490,30 +311397,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "aaf3bd58b6d37dea102c",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 3,
       "expiresAt": "2026-12-23T22:09:08.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit\": https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.836Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit\": https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit",
         "Find independent reporting confirming the event in: We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "ad1b688bc03808c61d92": {
       "source": "The Block",
@@ -311574,30 +311474,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "70f88d7a82ca0ee4a2f1",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T21:13:10.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million\": https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-21T01:57:46.999Z"
-        }
-      ],
-      "reviewedAt": "2026-12-21T01:58:01.151Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million\": https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
         "Find independent reporting confirming the event in: Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-21",
-      "nextReviewDate": "2026-12-22"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-22",
+      "automatic": true
     },
     "92edd903145ef5ecaca9": {
       "source": "CryptoSlate",
@@ -311614,7 +311507,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "92edd903145ef5ecaca9",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T20:18:46.000Z",
@@ -311635,24 +311528,11 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "quality-gate",
-      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/. Draft and original source checks are retained for repair; this article was not published.",
-      "sourceChecks": [
-        {
-          "url": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
-          "outcome": "read"
-        },
-        {
-          "url": "https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized",
-          "outcome": "read"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1786958/000165558926000970/c485bpos.htm",
-          "outcome": "read"
-        }
-      ],
-      "reviewedAt": "2026-12-21T09:29:41.865Z",
-      "lastReviewedDay": "2026-12-21",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/. Draft and original source checks are retained for repair; this article was not published.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
+      "lastReviewedDay": "2026-12-24",
       "retrySearches": [
         "Repair and revalidate the preserved benji draft against its original sources: Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/"
       ],
@@ -311683,7 +311563,8 @@
           "Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/"
         ],
         "isolatedAt": "2026-12-21T09:29:41.865Z"
-      }
+      },
+      "automatic": true
     },
     "a07f6d0f3d04d5188b44": {
       "source": "The Defiant",
@@ -311700,30 +311581,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "a07f6d0f3d04d5188b44",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T18:44:14.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"MYTH Vault Loses 777,349 USDT in BNB Chain Attack\": https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-21T01:57:46.527Z"
-        }
-      ],
-      "reviewedAt": "2026-12-21T01:58:01.151Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"MYTH Vault Loses 777,349 USDT in BNB Chain Attack\": https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
         "Find independent reporting confirming the event in: MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-21",
-      "nextReviewDate": "2026-12-22"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-22",
+      "automatic": true
     },
     "3dc1d208cdafa44179c5": {
       "source": "The Defiant",
@@ -311740,30 +311614,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "3dc1d208cdafa44179c5",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T16:58:36.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Hyperliquid Tests Post-Quantum Signatures on HyperCore\": https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-21T01:57:46.570Z"
-        }
-      ],
-      "reviewedAt": "2026-12-21T01:58:01.151Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Hyperliquid Tests Post-Quantum Signatures on HyperCore\": https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Hyperliquid Tests Post-Quantum Signatures on HyperCore",
         "Find independent reporting confirming the event in: Hyperliquid Tests Post-Quantum Signatures on HyperCore",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-21",
-      "nextReviewDate": "2026-12-22"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-22",
+      "automatic": true
     },
     "510f067d3e9d13e7673f": {
       "source": "Cointelegraph",
@@ -311811,7 +311678,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "d30aaa33bb94c036b615",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T13:12:06.000Z",
@@ -311840,24 +311707,11 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "quality-gate",
-      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/. Draft and original source checks are retained for repair; this article was not published.",
-      "sourceChecks": [
-        {
-          "url": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
-          "outcome": "read"
-        },
-        {
-          "url": "https://metaplanet.jp/disclosure-pdf/140120261218599456.pdf",
-          "outcome": "read"
-        },
-        {
-          "url": "https://metaplanet.jp/en/events/egm-dec-2026",
-          "outcome": "read"
-        }
-      ],
-      "reviewedAt": "2026-12-21T09:29:41.866Z",
-      "lastReviewedDay": "2026-12-21",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/. Draft and original source checks are retained for repair; this article was not published.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
+      "lastReviewedDay": "2026-12-24",
       "retrySearches": [
         "Repair and revalidate the preserved quorum draft against its original sources: Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/"
       ],
@@ -311888,7 +311742,8 @@
           "Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/"
         ],
         "isolatedAt": "2026-12-21T09:29:41.866Z"
-      }
+      },
+      "automatic": true
     },
     "a886068c27d04c75abaf": {
       "source": "BeInCrypto",
@@ -311905,30 +311760,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "a886068c27d04c75abaf",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 3,
       "expiresAt": "2026-12-23T12:42:44.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Experts are Not Optimistic About Gold Price in 2027. Here’s Why\": https://beincrypto.com/gold-2027-outlook-robin-brooks/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/gold-2027-outlook-robin-brooks/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.867Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Experts are Not Optimistic About Gold Price in 2027. Here’s Why\": https://beincrypto.com/gold-2027-outlook-robin-brooks/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Experts are Not Optimistic About Gold Price in 2027. Here’s Why",
         "Find independent reporting confirming the event in: Experts are Not Optimistic About Gold Price in 2027. Here’s Why",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "5b771ceff9610e58948b": {
       "source": "Cointelegraph",
@@ -312009,30 +311857,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "bde3854aabddc769b920",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T09:29:35.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Tornado Cash Net Outflows Hit $118 Million After Warning\": https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-21T01:57:46.617Z"
-        }
-      ],
-      "reviewedAt": "2026-12-21T01:58:01.151Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Tornado Cash Net Outflows Hit $118 Million After Warning\": https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Tornado Cash Net Outflows Hit $118 Million After Warning",
         "Find independent reporting confirming the event in: Tornado Cash Net Outflows Hit $118 Million After Warning",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-21",
-      "nextReviewDate": "2026-12-22"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-22",
+      "automatic": true
     },
     "41506e33b6fad21736f8": {
       "source": "The Defiant",
@@ -312049,30 +311890,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "41506e33b6fad21736f8",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-21T01:57:34.725Z",
       "attempts": 1,
       "expiresAt": "2026-12-23T07:05:22.000Z",
       "lastSeenAt": "2026-12-21T01:57:34.725Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"OpenAI’s Astra Fails More Often in Stop-Warning Tests\": https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-21T01:57:46.650Z"
-        }
-      ],
-      "reviewedAt": "2026-12-21T01:58:01.151Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"OpenAI’s Astra Fails More Often in Stop-Warning Tests\": https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: OpenAI’s Astra Fails More Often in Stop-Warning Tests",
         "Find independent reporting confirming the event in: OpenAI’s Astra Fails More Often in Stop-Warning Tests",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-21",
-      "nextReviewDate": "2026-12-22"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-22",
+      "automatic": true
     },
     "a5f58ca70392b68146c6": {
       "source": "SEC Press Releases",
@@ -312688,6 +312522,11 @@
           "name": "Cointelegraph",
           "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "published": "2026-12-22T13:32:19.000Z"
+        },
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
+          "published": "2026-12-23T21:25:11.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -312696,7 +312535,7 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T15:45:00.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
     },
     "1aa14b3a6c68a5bed459": {
       "source": "Unchained",
@@ -312786,30 +312625,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "0aba925f1a4652872abc",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T02:31:50.000Z",
       "lastSeenAt": "2026-12-22T01:57:14.044Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote\": https://thedefiant.io/frontier/technology/kokusai-electric-tokyo-electron-fall-after-us-chip-bill-vote -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/frontier/technology/kokusai-electric-tokyo-electron-fall-after-us-chip-bill-vote",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-22T01:57:28.376Z"
-        }
-      ],
-      "reviewedAt": "2026-12-22T01:57:42.492Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote\": https://thedefiant.io/frontier/technology/kokusai-electric-tokyo-electron-fall-after-us-chip-bill-vote -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote",
         "Find independent reporting confirming the event in: Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-22",
-      "nextReviewDate": "2026-12-23"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-23",
+      "automatic": true
     },
     "acd03e6e91fd26a74915": {
       "source": "The Defiant",
@@ -313104,6 +312936,11 @@
           "name": "The Defiant",
           "url": "https://thedefiant.io/frontier/markets/anthropic-shares-slide-9-on-first-day-in-nasdaq-100",
           "published": "2026-12-21T15:01:31.000Z"
+        },
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-9-6-erasing-tuesday-s-loss",
+          "published": "2026-12-23T15:56:10.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -313112,7 +312949,7 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 1,
       "expiresAt": "2026-12-24T15:01:31.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "reason": "source-blocked",
       "note": "Availability-only GET checks for \"Anthropic Shares Slide 9% on First Day in Nasdaq-100\": https://thedefiant.io/frontier/markets/anthropic-shares-slide-9-on-first-day-in-nasdaq-100 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
       "sourceChecks": [
@@ -313336,6 +313173,11 @@
           "name": "The Defiant",
           "url": "https://thedefiant.io/news/defi/aave-votes-on-borrowing-speed-limits-for-ethereum-core",
           "published": "2026-12-21T19:57:43.000Z"
+        },
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/defi/aave-activates-dynamic-borrow-caps-on-ethereum-core",
+          "published": "2026-12-23T19:50:15.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -313344,7 +313186,7 @@
       "firstSeenAt": "2026-12-22T01:57:14.044Z",
       "attempts": 0,
       "expiresAt": "2026-12-24T19:57:43.000Z",
-      "lastSeenAt": "2026-12-22T01:57:14.044Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
     },
     "e41e9ab64816f9acbea6": {
       "source": "Cointelegraph",
@@ -316336,6 +316178,11 @@
           "name": "The Defiant",
           "url": "https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop",
           "published": "2026-12-23T02:27:48.000Z"
+        },
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-23T17:14:51.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -316344,7 +316191,7 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T02:27:48.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "reason": "source-blocked",
       "note": "Availability-only GET checks for \"OCC Weighs Changes to Stablecoin Expense Backstop\": https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
       "sourceChecks": [
@@ -316416,6 +316263,16 @@
           "name": "The Defiant",
           "url": "https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security",
           "published": "2026-12-22T23:43:03.000Z"
+        },
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions",
+          "published": "2026-12-23T16:38:08.000Z"
+        },
+        {
+          "name": "Unchained",
+          "url": "https://unchainedcrypto.com/french-hill-maxine-waters-press-finance-firms-to-make-post-quantum-switch-as-ai-advances/",
+          "published": "2026-12-23T11:30:04.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -316424,7 +316281,7 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T23:43:03.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "reason": "source-blocked",
       "note": "Availability-only GET checks for \"House Leaders Press Finance on Post-Quantum Security\": https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
       "sourceChecks": [
@@ -316640,6 +316497,21 @@
           "name": "The Defiant",
           "url": "https://thedefiant.io/news/blockchains/ethereum-picks-pq-orbit-to-lead-its-izar-upgrade",
           "published": "2026-12-22T16:24:24.000Z"
+        },
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-23T12:30:44.000Z"
+        },
+        {
+          "name": "Unchained",
+          "url": "https://unchainedcrypto.com/ethereum-devs-schedule-post-quantum-plan-limiting-votes-to-about-8000-validators-at-a-time/",
+          "published": "2026-12-23T10:00:03.000Z"
+        },
+        {
+          "name": "Bankless",
+          "url": "https://www.bankless.com/read/news/ethereum-devs-pick-pq-orbit-to-headline-the-izar-upgrade",
+          "published": "2026-12-23T06:22:55.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -316648,7 +316520,7 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T16:24:24.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "reason": "source-blocked",
       "note": "Availability-only GET checks for \"Ethereum Picks PQ-Orbit to Lead Its Izar Upgrade\": https://thedefiant.io/news/blockchains/ethereum-picks-pq-orbit-to-lead-its-izar-upgrade -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
       "sourceChecks": [
@@ -317476,6 +317348,16 @@
           "name": "Unchained",
           "url": "https://unchainedcrypto.com/circle-backs-crypto-stock-and-commodity-derivatives-on-arc-with-300-million-commitment/",
           "published": "2026-12-22T15:00:21.000Z"
+        },
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+          "published": "2026-12-23T06:00:00.000Z"
+        },
+        {
+          "name": "Decrypt",
+          "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+          "published": "2026-12-23T10:43:50.000Z"
         }
       ],
       "alsoCoveredBy": [
@@ -317487,7 +317369,7 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T16:28:39.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "variational",
       "draftProgress": {
         "id": "dd3fcb7ec872f3b15dc4",
@@ -317632,29 +317514,22 @@
         "The Defiant"
       ],
       "id": "b9f914117685ff0f53e0",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T16:00:00.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Read Bitcoin Magazine's account of the DART filing, but the second listed source at The Defiant returned HTTP 403 and the linked DART filing was not opened. Need independent reporting to corroborate the 551.5 BTC sale, USDT proceeds and share-issue terms.",
-      "sourceChecks": [
-        {
-          "url": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
-          "outcome": "read"
-        },
-        {
-          "url": "https://thedefiant.io/converge/regulation/south-korea-plans-rules-for-cross-border-stablecoins",
-          "outcome": "blocked"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:47:17.496Z",
+      "reason": "duplicate",
+      "note": "Already covered by /bitmax; matched this story's URL or headline.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
       "retrySearches": [
         "Find independent coverage or an accessible DART filing confirming Bitmax's 551.5 BTC USDT sale and the share issuance to Taurus No. 1 Investment Association"
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-24",
+      "nextReviewDate": "2026-12-24",
+      "duplicateOf": "bitmax",
+      "automatic": true
     },
     "585c968cc9c29884e189": {
       "source": "Unchained",
@@ -317822,6 +317697,11 @@
           "name": "The Block",
           "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
           "published": "2026-12-22T21:25:07.000Z"
+        },
+        {
+          "name": "Unchained",
+          "url": "https://unchainedcrypto.com/zcash-tops-840-as-bitcoin-and-crypto-rally-after-anthropic-posts-cryptography-notes/",
+          "published": "2026-12-23T10:30:43.000Z"
         }
       ],
       "alsoCoveredBy": [
@@ -317832,7 +317712,7 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T12:58:36.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "reason": "duplicate",
       "note": "The Block report and CoinDesk live blog cover price moves prompted by the same Anthropic cryptography-notes release already reported in /claudenotes; no separate event beyond the ZEC/BTC price reaction.",
       "sourceChecks": [
@@ -318116,6 +317996,11 @@
           "name": "Cointelegraph",
           "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "published": "2026-12-23T00:55:18.000Z"
+        },
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+          "published": "2026-12-23T07:31:47.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -318124,7 +318009,7 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T00:55:18.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
     },
     "3d1a7afb57301a0df44b": {
       "source": "The Defiant",
@@ -318224,6 +318109,16 @@
           "name": "The Defiant",
           "url": "https://thedefiant.io/news/hacks/paribu-halts-withdrawals-after-hot-wallet-incident",
           "published": "2026-12-22T23:20:24.000Z"
+        },
+        {
+          "name": "Unchained",
+          "url": "https://unchainedcrypto.com/turkeys-paribu-reopens-deposits-after-hot-wallet-incident-as-ceo-says-user-funds-are-safe/",
+          "published": "2026-12-23T09:45:34.000Z"
+        },
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-23T11:46:08.000Z"
         }
       ],
       "alsoCoveredBy": [
@@ -318234,7 +318129,7 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T23:02:28.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "paribuhalt",
       "draftProgress": {
         "id": "a14a8994e0430c047ce3",
@@ -318337,6 +318232,11 @@
           "name": "The Defiant",
           "url": "https://thedefiant.io/frontier/ai/metr-warns-of-sabotage-risk-from-anthropic-s-ai-agents",
           "published": "2026-12-22T19:32:13.000Z"
+        },
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/independent-evaluator-says-anthropics",
+          "published": "2026-12-23T15:16:58.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -318345,7 +318245,7 @@
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T22:15:02.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "metr",
       "draftProgress": {
         "id": "36143768816c30d7efdb",
@@ -319596,6 +319496,1783 @@
         "approved": false,
         "mustReview": true
       }
+    },
+    "2765c3b90d64dd69f9dd": {
+      "source": "CryptoSlate",
+      "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
+      "link": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+      "published": "2026-12-24T01:00:50.000Z",
+      "score": 6,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+          "published": "2026-12-24T01:00:50.000Z"
+        },
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
+          "published": "2026-12-24T01:14:35.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "The Defiant"
+      ],
+      "id": "2765c3b90d64dd69f9dd",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-27T01:00:50.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "bd23dcc4f99a058c10c2": {
+      "source": "Bitcoin Magazine",
+      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+      "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+      "published": "2026-12-23T23:15:20.000Z",
+      "score": 4,
+      "sources": [
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+          "published": "2026-12-23T23:15:20.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "bd23dcc4f99a058c10c2",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T23:15:20.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "47f1ffdbff0f77726c70": {
+      "source": "CryptoSlate",
+      "title": "Ethereum has 20% more ETH waiting to move between validators than to exit staking",
+      "link": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
+      "published": "2026-12-23T21:10:00.000Z",
+      "score": 4,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
+          "published": "2026-12-23T21:10:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "47f1ffdbff0f77726c70",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T21:10:00.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "9bfeb155bcd88e659eed": {
+      "source": "Chainwire",
+      "title": "Binance.US Reaches CFTC Milestone as It Expands Its Regulated US Crypto Offering",
+      "link": "https://chainwire.org/2026/12/23/binance-us-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering/",
+      "published": "2026-12-23T20:30:30.000Z",
+      "score": 4,
+      "sources": [
+        {
+          "name": "Chainwire",
+          "url": "https://chainwire.org/2026/12/23/binance-us-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering/",
+          "published": "2026-12-23T20:30:30.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "9bfeb155bcd88e659eed",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T20:30:30.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "de49df48524377021ded": {
+      "source": "BeInCrypto",
+      "title": "China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain",
+      "link": "https://beincrypto.com/china-crypto-mining-ban-equipment/",
+      "published": "2026-12-23T16:50:24.000Z",
+      "score": 4,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/china-crypto-mining-ban-equipment/",
+          "published": "2026-12-23T16:50:24.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "de49df48524377021ded",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T16:50:24.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "de10da47ec9c2853c1c2": {
+      "source": "BeInCrypto",
+      "title": "US Treasury Clarifies State Pathway for Stablecoin Issuers Under GENIUS Act",
+      "link": "https://beincrypto.com/treasury-state-stablecoin-transition-rules/",
+      "published": "2026-12-24T00:19:21.000Z",
+      "score": 3,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/treasury-state-stablecoin-transition-rules/",
+          "published": "2026-12-24T00:19:21.000Z"
+        },
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/converge/regulation/treasury-sets-rules-for-state-licensed-stablecoin-issuers",
+          "published": "2026-12-23T18:50:03.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "The Defiant"
+      ],
+      "id": "de10da47ec9c2853c1c2",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-27T00:19:21.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "0cd6c7c683dcbebe1e9e": {
+      "source": "The Block",
+      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+      "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+      "published": "2026-12-23T19:31:02.000Z",
+      "score": 3,
+      "sources": [
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+          "published": "2026-12-23T19:31:02.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "0cd6c7c683dcbebe1e9e",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T19:31:02.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "9b65d5c8ab00c575d871": {
+      "source": "CryptoSlate",
+      "title": "Ten wallets held 97.2% of Solana’s tokenized Treasuries as the market nearly tripled",
+      "link": "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled/",
+      "published": "2026-12-23T15:50:25.000Z",
+      "score": 3,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled/",
+          "published": "2026-12-23T15:50:25.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "9b65d5c8ab00c575d871",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T15:50:25.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "d7238cf5182739107096": {
+      "source": "The Defiant",
+      "title": "California Proposes $2.5 Million Waymo Fine Over Minors",
+      "link": "https://thedefiant.io/frontier/technology/california-proposes-2-5-million-waymo-fine-over-minors",
+      "published": "2026-12-23T13:03:48.000Z",
+      "score": 3,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/technology/california-proposes-2-5-million-waymo-fine-over-minors",
+          "published": "2026-12-23T13:03:48.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "d7238cf5182739107096",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T13:03:48.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "48d7d1b70310c1a812a8": {
+      "source": "The Defiant",
+      "title": "Aster Opens Vote on Burning ASTER Bought With Protocol Fees",
+      "link": "https://thedefiant.io/news/defi/aster-opens-vote-on-burning-aster-bought-with-protocol-fees",
+      "published": "2026-12-23T12:14:26.000Z",
+      "score": 3,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/defi/aster-opens-vote-on-burning-aster-bought-with-protocol-fees",
+          "published": "2026-12-23T12:14:26.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "48d7d1b70310c1a812a8",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T12:14:26.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "358908d4ddd802b17e5c": {
+      "source": "The Defiant",
+      "title": "Evernode Plans Shutdown and Relaunch After Hack",
+      "link": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack",
+      "published": "2026-12-24T01:46:00.000Z",
+      "score": 2,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack",
+          "published": "2026-12-24T01:46:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "358908d4ddd802b17e5c",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-27T01:46:00.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "19983b6a3956b1878aeb": {
+      "source": "Cointelegraph",
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-24T01:28:26.000Z",
+      "score": 2,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-24T01:28:26.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "19983b6a3956b1878aeb",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-27T01:28:26.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "373548a81192bac60a98": {
+      "source": "The Defiant",
+      "title": "Sui Group Gets Nasdaq Warning Over $1 Minimum Bid",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/sui-group-gets-nasdaq-warning-over-1-minimum-bid",
+      "published": "2026-12-23T22:29:01.000Z",
+      "score": 2,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/sui-group-gets-nasdaq-warning-over-1-minimum-bid",
+          "published": "2026-12-23T22:29:01.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "373548a81192bac60a98",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T22:29:01.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "24938c9e69d116a9b506": {
+      "source": "Cointelegraph",
+      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+      "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T10:44:56.000Z",
+      "score": 2,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-23T10:44:56.000Z"
+        },
+        {
+          "name": "Decrypt",
+          "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+          "published": "2026-12-23T14:34:13.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "Decrypt"
+      ],
+      "id": "24938c9e69d116a9b506",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T10:44:56.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "baaee37b43845b384d80": {
+      "source": "Cointelegraph",
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-24T02:53:07.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-24T02:53:07.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "baaee37b43845b384d80",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-27T02:53:07.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "0d81b696c24f903d89bf": {
+      "source": "Bitcoin Magazine",
+      "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+      "link": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+      "published": "2026-12-23T22:15:30.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+          "published": "2026-12-23T22:15:30.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "0d81b696c24f903d89bf",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T22:15:30.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "2703f3332717a3fb51d7": {
+      "source": "Decrypt",
+      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+      "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+      "published": "2026-12-23T21:01:03.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Decrypt",
+          "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+          "published": "2026-12-23T21:01:03.000Z"
+        },
+        {
+          "name": "Decrypt",
+          "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+          "published": "2026-12-23T20:01:02.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "2703f3332717a3fb51d7",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T21:01:03.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "21ce43949b1f1055e540": {
+      "source": "CryptoSlate",
+      "title": "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
+      "link": "https://cryptoslate.com/xrp-has-52-million-in-christmas-options-and-just-206000-for-new-years-day/",
+      "published": "2026-12-23T20:00:56.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrp-has-52-million-in-christmas-options-and-just-206000-for-new-years-day/",
+          "published": "2026-12-23T20:00:56.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "21ce43949b1f1055e540",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T20:00:56.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "7aceebb7536a54cc2ff8": {
+      "source": "CryptoSlate",
+      "title": "Bitcoin’s inflation selloff was twice as severe as usual despite few surprises in the data",
+      "link": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
+      "published": "2026-12-23T19:30:01.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
+          "published": "2026-12-23T19:30:01.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "7aceebb7536a54cc2ff8",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T19:30:01.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "79b0090116ae19c70bf8": {
+      "source": "The Defiant",
+      "title": "Coinbase to Suspend Trading in BLUR, DOLO and Three Others",
+      "link": "https://thedefiant.io/news/cefi/coinbase-to-suspend-trading-in-blur-dolo-and-three-others",
+      "published": "2026-12-23T19:29:48.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/cefi/coinbase-to-suspend-trading-in-blur-dolo-and-three-others",
+          "published": "2026-12-23T19:29:48.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "79b0090116ae19c70bf8",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T19:29:48.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "444c9b168cbaea95d2ff": {
+      "source": "Chainwire",
+      "title": "Network Broker Expands XRP and RLUSD Vault Capacity on XRPL Lending Network",
+      "link": "https://chainwire.org/2026/12/23/network-broker-expands-xrp-and-rlusd-vault-capacity-on-xrpl-lending-network/",
+      "published": "2026-12-23T19:09:43.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Chainwire",
+          "url": "https://chainwire.org/2026/12/23/network-broker-expands-xrp-and-rlusd-vault-capacity-on-xrpl-lending-network/",
+          "published": "2026-12-23T19:09:43.000Z"
+        },
+        {
+          "name": "Chainwire",
+          "url": "https://chainwire.org/2026/12/23/network-broker-expands-access-to-institutional-lending-and-trade-finance-on-xrpl-lending-network/",
+          "published": "2026-12-23T19:09:10.000Z"
+        },
+        {
+          "name": "Chainwire",
+          "url": "https://chainwire.org/2026/12/23/network-broker-opens-public-access-to-xrp-and-rlusd-yield-on-xrpl-lending-network/",
+          "published": "2026-12-23T19:08:40.000Z"
+        },
+        {
+          "name": "Chainwire",
+          "url": "https://chainwire.org/2026/12/23/network-broker-brings-institutional-xrp-yield-to-the-community-on-xrpl-lending-network/",
+          "published": "2026-12-23T19:06:53.000Z"
+        },
+        {
+          "name": "Chainwire",
+          "url": "https://chainwire.org/2026/12/23/network-broker-opens-xrp-and-rlusd-yield-vaults-to-the-public-on-xrpl-lending-network/",
+          "published": "2026-12-23T19:04:43.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "444c9b168cbaea95d2ff",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T19:09:43.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "b81d5f8e683a07d4eb83": {
+      "source": "Bankless",
+      "title": "Draft Proposal Would Put Solana Validator Locations Onchain",
+      "link": "https://www.bankless.com/read/news/draft-proposal-would-put-solana-validator-locations-onchain",
+      "published": "2026-12-23T18:25:07.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Bankless",
+          "url": "https://www.bankless.com/read/news/draft-proposal-would-put-solana-validator-locations-onchain",
+          "published": "2026-12-23T18:25:07.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "b81d5f8e683a07d4eb83",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T18:25:07.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "f52a25d2b8ce42fddcbf": {
+      "source": "CryptoSlate",
+      "title": "Bitcoin’s weekly put premium eased while January protection stayed expensive",
+      "link": "https://cryptoslate.com/bitcoins-weekly-put-premium-eased-while-january-protection-stayed-expensive/",
+      "published": "2026-12-23T18:00:06.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoins-weekly-put-premium-eased-while-january-protection-stayed-expensive/",
+          "published": "2026-12-23T18:00:06.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "f52a25d2b8ce42fddcbf",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T18:00:06.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "a7c2931d35ea718c2cef": {
+      "source": "Cointelegraph",
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T17:40:18.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-23T17:40:18.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "a7c2931d35ea718c2cef",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T17:40:18.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "34e7e1aaa46e0cb06965": {
+      "source": "The Block",
+      "title": "Bitcoin’s Attention Vacuum",
+      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+      "published": "2026-12-23T17:27:00.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+          "published": "2026-12-23T17:27:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "34e7e1aaa46e0cb06965",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T17:27:00.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "f09df5f116b96b7b08a6": {
+      "source": "Bitcoin Magazine",
+      "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
+      "link": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+      "published": "2026-12-23T17:15:00.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+          "published": "2026-12-23T17:15:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "f09df5f116b96b7b08a6",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T17:15:00.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "46c5a1a04bb58d4b6a4c": {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
+      "published": "2026-12-23T16:46:36.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
+          "published": "2026-12-23T16:46:36.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "46c5a1a04bb58d4b6a4c",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T16:46:36.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "b5d37b8541003891ee65": {
+      "source": "Bitcoin Magazine",
+      "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
+      "link": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
+      "published": "2026-12-23T15:59:00.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
+          "published": "2026-12-23T15:59:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "b5d37b8541003891ee65",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T15:59:00.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "86fb4126c47bae11c0fe": {
+      "source": "BeInCrypto",
+      "title": "Final US Inflation Report of 2026 Doesn’t Look Good For Bitcoin and Stocks",
+      "link": "https://beincrypto.com/us-inflation-bitcoin-stocks-christmas-rally/",
+      "published": "2026-12-23T15:46:23.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/us-inflation-bitcoin-stocks-christmas-rally/",
+          "published": "2026-12-23T15:46:23.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "86fb4126c47bae11c0fe",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T15:46:23.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "9d4937175b1f1497ab69": {
+      "source": "The Block",
+      "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+      "published": "2026-12-23T14:55:49.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+          "published": "2026-12-23T14:55:49.000Z"
+        },
+        {
+          "name": "Unchained",
+          "url": "https://unchainedcrypto.com/ethereum-foundation-tests-ai-models-on-protocol-code-with-a-high-score-of-68-5-out-of-100/",
+          "published": "2026-12-23T15:30:07.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "Unchained"
+      ],
+      "id": "9d4937175b1f1497ab69",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T14:55:49.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "a9831b63ce5b31e351f1": {
+      "source": "CoinDesk",
+      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+      "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+      "published": "2026-12-23T12:09:01.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+          "published": "2026-12-23T12:09:01.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "a9831b63ce5b31e351f1",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T12:09:01.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "5e6fc04d93432c1f9dd0": {
+      "source": "CoinDesk",
+      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+      "link": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+      "published": "2026-12-23T11:05:30.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+          "published": "2026-12-23T11:05:30.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "5e6fc04d93432c1f9dd0",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T11:05:30.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "ca38571f8c889fa395de": {
+      "source": "Cointelegraph",
+      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T09:00:17.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-23T09:00:17.000Z"
+        },
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
+          "published": "2026-12-23T16:00:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "Bitcoin Magazine"
+      ],
+      "id": "ca38571f8c889fa395de",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T09:00:17.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "e10ddc880117f8dfcd94": {
+      "source": "CoinDesk",
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "published": "2026-12-23T06:43:02.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+          "published": "2026-12-23T06:43:02.000Z"
+        },
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-23T09:38:14.000Z"
+        },
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/claude-estimates-just-over-300-bitcoin-payments-per-block-with-a-quantum-backup/",
+          "published": "2026-12-23T19:00:33.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "Cointelegraph",
+        "CryptoSlate"
+      ],
+      "coveredBy": "claudenotes",
+      "id": "e10ddc880117f8dfcd94",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T06:43:02.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "duplicate",
+      "duplicateOf": "claudenotes",
+      "note": "Already covered by /claudenotes; matched this story's URL or headline.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-24"
+    },
+    "0de01dfec18f070c794f": {
+      "source": "CoinDesk",
+      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "published": "2026-12-23T06:02:31.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+          "published": "2026-12-23T06:02:31.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "0de01dfec18f070c794f",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T06:02:31.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "c61dc4ded388b1361707": {
+      "source": "CoinDesk",
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "published": "2026-12-23T05:21:39.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+          "published": "2026-12-23T05:21:39.000Z"
+        },
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/european-gas-prices-trump-iran-tanker-attacks/",
+          "published": "2026-12-23T12:00:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "BeInCrypto"
+      ],
+      "id": "c61dc4ded388b1361707",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T05:21:39.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "09f1f2c5d097e31fdaf9": {
+      "source": "BeInCrypto",
+      "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
+      "link": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/",
+      "published": "2026-12-24T00:31:33.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/",
+          "published": "2026-12-24T00:31:33.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "09f1f2c5d097e31fdaf9",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-27T00:31:33.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "541702021063f9449bca": {
+      "source": "The Defiant",
+      "title": "OpenAI Adds a Sound Model to ChatGPT and Codex",
+      "link": "https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex",
+      "published": "2026-12-24T00:25:54.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex",
+          "published": "2026-12-24T00:25:54.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "541702021063f9449bca",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-27T00:25:54.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "4a8dd3f61379a1be25e6": {
+      "source": "Cointelegraph",
+      "title": "5 unsettling ways AI could change privacy forever",
+      "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-24T00:20:48.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-24T00:20:48.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "4a8dd3f61379a1be25e6",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-27T00:20:48.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "fe27f98bc02f6949f565": {
+      "source": "The Defiant",
+      "title": "Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12",
+      "link": "https://thedefiant.io/news/blockchains/zcash-opens-polls-on-proposed-sapling-freeze-for-jan-12",
+      "published": "2026-12-23T23:51:45.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/blockchains/zcash-opens-polls-on-proposed-sapling-freeze-for-jan-12",
+          "published": "2026-12-23T23:51:45.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "fe27f98bc02f6949f565",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T23:51:45.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "8492786b4c05559efdc0": {
+      "source": "The Defiant",
+      "title": "Tesla Delivers Its First Cybercab to a Private Buyer",
+      "link": "https://thedefiant.io/frontier/technology/tesla-delivers-its-first-cybercab-to-a-private-buyer",
+      "published": "2026-12-23T23:49:29.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/technology/tesla-delivers-its-first-cybercab-to-a-private-buyer",
+          "published": "2026-12-23T23:49:29.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "8492786b4c05559efdc0",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T23:49:29.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "00a41cd4b379b74cb64b": {
+      "source": "CryptoSlate",
+      "title": "US sues California to keep Kalshi’s sports prediction markets open",
+      "link": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/",
+      "published": "2026-12-23T23:40:19.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/",
+          "published": "2026-12-23T23:40:19.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "coveredBy": "kalshicali",
+      "id": "00a41cd4b379b74cb64b",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T23:40:19.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "duplicate",
+      "duplicateOf": "kalshicali",
+      "note": "Already covered by /kalshicali; matched this story's URL or headline.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-24"
+    },
+    "fe27d42329c56e3a3cd7": {
+      "source": "The Block",
+      "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+      "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+      "published": "2026-12-23T23:31:02.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+          "published": "2026-12-23T23:31:02.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "fe27d42329c56e3a3cd7",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T23:31:02.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "b3ee1629dcb39622a6f6": {
+      "source": "The Defiant",
+      "title": "Missouri Declares Cyber Emergency to Protect State Systems",
+      "link": "https://thedefiant.io/frontier/ai/missouri-declares-cyber-emergency-to-protect-state-systems",
+      "published": "2026-12-23T23:01:28.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/ai/missouri-declares-cyber-emergency-to-protect-state-systems",
+          "published": "2026-12-23T23:01:28.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "b3ee1629dcb39622a6f6",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T23:01:28.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "5596ed8e09ac1e8730e6": {
+      "source": "CryptoSlate",
+      "title": "US power grid faces a 16,300 MW capacity shortfall as data center demand grows",
+      "link": "https://cryptoslate.com/us-power-grid-faces-a-16300-mw-capacity-shortfall-as-data-center-demand-grows/",
+      "published": "2026-12-23T22:30:03.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/us-power-grid-faces-a-16300-mw-capacity-shortfall-as-data-center-demand-grows/",
+          "published": "2026-12-23T22:30:03.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "5596ed8e09ac1e8730e6",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T22:30:03.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "e79f55e0b37da6e8f3fb": {
+      "source": "The Block",
+      "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+      "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+      "published": "2026-12-23T21:12:47.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+          "published": "2026-12-23T21:12:47.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "e79f55e0b37da6e8f3fb",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T21:12:47.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "8511d754b0f8b34a5204": {
+      "source": "BeInCrypto",
+      "title": "Shiba Inu Completes First Gasless x402 Payment on Shibarium Network",
+      "link": "https://beincrypto.com/shiba-inu-shib-gasless-x402-payment/",
+      "published": "2026-12-23T20:17:42.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/shiba-inu-shib-gasless-x402-payment/",
+          "published": "2026-12-23T20:17:42.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "8511d754b0f8b34a5204",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T20:17:42.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "196817623d685e97ce9c": {
+      "source": "Bankless",
+      "title": "🏴 Collective AI Gets Closer",
+      "link": "https://www.bankless.com/read/can-crypto-collectively-own-intelligence-newsletter",
+      "published": "2026-12-23T19:06:00.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Bankless",
+          "url": "https://www.bankless.com/read/can-crypto-collectively-own-intelligence-newsletter",
+          "published": "2026-12-23T19:06:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "196817623d685e97ce9c",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T19:06:00.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "4610ece89bb6bb54d21f": {
+      "source": "Cointelegraph",
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T19:00:13.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-23T19:00:13.000Z"
+        },
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/cielo-shut-down-crypto-wallet-tracker/",
+          "published": "2026-12-24T02:41:44.000Z"
+        },
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/infrastructure/cielo-to-shut-down-multichain-wallet-tracking-and-trading",
+          "published": "2026-12-23T15:24:07.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "BeInCrypto",
+        "The Defiant"
+      ],
+      "id": "4610ece89bb6bb54d21f",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T19:00:13.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "7bdf1bc4df378beeaad0": {
+      "source": "BeInCrypto",
+      "title": "Standard Chartered Nears Top 5 Crypto Banks Amid 7,000 Job Cuts",
+      "link": "https://beincrypto.com/standard-chartered-top-5-crypto-banks-job-cuts/",
+      "published": "2026-12-23T18:52:38.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/standard-chartered-top-5-crypto-banks-job-cuts/",
+          "published": "2026-12-23T18:52:38.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "7bdf1bc4df378beeaad0",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T18:52:38.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "353924ba9afb6bea61c2": {
+      "source": "Bankless",
+      "title": "Can Crypto Collectively Own Intelligence?",
+      "link": "https://www.bankless.com/read/can-crypto-collectively-own-intelligence",
+      "published": "2026-12-23T18:37:29.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Bankless",
+          "url": "https://www.bankless.com/read/can-crypto-collectively-own-intelligence",
+          "published": "2026-12-23T18:37:29.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "353924ba9afb6bea61c2",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T18:37:29.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "6021911d13d89c2b581c": {
+      "source": "Bankless",
+      "title": "Aave V4 Deposits Hit a Record $2.5B",
+      "link": "https://www.bankless.com/read/news/aave-v4-deposits-hit-a-record-2-5b",
+      "published": "2026-12-23T18:23:29.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Bankless",
+          "url": "https://www.bankless.com/read/news/aave-v4-deposits-hit-a-record-2-5b",
+          "published": "2026-12-23T18:23:29.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "6021911d13d89c2b581c",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T18:23:29.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "ae097863b8a94acfe765": {
+      "source": "Cointelegraph",
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T18:08:28.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-23T18:08:28.000Z"
+        },
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize",
+          "published": "2026-12-23T15:38:56.000Z"
+        },
+        {
+          "name": "Unchained",
+          "url": "https://unchainedcrypto.com/zelenskyy-signs-law-taxing-crypto-profits-at-23-or-10-of-sales-for-existing-holders/",
+          "published": "2026-12-23T17:45:35.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "Bitcoin Magazine",
+        "Unchained"
+      ],
+      "id": "ae097863b8a94acfe765",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T18:08:28.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "93a61c12b438378e5813": {
+      "source": "The Defiant",
+      "title": "Brickken Says BKN Sale Breached Token-Holding Terms",
+      "link": "https://thedefiant.io/news/cefi/brickken-says-bkn-sale-breached-token-holding-terms",
+      "published": "2026-12-23T17:39:53.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/cefi/brickken-says-bkn-sale-breached-token-holding-terms",
+          "published": "2026-12-23T17:39:53.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "93a61c12b438378e5813",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T17:39:53.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "0dfe44a65e9ba64a8204": {
+      "source": "The Defiant",
+      "title": "Aave App Adds US Direct Deposit With Virtual Accounts",
+      "link": "https://thedefiant.io/news/defi/aave-app-adds-us-direct-deposit-with-virtual-accounts",
+      "published": "2026-12-23T16:33:39.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/defi/aave-app-adds-us-direct-deposit-with-virtual-accounts",
+          "published": "2026-12-23T16:33:39.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "0dfe44a65e9ba64a8204",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T16:33:39.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "dab4e97ae6286bf68375": {
+      "source": "The Defiant",
+      "title": "Axelar Sets Earlier Deadline to Bridge Out of Scroll",
+      "link": "https://thedefiant.io/news/infrastructure/axelar-sets-earlier-deadline-to-bridge-out-of-scroll",
+      "published": "2026-12-23T15:35:10.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/infrastructure/axelar-sets-earlier-deadline-to-bridge-out-of-scroll",
+          "published": "2026-12-23T15:35:10.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "dab4e97ae6286bf68375",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T15:35:10.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "ed58d8d1e1aa76b08f9f": {
+      "source": "The Defiant",
+      "title": "OKX’s X Layer Adds Post-Quantum Signature Checks",
+      "link": "https://thedefiant.io/news/blockchains/okx-s-x-layer-adds-post-quantum-signature-checks",
+      "published": "2026-12-23T14:40:28.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/blockchains/okx-s-x-layer-adds-post-quantum-signature-checks",
+          "published": "2026-12-23T14:40:28.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "coveredBy": "aragon",
+      "id": "ed58d8d1e1aa76b08f9f",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T14:40:28.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "duplicate",
+      "duplicateOf": "aragon",
+      "note": "Already covered by /aragon; matched this story's URL or headline.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-24"
+    },
+    "61c9ea0ab6d0d1168ce0": {
+      "source": "BeInCrypto",
+      "title": "Why Is South Korea Tightening Crypto Rules Now? A 2028 Global Review Is Coming",
+      "link": "https://beincrypto.com/south-korea-digital-payment-token-aml-rules/",
+      "published": "2026-12-23T14:16:13.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/south-korea-digital-payment-token-aml-rules/",
+          "published": "2026-12-23T14:16:13.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "61c9ea0ab6d0d1168ce0",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T14:16:13.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "1675551c40708f4d3f8c": {
+      "source": "The Defiant",
+      "title": "US Core Inflation Rises to 3.4% as Monthly Pace Slows",
+      "link": "https://thedefiant.io/news/markets/us-core-inflation-rises-to-3-4-as-monthly-pace-slows",
+      "published": "2026-12-23T13:44:12.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/markets/us-core-inflation-rises-to-3-4-as-monthly-pace-slows",
+          "published": "2026-12-23T13:44:12.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "1675551c40708f4d3f8c",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T13:44:12.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "96817ae4a648176d5033": {
+      "source": "The Defiant",
+      "title": "ZKsync Era Adds Hash-Based Proof After BN254 Warning",
+      "link": "https://thedefiant.io/news/security/zksync-era-adds-hash-based-proof-after-bn254-warning",
+      "published": "2026-12-23T13:43:45.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/security/zksync-era-adds-hash-based-proof-after-bn254-warning",
+          "published": "2026-12-23T13:43:45.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "96817ae4a648176d5033",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T13:43:45.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "f6aa0cc9b6bd1b9651fe": {
+      "source": "Decrypt",
+      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+      "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+      "published": "2026-12-23T13:16:26.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Decrypt",
+          "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+          "published": "2026-12-23T13:16:26.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "f6aa0cc9b6bd1b9651fe",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T13:16:26.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "6722b33106ca1efcf869": {
+      "source": "BeInCrypto",
+      "title": "PopDEX Trading Cup Surpasses $1 Billion in Trading Volume",
+      "link": "https://beincrypto.com/popdex-trading-cap-surpasses-1-billion-trading-volume/",
+      "published": "2026-12-23T13:01:48.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/popdex-trading-cap-surpasses-1-billion-trading-volume/",
+          "published": "2026-12-23T13:01:48.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "6722b33106ca1efcf869",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T13:01:48.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "e228d8ba999da22ad8e4": {
+      "source": "Cointelegraph",
+      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T12:54:54.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-23T12:54:54.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "e228d8ba999da22ad8e4",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T12:54:54.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "908516149e37c7ed8f8d": {
+      "source": "The Defiant",
+      "title": "SOL Strategies Posts C$102.1M Loss, Discloses Waived Default",
+      "link": "https://thedefiant.io/news/tokens/sol-strategies-posts-c-102-1m-loss-discloses-waived-default",
+      "published": "2026-12-23T12:52:15.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/tokens/sol-strategies-posts-c-102-1m-loss-discloses-waived-default",
+          "published": "2026-12-23T12:52:15.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "908516149e37c7ed8f8d",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T12:52:15.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "d7d18734ac40044a80d2": {
+      "source": "BeInCrypto",
+      "title": "“Fear as a Service”: Why AI Labs are Cryptic About Crypto Risks",
+      "link": "https://beincrypto.com/phemex-ceo-ai-labs-crypto-quantum-fear/",
+      "published": "2026-12-23T12:41:02.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/phemex-ceo-ai-labs-crypto-quantum-fear/",
+          "published": "2026-12-23T12:41:02.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "d7d18734ac40044a80d2",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T12:41:02.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "a27f91e9edbb62aba661": {
+      "source": "Decrypt",
+      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+      "published": "2026-12-23T12:40:51.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Decrypt",
+          "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+          "published": "2026-12-23T12:40:51.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "a27f91e9edbb62aba661",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T12:40:51.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "9b1b00a363c76e99fffe": {
+      "source": "Decrypt",
+      "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+      "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+      "published": "2026-12-23T11:38:12.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Decrypt",
+          "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+          "published": "2026-12-23T11:38:12.000Z"
+        },
+        {
+          "name": "Unchained",
+          "url": "https://unchainedcrypto.com/tahnoon-backed-firm-gives-its-49-world-liberty-stake-to-a-trust-run-by-ex-sen-tom-harkin/",
+          "published": "2026-12-23T17:25:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "Unchained"
+      ],
+      "id": "9b1b00a363c76e99fffe",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T11:38:12.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "1c0fdefb4bfda82dc636": {
+      "source": "The Defiant",
+      "title": "Cohere Closes Aleph Alpha Deal in Sovereign AI Push",
+      "link": "https://thedefiant.io/frontier/ai/cohere-closes-aleph-alpha-deal-in-sovereign-ai-push",
+      "published": "2026-12-23T11:06:38.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/ai/cohere-closes-aleph-alpha-deal-in-sovereign-ai-push",
+          "published": "2026-12-23T11:06:38.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "1c0fdefb4bfda82dc636",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T11:06:38.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "3c029f78f325be1a2598": {
+      "source": "The Defiant",
+      "title": "SpaceX on Track for $250B in Nvidia Chips in 2027: NYT",
+      "link": "https://thedefiant.io/frontier/ai/spacex-on-track-for-250b-in-nvidia-chips-in-2027-nyt",
+      "published": "2026-12-23T11:01:30.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/ai/spacex-on-track-for-250b-in-nvidia-chips-in-2027-nyt",
+          "published": "2026-12-23T11:01:30.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "3c029f78f325be1a2598",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T11:01:30.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "b44a0d280d4f11618389": {
+      "source": "Unchained",
+      "title": "Sky’s Rune Christensen Says He’s ‘Essentially Wiped Out’ but ‘Back With a Vengeance’",
+      "link": "https://unchainedcrypto.com/skys-rune-christensen-says-hes-essentially-wiped-out-but-back-with-a-vengeance/",
+      "published": "2026-12-23T11:00:17.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Unchained",
+          "url": "https://unchainedcrypto.com/skys-rune-christensen-says-hes-essentially-wiped-out-but-back-with-a-vengeance/",
+          "published": "2026-12-23T11:00:17.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "b44a0d280d4f11618389",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T11:00:17.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "2b5e34a5c5d84ce73ad7": {
+      "source": "The Defiant",
+      "title": "AI Labs Tighten Guardrails on Cryptography Research",
+      "link": "https://thedefiant.io/frontier/ai/ai-labs-tighten-guardrails-on-cryptography-research",
+      "published": "2026-12-23T10:34:31.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/ai/ai-labs-tighten-guardrails-on-cryptography-research",
+          "published": "2026-12-23T10:34:31.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "2b5e34a5c5d84ce73ad7",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T10:34:31.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "69bd3dee96f25db5166a": {
+      "source": "The Defiant",
+      "title": "Who Faces 24% US Withholding on Crypto Sales in 2027?",
+      "link": "https://thedefiant.io/news/regulation/who-faces-24-us-withholding-on-crypto-sales-in-2027",
+      "published": "2026-12-23T08:15:29.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/regulation/who-faces-24-us-withholding-on-crypto-sales-in-2027",
+          "published": "2026-12-23T08:15:29.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "coveredBy": "coinbasew9",
+      "id": "69bd3dee96f25db5166a",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T08:15:29.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "duplicate",
+      "duplicateOf": "coinbasew9",
+      "note": "Already covered by /coinbasew9; matched this story's URL or headline.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-24"
+    },
+    "9c95807376d290da99df": {
+      "source": "The Defiant",
+      "title": "DIA Jumps 175% Ahead of Upbit’s Korean Won Listing",
+      "link": "https://thedefiant.io/news/markets/dia-jumps-175-ahead-of-upbit-s-korean-won-listing",
+      "published": "2026-12-23T08:13:28.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/news/markets/dia-jumps-175-ahead-of-upbit-s-korean-won-listing",
+          "published": "2026-12-23T08:13:28.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "9c95807376d290da99df",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T08:13:28.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "30f2df7b81009b28f580": {
+      "source": "The Defiant",
+      "title": "Agencies Limit Online Services Over Holiday Cyber Risk",
+      "link": "https://thedefiant.io/frontier/security/agencies-limit-online-services-over-holiday-cyber-risk",
+      "published": "2026-12-23T07:53:16.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/security/agencies-limit-online-services-over-holiday-cyber-risk",
+          "published": "2026-12-23T07:53:16.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "coveredBy": "bankrestore",
+      "id": "30f2df7b81009b28f580",
+      "status": "rejected",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T07:53:16.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "duplicate",
+      "duplicateOf": "bankrestore",
+      "note": "Already covered by /bankrestore; matched this story's URL or headline.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-24T03:10:21.574Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-24"
+    },
+    "aecec02b8ae7a69c3cab": {
+      "source": "The Defiant",
+      "title": "US Commerce Left Dozens Off Trade Blacklist, WSJ Says",
+      "link": "https://thedefiant.io/frontier/regulation/us-commerce-left-dozens-off-trade-blacklist-wsj-says",
+      "published": "2026-12-23T05:29:51.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/regulation/us-commerce-left-dozens-off-trade-blacklist-wsj-says",
+          "published": "2026-12-23T05:29:51.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "aecec02b8ae7a69c3cab",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T05:29:51.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "3daeae41cbcbb052968f": {
+      "source": "Cointelegraph",
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T04:07:23.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-23T04:07:23.000Z"
+        },
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/governments-online-services-ai-cyberattacks/",
+          "published": "2026-12-23T13:00:12.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "BeInCrypto"
+      ],
+      "id": "3daeae41cbcbb052968f",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T04:07:23.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+    },
+    "a0ffce70ff5a46d4b2e9": {
+      "source": "Cointelegraph",
+      "title": "How to survive a merry little crypto interrogation this Christmas",
+      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T11:00:00.000Z",
+      "score": -4,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-23T11:00:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "a0ffce70ff5a46d4b2e9",
+      "status": "pending",
+      "firstSeenAt": "2026-12-24T03:10:21.574Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-26T11:00:00.000Z",
+      "lastSeenAt": "2026-12-24T03:10:21.574Z"
     }
   },
   "runs": {
@@ -622195,6 +623872,1195 @@
           "017d9fc859860fed67dd",
           "a67004d5f3bbfbf578d9"
         ]
+      }
+    },
+    "2026-12-24": {
+      "day": "2026-12-24",
+      "startedAt": "2026-12-24T03:10:21.574Z",
+      "status": "prepared",
+      "candidateIds": [
+        "53b204e6068b9cfbe01d",
+        "1b8f6e30194c1f3ef267",
+        "347e5c14a7707d476efd",
+        "281b9b5350f706e43daf",
+        "d36ecb2d771704f26a32",
+        "16abfbdb64eba7c67c75",
+        "5f7202e0484b15cc78a0",
+        "2765c3b90d64dd69f9dd",
+        "bd23dcc4f99a058c10c2",
+        "47f1ffdbff0f77726c70",
+        "9bfeb155bcd88e659eed",
+        "de49df48524377021ded",
+        "de10da47ec9c2853c1c2",
+        "0cd6c7c683dcbebe1e9e",
+        "9b65d5c8ab00c575d871",
+        "d7238cf5182739107096",
+        "48d7d1b70310c1a812a8",
+        "358908d4ddd802b17e5c",
+        "19983b6a3956b1878aeb",
+        "373548a81192bac60a98",
+        "24938c9e69d116a9b506",
+        "baaee37b43845b384d80",
+        "0d81b696c24f903d89bf",
+        "2703f3332717a3fb51d7",
+        "21ce43949b1f1055e540",
+        "7aceebb7536a54cc2ff8",
+        "79b0090116ae19c70bf8",
+        "444c9b168cbaea95d2ff",
+        "b81d5f8e683a07d4eb83",
+        "f52a25d2b8ce42fddcbf",
+        "a7c2931d35ea718c2cef",
+        "34e7e1aaa46e0cb06965",
+        "f09df5f116b96b7b08a6",
+        "46c5a1a04bb58d4b6a4c",
+        "b5d37b8541003891ee65",
+        "86fb4126c47bae11c0fe",
+        "9d4937175b1f1497ab69",
+        "a9831b63ce5b31e351f1",
+        "5e6fc04d93432c1f9dd0",
+        "ca38571f8c889fa395de",
+        "e10ddc880117f8dfcd94",
+        "0de01dfec18f070c794f",
+        "c61dc4ded388b1361707",
+        "09f1f2c5d097e31fdaf9",
+        "541702021063f9449bca",
+        "4a8dd3f61379a1be25e6",
+        "fe27f98bc02f6949f565",
+        "8492786b4c05559efdc0",
+        "00a41cd4b379b74cb64b",
+        "fe27d42329c56e3a3cd7",
+        "b3ee1629dcb39622a6f6",
+        "5596ed8e09ac1e8730e6",
+        "e79f55e0b37da6e8f3fb",
+        "8511d754b0f8b34a5204",
+        "196817623d685e97ce9c",
+        "4610ece89bb6bb54d21f",
+        "7bdf1bc4df378beeaad0",
+        "353924ba9afb6bea61c2",
+        "6021911d13d89c2b581c",
+        "ae097863b8a94acfe765",
+        "93a61c12b438378e5813",
+        "0dfe44a65e9ba64a8204",
+        "dab4e97ae6286bf68375",
+        "ed58d8d1e1aa76b08f9f",
+        "61c9ea0ab6d0d1168ce0",
+        "1675551c40708f4d3f8c",
+        "96817ae4a648176d5033",
+        "f6aa0cc9b6bd1b9651fe",
+        "6722b33106ca1efcf869",
+        "e228d8ba999da22ad8e4",
+        "908516149e37c7ed8f8d",
+        "d7d18734ac40044a80d2",
+        "a27f91e9edbb62aba661",
+        "9b1b00a363c76e99fffe",
+        "1c0fdefb4bfda82dc636",
+        "3c029f78f325be1a2598",
+        "b44a0d280d4f11618389",
+        "2b5e34a5c5d84ce73ad7",
+        "69bd3dee96f25db5166a",
+        "9c95807376d290da99df",
+        "30f2df7b81009b28f580",
+        "aecec02b8ae7a69c3cab",
+        "3daeae41cbcbb052968f",
+        "a0ffce70ff5a46d4b2e9",
+        "4031e7d3917a8d659383",
+        "e29d6b2cd93be38ab52b",
+        "7337d2065bc23cdd49b2",
+        "7b48eab7e0f176e6749c",
+        "e337f6f7bbb6e75fb727",
+        "632fab1e8a2db43df5f7",
+        "3b785ed749051384e778",
+        "fec29f02d7de4017e139",
+        "a00fe01cf535e8244fc2",
+        "3656e8fec1b3325de73a",
+        "c1dbb5f289cf213e3941",
+        "aaf3bd58b6d37dea102c",
+        "70f88d7a82ca0ee4a2f1",
+        "92edd903145ef5ecaca9",
+        "a07f6d0f3d04d5188b44",
+        "3dc1d208cdafa44179c5",
+        "d30aaa33bb94c036b615",
+        "a886068c27d04c75abaf",
+        "bde3854aabddc769b920",
+        "41506e33b6fad21736f8",
+        "be44dec1a17870dd7044",
+        "3f3441fe3497246a0635",
+        "6bda83b6fd1ee219b745",
+        "cea7f57e42ad66e73263",
+        "505a32aa77ea4655e2ed",
+        "4a8f51c0f9cbfdbf2f46",
+        "26aea1dfd3adc8ba9eb8",
+        "e23e2f03151362bd1ac4",
+        "1aa14b3a6c68a5bed459",
+        "0aba925f1a4652872abc",
+        "acd03e6e91fd26a74915",
+        "d0895594b92703d160f3",
+        "c64a926f0559dbc41495",
+        "154ea28cb8ea142a7eea",
+        "3f582e6c2248e615526e",
+        "b2b8ac882084972823dc",
+        "7e172f31fead65d07aa3",
+        "f1ec49edaa8968844c0b",
+        "3952919be6900a415444",
+        "4e0a937337a5b8a5007a",
+        "1586d11c5ac228d8ca7a",
+        "3ee5601bcc8d41475daf",
+        "dce188217698272572fe",
+        "fd397c03968e5e512a13",
+        "29b860748055537a6837",
+        "0129b71bf8e2b2b2bf74",
+        "c8d51a8b92dc74e76d56",
+        "af71fb9f8648d7b68398",
+        "c073baed54d3dd1c2ab9",
+        "1b16213d170e14a6404d",
+        "ba1dc3c42cebc50e9428",
+        "9cb0496eed950fe45d25",
+        "bf7fe557bc5c01e0c901",
+        "dc695dc77ba293afcc0c",
+        "9ca52aecd1eef1174386",
+        "6e3157235f29ebdea10c",
+        "f754d3ef8ec68dd0bb8c",
+        "279d6889f1b4aa643e7e",
+        "57f4a70db409b4cd3c28",
+        "f7ce43795dd8d98d27d2",
+        "5b68f8ce116354bb0657",
+        "4bbc94dc6eef2edd9efb",
+        "cf129d9e00e8d68b0016",
+        "d3242de39146469772ad",
+        "1c5ba176da9c88856796",
+        "63e385c1ee48ea0616fc",
+        "4437eade10b12a4199fe",
+        "b084bcfdac7b4fb7c823",
+        "83874d0c17b07a6ea3ed",
+        "2037087285eefc04743a",
+        "0a5221c3b527caf54767",
+        "de218434303d0dfb4556",
+        "31c4b7e48e2f119ce905",
+        "42fd4f521b3f90fd8ed4",
+        "6633da8cbe02085b387c",
+        "c703c7eda98de70fcff6",
+        "ca02b6438fc185b57537",
+        "fa9c214360a80fbc810d",
+        "6d66db32c3f97326fe24",
+        "d845d78f25b891259bbb",
+        "2fb05b1f2c748d910400",
+        "f5445a25f0872e89b99d",
+        "ad55a9966f171ed90a4e",
+        "162ecf3c4c8b7e819aa9",
+        "29888d6dbec49c406b21",
+        "58a8839728c7860fce47",
+        "1c61dd5bb9ae5e3cb5c3",
+        "151421bacd6239bd11cc",
+        "71ab7f2456c568106a23",
+        "ae2ed6be03dbf9e26fad",
+        "55df87f57dbf3209b82c",
+        "93bc2d4e9adae49c3db6",
+        "c39e628dae7ea8a2873e",
+        "a7a079f67b1933c8a4b4",
+        "9cc8f6b72d37700d1ded",
+        "a185bfa2a8b3f66d7ef2",
+        "d60d5bc9d454f57ed805",
+        "2d23a48e8c297a408ae2",
+        "20bc1dfb2d909702281e",
+        "6242444584475e61e881",
+        "792e5f08c908f717c03b",
+        "70b190a11bf1c8815f79",
+        "07fdc49c54f1d7891923",
+        "b4acfa19e1d88c225e80",
+        "0d0b075123a5d3d009db",
+        "e60a09eaedd941dc0bd6",
+        "417506bce535f4edc5be",
+        "63e9b13ec380c336ed41",
+        "a3aeb2083142ba6b26b6",
+        "017d9fc859860fed67dd",
+        "a67004d5f3bbfbf578d9",
+        "80c3bd0de6126bb768d6",
+        "fcb6088159dc4afa1475",
+        "8f8a1f8abf7f5fbb7ef3",
+        "63aacf53701829713fc7",
+        "83568b81e48413864eb8",
+        "5e87a86a3e12302d9477",
+        "ed25613ffb681e61e751",
+        "eab17db583997ffa346e",
+        "717a1f5827342d54c8aa",
+        "3c20ee186bd9f86d4ec7",
+        "6ded3288e6dadb363fc5",
+        "d9010dd1f05f5c810e72",
+        "7b416b319d23686a299b",
+        "b747384cccea3a17d2ac",
+        "728b930b57223038f769",
+        "92cdbf4655675fc16ce7",
+        "8dc1da112e6b161c2064",
+        "5627f2f371c7b3674d93",
+        "f629d7daf1c0f1b42e6f",
+        "842a4ef20e07ef367253",
+        "ce5eb5aebd74ba034e87",
+        "58c3eb8765ebd5c68a24",
+        "b3c7e383f91603e87d89",
+        "773262d66ce9da6f9774",
+        "36246616d34816dd7a32",
+        "321b0bd4f2e6cf58346e",
+        "5458a3d4f310a7374ac2",
+        "4ccf3ebbb015e446e164",
+        "b9f914117685ff0f53e0",
+        "585c968cc9c29884e189",
+        "a57b66a1379a1665b3c5",
+        "eeed9982fb6535047a63",
+        "b6d44da75d55be7abfc7",
+        "25add226617efe8fdec7",
+        "5293240148df8c51e534",
+        "8bf29d8e932e75b8b5be",
+        "d557f510905e8330731e",
+        "711eaf62870b7c3f459b",
+        "3d1a7afb57301a0df44b",
+        "1ab383681e2f064b4396",
+        "9c77b1d3f789e01137fe",
+        "07e7c1486e01261990d8",
+        "b045abf4ca596381a324",
+        "f19358eff04161c0a8f5",
+        "fb0aca7c547fce679866",
+        "d2de03f8c317dec793fa",
+        "492516342095bfa6397f",
+        "3cd9e2c30c83945bfcb8",
+        "f10225753893e72fe968",
+        "a38b03ef59aafb256c27",
+        "af2af4ed68a425088d83",
+        "e4cf2a63dcd6f42bc619",
+        "2f7651491a9cd7a90b09",
+        "5186f260580d44703930",
+        "e56ec7f7e4f1b57ad1eb",
+        "92ac56653d6cf9018c06",
+        "f34e654d1cf10371abc7",
+        "b3e22e5055319e3a3dae",
+        "f1de7506a0bf351cce4f",
+        "ea7d5491f63d71691cf0",
+        "bb4a3ed3e00ca34129ab",
+        "284212fa0f89487aa738",
+        "965413cc0a8722308d78",
+        "d1579af163e736856e35",
+        "7abb6dcbe62fa200c238",
+        "abb97369ee716f8b8c9d",
+        "83744ad929312b68772e",
+        "1e4d76f9d5e0816b4160",
+        "fbd7ca57b93461508ed9",
+        "b14faab65e8b06bbcd16",
+        "4e20b15c874bd0772f6a",
+        "f680cdd345982ced3373",
+        "0f8f751cb7521bd3b600",
+        "f1ef406e195b27c2f475",
+        "76c765e8fb600d99ac65",
+        "a4e9baef15b7a7b387d3",
+        "87b08123b032ca5cd81e",
+        "9a1c0423f31dbcded211",
+        "4a03059dd7448ac3dc15",
+        "b83c385fe4632bf8eef2",
+        "7dcb2b7bbb94811e1a48",
+        "77f3bd3f2f8a9c271039",
+        "526499495e4990190ccf",
+        "86e46d52b15b574d4e16",
+        "4767b14d565a2c0b1cae"
+      ],
+      "outcomes": {
+        "4031e7d3917a8d659383": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold\": https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "e29d6b2cd93be38ab52b": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://farside.co.uk/btc/; Source link HTTP 403: https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/. Draft and original source checks are retained for repair; this article was not published.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "7337d2065bc23cdd49b2": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules\": https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules -> HTTP 429; https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "7b48eab7e0f176e6749c": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Senate Passes Bill to Tighten AI Chip Exports to China\": https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china -> HTTP 403; https://thedefiant.io/frontier/regulation/trump-warns-chip-export-bill-could-hurt-us-chipmakers -> HTTP 403; https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "e337f6f7bbb6e75fb727": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Metaplanet Delays Capital Vote After Missing Quorum\": https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "632fab1e8a2db43df5f7": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Blockaid Flags DexFi Vault Exploit Across Three Chains\": https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "3b785ed749051384e778": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Michael Saylor Makes a Bold Bitcoin Quantum Claim\": https://beincrypto.com/michael-saylor-bitcoin-quantum-security/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "fec29f02d7de4017e139": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Adam Back sparks speculation with comment about Satoshi moving bitcoin\": https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "a00fe01cf535e8244fc2": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points\": https://beincrypto.com/bitgo-beats-coinbase-top-crypto-custodian/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "3656e8fec1b3325de73a": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%\": https://beincrypto.com/bitcoin-quantum-exposure-record-migration-below-30/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "c1dbb5f289cf213e3941": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally\": https://beincrypto.com/bitcoin-cycle-pattern-christmas-relief-rally/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "aaf3bd58b6d37dea102c": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit\": https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "70f88d7a82ca0ee4a2f1": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million\": https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245 -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "92edd903145ef5ecaca9": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/. Draft and original source checks are retained for repair; this article was not published.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "a07f6d0f3d04d5188b44": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"MYTH Vault Loses 777,349 USDT in BNB Chain Attack\": https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "3dc1d208cdafa44179c5": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Hyperliquid Tests Post-Quantum Signatures on HyperCore\": https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "d30aaa33bb94c036b615": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/. Draft and original source checks are retained for repair; this article was not published.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "a886068c27d04c75abaf": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Experts are Not Optimistic About Gold Price in 2027. Here’s Why\": https://beincrypto.com/gold-2027-outlook-robin-brooks/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "bde3854aabddc769b920": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Tornado Cash Net Outflows Hit $118 Million After Warning\": https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "41506e33b6fad21736f8": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"OpenAI’s Astra Fails More Often in Stop-Warning Tests\": https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "0aba925f1a4652872abc": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote\": https://thedefiant.io/frontier/technology/kokusai-electric-tokyo-electron-fall-after-us-chip-bill-vote -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "b9f914117685ff0f53e0": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "duplicateOf": "bitmax",
+          "note": "Already covered by /bitmax; matched this story's URL or headline.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "e10ddc880117f8dfcd94": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "duplicateOf": "claudenotes",
+          "note": "Already covered by /claudenotes; matched this story's URL or headline.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "00a41cd4b379b74cb64b": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "duplicateOf": "kalshicali",
+          "note": "Already covered by /kalshicali; matched this story's URL or headline.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "ed58d8d1e1aa76b08f9f": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "duplicateOf": "aragon",
+          "note": "Already covered by /aragon; matched this story's URL or headline.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "69bd3dee96f25db5166a": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "duplicateOf": "coinbasew9",
+          "note": "Already covered by /coinbasew9; matched this story's URL or headline.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        },
+        "30f2df7b81009b28f580": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "duplicateOf": "bankrestore",
+          "note": "Already covered by /bankrestore; matched this story's URL or headline.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-24T03:10:21.574Z",
+          "automatic": true
+        }
+      },
+      "baselineSlugs": [
+        "aavebtc",
+        "abstract-shutdown",
+        "acrosshack",
+        "adamiza",
+        "aeromerge",
+        "agentpay",
+        "aifccourt",
+        "akash",
+        "alpacatok",
+        "alpenglow",
+        "alpenglowlive",
+        "amplitude",
+        "anchorage-cuts",
+        "animoca-currenc",
+        "anthropicipo",
+        "anthropicmath",
+        "anton",
+        "anzalinux",
+        "aptosquantum",
+        "aragon",
+        "arbitrum-usdg",
+        "ark-venture",
+        "arkansaskalshi",
+        "atom",
+        "au10tixcut",
+        "avalanche-uae",
+        "aztectierra",
+        "b14gcore",
+        "babylonstake",
+        "backpackcftc",
+        "backpackfcm",
+        "bambooadmin",
+        "bankchecks",
+        "bankrestore",
+        "base-wallet",
+        "bastion-charter",
+        "bbitlisting",
+        "bcatax",
+        "bessentnvidia",
+        "bhutan",
+        "binance-etfs",
+        "binance-mica",
+        "binanceaipro",
+        "binancebr",
+        "binancecfo",
+        "binancecover",
+        "binancefull",
+        "binanceint",
+        "binancekucoin",
+        "binanceorder",
+        "binanceperp",
+        "binanceseal",
+        "binancewithdrawals",
+        "bitbank-sanctions",
+        "bitcoin-reserve",
+        "bitfinex-move",
+        "bitget-breach",
+        "bitgetsec",
+        "bitgetthai",
+        "bitgo-suit",
+        "bitgojupiter",
+        "bitgostacks",
+        "bithumbnotice",
+        "bithumbraid",
+        "bitmax",
+        "bitminecap",
+        "bitmineeth",
+        "bitmineloss",
+        "bittensorpq",
+        "blast-shutdown",
+        "blumenthaldeadline",
+        "blur-shutdown",
+        "boestablecoincap",
+        "bojrate",
+        "bojspeech",
+        "bokforex",
+        "bolt12receive",
+        "brazil-depository",
+        "brooklyn",
+        "buchanansentence",
+        "bybitvara",
+        "cakeflip",
+        "california-memecoins",
+        "canadastablecoin",
+        "cantonstock",
+        "cantor-probe",
+        "cardanolang",
+        "cardanomica",
+        "carf",
+        "casabreach",
+        "cash-fx",
+        "cbbrasil",
+        "cbnstablecoin",
+        "cboetoken",
+        "cftc-leverage",
+        "cftc-markets",
+        "cftc-relief",
+        "cftc-swaps",
+        "cftc247",
+        "cftccryptoopex",
+        "cftcframework",
+        "cftchack",
+        "cftchearing",
+        "cftcperps",
+        "cftcprobe",
+        "cftcreserves",
+        "cftcutah",
+        "cfxhalt",
+        "chainlink-ccip",
+        "charonupgrade",
+        "chatgptplug",
+        "china-p2p",
+        "circle-arc",
+        "circle-borrow",
+        "circlemargin",
+        "circlemarkets",
+        "cirg",
+        "citi-coinbase",
+        "clarity-act",
+        "claudenotes",
+        "clayton-ai",
+        "cleanspark-debt",
+        "cloudflarepq",
+        "cmudap",
+        "cnbbond",
+        "cobalt",
+        "codexstudy",
+        "coinbase-clearing",
+        "coinbase-moov",
+        "coinbase-oura",
+        "coinbase-sentencing",
+        "coinbaseagent",
+        "coinbasebaseetfs",
+        "coinbasequantum",
+        "coinbasequantumdates",
+        "coinbasestockperps",
+        "coinbasetrust",
+        "coinbasew9",
+        "coindcxfutures",
+        "coinex-shutdown",
+        "coinonehack",
+        "coldcardx",
+        "comeback",
+        "comer",
+        "core-fix",
+        "corecves",
+        "corepqc",
+        "crossriverbtcloans",
+        "custodia",
+        "customsfreeze",
+        "cyberbridge",
+        "cyberczar",
+        "cysicmint",
+        "dailydividends",
+        "davis-bill",
+        "dbcustody",
+        "dbskinexys",
+        "dcmaccess",
+        "deathbets",
+        "deathhouse",
+        "defiamicus",
+        "demat-2",
+        "depositbug",
+        "difficultycut",
+        "digitalcommodity",
+        "dogebrandlicense",
+        "dogecoinlabs",
+        "dojseizure",
+        "dolrule",
+        "dprk74b",
+        "drift-claims",
+        "driftrancho",
+        "dtccsolana",
+        "dtcpay-funding",
+        "duelbits-hack",
+        "duffyperps",
+        "ecb-pontes",
+        "ecbcyber",
+        "ecdlogpaper",
+        "eclairpatches",
+        "eden-exploit",
+        "eez-atomic",
+        "efbn254",
+        "efcurvebreak",
+        "efsale",
+        "efwarmode",
+        "eigenlayer-slashing",
+        "emudhra",
+        "ensemble",
+        "eqibank-seizure",
+        "equityperps",
+        "esma-eu",
+        "esma-innovation",
+        "esma-stablecoins",
+        "etf-inflows",
+        "etffraud",
+        "etfoutflows",
+        "ethena-tron",
+        "ether-staking",
+        "etherfi-stablecoin",
+        "ethpostquantum",
+        "euhib",
+        "euro-pilot",
+        "eurodeal",
+        "eustolen",
+        "eventcontracts",
+        "evernorth-listing",
+        "evernorthcantor",
+        "fairshake-house",
+        "fairshake-ohio",
+        "faro",
+        "fbiwarn",
+        "fca-gateway",
+        "fca-perimeter",
+        "fcadefi",
+        "fearlesswallet",
+        "fed-stablecoin",
+        "fetch-hack",
+        "fincen-withdrawal",
+        "fireblocksvisa",
+        "focildrop",
+        "formation",
+        "france-taxes",
+        "francetax",
+        "francevote",
+        "franklinhype",
+        "frenchhill",
+        "frenchprivacy",
+        "frenchsenate",
+        "fundrating",
+        "fundsz",
+        "garantex-sanctions",
+        "geminiorder",
+        "genesis-ai",
+        "geniusletter",
+        "gilt-pilot",
+        "glamsterdam",
+        "gnosisbreach",
+        "gptwallet",
+        "greecetax",
+        "hamas-sanctions",
+        "hana-bond",
+        "hashi",
+        "hashratehijack",
+        "hashsmash",
+        "heart-arrest",
+        "heliusmoney",
+        "hkbroker",
+        "hktaxbreak",
+        "honeyb",
+        "hong-kong",
+        "hoodidelay",
+        "hoodiupgrade",
+        "house-probe",
+        "hsmvault",
+        "huangreturn",
+        "hyloexploit",
+        "hyperliquidplea",
+        "illinois-tax",
+        "imf-salvador",
+        "india-inflows",
+        "indiacryptotaxreview",
+        "initiareserve",
+        "injectivekrw",
+        "iphone-spyware",
+        "iran-forfeiture",
+        "iranusdtburn",
+        "japantaxtrust",
+        "jeonbuk-loans",
+        "jio-perpetuals",
+        "jpmcoin",
+        "kalshi-appeal",
+        "kalshi-perps",
+        "kalshi-probe",
+        "kalshibitgo",
+        "kalshicali",
+        "kalshihalt",
+        "kalshimarketing",
+        "kalshitrump",
+        "kamino-ceo",
+        "kavalendhack",
+        "kelp-intercept",
+        "kelp-lawsuit",
+        "keystonebreach",
+        "kimjong",
+        "koreacold",
+        "koreatax",
+        "kraken-dubai",
+        "kraken-settlement",
+        "krakentribe",
+        "kucoinrussia",
+        "kztg-stablecoin",
+        "latitudeats",
+        "latticebreak",
+        "latviatax",
+        "ldk-fix",
+        "ldkprobe",
+        "ledger-implant",
+        "ledgerberlin",
+        "libra-ruling",
+        "lighterhalt",
+        "liquid-ransom",
+        "liquidbacking",
+        "liquidgap",
+        "luxorai",
+        "luxorhack",
+        "maharashtra-assets",
+        "malayssds",
+        "maradebt",
+        "masbills",
+        "mashinsky-ban",
+        "masskalshi",
+        "mastercardrisk",
+        "meanwhile-raise",
+        "megacuts",
+        "megaspeed",
+        "megaspeedlist",
+        "mercadobitcoin",
+        "metamask-split",
+        "metaplanetpolicy",
+        "metr",
+        "mevacquittal",
+        "mexcorder",
+        "mica-lending",
+        "mica-review",
+        "milpred",
+        "mining-pool",
+        "moexcrypto",
+        "moleculedesci",
+        "monadvisa",
+        "moneygram-stablecoin",
+        "moodyspilot",
+        "moonpaycharter",
+        "morpho-stocks",
+        "msci",
+        "mscidelete",
+        "mscidelete2",
+        "msquantum",
+        "mtgoxdelay",
+        "mump2p",
+        "nairobimininglab",
+        "nakamotoloan",
+        "nasdaq-tokens",
+        "nba",
+        "nbubill",
+        "near-bitget",
+        "near-etf",
+        "near-exploit",
+        "near-recovery",
+        "nearissuance",
+        "nearmemecoin",
+        "nearvote",
+        "njstaking",
+        "novatechjudgment",
+        "novatechruling",
+        "novig",
+        "novigrule",
+        "nsaclearance",
+        "nsapause",
+        "nsaquantum",
+        "nsfarcaster",
+        "nvidiasuccession",
+        "nyseavalanche",
+        "occ-lawsuit",
+        "occgenius",
+        "ofac41",
+        "okx-money",
+        "okx-raise",
+        "okx-venue",
+        "okxgcsa",
+        "okxice",
+        "okxicedebut",
+        "okxobjections",
+        "okxshield",
+        "omsbase",
+        "onchainrights",
+        "ondo-private",
+        "ondo-shares",
+        "ondoruling",
+        "openbrl",
+        "openzeppelin-acquisition",
+        "oslbusinesscheckout",
+        "osmosis",
+        "paperlock",
+        "papertrade",
+        "paribuhalt",
+        "paywardq3",
+        "pbit",
+        "peirce-exit",
+        "phpctf",
+        "phppanic",
+        "polycards",
+        "polymarket-cfo",
+        "polymarket-lawsuit",
+        "polymarket-v2",
+        "polymarkethearing",
+        "polymarketohio",
+        "potsmoney",
+        "pqorbit",
+        "prysm-fix",
+        "pumpbridge",
+        "quantum-bitcoin",
+        "quantum-cost",
+        "quantumalliance",
+        "quantumattack",
+        "quantummove",
+        "qubichalt",
+        "qubicreclaim",
+        "radix-halt",
+        "rain-charter",
+        "ramptrust",
+        "regcrypto",
+        "resellers",
+        "revolutgib",
+        "riot-loan",
+        "ripple-prime",
+        "rlusd-custody",
+        "robinhood-tokens",
+        "robinhooddubai",
+        "ruble-wages",
+        "safe-complaint",
+        "safubtc",
+        "saldo-bank",
+        "satoshisweep",
+        "sberbank-crypto",
+        "sbiglobal",
+        "sec-buybacks",
+        "sec-custody",
+        "sec-exemption",
+        "sec-transfer",
+        "secdraft",
+        "secfirms",
+        "secnoms",
+        "secperp",
+        "secstocks",
+        "sectokenization",
+        "securitybits",
+        "seized-bitcoin",
+        "sejmbill",
+        "selig",
+        "sepolia-fork",
+        "sharebridge",
+        "shib-solana",
+        "shinhanstable",
+        "simbolon",
+        "simdnonces",
+        "skyaitender",
+        "slot-times",
+        "solana-dvp",
+        "solana-hires",
+        "solana-slots",
+        "solanaquantum",
+        "solflareincident",
+        "soloblock",
+        "sophon",
+        "spacexstake",
+        "spacextesla",
+        "spainsepblac",
+        "sparkasse",
+        "spiko-raise",
+        "stablecoinpay",
+        "stablesfp",
+        "staking-queue",
+        "stakingrecord",
+        "stanchartjapanrwa",
+        "starknet-upgrade",
+        "starknet-vote",
+        "starknetresearch",
+        "starknetvault",
+        "startale-bond",
+        "strategy-buyback",
+        "strategy485",
+        "strategy5b",
+        "strategystrc",
+        "strive-bitcoin",
+        "strive-buyback",
+        "strive48",
+        "strivesats",
+        "stusds",
+        "sui-data",
+        "suipostquantum",
+        "sun-prize",
+        "sunsanction",
+        "superplanet",
+        "swisscarf",
+        "swissetf",
+        "symbiosis-bridge",
+        "tax-bills",
+        "tda-sanctions",
+        "techpqc",
+        "telegramwallets",
+        "tether-freeze",
+        "tetherbtc",
+        "tethergold",
+        "tetherhines",
+        "tethermdk",
+        "tethermural",
+        "tetherq3",
+        "thailand-etfs",
+        "thailand-stablecoin",
+        "thailandapplicants",
+        "thorchain-bitget",
+        "thorchain-freeze",
+        "tokenizedaml",
+        "tradertraitor",
+        "trezorleak",
+        "triple-funds",
+        "trumpcollateral",
+        "trumpdebt",
+        "twentyoneq3",
+        "uk-sanctions",
+        "ukexchangemarketmaking",
+        "umia-raise",
+        "uniswap-hook",
+        "upbitresign",
+        "usd1occ",
+        "usdcforfeit",
+        "usdkg-shutdown",
+        "utahkalshi",
+        "utahkalshidismiss",
+        "utexomint",
+        "vaneck-withdrawal",
+        "vaneckbuilder",
+        "vaneckgemini",
+        "variational",
+        "vechain-interstellar",
+        "visa-memecoins",
+        "visamesh",
+        "visastablecoins",
+        "vitalikquantum",
+        "wallerrate",
+        "warrenpred",
+        "warshforum",
+        "wastakingorder",
+        "waterplum",
+        "watersgavel",
+        "waystone",
+        "whcyber",
+        "winklevosspac",
+        "wisdomtreeetf",
+        "witt-exit",
+        "wlfirepay",
+        "worldbankusdc",
+        "wtiperp",
+        "x-payout",
+        "xbotsued",
+        "xlsvote",
+        "xmr1collapse",
+        "xpo",
+        "xrpl-batch",
+        "xrpl-delegation",
+        "xrpl-overflow",
+        "xrplaunder",
+        "xrplending",
+        "xstockseu",
+        "yaroch",
+        "yccrypto",
+        "zachxbt-syndicate",
+        "zcash-lobbyist",
+        "zcash-split",
+        "zcash-testnet",
+        "zcash-upgrade",
+        "zcash-vote",
+        "zcashgrants",
+        "zcashnu7",
+        "zcashnu8",
+        "zcashquantum",
+        "zcgstream",
+        "zec-etf",
+        "zecetf",
+        "zeta-solana",
+        "zkapi",
+        "zodia"
+      ],
+      "discovery": {
+        "feeds": [
+          {
+            "source": "CoinDesk",
+            "url": "https://www.coindesk.com/arc/outboundfeeds/rss",
+            "ok": true,
+            "items": 15
+          },
+          {
+            "source": "Cointelegraph",
+            "url": "https://cointelegraph.com/rss",
+            "ok": true,
+            "items": 30
+          },
+          {
+            "source": "The Block",
+            "url": "https://www.theblock.co/rss.xml",
+            "ok": true,
+            "items": 19
+          },
+          {
+            "source": "Blockworks",
+            "url": "https://blockworks.com/feed",
+            "ok": true,
+            "items": 50
+          },
+          {
+            "source": "Decrypt",
+            "url": "https://decrypt.co/feed",
+            "ok": true,
+            "items": 37
+          },
+          {
+            "source": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/feed/",
+            "ok": true,
+            "items": 0
+          },
+          {
+            "source": "CryptoSlate",
+            "url": "https://cryptoslate.com/feed/",
+            "ok": true,
+            "items": 10
+          },
+          {
+            "source": "BeInCrypto",
+            "url": "https://beincrypto.com/feed/",
+            "ok": true,
+            "items": 12
+          },
+          {
+            "source": "Bitcoin Magazine",
+            "url": "https://bitcoinmagazine.com/feed",
+            "ok": true,
+            "items": 10
+          },
+          {
+            "source": "CoinJournal",
+            "url": "https://coinjournal.net/feed/",
+            "ok": false,
+            "error": "Error: HTTP 502",
+            "items": 0
+          },
+          {
+            "source": "The Defiant",
+            "url": "https://thedefiant.io/api/feed",
+            "ok": true,
+            "items": 100
+          },
+          {
+            "source": "Unchained",
+            "url": "https://unchainedcrypto.com/feed/",
+            "ok": true,
+            "items": 10
+          },
+          {
+            "source": "Bankless",
+            "url": "https://www.bankless.com/rss/feed",
+            "ok": true,
+            "items": 100
+          },
+          {
+            "source": "SEC Press Releases",
+            "url": "https://www.sec.gov/news/pressreleases.rss",
+            "ok": true,
+            "items": 25
+          },
+          {
+            "source": "Chainwire",
+            "url": "https://chainwire.org/feed/",
+            "ok": true,
+            "items": 6
+          },
+          {
+            "source": "Ethereum Foundation",
+            "url": "https://blog.ethereum.org/en/feed.xml",
+            "ok": true,
+            "items": 654
+          }
+        ],
+        "total": 93,
+        "checkedAt": "2026-12-24T03:10:21.574Z"
       }
     }
   }
