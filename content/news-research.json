@@ -321027,7 +321027,35 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T06:02:31.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "articleSlug": "izar",
+      "draftProgress": {
+        "id": "0de01dfec18f070c794f",
+        "day": "2026-12-24",
+        "articleSlug": "izar",
+        "note": "Read Cointelegraph, Unchained, EIP-8558 and the ACDC #194 notes; drafting the new Dec. 22 SFI decision as a distinct event from the existing pqorbit draft article.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/ethereum-devs-schedule-post-quantum-plan-limiting-votes-to-about-8000-validators-at-a-time/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://eips.ethereum.org/EIPS/eip-8558",
+            "outcome": "read"
+          },
+          {
+            "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-194-december-2026/30736",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-24T04:04:35.573Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "c61dc4ded388b1361707": {
       "source": "CoinDesk",
