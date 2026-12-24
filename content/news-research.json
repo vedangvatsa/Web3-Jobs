@@ -321360,11 +321360,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "fe27d42329c56e3a3cd7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T23:31:02.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "out-of-scope",
+      "note": "Year-end editorial roundup of ten previously published interviews from 2026; not a concrete new event or fresh reporting.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-24T04:08:42.050Z",
+      "lastReviewedDay": "2026-12-24"
     },
     "b3ee1629dcb39622a6f6": {
       "source": "The Defiant",
@@ -626895,6 +626905,18 @@
           ],
           "reviewedAt": "2026-12-24T04:07:56.017Z",
           "articleSlug": "izar"
+        },
+        "fe27d42329c56e3a3cd7": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Year-end editorial roundup of ten previously published interviews from 2026; not a concrete new event or fresh reporting.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-24T04:08:42.050Z"
         }
       },
       "baselineSlugs": [
