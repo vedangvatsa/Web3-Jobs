@@ -323706,9 +323706,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "aa5c994825205f46d004",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T11:45:34.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
       "articleSlug": "quantumfee",
@@ -323734,7 +323734,25 @@
         "updatedAt": "2026-12-25T06:05:32.353Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified UTXO affordability figures, fee assumptions, data caveats and SHRINCS context across Unchained, the Delving Bitcoin post and the public analysis repository; quality and formatting audits pass and image is self-hosted.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/most-bitcoin-outputs-are-too-small-for-a-cheap-quantum-safe-spend-analysis-finds/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://delvingbitcoin.org/t/how-much-of-the-utxo-set-could-pay-for-its-own-shrincs-spend/3977",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/FF-GardenFn/shrincs-plus-research/tree/main/proposal/background/spend-affordability",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:10:42.346Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "c897ff7080502ac9f256": {
       "source": "Unchained",
@@ -632717,6 +632735,27 @@
           ],
           "reviewedAt": "2026-12-25T06:09:41.344Z",
           "articleSlug": "aavecaps"
+        },
+        "aa5c994825205f46d004": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified UTXO affordability figures, fee assumptions, data caveats and SHRINCS context across Unchained, the Delving Bitcoin post and the public analysis repository; quality and formatting audits pass and image is self-hosted.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/most-bitcoin-outputs-are-too-small-for-a-cheap-quantum-safe-spend-analysis-finds/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://delvingbitcoin.org/t/how-much-of-the-utxo-set-could-pay-for-its-own-shrincs-spend/3977",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/FF-GardenFn/shrincs-plus-research/tree/main/proposal/background/spend-affordability",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:10:42.346Z",
+          "articleSlug": "quantumfee"
         }
       },
       "baselineSlugs": [
