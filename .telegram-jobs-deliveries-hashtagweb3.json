@@ -13039,7 +13039,7 @@
     "sentAt": "2026-12-25T04:43:41.467Z"
   },
   "3cc77902-3c2d-4f23-baa0-dfd17e051e21": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-25T14:37:38.567Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -13153,6 +13153,8 @@
       }
     ],
     "message": "- Robinhood is hiring <a href=\"https://hashtagweb3.com/eng1246?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Android Engineer II, Social</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/eng1420?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer, Transactional Databases</a>\n- Paxos is hiring <a href=\"https://hashtagweb3.com/smc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Social Media and Content Lead</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/an173?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Threat Intelligence Analyst, All Source</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/eng1288?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Test Development Engineer Intern</a>",
-    "slotKey": "2026-12-25:afternoon"
+    "slotKey": "2026-12-25:afternoon",
+    "messageId": 156884,
+    "sentAt": "2026-12-25T14:37:41.504Z"
   }
 }
