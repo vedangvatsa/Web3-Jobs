@@ -322737,7 +322737,35 @@
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 0,
       "expiresAt": "2026-12-27T19:00:37.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "articleSlug": "xrpi",
+      "draftProgress": {
+        "id": "9f744919221a41f4765a",
+        "day": "2026-12-25",
+        "articleSlug": "xrpi",
+        "note": "Read SEC 497 supplement dated Dec 22, Volatility Shares press release, CryptoSlate and Bitcoin.com reports on the 1-for-10 reverse split effective Dec 29. Still need hero image and draft.",
+        "sourceChecks": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026131773/ea0316240-01_497.htm",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.einpresswire.com/article/964161820/volatility-shares-announces-etf-reverse-share-splits",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-25T05:07:31.074Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "2a3253bc1bb37f0f467d": {
       "source": "Bitcoin Magazine",
