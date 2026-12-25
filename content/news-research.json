@@ -323478,11 +323478,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "197e1a9bf6f2ff2586d6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T16:26:00.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "price-chatter",
+      "note": "Read the report; it covers Bitcoin's move toward $50,000, ETF flow figures, a $9.5 billion options expiry and trader price forecasts. No concrete event outside price and market commentary.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:04:00.670Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "e461f4561499aea7879d": {
       "source": "CryptoSlate",
@@ -632538,6 +632548,18 @@
           ],
           "reviewedAt": "2026-12-25T06:03:51.682Z",
           "articleSlug": "hmrc"
+        },
+        "197e1a9bf6f2ff2586d6": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the report; it covers Bitcoin's move toward $50,000, ETF flow figures, a $9.5 billion options expiry and trader price forecasts. No concrete event outside price and market commentary.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:04:00.670Z"
         }
       },
       "baselineSlugs": [
