@@ -3060,5 +3060,37 @@
     "slotKey": "2026-12-24:evening",
     "messageId": 65919,
     "sentAt": "2026-12-24T22:41:42.783Z"
+  },
+  "fada5ad7-0445-461d-9b9f-9ed60ebc9451": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T04:48:14.891Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Singapore police and Tether recover $3.84 million in stolen funds",
+        "summary": "Authorities traced the assets across multiple wallets to retrieve 96% of the victim's losses in six hours.",
+        "link": "https://hashtagweb3.com/tetherrecover?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Singapore police and Tether recover $3.84 million in stolen crypto within six hours"
+      },
+      {
+        "index": 2,
+        "headline": "Sberbank launches cryptocurrency trading services in mobile application",
+        "summary": "Russia's largest bank enabled Bitcoin and Ether trading after receiving over 40,000 requests for crypto wallet access.",
+        "event_rationale": "This reports a major institutional adoption milestone by a national banking entity, distinct from regulatory or protocol-level news.",
+        "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "originalTitle": "6 of the biggest crypto security questions this year"
+      },
+      {
+        "index": 1,
+        "headline": "Singapore and Hong Kong lead Asian asset tokenization efforts",
+        "summary": "Both cities are developing infrastructure to support the digital representation of real-world assets.",
+        "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+        "source": "The Block",
+        "originalTitle": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way"
+      }
+    ],
+    "slotKey": "2026-12-25:morning"
   }
 }
