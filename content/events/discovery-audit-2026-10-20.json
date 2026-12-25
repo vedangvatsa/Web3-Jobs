@@ -1060,43 +1060,6 @@
       }
     },
     {
-      "id": "mu-316768461",
-      "name": "Krypto-skatt v/ Reese Legal",
-      "startDate": "2026-11-25T17:00:00+01:00",
-      "endDate": "2026-11-25T19:00:00+01:00",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://www.meetup.com/oslo-blockchain-meetup/events/316768461/",
-      "lane": "europe",
-      "reason": "No matching source identity; separate topic and date from Oslo's October Nexa meetup.",
-      "evidence": [
-        {
-          "url": "https://www.meetup.com/oslo-blockchain-meetup/events/316768461/",
-          "fetchedAt": "2026-10-20T08:05:06.335Z",
-          "excerpt": "startDate: 2026-11-25T17:00:00+01:00; endDate: 2026-11-25T19:00:00+01:00. Universitetsgata 2, Oslo. Reese Legal kommer til Oslo Blockchain Meetup! gevinst og tap ved salg av kryptovaluta, DEFI-transaksjoner, lån, gaver etc. Tips til verktøy for beregning og dokumentasjon.",
-          "sha256": "49c03af6a0d87e4104feb4fcc7ff0e8c7cceae9629415161b4ecc4833560da9f",
-          "representation": "Public HTML and Event JSON-LD excerpts; SHA-256 of fetched HTML"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:33.359Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://secure.meetupstatic.com/photos/event/3/2/1/a/600_533352826.jpeg",
-        "fetchedAt": "2026-10-20T09:49:37.739Z",
-        "status": 200,
-        "local": "/events/mu-316768461-9905d8a6.webp",
-        "sourceSha256": "dd6c11315b5a0a872cac4163c8c2ba4d95d972fee37543f1b4ac5143d7f77096",
-        "sha256": "429e82ccb6e6aee13527d07ad0cae3d9884b41b28b75f00f74807d6ff7b5642b",
-        "originalWidth": 600,
-        "originalHeight": 338,
-        "width": 600,
-        "height": 338,
-        "bytes": 11772
-      }
-    },
-    {
       "id": "w3v-adopting-bitcoin-arnhem-27-05-28",
       "name": "Adopting Bitcoin Arnhem 2027",
       "startDate": "2027-05-28",
@@ -3264,12 +3227,6 @@
       "url": "https://luma.com/cryptocanal",
       "result": "discovery",
       "note": "Opened both public November dinner listings. Application requirement and guests-only addresses preserved.",
-      "lane": "europe"
-    },
-    {
-      "url": "https://www.meetup.com/oslo-blockchain-meetup/events/316768461/",
-      "result": "verified-new",
-      "note": "November 25 crypto-tax presentation by Reese Legal, including DeFi transactions and reporting.",
       "lane": "europe"
     },
     {

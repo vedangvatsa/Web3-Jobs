@@ -432,35 +432,5 @@
       "location": "The DEC Network @ Fort Worth, 600 Bryan Ave #220, Fort Worth, TX 76104, USA"
     },
     "slug": "community-roundtable-2026-11-25"
-  },
-  {
-    "name": "Krypto-skatt v/ Reese Legal",
-    "description": "Krypto-skatt v/ Reese Legal, Wed, Nov 25, 2026, 5:00 PM | Meetup\n\nSkip to content\n\nKrypto-skatt v/ Reese Legal\n\nHosted by Magg\n\nOslo Blockchain Meetup\n\nWednesday, Nov 25 - 5:00 PM to 7:00 PM CET\n\nUniversitetsgata 2\n\nUniversitetsgata 2 - Oslo\n\nKrypto-skatt v/ Reese Legal\n\nHosted by Magg\n\nOslo Blockchain Meetup\n\nDetails\n\nKrypto-skatt: Reese Legal kommer til Oslo Blockchain Meetup!\n\nSkattereglene for\n\n- gevinst og tap ved salg av kryptovaluta, DEFI-transaksjoner, lån, gaver etc.\n\n- formue i kryptovaluta\n\nHvordan beregne gevinst, tap og formue riktig (selv med mange transaksjoner).\n\nTips til verktøy for beregning og dokumentasjon.\n\nHvordan kryptovaluta skal føres i skattemeldingen - praktisk veiledning.\n\nHva man konkret risikerer hvis det blir feil eller ikke rapporterer.\n\nDe vanligste feilene, og hvordan unngå dem.\n\nEksempler fra Skatteetatens praksis.\n\nDokumentasjon av midlenes opprinnelse.\n\nSend gjerne spørsmål på forhånd til hrh@reeselegal.no\n\nEtter presentasjonen går vi til en bar like ved og er sosiale.\n\nSponsor: \n\nSponsor: \n\nRelated topics\n\nEvents in Oslo, NO\n\nBitcoin\n\nBlockchain\n\nEthereum\n\nWeb 3.0\n\nTechnology\n\nYou may also like",
-    "startDate": "2026-11-25T17:00:00+01:00",
-    "endDate": "2026-11-25T19:00:00+01:00",
-    "city": "Oslo",
-    "country": "Norway",
-    "location": "Universitetsgata 2, Oslo, Norway",
-    "streetAddress": "Universitetsgata 2",
-    "addressCountry": "NO",
-    "organizer": {
-      "type": "Organization",
-      "name": "Oslo Blockchain Meetup",
-      "url": "https://www.meetup.com/oslo-blockchain-meetup/"
-    },
-    "visibility": "public",
-    "attendanceMode": "offline",
-    "descriptionSource": {
-      "url": "https://www.meetup.com/oslo-blockchain-meetup/events/316768461/",
-      "fetchedAt": "2026-11-23T13:07:06.236Z",
-      "method": "official-section",
-      "pageTitle": "Krypto-skatt v/ Reese Legal, Wed, Nov 25, 2026, 5:00 PM | Meetup",
-      "sha256": "f1b306eeb0581a7106709f9c8ec53b556d1f79ec12fc30730984344e48d52b37"
-    },
-    "id": "mu-316768461",
-    "url": "https://www.meetup.com/oslo-blockchain-meetup/events/316768461/",
-    "registrationUrl": "https://www.meetup.com/oslo-blockchain-meetup/events/316768461/",
-    "source": "curated-reviewed",
-    "coverImage": "/events/mu-316768461-9905d8a6.webp"
   }
 ]

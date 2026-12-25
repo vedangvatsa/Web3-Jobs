@@ -85,31 +85,6 @@
       ]
     },
     {
-      "id": "mu-316768461",
-      "name": "Krypto-skatt v/ Reese Legal",
-      "url": "https://hashtagweb3.com/krypto-skatt-v-reese-legal",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": [
-        "offers"
-      ]
-    },
-    {
-      "id": "luma-crypto-KG0xgIKlZ1HWxDX",
-      "name": "Stablecoins Americas | The Cross-Border Opportunity",
-      "url": "https://hashtagweb3.com/stablecoins-americas-cross-border-opportunity",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "hidden-address",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
       "id": "luma-crypto-J1RxlWqvklDjuuT",
       "name": "Meet the Czech Solana Builders | 3 Teams, 3 Ideas",
       "url": "https://hashtagweb3.com/meet-czech",
