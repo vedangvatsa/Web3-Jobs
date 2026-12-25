@@ -2341,6 +2341,24 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-24T05:36:24.402Z"
       }
+    ],
+    "2026-12-25": [
+      {
+        "date": "2026-12-25",
+        "id": "51824784232-1",
+        "sourceCommit": "2eb6dc400c68d711e977550b79845125721087a1",
+        "jobsCheckedAt": "2026-12-25T18:05:33.857Z",
+        "newsCompletedAt": "2026-12-25T06:55:49.655Z",
+        "articleSlugs": [
+          "butter",
+          "quantumfee",
+          "aavecaps"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-25T18:06:42.216Z",
+        "buildId": "daily-20261225-51824784232-1",
+        "rolloutId": "daily-20261225-51824784232-1"
+      }
     ]
   }
 }
