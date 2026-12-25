@@ -23688,7 +23688,7 @@
     "sentAt": "2026-12-25T14:37:32.835Z"
   },
   "81bc9d74-54ab-4733-afb1-67203ada5dba": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-25T20:31:13.010Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -23808,6 +23808,8 @@
       }
     ],
     "message": "- Zero Hash is hiring <a href=\"https://hashtagweb3.com/ro6?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Chief of Staff</a>\n- Luno is hiring <a href=\"https://hashtagweb3.com/int82?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Countries Intern</a>\n- Flow Traders is hiring <a href=\"https://hashtagweb3.com/pm476?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Controller</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/cmp439?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Financial Crime Compliance Data Scientist</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/mlma2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Machine Learning Modeler</a>",
-    "slotKey": "2026-12-25:evening"
+    "slotKey": "2026-12-25:evening",
+    "messageId": 16782,
+    "sentAt": "2026-12-25T20:31:21.628Z"
   }
 }
