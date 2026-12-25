@@ -23450,5 +23450,121 @@
     "slotKey": "2026-12-25:morning",
     "messageId": 288,
     "sentAt": "2026-12-25T04:43:34.050Z"
+  },
+  "52743375-24ad-47d7-a1dd-847f8b34e69d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T14:37:19.390Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8488861",
+          "title": "Staff Program Manager, Security Business Enablement",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8488861",
+          "date": "2026-12-17T08:02:26-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "US - National",
+          "department": "8614 Office of the CISO & Partnership",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec304"
+        },
+        "key": "8488861",
+        "slug": "sec304",
+        "url": "https://hashtagweb3.com/sec304?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Staff Program Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8218195003",
+          "title": "Global VIP Growth Associate (VIP增长专员)",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8218195003",
+          "date": "2026-11-27T01:43:21-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Hong Kong",
+          "department": "Strategic Markets",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt193"
+        },
+        "key": "8218195003",
+        "slug": "mkt193",
+        "url": "https://hashtagweb3.com/mkt193?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Global VIP Growth Associate"
+      },
+      {
+        "snapshot": {
+          "id": "4010114201",
+          "title": "Card Operations Lead (Issuing & Disputes)",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4010114201",
+          "date": "2026-12-01T05:11:24-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Malaysia",
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops140"
+        },
+        "key": "4010114201",
+        "slug": "ops140",
+        "url": "https://hashtagweb3.com/ops140?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Card Operations Lead"
+      },
+      {
+        "snapshot": {
+          "id": "822faa12-5483-4b4a-8b93-786a5733dbcf",
+          "title": "Associate Channel Partner Manager | Accounting",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/822faa12-5483-4b4a-8b93-786a5733dbcf",
+          "date": "2026-12-08T22:50:10.223+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls610"
+        },
+        "key": "822faa12-5483-4b4a-8b93-786a5733dbcf",
+        "slug": "sls610",
+        "url": "https://hashtagweb3.com/sls610?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Associate Channel Partner Manager | Accounting"
+      },
+      {
+        "snapshot": {
+          "id": "8486131",
+          "title": "Android Engineer II, Government Products",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8486131?t=gh_src=&gh_jid=8486131",
+          "date": "2026-12-14T18:41:52-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "New York, NY",
+          "department": "ENG Infrastructure",
+          "active": true,
+          "salary": "$166k – $195k/yr",
+          "dateVerified": true,
+          "slug": "pm750"
+        },
+        "key": "8486131",
+        "slug": "pm750",
+        "url": "https://hashtagweb3.com/pm750?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Android Engineer II"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/sec304?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Program Manager, Security Business Enablement</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mkt193?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Global VIP Growth Associate</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/ops140?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Card Operations Lead</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/sls610?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Channel Partner Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm750?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Android Engineer II, Government Products</a>",
+    "slotKey": "2026-12-25:afternoon"
   }
 }
