@@ -323957,11 +323957,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "e1864ffe429274f1d4ee",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T14:37:23.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "opinion",
+      "note": "Bankless year-end roundup listing five editorial highlights of 2026 (Venice, Hyperliquid, Zcash, Uniswap, Robinhood Chain). It is a retrospective opinion/listicle, not a concrete event, and both URLs are on the same site rather than independent sources.",
+      "sourceChecks": [
+        {
+          "url": "https://www.bankless.com/read/cryptos-bests-of-2026-newsletter",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.bankless.com/read/cryptos-bests-of-2026",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:03:26.510Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "9ddfc14663ce1bfa5146": {
       "source": "The Defiant",
@@ -631972,6 +631986,22 @@
             }
           ],
           "reviewedAt": "2026-12-25T05:03:10.982Z"
+        },
+        "e1864ffe429274f1d4ee": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Bankless year-end roundup listing five editorial highlights of 2026 (Venice, Hyperliquid, Zcash, Uniswap, Robinhood Chain). It is a retrospective opinion/listicle, not a concrete event, and both URLs are on the same site rather than independent sources.",
+          "sourceChecks": [
+            {
+              "url": "https://www.bankless.com/read/cryptos-bests-of-2026-newsletter",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bankless.com/read/cryptos-bests-of-2026",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:03:26.510Z"
         }
       },
       "baselineSlugs": [
