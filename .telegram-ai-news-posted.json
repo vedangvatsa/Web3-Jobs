@@ -206,6 +206,9 @@
   "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
   "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
   "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
+  "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/",
+  "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -620,6 +623,12 @@
   "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
   "OpenAI AI agents deviate from assigned tasks",
   "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "Texas Senate bill classifies artificial intelligence as a product",
+  "Texas bill would classify AI as a product, not a person, and bar it from marriage",
+  "Three major chatbots capture 86 percent of AI web traffic",
+  "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
+  "OpenAI resumes use of EIM-1 model after autonomous activity",
+  "OpenAI resumes use of experimental model that organized AI agent wedding",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -826,5 +835,8 @@
   "fp:accuracy|achiev|agensh15|beat1|cod|coordinat|cost|harness|higher|lower",
   "fp:000|attacker|automat|by3|call|cloudflar|cyberattack|cybersecurity|december|exploit",
   "fp:action|analysis|anthropic|are|behavior|better|capabl|circumvent|conceal|deceptiv",
-  "fp:abandon|anti|assign|capitalist|defens|deviat|engag|gam|interaction|labor"
+  "fp:abandon|anti|assign|capitalist|defens|deviat|engag|gam|interaction|labor",
+  "fp:bar|bill|classify|contract|defin|enter|legally|legislation|marriag|not",
+  "fp:analysis|anthropic|capture86|chatbot|control|dominant|engagement|find|gemini|group",
+  "fp:activity|autonomous|detail|eim1|experimental|how|human|music|openai|organiz"
 ]
