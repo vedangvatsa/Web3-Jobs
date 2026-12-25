@@ -344803,6 +344803,41 @@
       "attemptId": "853a752a-54b6-426d-af1b-921962ab6b88",
       "verification": "verified",
       "postId": "0x1c80af0c12bbf7b4b798433933a51f8798be1ca1"
+    },
+    {
+      "slug": "pm617",
+      "company": "Tools for Humanity",
+      "title": "Product Designer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-25T11:01:19.418Z",
+      "expectedText": "Tools for Humanity is hiring Product Designer\n\nhttps://hashtagweb3.com/pm617/fc",
+      "snapshot": {
+        "id": "6af9c2c6-1ab3-47a2-a9f5-d02eb70975c9",
+        "title": "Product Designer",
+        "company": "Tools for Humanity",
+        "link": "https://jobs.ashbyhq.com/Tools%20for%20Humanity/6af9c2c6-1ab3-47a2-a9f5-d02eb70975c9",
+        "date": "2026-12-09T22:14:43.985+00:00",
+        "source": "Ashby: Tools for Humanity [Tools for Humanity]",
+        "location": "San Francisco",
+        "isRemote": false,
+        "workplaceType": "OnSite",
+        "department": "Marketing",
+        "active": true,
+        "dateVerified": true,
+        "slug": "pm617"
+      },
+      "payload": {
+        "text": "Tools for Humanity is hiring Product Designer\n\nhttps://hashtagweb3.com/pm617/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm617/fc"
+          }
+        ],
+        "channel_id": "jobs"
+      },
+      "account": "channel:jobs",
+      "attemptId": "8f336f2e-3c8a-4257-93f9-1fce0ab51ff0",
+      "verification": "creating"
     }
   ]
 }
