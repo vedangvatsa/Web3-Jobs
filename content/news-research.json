@@ -323376,11 +323376,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "28ba941d13d29c75ab8c",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T20:00:00.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "not-a-concrete-event",
+      "note": "Unchained article is a paywalled tax explainer on crypto wash-sale rules and stalled H.R. 10357; it reports no new event, ruling, or vote beyond the committee action already covered.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/can-you-sell-bitcoin-for-a-tax-loss-and-buy-it-right-back-why-2026-may-be-different/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:51:48.122Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "d8d8c2ab36e553fc1426": {
       "source": "BeInCrypto",
@@ -632383,6 +632393,18 @@
             }
           ],
           "reviewedAt": "2026-12-25T05:51:38.770Z"
+        },
+        "28ba941d13d29c75ab8c": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Unchained article is a paywalled tax explainer on crypto wash-sale rules and stalled H.R. 10357; it reports no new event, ruling, or vote beyond the committee action already covered.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/can-you-sell-bitcoin-for-a-tax-loss-and-buy-it-right-back-why-2026-may-be-different/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:51:48.122Z"
         }
       },
       "baselineSlugs": [
