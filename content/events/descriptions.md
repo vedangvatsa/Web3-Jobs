@@ -5441,133 +5441,6 @@ Join the BNB Chain ecosystem in Bangkok for three days of building, collaboratio
 - Technical office hours, API integration workshops, and code review clinics.
 - Final pitch presentations before a venture capital and ecosystem judging panel with prize bounties.
 
-<a id="event-b97a317e1dffe144"></a>
-
-## Finect Investment On Change 2026: Más allá del despegue
-
-- Record: `luma-crypto-JaU4xWtENy6RFek`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-25T07:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/w27n3pu8>
-
-### About the event
-
-Evento presencial
-
-- Madrid
-- Auditorio Cecabank Finect Investment On Change llega a su tercera edición. Una cita exclusiva para profesionales de las finanzas sobre el presente y futuro de los activos digitales. Tras un 2025 en el que la industria consiguió las licencias MiCA, llega el momento de poner a prueba el modelo: ¿dónde están los inversores?, ¿qué casos de uso ya están funcionando?, ¿cómo afecta la IA al mercado cripto? Una jornada con expertos para entender hacia dónde se mueve el sector. Qué vas a encontrar Balance MiCA y adopción: lo que funciona y lo que no de la regulación y la fiscalidad cripto, y cómo está la oferta cripto de la banca española. Producto en cartera: ETFs y producto cripto, cómo lo incorporan las gestoras a carteras institucionales. Tokenización en marcha: casos reales, desde fondos UCITS tokenizados hasta acciones tokenizadas 24/7. El futuro: análisis del mercado cripto y la gran batalla de las stablecoins. Participan Cecabank
-- Banco Santander
-- BBVA
-- Unicaja
-- BNP Paribas
-- Franklin Templeton
-- Fidelity Digital Assets
-- Bitwise
-- A&G Global Investors
-- Kraken
-- Securitize
-- Posidonia Gestión de Activos Digitales
-- RSM Spain
-- finReg360
-- Modo Cripto
-- Universidad Complutense de Madri
-
-: Finect Investment on Change 2026 Además, tiempo de networking con café entre bloques. Dirigido a: banca privada, EAFs/EAFIs, brókers, gestoras, exchanges, expertos en tokenización y abogados regulatorios. Evento exclusivo para profesionales del sector financiero. Asistencia gratuita, aforo limitado y sujeta a aprobación. Recibirás un email de confirmación cuando validemos tu registro.
-
-<a id="event-4de282b1ce5b75dc"></a>
-
-## WhitePaper Reading Taipei #5 - Road to Hegota Upgrade
-
-- Record: `luma-crypto-im1Rjs7hJPKwAMz`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-25T10:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/4ynxok99>
-
-### About the event
-
-🇹🇼 Whitepaper Reading Club 台北・第五場來了!
-
-之前我們讀過 EF Mandate,聊「抗審查」為什麼是以太坊的底線。這次我們把鏡頭拉近到協議本身:接下來的升級,以太坊打算怎麼重新設計「誰來出塊」
-
-主題:從 ePBS 到 FOCIL:以太坊前進 Hegota 之路
-
-為什麼是現在: 今天以太坊大多數區塊,是透過鏈下 relay 交給少數 builder 打包的。
-
-即將到來的 Glamsterdam 升級,主角是 ePBS(EIP-7732):把 proposer 和 builder 之間的交接直接寫進協議,不再需要信任中間的 relay。
-
-下一個升級 Hegotá,主角則是 FOCIL(EIP-7805):由驗證者委員會指定「必須上鏈」的交易,builder 不照做,區塊就拿不到支持。EF 已把它列為 must ship,寧可延後整個升級也不拿掉。
-
-一個把 builder 收進協議,一個限制 builder 不能審查。這晚,我們把兩者放在一起讀。
-
-Discussion Lead:Nic Lin Protocol Researcher | Smart Contract Engineer 專注 L2、MEV 與安全協議設計,參與過帳戶抽象、Rollup、MEV aware DEX 等以太坊核心基礎設施,持續發表研究並參與開源工具開發,也常在全球以太坊大會分享。目前正在探索 universal account、L1/L2 互通性,以及抗審查。
-
-這晚我們會一起辯論:
-
-ePBS 拿掉了對 relay 的信任,但 MEV 和 builder 集中的問題真的解決了嗎?還是只是換個地方集中? ePBS 和 FOCIL 怎麼搭配?如果只有其中一個,以太坊會長什麼樣子? 當初 ePBS 先上、FOCIL 排到下一輪,這個先後順序合理嗎? Hegotá 另一個主角 Frame Transactions 把帳戶抽象寫進協議,對錢包和用戶體驗意味著什麼? 終極問題:協議該把多少權力從 builder 手上拿回來?抗審查值得讓整個 roadmap 等它嗎?
-
-活動流程
-
-活動前會先發研究資料,讓大家提前閱讀!現場也會提供整理好的 1 至 2 頁 summary,幫你快速抓住重點!
-
-當天大家會圍坐成一圈,由 moderator 帶大家討論~不過更多的學習、洞見與精華,往往是在彼此交流的過程中迸出來的,那才是最好玩的部分!
-
-特別感謝 White Paper Reading Club、台北以太坊社群協助舉辦,以及 imToken 提供場地支持
-
-誠摯邀請大家一起來這場 nerdy night
-
-什麼是 Whitepaper Reading Club(WPRC)? 一個聚集 800+ builders、engineers、researchers 的全球社群,橫跨 Singapore、Kuala Lumpur、San Francisco、Lagos、Bangkok、New York,每月聚在一起,圓桌式硬啃最新的 blockchain 項目和研究論文!
-
-WPRC 獨立於任何生態,三年來活動完全由會員支持,已主持超過 100 場閱讀會。
-
-Luma:luma.com/whitepaper X Twitter:@WPReadingClub ▶ YouTube:WhitepaperReadingClub
-
-*This event will be conducted mainly in Chinese, but everyone is warmly welcome to join!
-
-<a id="event-b967d038810b60e5"></a>
-
-## Whitepaper Reading Club: Hyperliquid - Technical Unboxing
-
-- Record: `luma-crypto-zLGm4NrGbR5C2zT`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-25T12:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/wprc-jak-261125-hyperliquid-technical-unboxing>
-
-### About the event
-
-Most decentralized exchanges rely on Automated Market Makers (AMMs) as traditional central limit order books (CLOBs) are difficult & expensive to run on-chain (high gas fees, slow block times), and latency make real-time order matching impractical on general-purpose blockchains.
-
-We disucss how Hyperliquid solves these architectural bottlenecks from the ground up. We'll explore its:
-
-- Custom Layer-1 design, the HyperBFT consensus mechanism
-- How it achieves CEX-level throughput and sub-second finality without sacrificing self-custody
-- The mechanics behind its protocol-native liquidity vaults (HLP).
-
-Whether you're a DeFi builder, trader, or systems enthusiast, join us for a deep dive into the engineering trade-offs making fully on-chain order books possible.
-
-Paper / source:
-
-### Format
-
-- Short introduction and context setting to start.
-- A short walkthrough of the paper and its key ideas.
-- Questions and discussion grounded in the original source.
-- Moderator-led discussion with no promotions.
-
-### Session Guides - David Kurniawan (Sr. Product Manager D3Labs)
-
-A Senior Product Manager at D3 Labs, where he oversees the company's blockchain and its connections to other networks. He previously led product at Delman and was the head of product. He holds an MBA from INSEAD, a master's in information systems management from Carnegie Mellon University, and a bachelor's in mechatronics engineering from Swiss German University.
-
-### About Whitepaper Reading Club
-
-We are a community of founders, researchers, and builders across Singapore, Malaysia, San Francisco, Bangkok, New York, Lagos, Taipei, and Hong Kong. We meet in person every month to read, discuss, and pressure-test the latest blockchain papers, protocols, and technical ideas.
-
-Learn more: Website - Summaries - Calendar
-
-We create detailed, easy-to-understand summaries for each paper and have held 80+ sessions since June 2023, covering Account Abstraction, Parallel Chains, EIPs, the Bitcoin ecosystem, and AI x Crypto. We are ecosystem-agnostic, not for profit, and focused on projects with technical, product, or social innovation.
-
 <a id="event-47cbcd99225e0b10"></a>
 
 ## Stablecoins Americas \| The Cross-Border Opportunity
@@ -23619,18 +23492,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-4ea82bde05c19c0f"></a>
-
-## Superteam Build Club
-
-- Record: `luma-host-evt-evt-R2jKP3TPmVmsEon`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-25T05:30:00.000Z
-- Description: Missing
-- Original page: <https://luma.com/gmtr8mn7>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-f129a4981e02451d"></a>
 
 ## DeAI Summit 2026
@@ -33597,6 +33458,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-94d53b91ec799a79"></a>
+
+## Open Bitcoin Discussion
+
+- Record: `mu-316047250`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30T20:00:00-05:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/meetup-group-cttlfnfm/events/316047250/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-0e365af9c25bade1"></a>
 
 ## Open Bitcoin Q&A chat!
@@ -37377,6 +37250,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-02-26T16:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://www.heatpunks.org/summit>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-27f89fb86de88c14"></a>
+
+## Decentralized AI Day Lisbon (2027)
+
+- Record: `luma-evt-x9UIYdSkNrtSrpS`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-27T09:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/r6ofhn5t>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

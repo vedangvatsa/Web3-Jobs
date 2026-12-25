@@ -8474,20 +8474,6 @@
     "month": "April 2027"
   },
   {
-    "id": "luma-host-evt-evt-R2jKP3TPmVmsEon",
-    "name": "Superteam Build Club",
-    "description": "",
-    "startDate": "2026-11-25T05:30:00.000Z",
-    "endDate": "2026-11-25T11:30:00.000Z",
-    "city": "",
-    "country": "Thailand",
-    "location": "Thailand",
-    "url": "https://luma.com/gmtr8mn7",
-    "coverImage": "/events/luma-host-evt-evt-r2jkp3tpmvmseon-e23e8d7a.webp",
-    "source": "luma-trusted",
-    "month": "November 2026"
-  },
-  {
     "id": "mu-317454522",
     "name": "The Basics of Options: From Definitions to Your First Trade ",
     "description": "Traders of all levels are welcome to join and learn! **Options are the most strategic and dynamic product to trade because they allow the most flexibility and cost-efficiency. However, learning t",
@@ -17076,12 +17062,9 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/innovate-qa-seattle-meetup-group/events/317045834/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317045834-f62fd867.webp",
     "source": "meetup",
-    "month": "January 2027",
-    "speakers": [
-      "Taran Agrawal"
-    ]
+    "month": "January 2027"
   },
   {
     "id": "mu-317704568",
@@ -19403,7 +19386,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-montreal/events/317704494/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317704494-70f2989b.webp",
     "source": "meetup",
     "month": "January 2027"
   },
@@ -19567,7 +19550,7 @@
     "country": "us",
     "location": "Chicago, us",
     "url": "https://www.meetup.com/chicago-spanish-language/events/315621746/",
-    "coverImage": "/events/mu-315621746-a83f1f17.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
   },
@@ -19581,7 +19564,7 @@
     "country": "US",
     "location": "Elmhurst, US",
     "url": "https://www.meetup.com/chicago-western-suburbs-bitcoin-meetup/events/317900255/",
-    "coverImage": "/events/mu-317900255-e5980e83.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
   },
@@ -20067,7 +20050,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/matrixly-si-artificial-intelligence-and-blockchain-group/events/317880455/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317880455-a4d360d6.webp",
     "source": "meetup",
     "month": "December 2026"
   },
@@ -20622,5 +20605,33 @@
     "coverImage": null,
     "source": "meetup",
     "month": "January 2027"
+  },
+  {
+    "id": "mu-316047250",
+    "name": "Open Bitcoin Discussion",
+    "description": "Our weekly **open Bitcoin discussion**.\nTo join, RSVP for the event that you can make\n\nThe usual format: live market dashboard to open, \\~20 minutes of curated slides, then open discussion. Bring your",
+    "startDate": "2026-12-30T20:00:00-05:00",
+    "endDate": "2026-12-30T20:00:00-05:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/meetup-group-cttlfnfm/events/316047250/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "December 2026"
+  },
+  {
+    "id": "luma-evt-x9UIYdSkNrtSrpS",
+    "name": "Decentralized AI Day Lisbon (2027)",
+    "description": "",
+    "startDate": "2027-02-27T09:00:00.000Z",
+    "endDate": "2027-02-27T21:00:00.000Z",
+    "city": "Lisboa",
+    "country": "Portugal",
+    "location": "Lisboa, Portugal",
+    "url": "https://lu.ma/r6ofhn5t",
+    "coverImage": "/events/luma-evt-x9uiydsknrtsrps-7b1cd984.webp",
+    "source": "luma",
+    "month": "February 2027"
   }
 ]

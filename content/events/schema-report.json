@@ -74,49 +74,11 @@
       ]
     },
     {
-      "id": "luma-crypto-JaU4xWtENy6RFek",
-      "name": "Finect Investment On Change 2026: Más allá del despegue",
-      "url": "https://hashtagweb3.com/finect-inv",
-      "eligible": false,
-      "issues": [
-        "restricted-registration"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
       "id": "premier-world-token-congress-2026",
       "name": "World Token Congress 2026",
       "url": "https://hashtagweb3.com/world-token-congress",
       "eligible": true,
       "issues": [],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-im1Rjs7hJPKwAMz",
-      "name": "WhitePaper Reading Taipei #5 - Road to Hegota Upgrade",
-      "url": "https://hashtagweb3.com/whitepaper4yn",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": [
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-zLGm4NrGbR5C2zT",
-      "name": "Whitepaper Reading Club: Hyperliquid - Technical Unboxing",
-      "url": "https://hashtagweb3.com/whitepaperwpr",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "hidden-address",
-        "missing-detailed-address"
-      ],
       "missingRecommended": [
         "offers",
         "organizer"
