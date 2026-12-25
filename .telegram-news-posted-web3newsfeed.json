@@ -271,6 +271,9 @@
   "https://hashtagweb3.com/validatorlocation?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/utexomainnet?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cryptolaw?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/tetherrecover?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -812,6 +815,12 @@
   "Utexo issues zero-supply USDT genesis on Bitcoin mainnet",
   "Ukraine Enacts Crypto Licensing and Tax Law",
   "Zelenskyy signs Ukraine crypto tax and licensing law",
+  "Singapore police and Tether recover $3.84 million in stolen funds",
+  "Singapore police and Tether recover $3.84 million in stolen crypto within six hours",
+  "Sberbank launches cryptocurrency trading services in mobile application",
+  "6 of the biggest crypto security questions this year",
+  "Singapore and Hong Kong lead Asian asset tokenization efforts",
+  "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1083,5 +1092,8 @@
   "fp:access|agency|assist|australia|cit|cyber|digital|end|government|hack",
   "fp:activat|add|coordinat|december23|draft|futur|gat|let|location|merg",
   "fp:asset|bridg|december23|genesis|initial|issu|mainnet|mint|restrict|rgb",
-  "fp:2027|approv|asset|enact|establish|july1|law|licens|no5085|president"
+  "fp:2027|approv|asset|enact|establish|july1|law|licens|no5085|president",
+  "fp:384m|asset|authority|hour|loss|multipl|polic|recover|retrieve96|singapor",
+  "fp:000|access|application6|bank|biggest|cryptocurrency|enabl|ether|largest|mobil",
+  "fp:are|asia|asian|asset|both|city|develop|digital|effort|gain"
 ]

@@ -3062,7 +3062,7 @@
     "sentAt": "2026-12-24T22:41:42.783Z"
   },
   "fada5ad7-0445-461d-9b9f-9ed60ebc9451": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-25T04:48:14.891Z",
     "stories": [
       {
@@ -3091,6 +3091,8 @@
         "originalTitle": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way"
       }
     ],
-    "slotKey": "2026-12-25:morning"
+    "slotKey": "2026-12-25:morning",
+    "messageId": 65920,
+    "sentAt": "2026-12-25T04:48:28.369Z"
   }
 }
