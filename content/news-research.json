@@ -322866,11 +322866,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "83546123abf1c0173f79",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T14:40:34.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "not-a-concrete-event",
+      "note": "The story is a forward-looking analysis of a projected 5.54% difficulty cut around Dec. 26 based on a Simple Mining snapshot and CryptoSlate calculations; no difficulty change had occurred and the item is a prediction/explainer rather than a fresh concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoin-miners-could-earn-nearly-6-more-btc-on-the-same-power-bill/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:27:28.608Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "9f9a80329a8fe595abe8": {
       "source": "The Defiant",
@@ -632173,6 +632183,18 @@
             }
           ],
           "reviewedAt": "2026-12-25T05:27:15.749Z"
+        },
+        "83546123abf1c0173f79": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "The story is a forward-looking analysis of a projected 5.54% difficulty cut around Dec. 26 based on a Simple Mining snapshot and CryptoSlate calculations; no difficulty change had occurred and the item is a prediction/explainer rather than a fresh concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoin-miners-could-earn-nearly-6-more-btc-on-the-same-power-bill/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:27:28.608Z"
         }
       },
       "baselineSlugs": [
