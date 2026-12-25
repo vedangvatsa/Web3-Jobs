@@ -3753,5 +3753,36 @@
     "slotKey": "2026-12-25:afternoon",
     "messageId": 156885,
     "sentAt": "2026-12-25T14:38:26.393Z"
+  },
+  "1ad090b3-8540-433e-a3c4-d41a21c23053": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T20:33:10.934Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "CFTC sues California to block litigation against Kalshi",
+        "summary": "The agency sued Attorney General Rob Bonta and the gambling board to stop their local enforcement efforts.",
+        "link": "https://hashtagweb3.com/kalshicali?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC sues California to block its Kalshi gambling case"
+      },
+      {
+        "index": -1,
+        "headline": "Bitmax to sell 551.5 bitcoin treasury for USDT",
+        "summary": "The firm's stock price hit its daily limit after the board approved liquidating its cryptocurrency holdings by year-end.",
+        "link": "https://hashtagweb3.com/bitmax?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "South Korea's Bitmax to sell all 551.5 BTC for USDT as shares hit 30% limit"
+      },
+      {
+        "index": -1,
+        "headline": "Binance Halts Transfers to KuCoin After EU Sanctions Update",
+        "summary": "The exchange stopped processing transactions with 16 platforms following new European Union sanctions against Russia.",
+        "link": "https://hashtagweb3.com/binancekucoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance halts KuCoin transfers after EU adopts 22nd Russia sanctions package"
+      }
+    ],
+    "slotKey": "2026-12-25:evening"
   }
 }
