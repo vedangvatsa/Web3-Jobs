@@ -323640,11 +323640,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "04791decdee3507dbe96",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T14:01:03.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the article; it is a year-in-review feature recapping Solana's 2026 upgrades, ETF flows, treasury losses and payments partnerships. No new event is being reported on Dec. 24.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:04:09.809Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "85ca94c387255b322a1d": {
       "source": "CoinDesk",
@@ -632560,6 +632570,18 @@
             }
           ],
           "reviewedAt": "2026-12-25T06:04:00.670Z"
+        },
+        "04791decdee3507dbe96": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the article; it is a year-in-review feature recapping Solana's 2026 upgrades, ETF flows, treasury losses and payments partnerships. No new event is being reported on Dec. 24.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:04:09.809Z"
         }
       },
       "baselineSlugs": [
