@@ -4068,5 +4068,51 @@
     "slotKey": "2026-12-25:afternoon",
     "messageId": 156883,
     "sentAt": "2026-12-25T14:37:15.070Z"
+  },
+  "454b68d7-a296-495b-865a-9d36ec90de37": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T20:31:10.532Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-milano-blockchain-week",
+        "slug": "milano-blockchain-week-2027",
+        "name": "MILANO BLOCKCHAIN WEEK 2027",
+        "startDate": "2027-05-20T09:00:00.000Z",
+        "keys": [
+          "premier-milano-blockchain-week",
+          "milano-blo",
+          "luma-crypto-gbrbloc4pw4kp2g",
+          "page:milano-blockchain-week-2027:2027-05-20",
+          "event:milanoblockchainweek2027:2027-05-20:milan"
+        ]
+      },
+      {
+        "id": "premier-wfis-vietnam",
+        "slug": "wfis-vietnam-2027",
+        "name": "WFIS Vietnam 2027",
+        "startDate": "2027-05-25T09:00:00.000Z",
+        "keys": [
+          "premier-wfis-vietnam",
+          "wfis-vietnam-nairobi",
+          "page:wfis-vietnam-2027:2027-05-25",
+          "event:wfisvietnam2027:2027-05-25:hanoi"
+        ]
+      },
+      {
+        "id": "w3v-adopting-bitcoin-arnhem-27-05-28",
+        "slug": "aba",
+        "name": "Adopting Bitcoin Arnhem 2027",
+        "startDate": "2027-05-28",
+        "keys": [
+          "w3v-adopting-bitcoin-arnhem-27-05-28",
+          "adopting-bitcoin-arnhem",
+          "page:aba:2027-05-28",
+          "event:adoptingbitcoinarnhem2027:2027-05-28:arnhem"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-25:evening"
   }
 }
