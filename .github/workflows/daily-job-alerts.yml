@@ -109,12 +109,12 @@ jobs:
           RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
           RESEND_MIN_SEGMENT_CONTACTS: ${{ vars.RESEND_MIN_SEGMENT_CONTACTS || '500' }}
           RESEND_MAX_SEGMENT_CONTACTS: ${{ vars.RESEND_MAX_SEGMENT_CONTACTS || '1000' }}
-          EMAIL_FROM: Alex from Hashtag Web3 <alex@hashtagweb3.online>
+          EMAIL_FROM: Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>
           NEXT_PUBLIC_SITE_URL: https://hashtagweb3.com
           SES_JOB_ALERTS_RECIPIENTS_FILE: config/ses-job-alerts-recipients.txt
           SES_JOB_ALERTS_MAX_RECIPIENTS: ${{ vars.SES_JOB_ALERTS_MAX_RECIPIENTS || '20000' }}
           # SES uses SES_FROM_EMAIL when set (falling back to EMAIL_FROM).
-          SES_FROM_EMAIL: Alex from Hashtag Web3 <alex@hashtagweb3.online>
+          SES_FROM_EMAIL: Alex from Hashtag Web3 <alex@hi.hashtagweb3.com>
           SES_CONFIGURATION_SET: hashtag-transactional-10k
           SES_DAILY_CAP: '20000'
           AWS_REGION: ap-southeast-2
