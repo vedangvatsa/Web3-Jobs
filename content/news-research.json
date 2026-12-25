@@ -324178,11 +324178,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "ccfa7d67c09b480e9de8",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T18:01:03.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "not-a-concrete-event",
+      "note": "Decrypt's piece is a year-end buyer's guide ranking large language models by preference. It reports no launch, filing, or other discrete event, and the selections are editorial opinion.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:19:50.800Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "ae135bf01fbfebe193f6": {
       "source": "Cointelegraph",
@@ -324199,11 +324209,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "ae135bf01fbfebe193f6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T18:00:00.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "not-a-concrete-event",
+      "note": "Cointelegraph magazine interview with Danny Ryan about how AI advances are pushing banks toward earlier quantum security upgrades. It is analysis and commentary about trends and plans, not a discrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:19:50.801Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "79e6cb1669701e150f42": {
       "source": "The Defiant",
@@ -324580,11 +324600,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "551c035f0a622edf468b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T14:01:02.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "not-a-concrete-event",
+      "note": "The Block's article is a year-in-review roundup of Asian crypto regulation with expert commentary. It recaps previously reported developments rather than covering a single new event.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:19:50.801Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "cf7e3e6cc891e62e4806": {
       "source": "BeInCrypto",
@@ -632935,6 +632965,42 @@
             }
           ],
           "reviewedAt": "2026-12-25T06:16:29.264Z"
+        },
+        "ccfa7d67c09b480e9de8": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Decrypt's piece is a year-end buyer's guide ranking large language models by preference. It reports no launch, filing, or other discrete event, and the selections are editorial opinion.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:19:50.800Z"
+        },
+        "ae135bf01fbfebe193f6": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Cointelegraph magazine interview with Danny Ryan about how AI advances are pushing banks toward earlier quantum security upgrades. It is analysis and commentary about trends and plans, not a discrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:19:50.801Z"
+        },
+        "551c035f0a622edf468b": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "The Block's article is a year-in-review roundup of Asian crypto regulation with expert commentary. It recaps previously reported developments rather than covering a single new event.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:19:50.801Z"
         }
       },
       "baselineSlugs": [
@@ -633630,7 +633696,8 @@
         "Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
         "Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/",
         "Source link HTTP 403: https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
-        "Source link HTTP 403: https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/"
+        "Source link HTTP 403: https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
+        "Source link HTTP 403: https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/"
       ]
     }
   }
