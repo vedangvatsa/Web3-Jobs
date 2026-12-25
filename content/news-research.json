@@ -323731,7 +323731,27 @@
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 0,
       "expiresAt": "2026-12-27T10:00:41.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "articleSlug": "aavecaps",
+      "draftProgress": {
+        "id": "c897ff7080502ac9f256",
+        "day": "2026-12-25",
+        "articleSlug": "aavecaps",
+        "note": "Read Unchained report and Aave proposal markdown; drafting and final checks pending.",
+        "sourceChecks": [
+          {
+            "url": "https://unchainedcrypto.com/aave-caps-borrowing-bursts-at-15-million-per-asset-after-binance-hackers-rapid-draw/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://github.com/aave-dao/aave-proposals-v3/blob/main/src/20261209_AaveV3Ethereum_CapsRateLimiterActivation/CapsRateLimiterActivation.md",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-25T06:05:26.253Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "817e854d93213995bb5d": {
       "source": "Unchained",
@@ -633306,7 +633326,8 @@
       "validationErrors": [
         "Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
         "Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/",
-        "Source link HTTP 403: https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/"
+        "Source link HTTP 403: https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
+        "Source link HTTP 403: https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/"
       ]
     }
   }
