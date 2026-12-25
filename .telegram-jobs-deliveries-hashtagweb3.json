@@ -13037,5 +13037,122 @@
     "slotKey": "2026-12-25:morning",
     "messageId": 156874,
     "sentAt": "2026-12-25T04:43:41.467Z"
+  },
+  "3cc77902-3c2d-4f23-baa0-dfd17e051e21": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T14:37:38.567Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8477801",
+          "title": "Android Engineer II, Social",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8477801?t=gh_src=&gh_jid=8477801",
+          "date": "2026-12-14T18:41:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Menlo Park, CA; New York, NY",
+          "department": "ENG Infrastructure",
+          "active": true,
+          "salary": "$166k – $195k/yr",
+          "dateVerified": true,
+          "slug": "eng1246"
+        },
+        "key": "8477801",
+        "slug": "eng1246",
+        "url": "https://hashtagweb3.com/eng1246?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Android Engineer II"
+      },
+      {
+        "snapshot": {
+          "id": "8501360",
+          "title": "Staff Software Engineer, Transactional Databases",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8501360",
+          "date": "2026-12-18T12:50:50-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Seattle",
+          "department": "8134 Operations Platform",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1420"
+        },
+        "key": "8501360",
+        "slug": "eng1420",
+        "url": "https://hashtagweb3.com/eng1420?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Staff Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "43177d8e-3103-44e3-bb09-a3e15202b08a",
+          "title": "Social Media and Content Lead",
+          "company": "Paxos",
+          "link": "https://jobs.ashbyhq.com/paxos/43177d8e-3103-44e3-bb09-a3e15202b08a",
+          "date": "2026-12-02T22:22:52.405+00:00",
+          "source": "Ashby: Paxos [Paxos]",
+          "location": "Remote - United States",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Marketing & Communications",
+          "active": true,
+          "dateVerified": true,
+          "slug": "smc"
+        },
+        "key": "43177d8e-3103-44e3-bb09-a3e15202b08a",
+        "slug": "smc",
+        "url": "https://hashtagweb3.com/smc?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Paxos",
+        "title": "Social Media and Content Lead"
+      },
+      {
+        "snapshot": {
+          "id": "b7601354-1524-4f27-b167-b29528a8f27e",
+          "title": "Threat Intelligence Analyst, All Source",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/b7601354-1524-4f27-b167-b29528a8f27e",
+          "date": "2026-12-04T14:29:03.163+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "R&D",
+          "active": true,
+          "dateVerified": true,
+          "slug": "an173"
+        },
+        "key": "b7601354-1524-4f27-b167-b29528a8f27e",
+        "slug": "an173",
+        "url": "https://hashtagweb3.com/an173?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Threat Intelligence Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "5078871101",
+          "title": "Test Development Engineer Intern - Trading Engine",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101",
+          "date": "2026-12-15T01:44:06-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+          "department": "Unified Quality",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1288"
+        },
+        "key": "5078871101",
+        "slug": "eng1288",
+        "url": "https://hashtagweb3.com/eng1288?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Test Development Engineer Intern"
+      }
+    ],
+    "message": "- Robinhood is hiring <a href=\"https://hashtagweb3.com/eng1246?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Android Engineer II, Social</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/eng1420?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer, Transactional Databases</a>\n- Paxos is hiring <a href=\"https://hashtagweb3.com/smc?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Social Media and Content Lead</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/an173?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Threat Intelligence Analyst, All Source</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/eng1288?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Test Development Engineer Intern</a>",
+    "slotKey": "2026-12-25:afternoon"
   }
 }
