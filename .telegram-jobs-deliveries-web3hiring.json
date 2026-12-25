@@ -23334,5 +23334,119 @@
     "slotKey": "2026-12-25:morning",
     "messageId": 16777,
     "sentAt": "2026-12-25T04:43:30.004Z"
+  },
+  "d887f113-acc1-4741-9499-779d2f060965": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T04:43:31.754Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5041039101",
+          "title": "Platform Engineer (CI/CD & Developer Productivity) - Fully Remote",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041039101",
+          "date": "2026-12-01T03:23:20-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Remote (Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan)",
+          "department": "Infra Service",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm584"
+        },
+        "key": "5041039101",
+        "slug": "pm584",
+        "url": "https://hashtagweb3.com/pm584?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Platform Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "sygnum-VN285",
+          "title": "Client Relationship Manager - UAE",
+          "company": "Sygnum Bank",
+          "link": "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN285",
+          "date": "2026-12-21T00:15:00.008Z",
+          "source": "Salesforce: Sygnum Bank [sygnum]",
+          "location": "Abu Dhabi, United Arab Emirates",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr586"
+        },
+        "key": "sygnum-VN285",
+        "slug": "mgr586",
+        "url": "https://hashtagweb3.com/mgr586?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Sygnum Bank",
+        "title": "Client Relationship Manager"
+      },
+      {
+        "snapshot": {
+          "id": "4010341201",
+          "title": "Presales Engineer / Solutions Engineer (FinTech / Payments)",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4010341201",
+          "date": "2026-12-08T07:57:57-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Malaysia",
+          "department": "Enterprise & Partnership Service",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng925"
+        },
+        "key": "4010341201",
+        "slug": "eng925",
+        "url": "https://hashtagweb3.com/eng925?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Presales Engineer / Solutions Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8477538",
+          "title": "Senior Vulnerability Management Analyst",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8477538",
+          "date": "2026-12-15T15:02:23-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "Chicago",
+          "department": "Security",
+          "active": true,
+          "salary": "$130k – $170k/yr",
+          "dateVerified": true,
+          "slug": "an298"
+        },
+        "key": "8477538",
+        "slug": "an298",
+        "url": "https://hashtagweb3.com/an298?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Senior Vulnerability Management Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "91a09b32-7d48-4dc0-b932-5770e3f201ee",
+          "title": "Solutions Engineer",
+          "company": "Hyperbolic",
+          "link": "https://jobs.ashbyhq.com/hyperbolic/91a09b32-7d48-4dc0-b932-5770e3f201ee",
+          "date": "2026-12-10T08:16:38.636+00:00",
+          "source": "Ashby: Hyperbolic [hyperbolic]",
+          "location": "Hybrid (San Francisco, CA)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Sales",
+          "active": true,
+          "slug": "eng1600",
+          "dateVerified": true
+        },
+        "key": "91a09b32-7d48-4dc0-b932-5770e3f201ee",
+        "slug": "eng1600",
+        "url": "https://hashtagweb3.com/eng1600?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hyperbolic",
+        "title": "Solutions Engineer"
+      }
+    ],
+    "message": "- Binance is hiring <a href=\"https://hashtagweb3.com/pm584?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Platform Engineer</a>\n- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/mgr586?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Client Relationship Manager</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/eng925?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Presales Engineer</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/an298?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Vulnerability Management Analyst</a>\n- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/eng1600?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solutions Engineer</a>",
+    "slotKey": "2026-12-25:morning"
   }
 }
