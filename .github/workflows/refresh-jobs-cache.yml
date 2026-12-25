@@ -205,7 +205,8 @@ jobs:
               exit 1
               ;;
           esac
-          SOCIAL_DUE="$SOCIAL" node scripts/social/job-video-slot.mjs "$SLOT" "$SOCIAL_DATE" >> "$GITHUB_OUTPUT"
+          # Scheduled video posting disabled; post-job-videos-social.yml remains available manually.
+          echo "videos=false" >> "$GITHUB_OUTPUT"
 
       - id: knowledge
         name: Check independent knowledge thread window
