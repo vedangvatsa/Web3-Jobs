@@ -323751,9 +323751,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "c897ff7080502ac9f256",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T10:00:41.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
       "articleSlug": "aavecaps",
@@ -323775,7 +323775,25 @@
         "updatedAt": "2026-12-25T06:05:26.253Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified AIP 563 activation, vote totals, cap mechanics, first onchain cuts, October draw and independent replay against Unchained, Aave governance forum and the Aave proposal text; quality and formatting audits pass.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/aave-caps-borrowing-bursts-at-15-million-per-asset-after-binance-hackers-rapid-draw/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/aave-dao/aave-proposals-v3/blob/main/src/20261209_AaveV3Ethereum_CapsRateLimiterActivation/CapsRateLimiterActivation.md",
+          "outcome": "read"
+        },
+        {
+          "url": "https://governance.aave.com/t/arfc-dynamic-caps-oracle-rate-limiter/26219",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:09:41.344Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "817e854d93213995bb5d": {
       "source": "Unchained",
@@ -632678,6 +632696,27 @@
             }
           ],
           "reviewedAt": "2026-12-25T06:05:41.471Z"
+        },
+        "c897ff7080502ac9f256": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified AIP 563 activation, vote totals, cap mechanics, first onchain cuts, October draw and independent replay against Unchained, Aave governance forum and the Aave proposal text; quality and formatting audits pass.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/aave-caps-borrowing-bursts-at-15-million-per-asset-after-binance-hackers-rapid-draw/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/aave-dao/aave-proposals-v3/blob/main/src/20261209_AaveV3Ethereum_CapsRateLimiterActivation/CapsRateLimiterActivation.md",
+              "outcome": "read"
+            },
+            {
+              "url": "https://governance.aave.com/t/arfc-dynamic-caps-oracle-rate-limiter/26219",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:09:41.344Z",
+          "articleSlug": "aavecaps"
         }
       },
       "baselineSlugs": [
