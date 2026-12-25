@@ -2736,5 +2736,42 @@
     "slotKey": "2026-12-25:morning",
     "messageId": 193704,
     "sentAt": "2026-12-25T04:44:28.918Z"
+  },
+  "0f878188-4975-4ba2-a57e-7ad2a87dac83": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T14:37:41.080Z",
+    "stories": [
+      {
+        "index": 2,
+        "original_title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+        "headline": "Alibaba study finds AI agents struggle with video tasks",
+        "summary": "Testing showed top models failed nearly all tasks requiring file edits derived from meeting video discussions.",
+        "event_rationale": "Covers an empirical study by Alibaba researchers on multimodal agent task completion, distinct from previously posted agent benchmarks.",
+        "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+        "source": "The Decoder",
+        "originalTitle": "AI agents still struggle to turn meeting videos into finished file edits, study shows"
+      },
+      {
+        "index": 8,
+        "original_title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+        "headline": "Anthropic obliges grant applicants to waive research similarity claims",
+        "summary": "The company updated its grant terms to require applicants to waive claims over similar internal research projects.",
+        "event_rationale": "Addresses new intellectual property waiver terms for Anthropic's grant program, distinct from general safety cases or training data filters.",
+        "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+        "source": "The Decoder",
+        "originalTitle": "Anthropic requires Claude grant applicants to waive claims over similar independent research"
+      },
+      {
+        "index": 29,
+        "original_title": "Are we in the middle of the next crypto war?",
+        "headline": "AI lab restrictions on cryptanalysis spark security researcher backlash",
+        "summary": "Limitations placed on model outputs for cryptographic analysis triggered backlash from security researchers concerned about access restrictions.",
+        "event_rationale": "Focuses on frontier AI lab restrictions on cryptographic analysis, distinct from general security tools or federal oversight pushes.",
+        "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+        "source": "TechCrunch",
+        "originalTitle": "Are we in the middle of the next crypto war?"
+      }
+    ],
+    "slotKey": "2026-12-25:afternoon"
   }
 }
