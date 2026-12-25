@@ -2381,20 +2381,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-8ivTlGACaWCa3zW",
-    "name": "Tenir La Distance — Matinée Fondateurs avec Nicolas d'Hueppe",
-    "description": "",
-    "startDate": "2026-11-25T07:30:00.000Z",
-    "endDate": "2026-11-25T09:30:00.000Z",
-    "city": "Paris",
-    "country": "France",
-    "location": "Paris, France",
-    "url": "https://lu.ma/foundersmorning-nicolasdhueppe",
-    "coverImage": "/events/luma-evt-8ivtlgacawca3zw-049a224a.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-0ZlrAFPfJpWredR",
     "name": "Crypto Drinks - Amsterdam",
     "description": "",
@@ -4004,20 +3990,6 @@
     "coverImage": "/events/eb-1990233811907-d9f6dcd1.webp",
     "source": "eventbrite",
     "month": "November 2034"
-  },
-  {
-    "id": "luma-evt-Ro169vOusrMtJto",
-    "name": "OKX Australia x Blockchain Sydney — Community Night with CEO Shane Chandra",
-    "description": "",
-    "startDate": "2026-11-25T06:30:00.000Z",
-    "endDate": "2026-11-25T08:45:00.000Z",
-    "city": "Sydney",
-    "country": "Australia",
-    "location": "Sydney, Australia",
-    "url": "https://lu.ma/z9hgho7r",
-    "coverImage": "/events/luma-evt-ro169vousrmtjto-cc17f6e1.webp",
-    "source": "luma",
-    "month": "November 2026"
   },
   {
     "id": "luma-evt-PLNwEWGr8t9OrV6",
@@ -9195,20 +9167,6 @@
     "coverImage": "/events/eb-2004585065894-f890b2cc.webp",
     "source": "eventbrite",
     "month": "January 2027"
-  },
-  {
-    "id": "luma-evt-XNtySCMQb58w1Qp",
-    "name": "Exclusive Berlin CFO Breakfast by Unicorn Bakery x Zebra Embassy x Insight Tax",
-    "description": "",
-    "startDate": "2026-11-25T07:30:00.000Z",
-    "endDate": "2026-11-25T10:00:00.000Z",
-    "city": "Berlin",
-    "country": "Germany",
-    "location": "Berlin, Germany",
-    "url": "https://lu.ma/cfo-nov-ber",
-    "coverImage": "/events/luma-evt-xntyscmqb58w1qp-f96dc6a7.webp",
-    "source": "luma",
-    "month": "November 2026"
   },
   {
     "id": "w3v-gm-bkk-we-chat-we-pray-26-1795426402800",
@@ -17118,9 +17076,12 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/innovate-qa-seattle-meetup-group/events/317045834/",
-    "coverImage": "/events/mu-317045834-f62fd867.webp",
+    "coverImage": null,
     "source": "meetup",
-    "month": "January 2027"
+    "month": "January 2027",
+    "speakers": [
+      "Taran Agrawal"
+    ]
   },
   {
     "id": "mu-317704568",
@@ -18855,7 +18816,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-oregon/events/317704547/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317704547-cb1ce016.webp",
     "source": "meetup",
     "month": "January 2027"
   },
@@ -20647,5 +20608,19 @@
     "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
+  },
+  {
+    "id": "mu-317458698",
+    "name": "De MCP a agentes A2A en Microsoft Fabric: Qué vamos a construir",
+    "description": "En esta primera sesión presentaremos la visión completa de la serie y explicaremos cómo pasaremos de servidores MCP aislados a una arquitectura de agentes colaborativos sobre Microsoft Fabric.\n\nVeremo",
+    "startDate": "2027-01-13T08:00:00-08:00",
+    "endDate": "2027-01-13T08:00:00-08:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/microsoft-reactor-redmond/events/317458698/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
   }
 ]

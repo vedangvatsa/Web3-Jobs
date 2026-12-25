@@ -154,104 +154,6 @@
     "source": "luma-crypto"
   },
   {
-    "id": "luma-crypto-8IiXFwJ9HmQkPy8",
-    "slug": "auckland-c",
-    "name": "Auckland Cryptocurrency Meetup",
-    "description": "Join us for the Auckland Crypto Meetup - part of Aotearoa's nationwide blockchain and cryptocurrency community, hosted by Cryptocurrency NZ.\n\nBlockchain technology is evolving far beyond digital currencies. From decentralised finance and smart contracts to agentic transactions, privacy-preserving technologies and autonomous on-chain systems, we're entering a new era of the internet built around decentralisation, cryptography and digital ownership.\n\nThe future of this technology is being built right now.\n\nHeld on the last Wednesday of every month (excluding December), Cryptocurrency NZ meetups bring together people interested in exploring the technology, ideas and innovations shaping the digital asset ecosystem.\n\nWhether you're interested in Bitcoin, Ethereum, DeFi, Web3, AI agents, blockchain development, cryptography, privacy, digital identity or the wider decentralised economy, there's something to talk about.\n\nThese are informal, community-driven gatherings where developers, builders, founders, operators, enthusiasts and the crypto-curious can exchange ideas, discuss emerging technologies, share projects and connect with others in the industry.\n\nWhether you're building the next protocol, experimenting with new technology or simply curious about where things are heading, EVERYONE is welcome. No prior knowledge required!\n\nProudly sponsored by Swyftx, Binance NZ, BlackBull Markets, Pay It Now, Blockchain Forum NZ, Web3NZ, Crypto Consulting NZ, Fire Eyes, Pest Free Token and UC Crypto Society.\n\nStay connected: join the official Cryptocurrency NZ Discord: \n\nExplore the nationwide meetup network:",
-    "descriptionSource": {
-      "url": "https://luma.com/cnz_auckland",
-      "fetchedAt": "2026-11-23T12:40:02.974Z",
-      "method": "official-section",
-      "pageTitle": "Auckland Cryptocurrency Meetup · Luma",
-      "sha256": "f101f89fd590bb63179c8ff8580fd6728cac07fac461cd233a8bf19a349d6295"
-    },
-    "sourceVerification": {
-      "url": "https://luma.com/cnz_auckland",
-      "eventId": "evt-8IiXFwJ9HmQkPy8",
-      "fetchedAt": "2026-11-23T12:40:02.974Z",
-      "method": "luma-page"
-    },
-    "startDate": "2026-11-25T06:00:00.000Z",
-    "endDate": "2026-11-25T08:00:00.000Z",
-    "city": "Auckland",
-    "country": "New Zealand",
-    "location": "The Alex Sports Bar & Eatery, Greenlane West Road and, Manukau Road, Greenlane, Auckland 1051, New Zealand",
-    "timezone": "Pacific/Auckland",
-    "url": "https://luma.com/cnz_auckland",
-    "registrationUrl": "https://luma.com/cnz_auckland",
-    "coverImage": "/events/luma-crypto-8iixfwj9hmqkpy8-b4af1080.webp",
-    "source": "luma-crypto",
-    "hosts": [
-      "CryptocurrencyNZ",
-      "Bobby T",
-      "Dawson Chu"
-    ],
-    "organizer": {
-      "type": "Organization",
-      "name": "Cryptocurrency NZ",
-      "url": "https://luma.com/CryptocurrencyNZ"
-    },
-    "price": "Free",
-    "registrationAvailability": "open",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "streetAddress": "The Alex Sports Bar & Eatery, Greenlane West Road and, Manukau Road, Greenlane, Auckland 1051, New Zealand",
-    "addressLocality": "Auckland",
-    "addressRegion": "Auckland",
-    "addressCountry": "NZ",
-    "neighborhood": "Greenlane",
-    "coordinates": {
-      "latitude": -36.892286,
-      "longitude": 174.7759312
-    }
-  },
-  {
-    "id": "luma-crypto-J4cQo2hBO2jMkMe",
-    "slug": "bybit-bill",
-    "name": "BYBIT Billionaire CryptoDaddy Club",
-    "description": "## Bybit Billionaire CryptoDaddy Club\n\nMaster the Strategies Behind Real Trades.\n\nReady to level up your trading game? Join the Bybit Billionaire CryptoDaddy Club, an exclusive offline trading session where you'll learn practical trading strategies, explore real market scenarios, and gain valuable insights directly from Bybit Indonesia Trainer and William Saputra.\n\nDate: Thursday, November 26, 2026 Time: 14:00-17:00 WIB Venue: Bybit Indonesia HQ UOB Plaza, 31st Floor, Jl. M.\n\nH. Thamrin No. 8-10, Kebon Melati, Tanah Abang, Jakarta\n\nWhat to Expect\n\n- Learn practical trading strategies from experienced traders.\n- Explore real trading scenarios and market insights.\n- Interactive learning session with Bybit Indonesia Trainer and William Saputra.\n- Connect with fellow crypto trading enthusiasts.\n\nWhat to Bring\n\nPlease bring your own laptop or notebook to take notes and participate in the learning session.\n\nLIMITED SEATS AVAILABLE!\n\nSecure your spot now and take your trading knowledge to the next level.\n\nMake Your Own Move. Bybit.\n\nCrypto trading involves risk. Participation does not guarantee trading profits.",
-    "descriptionSource": {
-      "url": "https://luma.com/9cx3p5lo",
-      "fetchedAt": "2026-11-23T12:40:02.974Z",
-      "method": "official-section",
-      "pageTitle": "BYBIT Billionaire CryptoDaddy Club · Luma",
-      "sha256": "42fe002bccaa7397f1c9457e9589f2f6b5a7be7831642bcf28895cf296ed8002"
-    },
-    "sourceVerification": {
-      "url": "https://luma.com/9cx3p5lo",
-      "eventId": "evt-J4cQo2hBO2jMkMe",
-      "fetchedAt": "2026-11-23T12:40:02.974Z",
-      "method": "luma-page"
-    },
-    "startDate": "2026-11-25T07:00:00.000Z",
-    "endDate": "2026-11-25T10:00:00.000Z",
-    "city": "Kecamatan Tanah Abang",
-    "country": "Indonesia",
-    "location": "UOB Plaza, Jl. MH Thamrin No.10, RT.14/RW.20, Kb. Melati, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10230, Indonesia",
-    "timezone": "Asia/Jakarta",
-    "url": "https://luma.com/9cx3p5lo",
-    "registrationUrl": "https://luma.com/9cx3p5lo",
-    "coverImage": "/events/luma-crypto-j4cqo2hbo2jmkme-fe4720d4.webp",
-    "source": "luma-crypto",
-    "hosts": [
-      "William Saputra",
-      "Cinta Kencana"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "registrationAvailability": "open",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "streetAddress": "UOB Plaza, Jl. MH Thamrin No.10, RT.14/RW.20, Kb. Melati, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10230, Indonesia",
-    "addressLocality": "Kecamatan Tanah Abang",
-    "addressRegion": "Daerah Khusus Ibukota Jakarta",
-    "addressCountry": "ID",
-    "coordinates": {
-      "latitude": -6.1988821,
-      "longitude": 106.8226538
-    }
-  },
-  {
     "id": "luma-crypto-JaU4xWtENy6RFek",
     "slug": "finect",
     "name": "Finect Investment On Change 2026: Más allá del despegue",
@@ -295,49 +197,6 @@
       "latitude": 40.4190557,
       "longitude": -3.6989453999999995
     }
-  },
-  {
-    "id": "luma-crypto-oLzlTP4u8bCHDJ1",
-    "slug": "uae-nation",
-    "name": "UAE National Day Lunch 🇦🇪",
-    "description": "🇦🇪 UAE National Day Lunch 🇦🇪 Date: Wednesday, 25th November Time: 1:00 PM. 3:00 PM Location: To be shared upon approval Join Superteam UAE and the Solana community for a special UAE National Day lunch celebrating the people, culture, and community that bring our ecosystem together. 🇦🇪 Spend the afternoon with the community over lunch, meet familiar and new faces, and celebrate the occasion together. Please Note: This is an invite-only event. RSVP required. no +1s, no walk-ins.\n\nThis event has limited capacity and follows a first-come, first-served policy. Kindly arrive on time to secure your spot. Photos will be taken during the event. By participating, you agree to their use for promotional purposes. Follow us on X: @SuperteamAE We're excited to see you there!",
-    "descriptionSource": {
-      "url": "https://luma.com/uaenationaldaylunchsolana",
-      "fetchedAt": "2026-11-10T22:14:26.058Z",
-      "method": "official-section",
-      "pageTitle": "UAE National Day Lunch 🇦🇪 · Luma",
-      "sha256": "93699a71df12872f41e5ae905c79cc381c9845a4287fb69e9a97ed74032b03d9"
-    },
-    "sourceVerification": {
-      "url": "https://luma.com/uaenationaldaylunchsolana",
-      "eventId": "evt-oLzlTP4u8bCHDJ1",
-      "fetchedAt": "2026-11-10T22:14:26.058Z",
-      "method": "luma-page"
-    },
-    "startDate": "2026-11-25T09:00:00.000Z",
-    "endDate": "2026-11-25T11:00:00.000Z",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "location": "Dubai, United Arab Emirates",
-    "timezone": "Asia/Dubai",
-    "url": "https://luma.com/uaenationaldaylunchsolana",
-    "registrationUrl": "https://luma.com/uaenationaldaylunchsolana",
-    "coverImage": "/events/luma-crypto-olzltp4u8bchdj1-95cc2bfa.webp",
-    "source": "luma-crypto",
-    "hosts": [
-      "Superteam Middle East"
-    ],
-    "organizer": {
-      "type": "Organization",
-      "name": "Superteam Middle East",
-      "url": "https://uae.superteam.fun"
-    },
-    "price": "Free",
-    "approvalRequired": true,
-    "registrationAvailability": "open",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true
   },
   {
     "id": "luma-crypto-im1Rjs7hJPKwAMz",
@@ -16014,6 +15873,21 @@
       "latitude": 14.5852668,
       "longitude": 121.0608683
     }
+  },
+  {
+    "id": "luma-crypto-E8tdmzORb5Qpvpn",
+    "slug": "wearables-",
+    "name": "Wearables Hackathon",
+    "description": "Wearables Hackathon. Web3 community event in Berlin, Germany.",
+    "startDate": "2027-02-06T09:00:00.000Z",
+    "endDate": "2027-02-06T15:00:00.000Z",
+    "city": "Berlin",
+    "country": "Germany",
+    "location": "The Delta, Donaustraße 44, 12043 Berlin, Germany",
+    "url": "https://luma.com/egrsmmq0",
+    "registrationUrl": "https://luma.com/egrsmmq0",
+    "coverImage": "/events/luma-crypto-e8tdmzorb5qpvpn-b1a27006.webp",
+    "source": "luma-crypto"
   },
   {
     "id": "luma-crypto-vAXrBOrG51B2NCC",

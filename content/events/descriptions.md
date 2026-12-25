@@ -5441,79 +5441,6 @@ Join the BNB Chain ecosystem in Bangkok for three days of building, collaboratio
 - Technical office hours, API integration workshops, and code review clinics.
 - Final pitch presentations before a venture capital and ecosystem judging panel with prize bounties.
 
-<a id="event-874f2392b0718604"></a>
-
-## Auckland Cryptocurrency Meetup
-
-- Record: `luma-crypto-8IiXFwJ9HmQkPy8`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-25T06:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/cnz_auckland>
-
-### About the event
-
-Join us for the Auckland Crypto Meetup - part of Aotearoa's nationwide blockchain and cryptocurrency community, hosted by Cryptocurrency NZ.
-
-Blockchain technology is evolving far beyond digital currencies.
-
-From decentralised finance and smart contracts to agentic transactions, privacy-preserving technologies and autonomous on-chain systems, we're entering a new era of the internet built around decentralisation, cryptography and digital ownership.
-
-The future of this technology is being built right now.
-
-Held on the last Wednesday of every month (excluding December), Cryptocurrency NZ meetups bring together people interested in exploring the technology, ideas and innovations shaping the digital asset ecosystem.
-
-Whether you're interested in Bitcoin, Ethereum, DeFi, Web3, AI agents, blockchain development, cryptography, privacy, digital identity or the wider decentralised economy, there's something to talk about.
-
-These are informal, community-driven gatherings where developers, builders, founders, operators, enthusiasts and the crypto-curious can exchange ideas, discuss emerging technologies, share projects and connect with others in the industry.
-
-Whether you're building the next protocol, experimenting with new technology or simply curious about where things are heading, EVERYONE is welcome.
-
-No prior knowledge required!
-
-Proudly sponsored by Swyftx, Binance NZ, BlackBull Markets, Pay It Now, Blockchain Forum NZ, Web3NZ, Crypto Consulting NZ, Fire Eyes, Pest Free Token and UC Crypto Society.
-
-Explore the nationwide meetup network:
-
-<a id="event-29b9c6f14f0054dc"></a>
-
-## BYBIT Billionaire CryptoDaddy Club
-
-- Record: `luma-crypto-J4cQo2hBO2jMkMe`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-25T07:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/9cx3p5lo>
-
-### Bybit Billionaire CryptoDaddy Club
-
-Master the Strategies Behind Real Trades.
-
-Ready to level up your trading game? Join the Bybit Billionaire CryptoDaddy Club, an exclusive offline trading session where you'll learn practical trading strategies, explore real market scenarios, and gain valuable insights directly from Bybit Indonesia Trainer and William Saputra.
-
-Date: Thursday, November 26, 2026 Time: 14:00-17:00 WIB Venue: Bybit Indonesia HQ UOB Plaza, 31st Floor, Jl. M.
-
-H. Thamrin No. 8-10, Kebon Melati, Tanah Abang, Jakarta
-
-### What to Expect
-
-- Learn practical trading strategies from experienced traders.
-- Explore real trading scenarios and market insights.
-- Interactive learning session with Bybit Indonesia Trainer and William Saputra.
-- Connect with fellow crypto trading enthusiasts.
-
-What to Bring
-
-Please bring your own laptop or notebook to take notes and participate in the learning session.
-
-### LIMITED SEATS AVAILABLE!
-
-Secure your spot now and take your trading knowledge to the next level.
-
-Make Your Own Move. Bybit.
-
-Crypto trading involves risk. Participation does not guarantee trading profits.
-
 <a id="event-b97a317e1dffe144"></a>
 
 ## Finect Investment On Change 2026: Más allá del despegue
@@ -5547,22 +5474,6 @@ Evento presencial
 - Universidad Complutense de Madri
 
 : Finect Investment on Change 2026 Además, tiempo de networking con café entre bloques. Dirigido a: banca privada, EAFs/EAFIs, brókers, gestoras, exchanges, expertos en tokenización y abogados regulatorios. Evento exclusivo para profesionales del sector financiero. Asistencia gratuita, aforo limitado y sujeta a aprobación. Recibirás un email de confirmación cuando validemos tu registro.
-
-<a id="event-47b8418497cf420f"></a>
-
-## UAE National Day Lunch 🇦🇪
-
-- Record: `luma-crypto-oLzlTP4u8bCHDJ1`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-25T09:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/uaenationaldaylunchsolana>
-
-### About the event
-
-🇦🇪 UAE National Day Lunch 🇦🇪 Date: Wednesday, 25th November Time: 1:00 PM. 3:00 PM Location: To be shared upon approval Join Superteam UAE and the Solana community for a special UAE National Day lunch celebrating the people, culture, and community that bring our ecosystem together. 🇦🇪 Spend the afternoon with the community over lunch, meet familiar and new faces, and celebrate the occasion together. Please Note: This is an invite-only event. RSVP required. no +1s, no walk-ins.
-
-This event has limited capacity and follows a first-come, first-served policy. Kindly arrive on time to secure your spot. Photos will be taken during the event. By participating, you agree to their use for promotional purposes. Follow us on X: @SuperteamAE We're excited to see you there!
 
 <a id="event-4de282b1ce5b75dc"></a>
 
@@ -20975,6 +20886,18 @@ See you on February 6, LPinoys!
 
 Date: February 06, 2026 Location: The Premiere, 12th floor corporate finance plaza comdominum, ruby road, corner topaz road, ortigas center, pasig
 
+<a id="event-8082f25496e354f2"></a>
+
+## Wearables Hackathon
+
+- Record: `luma-crypto-E8tdmzORb5Qpvpn`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-02-06T09:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/egrsmmq0>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-aad48bda4b7ef271"></a>
 
 ## Women's Book Club: Near to the Wild Heart by Clarice Lispector
@@ -23705,42 +23628,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-25T05:30:00.000Z
 - Description: Missing
 - Original page: <https://luma.com/gmtr8mn7>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-5000bda59d3fbe58"></a>
-
-## OKX Australia x Blockchain Sydney — Community Night with CEO Shane Chandra
-
-- Record: `luma-evt-Ro169vOusrMtJto`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-25T06:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/z9hgho7r>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-b57be7b1aef433a7"></a>
-
-## Tenir La Distance — Matinée Fondateurs avec Nicolas d'Hueppe
-
-- Record: `luma-evt-8ivTlGACaWCa3zW`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-25T07:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/foundersmorning-nicolasdhueppe>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-12004503ed5ad28d"></a>
-
-## Exclusive Berlin CFO Breakfast by Unicorn Bakery x Zebra Embassy x Insight Tax
-
-- Record: `luma-evt-XNtySCMQb58w1Qp`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-25T07:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/cfo-nov-ber>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -35027,6 +34914,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-13T00:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://cfc-stmoritz.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-188976d1c6f37978"></a>
+
+## De MCP a agentes A2A en Microsoft Fabric: Qué vamos a construir
+
+- Record: `mu-317458698`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-13T08:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/microsoft-reactor-redmond/events/317458698/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

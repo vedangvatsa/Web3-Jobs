@@ -74,27 +74,6 @@
       ]
     },
     {
-      "id": "luma-crypto-8IiXFwJ9HmQkPy8",
-      "name": "Auckland Cryptocurrency Meetup",
-      "url": "https://hashtagweb3.com/auckland-c",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": []
-    },
-    {
-      "id": "luma-crypto-J4cQo2hBO2jMkMe",
-      "name": "BYBIT Billionaire CryptoDaddy Club",
-      "url": "https://hashtagweb3.com/bybit-bill",
-      "eligible": false,
-      "issues": [
-        "restricted-registration"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
       "id": "luma-crypto-JaU4xWtENy6RFek",
       "name": "Finect Investment On Change 2026: Más allá del despegue",
       "url": "https://hashtagweb3.com/finect-inv",
@@ -113,21 +92,6 @@
       "url": "https://hashtagweb3.com/world-token-congress",
       "eligible": true,
       "issues": [],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-oLzlTP4u8bCHDJ1",
-      "name": "UAE National Day Lunch 🇦🇪",
-      "url": "https://hashtagweb3.com/uae-nation",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "hidden-address",
-        "missing-detailed-address"
-      ],
       "missingRecommended": [
         "offers",
         "organizer"
