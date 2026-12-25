@@ -322733,7 +322733,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "9f744919221a41f4765a",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T19:00:37.000Z",
@@ -322766,8 +322766,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified Dec 22 SEC 497 supplement, issuer press release, CryptoSlate and Bitcoin.com reports on the 1-for-10 reverse split effective Dec 29; drafted 747-word article with local hero image and passed quality/formatting audits.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026131773/ea0316240-01_497.htm",
@@ -322786,8 +322786,43 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-25T05:26:51.539Z",
-      "lastReviewedDay": "2026-12-25"
+      "reviewedAt": "2026-12-25T06:55:30.773Z",
+      "lastReviewedDay": "2026-12-25",
+      "retrySearches": [
+        "Repair and revalidate the preserved xrpi draft against its original sources: Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/"
+      ],
+      "nextReviewDate": "2026-12-26",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Dec 22 SEC 497 supplement, issuer press release, CryptoSlate and Bitcoin.com reports on the 1-for-10 reverse split effective Dec 29; drafted 747-word article with local hero image and passed quality/formatting audits.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026131773/ea0316240-01_497.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.einpresswire.com/article/964161820/volatility-shares-announces-etf-reverse-share-splits",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:26:51.539Z",
+          "articleSlug": "xrpi"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/"
+        ],
+        "isolatedAt": "2026-12-25T06:55:30.773Z"
+      }
     },
     "2a3253bc1bb37f0f467d": {
       "source": "Bitcoin Magazine",
@@ -322984,7 +323019,7 @@
         "Unchained"
       ],
       "id": "3b8b44e91fce244e89f8",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T17:31:54.000Z",
@@ -323022,7 +323057,8 @@
         }
       ],
       "reviewedAt": "2026-12-25T05:02:41.560Z",
-      "lastReviewedDay": "2026-12-25"
+      "lastReviewedDay": "2026-12-25",
+      "publishedAt": "2026-12-25T06:55:49.655Z"
     },
     "a238559be321e8454d58": {
       "source": "The Block",
@@ -323105,7 +323141,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "82b01ecf2fce055ac313",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T12:07:22.000Z",
@@ -323134,8 +323170,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified launch details in Brale's Introducing Nx blog, Chainwire release, and independent reports from TokenPost, ITBusinessToday and Observatorio Blockchain; draft passed article quality and formatting audits with a self-hosted Wikimedia hero.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://brale.xyz/blog/introducing-nx",
@@ -323158,8 +323194,47 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-25T05:38:48.079Z",
-      "lastReviewedDay": "2026-12-25"
+      "reviewedAt": "2026-12-25T06:55:30.774Z",
+      "lastReviewedDay": "2026-12-25",
+      "retrySearches": [
+        "Repair and revalidate the preserved nxprotocol draft against its original sources: Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/"
+      ],
+      "nextReviewDate": "2026-12-26",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified launch details in Brale's Introducing Nx blog, Chainwire release, and independent reports from TokenPost, ITBusinessToday and Observatorio Blockchain; draft passed article quality and formatting audits with a self-hosted Wikimedia hero.",
+          "sourceChecks": [
+            {
+              "url": "https://brale.xyz/blog/introducing-nx",
+              "outcome": "read"
+            },
+            {
+              "url": "https://chainwire.org/2026/12/24/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/technology/81632",
+              "outcome": "read"
+            },
+            {
+              "url": "https://itbusinesstoday.com/fintech/blockchain/brale-connects-nx-protocol-to-stablecoin-clearing/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:38:48.079Z",
+          "articleSlug": "nxprotocol"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/"
+        ],
+        "isolatedAt": "2026-12-25T06:55:30.774Z"
+      }
     },
     "81c706193eefe6651e1f": {
       "source": "The Defiant",
@@ -323282,7 +323357,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "62e38f90a650d563d2b7",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T21:30:14.000Z",
@@ -323311,8 +323386,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified the Dec 23 Form 6-K and reports from CryptoSlate and Crypto500; drafted 608-word article with local hero image and passed quality/format audits.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026132446/ea0315379-6k_bitdeer.htm",
@@ -323327,8 +323402,39 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-25T05:51:17.794Z",
-      "lastReviewedDay": "2026-12-25"
+      "reviewedAt": "2026-12-25T06:55:30.774Z",
+      "lastReviewedDay": "2026-12-25",
+      "retrySearches": [
+        "Repair and revalidate the preserved bitdeergaap draft against its original sources: Source link HTTP 403: https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/"
+      ],
+      "nextReviewDate": "2026-12-26",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec 23 Form 6-K and reports from CryptoSlate and Crypto500; drafted 608-word article with local hero image and passed quality/format audits.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026132446/ea0315379-6k_bitdeer.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto500.news/bitdeer-us-gaap-2025-loss-convertible-notes",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:51:17.794Z",
+          "articleSlug": "bitdeergaap"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/"
+        ],
+        "isolatedAt": "2026-12-25T06:55:30.774Z"
+      }
     },
     "effdf2710ef1d72b1b53": {
       "source": "CryptoSlate",
@@ -323509,7 +323615,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "e461f4561499aea7879d",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T16:00:43.000Z",
@@ -323546,8 +323652,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified the Dec. 31, 2026 HMRC deadline and penalty figures against HMRC's manual pages and reporting guidance, plus CryptoSlate and TokenPost reporting.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
@@ -323582,8 +323688,59 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-25T06:03:51.682Z",
-      "lastReviewedDay": "2026-12-25"
+      "reviewedAt": "2026-12-25T06:55:30.774Z",
+      "lastReviewedDay": "2026-12-25",
+      "retrySearches": [
+        "Repair and revalidate the preserved hmrc draft against its original sources: Source link HTTP 403: https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/"
+      ],
+      "nextReviewDate": "2026-12-26",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 31, 2026 HMRC deadline and penalty figures against HMRC's manual pages and reporting guidance, plus CryptoSlate and TokenPost reporting.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/regulation/81992",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000470",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000475",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000520",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000620",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000650",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/guidance/reporting-cryptoasset-user-and-transaction-data",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:03:51.682Z",
+          "articleSlug": "hmrc"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/"
+        ],
+        "isolatedAt": "2026-12-25T06:55:30.774Z"
+      }
     },
     "cb40dc426636d8a7b47a": {
       "source": "BeInCrypto",
@@ -323706,7 +323863,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "aa5c994825205f46d004",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T11:45:34.000Z",
@@ -323752,7 +323909,8 @@
         }
       ],
       "reviewedAt": "2026-12-25T06:10:42.346Z",
-      "lastReviewedDay": "2026-12-25"
+      "lastReviewedDay": "2026-12-25",
+      "publishedAt": "2026-12-25T06:55:49.655Z"
     },
     "c897ff7080502ac9f256": {
       "source": "Unchained",
@@ -323769,7 +323927,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "c897ff7080502ac9f256",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T10:00:41.000Z",
@@ -323811,7 +323969,8 @@
         }
       ],
       "reviewedAt": "2026-12-25T06:09:41.344Z",
-      "lastReviewedDay": "2026-12-25"
+      "lastReviewedDay": "2026-12-25",
+      "publishedAt": "2026-12-25T06:55:49.655Z"
     },
     "817e854d93213995bb5d": {
       "source": "Unchained",
@@ -323974,7 +324133,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "97bff9405ece9dcf3a58",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T05:28:15.000Z",
@@ -323995,8 +324154,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified SOL Strategies' 35% treasury reduction and December sales against its SEC Form 20-F, Dec. 21 SEC exhibit and company release, and CryptoSlate reporting. CoinDesk returned 429 and a Vercel checkpoint.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://www.sec.gov/Archives/edgar/data/1846839/000110465926140239/stke-20260930x20f.htm",
@@ -324027,8 +324186,55 @@
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-25T06:16:29.263Z",
-      "lastReviewedDay": "2026-12-25"
+      "reviewedAt": "2026-12-25T06:55:30.774Z",
+      "lastReviewedDay": "2026-12-25",
+      "retrySearches": [
+        "Repair and revalidate the preserved sollenders draft against its original sources: Source link HTTP 403: https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/"
+      ],
+      "nextReviewDate": "2026-12-26",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified SOL Strategies' 35% treasury reduction and December sales against its SEC Form 20-F, Dec. 21 SEC exhibit and company release, and CryptoSlate reporting. CoinDesk returned 429 and a Vercel checkpoint.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1846839/000110465926140239/stke-20260930x20f.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006624/exhibit99-1.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006611/exhibit99-1.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://solstrategies.io/press-releases/sol-strategies-terminates-at-the-market-equity-program-and-sells-70000-sol",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptonews.mobile/news/sol-strategies-sells-solana-pay-lenders",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:16:29.263Z",
+          "articleSlug": "sollenders"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/"
+        ],
+        "isolatedAt": "2026-12-25T06:55:30.774Z"
+      }
     },
     "fa0f85cafbe3d730907f": {
       "source": "BeInCrypto",
@@ -630600,7 +630806,7 @@
     "2026-12-25": {
       "day": "2026-12-25",
       "startedAt": "2026-12-25T04:53:18.788Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "c703c7eda98de70fcff6",
         "321b0bd4f2e6cf58346e",
@@ -632531,7 +632737,7 @@
           ]
         },
         "3b8b44e91fce244e89f8": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph and Unchained reports; verified exploit figures, Router V3 address, revocation warning and onchain timeline. Draft and image complete, audits clean.",
           "sourceChecks": [
@@ -632545,7 +632751,8 @@
             }
           ],
           "reviewedAt": "2026-12-25T05:02:41.560Z",
-          "articleSlug": "butter"
+          "articleSlug": "butter",
+          "publishedAt": "2026-12-25T06:55:49.655Z"
         },
         "51bc9e2a244eb56d8530": {
           "status": "rejected",
@@ -632608,9 +632815,9 @@
           "reviewedAt": "2026-12-25T05:07:07.539Z"
         },
         "9f744919221a41f4765a": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified Dec 22 SEC 497 supplement, issuer press release, CryptoSlate and Bitcoin.com reports on the 1-for-10 reverse split effective Dec 29; drafted 747-word article with local hero image and passed quality/formatting audits.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026131773/ea0316240-01_497.htm",
@@ -632629,8 +632836,42 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-25T05:26:51.539Z",
-          "articleSlug": "xrpi"
+          "reviewedAt": "2026-12-25T06:55:30.773Z",
+          "articleSlug": "xrpi",
+          "retrySearches": [
+            "Repair and revalidate the preserved xrpi draft against its original sources: Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified Dec 22 SEC 497 supplement, issuer press release, CryptoSlate and Bitcoin.com reports on the 1-for-10 reverse split effective Dec 29; drafted 747-word article with local hero image and passed quality/formatting audits.",
+              "sourceChecks": [
+                {
+                  "url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026131773/ea0316240-01_497.htm",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.einpresswire.com/article/964161820/volatility-shares-announces-etf-reverse-share-splits",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-25T05:26:51.539Z",
+              "articleSlug": "xrpi"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/"
+            ],
+            "isolatedAt": "2026-12-25T06:55:30.773Z"
+          }
         },
         "2a3253bc1bb37f0f467d": {
           "status": "rejected",
@@ -632676,9 +632917,9 @@
           "reviewedAt": "2026-12-25T05:28:42.859Z"
         },
         "82b01ecf2fce055ac313": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified launch details in Brale's Introducing Nx blog, Chainwire release, and independent reports from TokenPost, ITBusinessToday and Observatorio Blockchain; draft passed article quality and formatting audits with a self-hosted Wikimedia hero.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://brale.xyz/blog/introducing-nx",
@@ -632701,8 +632942,46 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-25T05:38:48.079Z",
-          "articleSlug": "nxprotocol"
+          "reviewedAt": "2026-12-25T06:55:30.774Z",
+          "articleSlug": "nxprotocol",
+          "retrySearches": [
+            "Repair and revalidate the preserved nxprotocol draft against its original sources: Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified launch details in Brale's Introducing Nx blog, Chainwire release, and independent reports from TokenPost, ITBusinessToday and Observatorio Blockchain; draft passed article quality and formatting audits with a self-hosted Wikimedia hero.",
+              "sourceChecks": [
+                {
+                  "url": "https://brale.xyz/blog/introducing-nx",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://chainwire.org/2026/12/24/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.tokenpost.com/news/technology/81632",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://itbusinesstoday.com/fintech/blockchain/brale-connects-nx-protocol-to-stablecoin-clearing/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-25T05:38:48.079Z",
+              "articleSlug": "nxprotocol"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/"
+            ],
+            "isolatedAt": "2026-12-25T06:55:30.774Z"
+          }
         },
         "1eda88b25f823f64d7d6": {
           "status": "rejected",
@@ -632712,9 +632991,9 @@
           "reviewedAt": "2026-12-25T05:39:08.374Z"
         },
         "62e38f90a650d563d2b7": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified the Dec 23 Form 6-K and reports from CryptoSlate and Crypto500; drafted 608-word article with local hero image and passed quality/format audits.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026132446/ea0315379-6k_bitdeer.htm",
@@ -632729,8 +633008,38 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-25T05:51:17.794Z",
-          "articleSlug": "bitdeergaap"
+          "reviewedAt": "2026-12-25T06:55:30.774Z",
+          "articleSlug": "bitdeergaap",
+          "retrySearches": [
+            "Repair and revalidate the preserved bitdeergaap draft against its original sources: Source link HTTP 403: https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified the Dec 23 Form 6-K and reports from CryptoSlate and Crypto500; drafted 608-word article with local hero image and passed quality/format audits.",
+              "sourceChecks": [
+                {
+                  "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026132446/ea0315379-6k_bitdeer.htm",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://crypto500.news/bitdeer-us-gaap-2025-loss-convertible-notes",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-25T05:51:17.794Z",
+              "articleSlug": "bitdeergaap"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/"
+            ],
+            "isolatedAt": "2026-12-25T06:55:30.774Z"
+          }
         },
         "effdf2710ef1d72b1b53": {
           "status": "rejected",
@@ -632769,9 +633078,9 @@
           "reviewedAt": "2026-12-25T05:51:57.161Z"
         },
         "e461f4561499aea7879d": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified the Dec. 31, 2026 HMRC deadline and penalty figures against HMRC's manual pages and reporting guidance, plus CryptoSlate and TokenPost reporting.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
@@ -632806,8 +633115,58 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-25T06:03:51.682Z",
-          "articleSlug": "hmrc"
+          "reviewedAt": "2026-12-25T06:55:30.774Z",
+          "articleSlug": "hmrc",
+          "retrySearches": [
+            "Repair and revalidate the preserved hmrc draft against its original sources: Source link HTTP 403: https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified the Dec. 31, 2026 HMRC deadline and penalty figures against HMRC's manual pages and reporting guidance, plus CryptoSlate and TokenPost reporting.",
+              "sourceChecks": [
+                {
+                  "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.tokenpost.com/news/regulation/81992",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000470",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000475",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000520",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000620",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000650",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.gov.uk/guidance/reporting-cryptoasset-user-and-transaction-data",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-25T06:03:51.682Z",
+              "articleSlug": "hmrc"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/"
+            ],
+            "isolatedAt": "2026-12-25T06:55:30.774Z"
+          }
         },
         "197e1a9bf6f2ff2586d6": {
           "status": "rejected",
@@ -632862,7 +633221,7 @@
           "reviewedAt": "2026-12-25T06:05:41.471Z"
         },
         "c897ff7080502ac9f256": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified AIP 563 activation, vote totals, cap mechanics, first onchain cuts, October draw and independent replay against Unchained, Aave governance forum and the Aave proposal text; quality and formatting audits pass.",
           "sourceChecks": [
@@ -632880,10 +633239,11 @@
             }
           ],
           "reviewedAt": "2026-12-25T06:09:41.344Z",
-          "articleSlug": "aavecaps"
+          "articleSlug": "aavecaps",
+          "publishedAt": "2026-12-25T06:55:49.655Z"
         },
         "aa5c994825205f46d004": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified UTXO affordability figures, fee assumptions, data caveats and SHRINCS context across Unchained, the Delving Bitcoin post and the public analysis repository; quality and formatting audits pass and image is self-hosted.",
           "sourceChecks": [
@@ -632901,7 +633261,8 @@
             }
           ],
           "reviewedAt": "2026-12-25T06:10:42.346Z",
-          "articleSlug": "quantumfee"
+          "articleSlug": "quantumfee",
+          "publishedAt": "2026-12-25T06:55:49.655Z"
         },
         "7001fcd228a13bc72d42": {
           "status": "rejected",
@@ -632918,9 +633279,9 @@
           "mergedInto": "aa5c994825205f46d004"
         },
         "97bff9405ece9dcf3a58": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified SOL Strategies' 35% treasury reduction and December sales against its SEC Form 20-F, Dec. 21 SEC exhibit and company release, and CryptoSlate reporting. CoinDesk returned 429 and a Vercel checkpoint.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://www.sec.gov/Archives/edgar/data/1846839/000110465926140239/stke-20260930x20f.htm",
@@ -632951,8 +633312,54 @@
               "outcome": "blocked"
             }
           ],
-          "reviewedAt": "2026-12-25T06:16:29.263Z",
-          "articleSlug": "sollenders"
+          "reviewedAt": "2026-12-25T06:55:30.774Z",
+          "articleSlug": "sollenders",
+          "retrySearches": [
+            "Repair and revalidate the preserved sollenders draft against its original sources: Source link HTTP 403: https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified SOL Strategies' 35% treasury reduction and December sales against its SEC Form 20-F, Dec. 21 SEC exhibit and company release, and CryptoSlate reporting. CoinDesk returned 429 and a Vercel checkpoint.",
+              "sourceChecks": [
+                {
+                  "url": "https://www.sec.gov/Archives/edgar/data/1846839/000110465926140239/stke-20260930x20f.htm",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006624/exhibit99-1.htm",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006611/exhibit99-1.htm",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://solstrategies.io/press-releases/sol-strategies-terminates-at-the-market-equity-program-and-sells-70000-sol",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptonews.mobile/news/sol-strategies-sells-solana-pay-lenders",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+                  "outcome": "blocked"
+                }
+              ],
+              "reviewedAt": "2026-12-25T06:16:29.263Z",
+              "articleSlug": "sollenders"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/"
+            ],
+            "isolatedAt": "2026-12-25T06:55:30.774Z"
+          }
         },
         "ef5efc53456a8c8474ab": {
           "status": "rejected",
@@ -633716,13 +634123,187 @@
         "total": 72,
         "checkedAt": "2026-12-25T04:53:18.788Z"
       },
-      "validationErrors": [
-        "Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
-        "Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/",
-        "Source link HTTP 403: https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
-        "Source link HTTP 403: https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
-        "Source link HTTP 403: https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-25T06:55:49.655Z",
+        "publishedIds": [
+          "3b8b44e91fce244e89f8",
+          "aa5c994825205f46d004",
+          "c897ff7080502ac9f256"
+        ],
+        "articleSlugs": [
+          "butter",
+          "quantumfee",
+          "aavecaps"
+        ],
+        "pendingIds": [
+          "321b0bd4f2e6cf58346e",
+          "5293240148df8c51e534",
+          "07e7c1486e01261990d8",
+          "f1de7506a0bf351cce4f",
+          "de10da47ec9c2853c1c2",
+          "358908d4ddd802b17e5c",
+          "e79f55e0b37da6e8f3fb",
+          "9f744919221a41f4765a",
+          "9f9a80329a8fe595abe8",
+          "84472dbc066e017cc4b7",
+          "68c94e96026de96f3e90",
+          "82b01ecf2fce055ac313",
+          "81c706193eefe6651e1f",
+          "36a5e95948f53ede296d",
+          "62e38f90a650d563d2b7",
+          "d8d8c2ab36e553fc1426",
+          "e461f4561499aea7879d",
+          "cb40dc426636d8a7b47a",
+          "50f0fe6cd687161712ce",
+          "97bff9405ece9dcf3a58",
+          "fa0f85cafbe3d730907f",
+          "79e6cb1669701e150f42",
+          "c152fb979b4e483cc767",
+          "2218b02d6bc742531877",
+          "97143b59572057e497a9",
+          "9ca641436b4013936454",
+          "bf5025ab780b3cf6b051",
+          "9ddfc14663ce1bfa5146",
+          "0336cb072bb1f0c0f8e4",
+          "cf7e3e6cc891e62e4806",
+          "bb99e756c27f865a7d0d",
+          "60d2154d113872994ecb",
+          "facb7256c2bc5d5fe2b5",
+          "0f9a8a2617fd39b53874",
+          "a6af807086141992b621",
+          "06cca0be241f78b95c4d",
+          "50103ee3a54ad2da5aeb",
+          "804afe329d7626f8cd0c",
+          "be3a00dee8dff772f701",
+          "630ac406bc51af26e081",
+          "042c5569424aebb667fb",
+          "ba6704bd192d4b0a2aa9",
+          "c64976c4223215c7d624",
+          "fc074f46eee7f0bb31c7",
+          "80c3bd0de6126bb768d6",
+          "fcb6088159dc4afa1475",
+          "281b9b5350f706e43daf",
+          "8f8a1f8abf7f5fbb7ef3",
+          "d36ecb2d771704f26a32",
+          "63aacf53701829713fc7",
+          "83568b81e48413864eb8",
+          "5e87a86a3e12302d9477",
+          "ed25613ffb681e61e751",
+          "eab17db583997ffa346e",
+          "717a1f5827342d54c8aa",
+          "3c20ee186bd9f86d4ec7",
+          "6ded3288e6dadb363fc5",
+          "d9010dd1f05f5c810e72",
+          "7b416b319d23686a299b",
+          "b747384cccea3a17d2ac",
+          "728b930b57223038f769",
+          "92cdbf4655675fc16ce7",
+          "8dc1da112e6b161c2064",
+          "5627f2f371c7b3674d93",
+          "f629d7daf1c0f1b42e6f",
+          "842a4ef20e07ef367253",
+          "ce5eb5aebd74ba034e87",
+          "58c3eb8765ebd5c68a24",
+          "b3c7e383f91603e87d89",
+          "773262d66ce9da6f9774",
+          "36246616d34816dd7a32",
+          "5458a3d4f310a7374ac2",
+          "4ccf3ebbb015e446e164",
+          "585c968cc9c29884e189",
+          "a57b66a1379a1665b3c5",
+          "eeed9982fb6535047a63",
+          "b6d44da75d55be7abfc7",
+          "25add226617efe8fdec7",
+          "8bf29d8e932e75b8b5be",
+          "d557f510905e8330731e",
+          "711eaf62870b7c3f459b",
+          "5f7202e0484b15cc78a0",
+          "3d1a7afb57301a0df44b",
+          "1ab383681e2f064b4396",
+          "9c77b1d3f789e01137fe",
+          "b045abf4ca596381a324",
+          "f19358eff04161c0a8f5",
+          "fb0aca7c547fce679866",
+          "d2de03f8c317dec793fa",
+          "492516342095bfa6397f",
+          "3cd9e2c30c83945bfcb8",
+          "f10225753893e72fe968",
+          "a38b03ef59aafb256c27",
+          "af2af4ed68a425088d83",
+          "e4cf2a63dcd6f42bc619",
+          "2f7651491a9cd7a90b09",
+          "5186f260580d44703930",
+          "e56ec7f7e4f1b57ad1eb",
+          "92ac56653d6cf9018c06",
+          "f34e654d1cf10371abc7",
+          "b3e22e5055319e3a3dae",
+          "ea7d5491f63d71691cf0",
+          "bb4a3ed3e00ca34129ab",
+          "284212fa0f89487aa738",
+          "965413cc0a8722308d78",
+          "d1579af163e736856e35",
+          "7abb6dcbe62fa200c238",
+          "abb97369ee716f8b8c9d",
+          "83744ad929312b68772e",
+          "1e4d76f9d5e0816b4160",
+          "fbd7ca57b93461508ed9",
+          "b14faab65e8b06bbcd16",
+          "4e20b15c874bd0772f6a",
+          "f680cdd345982ced3373",
+          "0f8f751cb7521bd3b600",
+          "f1ef406e195b27c2f475",
+          "76c765e8fb600d99ac65",
+          "a4e9baef15b7a7b387d3",
+          "87b08123b032ca5cd81e",
+          "9a1c0423f31dbcded211",
+          "4a03059dd7448ac3dc15",
+          "b83c385fe4632bf8eef2",
+          "7dcb2b7bbb94811e1a48",
+          "77f3bd3f2f8a9c271039",
+          "526499495e4990190ccf",
+          "2765c3b90d64dd69f9dd",
+          "d7238cf5182739107096",
+          "48d7d1b70310c1a812a8",
+          "373548a81192bac60a98",
+          "79b0090116ae19c70bf8",
+          "444c9b168cbaea95d2ff",
+          "86fb4126c47bae11c0fe",
+          "a9831b63ce5b31e351f1",
+          "c61dc4ded388b1361707",
+          "09f1f2c5d097e31fdaf9",
+          "541702021063f9449bca",
+          "fe27f98bc02f6949f565",
+          "8492786b4c05559efdc0",
+          "b3ee1629dcb39622a6f6",
+          "5596ed8e09ac1e8730e6",
+          "8511d754b0f8b34a5204",
+          "196817623d685e97ce9c",
+          "7bdf1bc4df378beeaad0",
+          "353924ba9afb6bea61c2",
+          "6021911d13d89c2b581c",
+          "93a61c12b438378e5813",
+          "0dfe44a65e9ba64a8204",
+          "dab4e97ae6286bf68375",
+          "61c9ea0ab6d0d1168ce0",
+          "1675551c40708f4d3f8c",
+          "96817ae4a648176d5033",
+          "f6aa0cc9b6bd1b9651fe",
+          "6722b33106ca1efcf869",
+          "e228d8ba999da22ad8e4",
+          "908516149e37c7ed8f8d",
+          "d7d18734ac40044a80d2",
+          "a27f91e9edbb62aba661",
+          "1c0fdefb4bfda82dc636",
+          "3c029f78f325be1a2598",
+          "b44a0d280d4f11618389",
+          "2b5e34a5c5d84ce73ad7",
+          "9c95807376d290da99df",
+          "aecec02b8ae7a69c3cab",
+          "a0ffce70ff5a46d4b2e9"
+        ]
+      }
     }
   }
 }

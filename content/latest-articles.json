@@ -1,5 +1,29 @@
 [
   {
+    "slug": "aavecaps",
+    "title": "Aave activates automated borrowing caps on Ethereum Core market",
+    "description": "Aave turned on an automated borrow rate limiter for its V3 Ethereum Core market on Dec. 23, capping new borrowing headroom per asset after the October Binance-linked draw.",
+    "category": "News",
+    "publishedDate": "2026-12-25",
+    "image": "/images/news/aavecaps.jpg"
+  },
+  {
+    "slug": "butter",
+    "title": "Butter Network tells users to revoke Router V3 approvals after exploit drains over $3 million",
+    "description": "Butter Network urged users to revoke approvals for its Router V3 contract after security firms traced an exploit to lingering permissions and estimated losses above $3 million.",
+    "category": "News",
+    "publishedDate": "2026-12-25",
+    "image": "/images/news/butter.jpg"
+  },
+  {
+    "slug": "quantumfee",
+    "title": "Analysis finds most Bitcoin outputs too small for a 1% fee quantum-safe spend",
+    "description": "A Delving Bitcoin analysis estimates that only 11.37% to 23.92% of unspent outputs could pay for a full-size SHRINCS signature while keeping fees within 1% of the output value, though those outputs hold over 99% of bitcoin.",
+    "category": "News",
+    "publishedDate": "2026-12-25",
+    "image": "/images/news/quantumfee.jpg"
+  },
+  {
     "slug": "cielo",
     "title": "Cielo to shut down wallet tracker and trading platform by Dec. 31",
     "description": "Cielo Finance began winding down its wallet tracking and trading services on Dec. 23, giving users until Jan. 20, 2027, to withdraw funds and export their data.",
@@ -14,29 +38,5 @@
     "category": "News",
     "publishedDate": "2026-12-24",
     "image": "/images/news/cryptolaw.jpg"
-  },
-  {
-    "slug": "ethbench",
-    "title": "Ethereum Foundation releases EthBench benchmark for AI coding agents",
-    "description": "The Ethereum Foundation published EthBench, a benchmark that tests AI coding agents on custom protocol changes across Ethereum's execution and consensus clients.",
-    "category": "News",
-    "publishedDate": "2026-12-24",
-    "image": "/images/news/ethbench.jpg"
-  },
-  {
-    "slug": "evernode",
-    "title": "Evernode to shut down and relaunch with new token after host server hack",
-    "description": "Evernode told host operators to shut down after an attacker stole private keys and drained EVR and XAH accounts, and said it will relaunch from a pre-attack snapshot with a new token.",
-    "category": "News",
-    "publishedDate": "2026-12-24",
-    "image": "/images/news/evernode.jpg"
-  },
-  {
-    "slug": "harkintrust",
-    "title": "Emirati-backed firm gives 49% World Liberty stake to Harkin-run charitable trust",
-    "description": "Aryam Investment 1, backed by UAE national security adviser Sheikh Tahnoon bin Zayed al Nahyan, donated its 49% World Liberty Financial stake to a U.S. charity overseen by former Sen. Tom Harkin.",
-    "category": "News",
-    "publishedDate": "2026-12-24",
-    "image": "/images/news/harkintrust.jpg"
   }
 ]
