@@ -322733,9 +322733,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "9f744919221a41f4765a",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T19:00:37.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
       "articleSlug": "xrpi",
@@ -322765,7 +322765,29 @@
         "updatedAt": "2026-12-25T05:07:31.074Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Dec 22 SEC 497 supplement, issuer press release, CryptoSlate and Bitcoin.com reports on the 1-for-10 reverse split effective Dec 29; drafted 747-word article with local hero image and passed quality/formatting audits.",
+      "sourceChecks": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026131773/ea0316240-01_497.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.einpresswire.com/article/964161820/volatility-shares-announces-etf-reverse-share-splits",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:26:51.539Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "2a3253bc1bb37f0f467d": {
       "source": "Bitcoin Magazine",
@@ -632082,6 +632104,31 @@
             }
           ],
           "reviewedAt": "2026-12-25T05:07:07.539Z"
+        },
+        "9f744919221a41f4765a": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Dec 22 SEC 497 supplement, issuer press release, CryptoSlate and Bitcoin.com reports on the 1-for-10 reverse split effective Dec 29; drafted 747-word article with local hero image and passed quality/formatting audits.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026131773/ea0316240-01_497.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.einpresswire.com/article/964161820/volatility-shares-announces-etf-reverse-share-splits",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:26:51.539Z",
+          "articleSlug": "xrpi"
         }
       },
       "baselineSlugs": [
