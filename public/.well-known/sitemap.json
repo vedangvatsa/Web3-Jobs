@@ -2,7 +2,7 @@
   "$schema": "https://schema.org/sitemap",
   "name": "Hashtag Web3",
   "url": "https://hashtagweb3.com",
-  "generatedAt": "2026-12-25T20:13:28.497Z",
+  "generatedAt": "2026-12-25T20:27:42.099Z",
   "publisher": {
     "name": "Hashtag Web3",
     "url": "https://hashtagweb3.com"
@@ -13697,6 +13697,12 @@
     },
     {
       "url": "https://hashtagweb3.com/evangeline",
+      "lastmod": "2026-04-27",
+      "changefreq": "monthly",
+      "priority": 0.6
+    },
+    {
+      "url": "https://hashtagweb3.com/evanluthra",
       "lastmod": "2026-04-27",
       "changefreq": "monthly",
       "priority": 0.6
@@ -31688,12 +31694,6 @@
       "lastmod": "2026-11-27",
       "changefreq": "monthly",
       "priority": 0.7
-    },
-    {
-      "url": "https://hashtagweb3.com/sec129",
-      "lastmod": "2026-11-25",
-      "changefreq": "daily",
-      "priority": 0.8
     },
     {
       "url": "https://hashtagweb3.com/sec130",

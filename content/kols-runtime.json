@@ -4307,6 +4307,20 @@
     "faviconUrl": "/logo/kols/efkrasicki.png"
   },
   {
+    "slug": "evanluthra",
+    "name": "Evan Luthra",
+    "xHandle": "EvanLuthra",
+    "kolType": "Investor",
+    "shortDescription": "Evan Luthra: Angel Investor and Web3 Entrepreneur.",
+    "description": "Evan Luthra is an angel investor, startup advisor, and Web3 entrepreneur active across early-stage blockchain, DeFi, and consumer crypto ventures. Through his angel syndicates and advisory work, he backs founders building decentralized applications, token economies, and digital asset infrastructure from pre-seed through launch. Beyond capital allocation, he regularly works with founding teams on go-to-market strategy, community growth, exchange readiness, and ecosystem partnerships across global crypto hubs including Dubai, India, and the United States. He is also a frequent speaker at international Web3 conferences and industry panels covering venture trends and emerging blockchain adoption.",
+    "location": "United Arab Emirates",
+    "socialLinks": {
+      "twitter": "https://x.com/EvanLuthra",
+      "linkedin": "https://www.linkedin.com/in/evanluthra"
+    },
+    "faviconUrl": "/logo/kols/evanluthra.png"
+  },
+  {
     "slug": "evanvar",
     "name": "Evan Varsamis",
     "xHandle": "evanvar",
