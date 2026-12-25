@@ -1196,6 +1196,19 @@
     "faviconUrl": "/logo/kols/arnoldo.png"
   },
   {
+    "slug": "arthurhayes",
+    "name": "Arthur Hayes",
+    "xHandle": "CryptoHayes",
+    "kolType": "Investor",
+    "shortDescription": "Arthur Hayes: Co-Founder at BitMEX and CIO at Maelstrom.",
+    "description": "Arthur Hayes is the co-founder of BitMEX and chief investment officer of Maelstrom, a family office and venture fund investing across crypto infrastructure and decentralized finance. A former equity derivatives trader in Hong Kong, he helped pioneer perpetual swap contracts in crypto derivatives markets when BitMEX launched in 2014. Today he publishes widely read macro essays analyzing central bank liquidity, sovereign debt, and Bitcoin market cycles, while backing early-stage Web3 teams through Maelstrom. His commentary on monetary policy and crypto market structure is closely followed by institutional and retail traders.",
+    "location": "Singapore",
+    "socialLinks": {
+      "twitter": "https://x.com/CryptoHayes"
+    },
+    "faviconUrl": "/logo/kols/arthurhayes.png"
+  },
+  {
     "slug": "apszczolkowski",
     "name": "Artur Pszczolkowski",
     "xHandle": "apszczolkowski",
@@ -4437,6 +4450,20 @@
     "faviconUrl": "/logo/kols/fang.png"
   },
   {
+    "slug": "farokhsarmad",
+    "name": "Farokh Sarmad",
+    "xHandle": "farokh",
+    "kolType": "Founder",
+    "shortDescription": "Farokh Sarmad: Co-Founder at Rug Radio and President at DASTAN.",
+    "description": "Farokh Sarmad is a Web3 media entrepreneur, co-founder of Rug Radio, and president of DASTAN, the parent company formed by the merger of Rug Radio and Decrypt Media. Starting out in digital marketing before entering the NFT and crypto space in 2021, he built one of the largest decentralized creator media networks in Web3, hosting daily Twitter/X Spaces and live interviews with founders, artists, and investors. He is a regular host and moderator at major crypto conferences, covering digital culture, media ownership, and consumer crypto adoption.",
+    "location": "United States",
+    "socialLinks": {
+      "twitter": "https://x.com/farokh",
+      "linkedin": "https://www.linkedin.com/in/farokhsarmad"
+    },
+    "faviconUrl": "/logo/kols/farokhsarmad.png"
+  },
+  {
     "slug": "faryarshirzad",
     "name": "Faryar Shirzad",
     "xHandle": "faryarshirzad",
@@ -5387,6 +5414,20 @@
     "faviconUrl": "/logo/kols/hosseeb.png"
   },
   {
+    "slug": "haydenadams",
+    "name": "Hayden Adams",
+    "xHandle": "haydenzadams",
+    "kolType": "Founder",
+    "shortDescription": "Hayden Adams: Founder and CEO at Uniswap Labs.",
+    "description": "Hayden Adams is the founder and chief executive officer of Uniswap Labs, the team behind the Uniswap decentralized exchange protocol on Ethereum. Inspired by Vitalik Buterin’s early writing on automated market makers, he built the first version of Uniswap in 2018 and grew it into the largest decentralized trading venue by cumulative volume. Under his leadership, Uniswap Labs has shipped multiple protocol iterations including concentrated liquidity in v3, hooks in v4, UniswapX, and a self-custodial mobile wallet. Based in New York, he regularly writes and speaks on decentralized market structure, open-source software, and permissionless financial infrastructure.",
+    "location": "United States",
+    "socialLinks": {
+      "twitter": "https://x.com/haydenzadams",
+      "linkedin": "https://www.linkedin.com/in/hayden-adams-57a1a8150"
+    },
+    "faviconUrl": "/logo/kols/haydenadams.png"
+  },
+  {
     "slug": "heidihanyu",
     "name": "Heidi Yu",
     "xHandle": "heidihanyu",
@@ -5620,6 +5661,20 @@
       "crunchbase": "https://www.crunchbase.com/person/iliahashemi"
     },
     "faviconUrl": "/logo/kols/iliahashemicom.png"
+  },
+  {
+    "slug": "illiapolosukhin",
+    "name": "Illia Polosukhin",
+    "xHandle": "ilblackdragon",
+    "kolType": "Founder",
+    "shortDescription": "Illia Polosukhin: Co-Founder at NEAR Protocol.",
+    "description": "Illia Polosukhin is the co-founder of NEAR Protocol, a sharded Layer 1 blockchain designed for usability, chain abstraction, and AI-native applications. Before co-founding NEAR, he worked as an engineering manager at Google Research, where he contributed to TensorFlow and co-authored the landmark 2017 \"Attention Is All You Need\" paper that introduced the Transformer architecture. At NEAR, he has focused on bridging decentralized infrastructure with user-owned artificial intelligence, account abstraction, and high-throughput execution. He speaks frequently on open-source AI, developer tooling, and making Web3 applications seamless for mainstream users.",
+    "location": "United States",
+    "socialLinks": {
+      "twitter": "https://x.com/ilblackdragon",
+      "linkedin": "https://www.linkedin.com/in/illia-polosukhin-77b6538"
+    },
+    "faviconUrl": "/logo/kols/illiapolosukhin.png"
   },
   {
     "slug": "shzhv13",
@@ -7460,6 +7515,19 @@
       "crunchbase": "https://www.crunchbase.com/person/justin-larkin"
     },
     "faviconUrl": "/logo/kols/justinl.png"
+  },
+  {
+    "slug": "justinsun",
+    "name": "Justin Sun",
+    "xHandle": "justinsuntron",
+    "kolType": "Founder",
+    "shortDescription": "Justin Sun: Founder at TRON.",
+    "description": "Justin Sun is the founder of the TRON blockchain ecosystem and an advisor to HTX. After founding TRON in 2017, he oversaw its growth into one of the highest-throughput networks for stablecoin transfers, particularly USDT settlement across emerging markets. He also led the acquisition of BitTorrent and has been an active collector, investor, and participant across decentralized finance, NFTs, and exchange infrastructure. Educated at Peking University and the University of Pennsylvania, he is a prominent voice in Asian and global crypto markets, regularly commenting on stablecoin adoption, exchange liquidity, and blockchain scaling.",
+    "location": "Singapore",
+    "socialLinks": {
+      "twitter": "https://x.com/justinsuntron"
+    },
+    "faviconUrl": "/logo/kols/justinsun.png"
   },
   {
     "slug": "venturetwins",
@@ -9534,6 +9602,20 @@
     "faviconUrl": "/logo/kols/melyssa.png"
   },
   {
+    "slug": "mertmumtaz",
+    "name": "Mert Mumtaz",
+    "xHandle": "0xMert_",
+    "kolType": "Founder",
+    "shortDescription": "Mert Mumtaz: Co-Founder and CEO at Helius.",
+    "description": "Mert Mumtaz is the co-founder and chief executive officer of Helius, a leading developer platform and RPC infrastructure provider for the Solana ecosystem. Previously a software engineer at Coinbase, he started Helius to give Solana builders reliable RPC nodes, webhooks, enhanced transaction APIs, and data indexing tools. He is one of the most active technical voices in the Solana community, regularly publishing breakdowns on validator performance, network upgrades, MEV, and decentralized systems engineering, while supporting early-stage founders building consumer and DeFi applications on Solana.",
+    "location": "Canada",
+    "socialLinks": {
+      "twitter": "https://x.com/0xMert_",
+      "linkedin": "https://www.linkedin.com/in/mert-mumtaz-7a913a172"
+    },
+    "faviconUrl": "/logo/kols/mertmumtaz.png"
+  },
+  {
     "slug": "merylldindin",
     "name": "Meryll Dindin",
     "xHandle": "merylldindin",
@@ -10010,6 +10092,20 @@
       "crunchbase": "https://www.crunchbase.com/person/nadav-hollander"
     },
     "faviconUrl": "/logo/kols/nadavahollander.png"
+  },
+  {
+    "slug": "naderdabit",
+    "name": "Nader Dabit",
+    "xHandle": "dabit3",
+    "kolType": "Operator",
+    "shortDescription": "Nader Dabit: Director of Developer Relations at Eigen Labs.",
+    "description": "Nader Dabit is a software engineer, author, and developer relations leader serving as Director of Developer Relations at Eigen Labs, the team behind EigenLayer. Earlier in his career, he led developer advocacy at AWS Amplify, Edge & Node (The Graph), and Aave/Lens Protocol. He is widely known for his open-source tutorials, workshops, and technical writing that have onboarded thousands of full-stack and Web3 developers to Ethereum, smart contracts, restaking, and decentralized social protocols. He frequently speaks at developer conferences worldwide on modern blockchain tooling.",
+    "location": "United States",
+    "socialLinks": {
+      "twitter": "https://x.com/dabit3",
+      "linkedin": "https://www.linkedin.com/in/naderdabit"
+    },
+    "faviconUrl": "/logo/kols/naderdabit.png"
   },
   {
     "slug": "nadjabester",
@@ -10539,6 +10635,20 @@
     "faviconUrl": "/logo/kols/gelenbe.png"
   },
   {
+    "slug": "paoloardoino",
+    "name": "Paolo Ardoino",
+    "xHandle": "paoloardoino",
+    "kolType": "Founder",
+    "shortDescription": "Paolo Ardoino: CEO at Tether and CTO at Bitfinex.",
+    "description": "Paolo Ardoino is the chief executive officer of Tether, the issuer of USDT, and chief technology officer of Bitfinex. A computer scientist by training, he joined Bitfinex in 2014 and helped architect its matching engine and multi-chain digital asset infrastructure before stepping into leadership at Tether. Under his tenure, USDT became the most widely circulated dollar-pegged stablecoin globally, with Tether expanding into U.S. Treasury reserves, peer-to-peer communications via Holepunch, Bitcoin mining, and artificial intelligence infrastructure. He regularly speaks on financial inclusion, emerging-market dollar access, and resilient peer-to-peer software.",
+    "location": "Switzerland",
+    "socialLinks": {
+      "twitter": "https://x.com/paoloardoino",
+      "linkedin": "https://www.linkedin.com/in/paoloardoino"
+    },
+    "faviconUrl": "/logo/kols/paoloardoino.png"
+  },
+  {
     "slug": "paolo",
     "name": "Paolo Berto",
     "xHandle": "",
@@ -10579,6 +10689,20 @@
       "crunchbase": "https://www.crunchbase.com/person/pascal-leblanc"
     },
     "faviconUrl": "/logo/kols/pascal.png"
+  },
+  {
+    "slug": "patrickcollins",
+    "name": "Patrick Collins",
+    "xHandle": "PatrickAlphaC",
+    "kolType": "Founder",
+    "shortDescription": "Patrick Collins: Co-Founder and CEO at Cyfrin.",
+    "description": "Patrick Collins is the co-founder and chief executive officer of Cyfrin, a smart contract security auditing and Web3 developer education company. Previously a developer advocate at Chainlink Labs, he created some of the most widely watched free Solidity, Foundry, and blockchain engineering courses on YouTube and GitHub. Through Cyfrin and its Updraft learning platform and CodeHawks competitive audit marketplace, he focuses on raising security standards across Ethereum and EVM ecosystems while training the next generation of smart contract auditors and protocol engineers.",
+    "location": "United States",
+    "socialLinks": {
+      "twitter": "https://x.com/PatrickAlphaC",
+      "linkedin": "https://www.linkedin.com/in/patrickalphac"
+    },
+    "faviconUrl": "/logo/kols/patrickcollins.png"
   },
   {
     "slug": "patrickxdai",
@@ -11265,6 +11389,20 @@
       "crunchbase": "https://www.crunchbase.com/person/raoul-milhado"
     },
     "faviconUrl": "/logo/kols/zarionai.png"
+  },
+  {
+    "slug": "raoulpal",
+    "name": "Raoul Pal",
+    "xHandle": "RaoulGMI",
+    "kolType": "Investor",
+    "shortDescription": "Raoul Pal: Co-Founder and CEO at Real Vision.",
+    "description": "Raoul Pal is the co-founder and chief executive officer of Real Vision and Global Macro Investor. Earlier in his career, he co-managed the GLG Global Macro Fund in London and worked in hedge fund sales at Goldman Sachs. Over the past decade, he has become one of the most visible macro commentators in digital assets, focusing on global liquidity cycles, exponential technology adoption, and major Layer 1 ecosystems such as Bitcoin, Ethereum, and Solana. Through Real Vision, he hosts long-form interviews with founders, economists, and fund managers across traditional finance and Web3.",
+    "location": "Cayman Islands",
+    "socialLinks": {
+      "twitter": "https://x.com/RaoulGMI",
+      "linkedin": "https://www.linkedin.com/in/raoulpal"
+    },
+    "faviconUrl": "/logo/kols/raoulpal.png"
   },
   {
     "slug": "rashit",
@@ -12492,6 +12630,20 @@
     "faviconUrl": "/logo/kols/sksunseeker.png"
   },
   {
+    "slug": "sergeynazarov",
+    "name": "Sergey Nazarov",
+    "xHandle": "SergeyNazarov",
+    "kolType": "Founder",
+    "shortDescription": "Sergey Nazarov: Co-Founder at Chainlink.",
+    "description": "Sergey Nazarov is the co-founder of Chainlink, the decentralized oracle network that connects smart contracts to real-world data, off-chain computation, and cross-chain messaging. Before launching Chainlink in 2017, he built early smart contract and oracle prototypes including SmartContract.com. Under his direction, Chainlink has become core infrastructure for decentralized finance, powering price feeds, Proof of Reserve, and the Cross-Chain Interoperability Protocol (CCIP) across public blockchains and institutional pilots with global banks and market infrastructures. He frequently speaks at major financial and blockchain summits on verifiable data and tokenized real-world assets.",
+    "location": "United States",
+    "socialLinks": {
+      "twitter": "https://x.com/SergeyNazarov",
+      "linkedin": "https://www.linkedin.com/in/sergeynazarov"
+    },
+    "faviconUrl": "/logo/kols/sergeynazarov.png"
+  },
+  {
     "slug": "sergi",
     "name": "Sergi Reñé Vicente",
     "xHandle": "",
@@ -13167,6 +13319,20 @@
       "crunchbase": "https://www.crunchbase.com/person/stuart-thompson-fd64"
     },
     "faviconUrl": "/logo/kols/stuart.png"
+  },
+  {
+    "slug": "suhailkakar",
+    "name": "Suhail Kakar",
+    "xHandle": "SuhailKakar",
+    "kolType": "Operator",
+    "shortDescription": "Suhail Kakar: Head of Developer Relations at Tac.",
+    "description": "Suhail Kakar is a Web3 developer relations engineer and technical writer serving as Head of Developer Relations at Tac, having previously led developer advocacy at Thirdweb and Livepeer. He is known for publishing practical guides, open-source starter kits, and developer tutorials covering Solidity, EVM tooling, account abstraction, and decentralized video infrastructure. Active across X and GitHub, he works closely with hackathon builders and early-stage protocol teams to improve developer onboarding and documentation.",
+    "location": "United Kingdom",
+    "socialLinks": {
+      "twitter": "https://x.com/SuhailKakar",
+      "linkedin": "https://www.linkedin.com/in/suhailkakar"
+    },
+    "faviconUrl": "/logo/kols/suhailkakar.png"
   },
   {
     "slug": "sumeet",
