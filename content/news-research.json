@@ -322835,11 +322835,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "48b5f1d756c59e230c32",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T17:01:02.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "not-a-concrete-event",
+      "note": "The item is a year-end analysis of 2026 altcoin ETF flow totals and analyst outlook for 2027, with no single fresh event such as a launch, filing, ruling or upgrade to report.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:27:15.749Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "83546123abf1c0173f79": {
       "source": "CryptoSlate",
@@ -632151,6 +632161,18 @@
             }
           ],
           "reviewedAt": "2026-12-25T05:27:05.126Z"
+        },
+        "48b5f1d756c59e230c32": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "The item is a year-end analysis of 2026 altcoin ETF flow totals and analyst outlook for 2027, with no single fresh event such as a launch, filing, ruling or upgrade to report.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:27:15.749Z"
         }
       },
       "baselineSlugs": [
