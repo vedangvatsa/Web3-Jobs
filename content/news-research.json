@@ -323941,11 +323941,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "7001fcd228a13bc72d42",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T05:59:43.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "duplicate",
+      "note": "The CoinDesk item covers the same Dec. 23 Delving Bitcoin analysis of whether small bitcoin outputs can pay for a quantum-safe spend at a 1% fee, which the ready quantumfee article reports from the primary post and repository. The CoinDesk page also returned HTTP 429.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:10:51.424Z",
+      "duplicateOf": "quantumfee",
+      "mergedInto": "aa5c994825205f46d004",
+      "lastReviewedDay": "2026-12-25"
     },
     "97bff9405ece9dcf3a58": {
       "source": "CoinDesk",
@@ -632756,6 +632768,20 @@
           ],
           "reviewedAt": "2026-12-25T06:10:42.346Z",
           "articleSlug": "quantumfee"
+        },
+        "7001fcd228a13bc72d42": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "The CoinDesk item covers the same Dec. 23 Delving Bitcoin analysis of whether small bitcoin outputs can pay for a quantum-safe spend at a 1% fee, which the ready quantumfee article reports from the primary post and repository. The CoinDesk page also returned HTTP 429.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:10:51.424Z",
+          "duplicateOf": "quantumfee",
+          "mergedInto": "aa5c994825205f46d004"
         }
       },
       "baselineSlugs": [
