@@ -323978,7 +323978,23 @@
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 0,
       "expiresAt": "2026-12-27T05:28:15.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "articleSlug": "sollenders",
+      "draftProgress": {
+        "id": "97bff9405ece9dcf3a58",
+        "day": "2026-12-25",
+        "articleSlug": "sollenders",
+        "note": "CoinDesk returns 429/Vercel challenge. Found SEC 6-K and 20-F primary sources plus CryptoSlate reporting; reading them now.",
+        "sourceChecks": [
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006624/exhibit99-1.htm",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-25T06:11:52.459Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "fa0f85cafbe3d730907f": {
       "source": "BeInCrypto",
