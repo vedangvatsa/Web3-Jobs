@@ -12912,5 +12912,128 @@
     "slotKey": "2026-12-24:evening",
     "messageId": 156871,
     "sentAt": "2026-12-24T22:39:53.089Z"
+  },
+  "72b0844b-3d18-4353-8f75-fe05393375a7": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T04:43:38.905Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "6294581004",
+          "title": "Security TPM",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6294581004",
+          "date": "2026-12-17T07:24:39-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - Americas",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec303"
+        },
+        "key": "6294581004",
+        "slug": "sec303",
+        "url": "https://hashtagweb3.com/sec303?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Security TPM"
+      },
+      {
+        "snapshot": {
+          "id": "5077727101",
+          "title": "Sales Manager",
+          "company": "StraitsX",
+          "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5077727101",
+          "date": "2026-12-13T21:43:51-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: StraitsX [straitsx]",
+          "location": "Abu Dhabi, United Arab Emirates",
+          "department": "STX - Commercial",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls730"
+        },
+        "key": "5077727101",
+        "slug": "sls730",
+        "url": "https://hashtagweb3.com/sls730?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "StraitsX",
+        "title": "Sales Manager"
+      },
+      {
+        "snapshot": {
+          "id": "d5ed72b801f7",
+          "title": "Director, Corporate Finance",
+          "company": "Zero Hash",
+          "link": "https://zero-hash.breezy.hr/p/d5ed72b801f7-director-corporate-finance",
+          "date": "2026-12-02",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Zero Hash [zero-hash]",
+          "location": "Remote (New York, NY)",
+          "isRemote": true,
+          "department": "Finance",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://zero-hash.breezy.hr/p/d5ed72b801f7-director-corporate-finance",
+            "checkedAt": "2026-12-03T09:32:10.036Z",
+            "bodySha256": "55145d0da391e2e876c68a454cfc3cba3e978a779ef70a746a9d60db1d5b961d",
+            "provider": "breezy",
+            "datePosted": "2026-12-02"
+          },
+          "slug": "dcf2"
+        },
+        "key": "d5ed72b801f7",
+        "slug": "dcf2",
+        "url": "https://hashtagweb3.com/dcf2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Zero Hash",
+        "title": "Director, Corporate Finance"
+      },
+      {
+        "snapshot": {
+          "id": "5082735101",
+          "title": "Customer Service Representative (Chinese & English)",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5082735101",
+          "date": "2026-12-18T06:36:07-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Malaysia; Taiwan",
+          "department": "Chinese Line",
+          "active": true,
+          "dateVerified": true,
+          "slug": "csrc2"
+        },
+        "key": "5082735101",
+        "slug": "csrc2",
+        "url": "https://hashtagweb3.com/csrc2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Customer Service Representative"
+      },
+      {
+        "snapshot": {
+          "id": "b505fe74-ce8a-4605-836f-efa49ec1b3a5",
+          "title": "Events Producer",
+          "company": "Ava Labs",
+          "link": "https://jobs.ashbyhq.com/ava-labs/b505fe74-ce8a-4605-836f-efa49ec1b3a5",
+          "date": "2026-12-09T21:11:04.392+00:00",
+          "source": "Ashby: Ava Labs [ava-labs]",
+          "location": "Hybrid (HQ)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ep2"
+        },
+        "key": "b505fe74-ce8a-4605-836f-efa49ec1b3a5",
+        "slug": "ep2",
+        "url": "https://hashtagweb3.com/ep2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ava Labs",
+        "title": "Events Producer"
+      }
+    ],
+    "message": "- Alpaca is hiring <a href=\"https://hashtagweb3.com/sec303?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security TPM</a>\n- StraitsX is hiring <a href=\"https://hashtagweb3.com/sls730?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Manager</a>\n- Zero Hash is hiring <a href=\"https://hashtagweb3.com/dcf2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Corporate Finance</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/csrc2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Service Representative</a>\n- Ava Labs is hiring <a href=\"https://hashtagweb3.com/ep2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Events Producer</a>",
+    "slotKey": "2026-12-25:morning"
   }
 }
