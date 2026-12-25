@@ -323447,11 +323447,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "0a88d25c5bb836a2b151",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T18:00:31.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate article is a data analysis of ETH supply growth and price decline between Dec 31, 2025 and Dec 23, 2026 from Coin Metrics; no new upgrade, ruling, or other concrete event in the window.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:51:57.161Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "197e1a9bf6f2ff2586d6": {
       "source": "Cointelegraph",
@@ -632405,6 +632415,18 @@
             }
           ],
           "reviewedAt": "2026-12-25T05:51:48.122Z"
+        },
+        "0a88d25c5bb836a2b151": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate article is a data analysis of ETH supply growth and price decline between Dec 31, 2025 and Dec 23, 2026 from Coin Metrics; no new upgrade, ruling, or other concrete event in the window.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:51:57.161Z"
         }
       },
       "baselineSlugs": [
