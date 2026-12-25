@@ -344520,7 +344520,8 @@
       },
       "account": "channel:ai",
       "attemptId": "ca5a24e5-5194-410e-bc60-6af326ab5213",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcb02698390e56d1bf28e40a18f51bdd3bf68b358"
     }
   ]
 }
