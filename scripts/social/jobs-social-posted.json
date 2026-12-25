@@ -343955,6 +343955,35 @@
       "attemptId": "7e65b800-cae0-4339-bff2-f2b2a13e8a1b",
       "verification": "creating",
       "error": "Buffer X request failed: HTTP 429"
+    },
+    {
+      "slug": "eng1090",
+      "company": "0x",
+      "title": "Senior Smart Contract Engineer",
+      "platform": "threads",
+      "postedAt": "2026-12-25T04:44:59.370Z",
+      "expectedText": "0x is hiring Senior Smart Contract Engineer: https://hashtagweb3.com/eng1090/th",
+      "snapshot": {
+        "id": "2e757d9e-0ecc-4720-a505-c632360fe54f",
+        "title": "Senior Smart Contract Engineer",
+        "company": "0x",
+        "link": "https://jobs.ashbyhq.com/0x/2e757d9e-0ecc-4720-a505-c632360fe54f",
+        "date": "2026-12-10T13:47:42.342+00:00",
+        "source": "Ashby: 0x [0x]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1090"
+      },
+      "payload": {
+        "text": "0x is hiring Senior Smart Contract Engineer: https://hashtagweb3.com/eng1090/th",
+        "link_attachment": "https://hashtagweb3.com/eng1090/th"
+      },
+      "attemptId": "8afa37df-487d-400d-b837-1beb86d5f672",
+      "verification": "creating"
     }
   ]
 }
