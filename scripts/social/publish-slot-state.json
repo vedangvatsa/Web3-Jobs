@@ -2354,10 +2354,12 @@
           "quantumfee",
           "aavecaps"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-25T18:06:42.216Z",
         "buildId": "daily-20261225-51824784232-1",
-        "rolloutId": "daily-20261225-51824784232-1"
+        "rolloutId": "daily-20261225-51824784232-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-25T18:26:04.161Z"
       }
     ]
   }
