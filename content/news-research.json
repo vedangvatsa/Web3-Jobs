@@ -323792,11 +323792,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "817e854d93213995bb5d",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T10:00:00.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "not-a-concrete-event",
+      "note": "This is a paywalled Unchained Premium podcast interview with Espresso Systems CEO Ben Fisch about the existing PQSB method; the visible page is a program summary, not reported coverage of a new launch, filing, vote or ruling.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/can-bitcoin-go-quantum-safe-without-a-soft-fork-ben-fisch-says-it-works-today/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:05:41.471Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "50f0fe6cd687161712ce": {
       "source": "BeInCrypto",
@@ -632656,6 +632666,18 @@
             }
           ],
           "reviewedAt": "2026-12-25T06:04:18.842Z"
+        },
+        "817e854d93213995bb5d": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "This is a paywalled Unchained Premium podcast interview with Espresso Systems CEO Ben Fisch about the existing PQSB method; the visible page is a program summary, not reported coverage of a new launch, filing, vote or ruling.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/can-bitcoin-go-quantum-safe-without-a-soft-fork-ben-fisch-says-it-works-today/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:05:41.471Z"
         }
       },
       "baselineSlugs": [
