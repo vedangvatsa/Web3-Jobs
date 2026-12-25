@@ -322804,11 +322804,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "2a3253bc1bb37f0f467d",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T17:30:07.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "opinion",
+      "note": "The item is a sponsored BMTV interview giving 2027 macro and Bitcoin price outlook and investing predictions from SALT Lending's CEO, not a reported concrete news event; the page itself carries a sponsor disclosure and opinion disclaimer.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:27:05.126Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "48b5f1d756c59e230c32": {
       "source": "The Block",
@@ -632129,6 +632139,18 @@
           ],
           "reviewedAt": "2026-12-25T05:26:51.539Z",
           "articleSlug": "xrpi"
+        },
+        "2a3253bc1bb37f0f467d": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "The item is a sponsored BMTV interview giving 2027 macro and Bitcoin price outlook and investing predictions from SALT Lending's CEO, not a reported concrete news event; the page itself carries a sponsor disclosure and opinion disclaimer.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:27:05.126Z"
         }
       },
       "baselineSlugs": [
