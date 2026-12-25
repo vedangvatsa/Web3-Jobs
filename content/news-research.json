@@ -322702,11 +322702,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "79f0105b8d300b331b39",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T22:40:48.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate analysis piece built on its own calculations from filing data and Ethereum supply figures; no new event, action, or announcement occurred. The article itself is filed under Analysis and computes hypothetical staking-yield break-evens.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:07:07.539Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "9f744919221a41f4765a": {
       "source": "CryptoSlate",
@@ -632032,6 +632042,18 @@
             }
           ],
           "reviewedAt": "2026-12-25T05:03:43.864Z"
+        },
+        "79f0105b8d300b331b39": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate analysis piece built on its own calculations from filing data and Ethereum supply figures; no new event, action, or announcement occurred. The article itself is filed under Analysis and computes hypothetical staking-yield break-evens.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:07:07.539Z"
         }
       },
       "baselineSlugs": [
@@ -632722,7 +632744,8 @@
         ],
         "total": 72,
         "checkedAt": "2026-12-25T04:53:18.788Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
