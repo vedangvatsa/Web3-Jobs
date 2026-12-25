@@ -238,21 +238,7 @@
     "url": "https://www.blockcon.co",
     "emails": [
       "partners@blockcon.co"
-    ],
-    "event": {
-      "id": "ma-blockcon-punta-cana-2026",
-      "name": "BlockCon Punta Cana 2026",
-      "description": "BlockCon is where banks, enterprises, platform operators, and innovators converge to move digital markets forward. Set in booming, business-friendly Punta Cana, the event combines high-level dealmakin",
-      "startDate": "2026-11-25T00:00:00.000Z",
-      "endDate": "2026-11-25T00:00:00.000Z",
-      "city": "Punta Cana, Dominican Republic",
-      "country": "Dominican Republic",
-      "location": "Punta Cana, Dominican Republic, Dominican Republic",
-      "url": "https://www.blockcon.co",
-      "coverImage": "https://www.blockcon.co/og/blockcon-home.png",
-      "source": "marketacross",
-      "month": "November 2026"
-    }
+    ]
   },
   {
     "name": "Blockchain Life",
