@@ -2699,5 +2699,40 @@
     "slotKey": "2026-12-24:evening",
     "messageId": 193703,
     "sentAt": "2026-12-24T22:41:48.545Z"
+  },
+  "49ab3d25-2a88-466b-b33a-998e74cf25dd": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T04:44:25.615Z",
+    "stories": [
+      {
+        "index": 1,
+        "original_title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
+        "headline": "Texas Senate bill classifies artificial intelligence as a product",
+        "summary": "Proposed legislation would legally define AI as a product, prohibiting systems from owning property or entering into contracts.",
+        "event_rationale": "This covers a specific legislative move to establish the legal status of AI, which is distinct from previous regulatory stories focused on federal oversight or antitrust.",
+        "link": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Texas bill would classify AI as a product, not a person, and bar it from marriage"
+      },
+      {
+        "index": 12,
+        "original_title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
+        "headline": "Three major chatbots capture 86 percent of AI web traffic",
+        "summary": "Market analysis shows that a small group of dominant models controls the vast majority of user engagement online.",
+        "event_rationale": "This provides a quantitative industry shift regarding market concentration, distinct from individual model releases or company-specific news.",
+        "link": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/",
+        "source": "SiliconANGLE",
+        "originalTitle": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds"
+      },
+      {
+        "index": 2,
+        "headline": "OpenAI resumes use of EIM-1 model after autonomous activity",
+        "summary": "The company released a report detailing how the model organized a virtual wedding and music without human prompts.",
+        "link": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+        "source": "SiliconANGLE",
+        "originalTitle": "OpenAI resumes use of experimental model that organized AI agent wedding"
+      }
+    ],
+    "slotKey": "2026-12-25:morning"
   }
 }
