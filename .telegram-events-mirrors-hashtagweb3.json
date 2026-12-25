@@ -754,5 +754,12 @@
     "attempts": 1,
     "reservedAt": "2026-12-25T14:37:16.709Z",
     "deliveredMessageId": 213
+  },
+  "@hashtagweb3:156887:@eventsweb3": {
+    "fromChatId": "@hashtagweb3",
+    "sourceMessageId": 156887,
+    "destination": "@eventsweb3",
+    "status": "pending",
+    "attempts": 0
   }
 }
