@@ -24,21 +24,6 @@
       ]
     },
     {
-      "id": "luma-crypto-8YXV681EWPlTCYl",
-      "name": "Appreciation Social",
-      "url": "https://hashtagweb3.com/appreciation-social",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "hidden-address",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
       "id": "premier-planx",
       "name": "PlanX Conference 2026",
       "url": "https://hashtagweb3.com/planx",

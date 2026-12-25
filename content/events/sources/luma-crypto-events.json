@@ -41,46 +41,6 @@
     "locationHidden": true
   },
   {
-    "id": "luma-crypto-8YXV681EWPlTCYl",
-    "slug": "appreciati",
-    "name": "Appreciation Social",
-    "description": "## Community Leaders & Changemakers Appreciation Social\n\nA Celebration of the People Moving Crypto Forward in Georgia\n\nBehind every movement are the people who show up, put in the work, build connections, and make things happen. Now it's time to celebrate YOU!\n\nJoin Stand With Crypto Georgia for a special evening of appreciation, connection, and fun as we recognize the community leaders, advocates, college chapter leaders, and organizers who have dedicated their time and energy to strengthening Georgia's crypto community.\n\nFrom grassroots advocacy and civic engagement to campus organizing and community building, your contributions have helped move this movement forward.\n\nThis time, we're putting the work aside and coming together to celebrate the people who make it all possible!\n\nWhat to Expect\n\n- Food, refreshments, and great company\n- Two hours of Topgolf games and friendly competition\n- Community connections and a chance to unwind\n- A few special tokens of appreciation\n\nDate: Tuesday, November 24, 2026\n\nLocation: Topgolf | Midtown Atlanta\n\nTime: 6:00 PM. 8:00 PM\n\nSpace is limited, and advance registration is required. Because food and activities are reserved per attendee, please RSVP only if you genuinely plan to attend.\n\nThank you for showing up, leading, advocating, and building. Georgia's crypto community is stronger because of YOU.\n\nHere's to the people behind the movement!",
-    "descriptionSource": {
-      "url": "https://luma.com/3n4cfwci",
-      "fetchedAt": "2026-11-23T12:40:02.974Z",
-      "method": "official-section",
-      "pageTitle": "Appreciation Social · Luma",
-      "sha256": "8978477195648c68bd96f5605aaa52d2b840622c8fa9a632e2474c2a08400acc"
-    },
-    "sourceVerification": {
-      "url": "https://luma.com/3n4cfwci",
-      "eventId": "evt-8YXV681EWPlTCYl",
-      "fetchedAt": "2026-11-23T12:40:02.974Z",
-      "method": "luma-page"
-    },
-    "startDate": "2026-11-24T23:00:00.000Z",
-    "endDate": "2026-11-25T01:30:00.000Z",
-    "city": "Atlanta",
-    "country": "United States",
-    "location": "Atlanta, United States",
-    "timezone": "America/New_York",
-    "url": "https://luma.com/3n4cfwci",
-    "registrationUrl": "https://luma.com/3n4cfwci",
-    "coverImage": "/events/luma-crypto-8yxv681ewpltcyl-97308515.webp",
-    "source": "luma-crypto",
-    "hosts": [
-      "Atlanta Blockchain Center",
-      "Latia Williams",
-      "Stand With Crypto"
-    ],
-    "price": "Free",
-    "approvalRequired": true,
-    "registrationAvailability": "open",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": true
-  },
-  {
     "id": "luma-crypto-kfINRdzZsASUd8Z",
     "slug": "bnbbkk",
     "name": "BNB Bangkok",

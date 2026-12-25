@@ -5371,47 +5371,6 @@ Toronto Blockchain Week 2026 is one of Canada's premier gatherings for digital a
 
 Toronto Blockchain Week provides an essential forum for builders, institutional investors, and policymakers navigating Canada's evolving digital financial landscape. Attendees gain direct access to regulatory dialogues, high-signal developer networking, and emerging technology showcases across Canadian and global ecosystems.
 
-<a id="event-b74185ff83cb87a7"></a>
-
-## Appreciation Social
-
-- Record: `luma-crypto-8YXV681EWPlTCYl`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-24T23:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/3n4cfwci>
-
-### Community Leaders & Changemakers Appreciation Social
-
-A Celebration of the People Moving Crypto Forward in Georgia
-
-Behind every movement are the people who show up, put in the work, build connections, and make things happen. Now it's time to celebrate YOU!
-
-Join Stand With Crypto Georgia for a special evening of appreciation, connection, and fun as we recognize the community leaders, advocates, college chapter leaders, and organizers who have dedicated their time and energy to strengthening Georgia's crypto community.
-
-From grassroots advocacy and civic engagement to campus organizing and community building, your contributions have helped move this movement forward.
-
-This time, we're putting the work aside and coming together to celebrate the people who make it all possible!
-
-### What to Expect
-
-- Food, refreshments, and great company
-- Two hours of Topgolf games and friendly competition
-- Community connections and a chance to unwind
-- A few special tokens of appreciation
-
-Date: Tuesday, November 24, 2026
-
-Location: Topgolf | Midtown Atlanta
-
-Time: 6:00 PM. 8:00 PM
-
-Space is limited, and advance registration is required. Because food and activities are reserved per attendee, please RSVP only if you genuinely plan to attend.
-
-Thank you for showing up, leading, advocating, and building. Georgia's crypto community is stronger because of YOU.
-
-Here's to the people behind the movement!
-
 <a id="event-0180dd0a4110630a"></a>
 
 ## PlanX 2026 - The Founder Growth Conference
@@ -23415,66 +23374,6 @@ Toronto Blockchain Week 2026 is one of Canada's premier gatherings for digital a
 
 Toronto Blockchain Week provides an essential forum for builders, institutional investors, and policymakers navigating Canada's evolving digital financial landscape. Attendees gain direct access to regulatory dialogues, high-signal developer networking, and emerging technology showcases across Canadian and global ecosystems.
 
-<a id="event-6ae1fdb093126c73"></a>
-
-## Bienvenidos a charla en Español.
-
-- Record: `mu-317292735`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T18:30:00-06:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/des-moines-spanish-conversation-group/events/317292735/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-3d5646cf780efcf8"></a>
-
-## BitDevs: Portland Bitcoin Developers (4th Tuesdays)
-
-- Record: `mu-317294313`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T18:30:00-08:00
-- Description: Missing
-- Original page: <https://www.meetup.com/portland-bitcoin-group/events/317294313/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-08df9d9a6a83fa39"></a>
-
-## Let's discuss Bitcoin and the Crypto Sector
-
-- Record: `mu-317293387`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T19:00:00-06:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/austin-bitcoin-meetup/events/317293387/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-b0e366c9f027c1a3"></a>
-
-## Portland Underwater Hockey
-
-- Record: `mu-317294578`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T19:00:00-08:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/portland-underwater-hockey/events/317294578/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-19b514cc95e5f16e"></a>
-
-## cine tricot
-
-- Record: `luma-evt-WQDoYmrFhFCr9wh`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-24T23:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/hbh85ej7>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-e16aa0324362796b"></a>
 
 ## Bitcoin Reading Club
@@ -23782,18 +23681,6 @@ This listing reflects the organizer's published information for BlockCon Punta C
 - Starts: 2026-11-25T00:00:00.000+00:00
 - Description: Unverified stored copy
 - Original page: <https://dev.events/conferences/deai-summit-3crxkoev>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-99270bad78ae2d15"></a>
-
-## KIC Silicon Valley 제2차 K-AI 파트너스 데이 \| US Entry Playbook
-
-- Record: `luma-evt-yOhFA3vdjqVQNNk`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-25T01:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/t4lxg6hm>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -33676,6 +33563,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-29T00:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/rrimm4sf>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-bc76bda3526fb3e9"></a>
+
+## Bienvenidos a charla en Español.
+
+- Record: `mu-317769272`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-29T18:30:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/des-moines-spanish-conversation-group/events/317769272/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

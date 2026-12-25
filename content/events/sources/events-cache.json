@@ -2381,20 +2381,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-WQDoYmrFhFCr9wh",
-    "name": "cine tricot",
-    "description": "",
-    "startDate": "2026-11-24T23:00:00.000Z",
-    "endDate": "2026-11-25T02:00:00.000Z",
-    "city": "Montréal",
-    "country": "Canada",
-    "location": "Montréal, Canada",
-    "url": "https://lu.ma/hbh85ej7",
-    "coverImage": "/events/luma-evt-wqdoymrfhfcr9wh-ab459cae.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-8ivTlGACaWCa3zW",
     "name": "Tenir La Distance — Matinée Fondateurs avec Nicolas d'Hueppe",
     "description": "",
@@ -4020,20 +4006,6 @@
     "month": "November 2034"
   },
   {
-    "id": "luma-evt-yOhFA3vdjqVQNNk",
-    "name": "[KIC Silicon Valley] 제2차 K-AI 파트너스 데이 | US Entry Playbook",
-    "description": "",
-    "startDate": "2026-11-25T01:00:00.000Z",
-    "endDate": "2026-11-25T03:00:00.000Z",
-    "city": "",
-    "country": "South Korea",
-    "location": "South Korea",
-    "url": "https://lu.ma/t4lxg6hm",
-    "coverImage": "/events/luma-evt-yohfa3vdjqvqnnk-41f4eac1.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-Ro169vOusrMtJto",
     "name": "OKX Australia x Blockchain Sydney — Community Night with CEO Shane Chandra",
     "description": "",
@@ -5023,20 +4995,6 @@
     "month": "September 2027"
   },
   {
-    "id": "mu-317294313",
-    "name": "BitDevs: Portland Bitcoin Developers (4th Tuesdays)",
-    "description": "",
-    "startDate": "2026-11-24T18:30:00-08:00",
-    "endDate": "2026-11-24T18:30:00-08:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/portland-bitcoin-group/events/317294313/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
     "id": "mu-317256656",
     "name": "Beaverton Casual Bitcoin Meetup (4th Thursdays)",
     "description": "",
@@ -5426,20 +5384,6 @@
     "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
-  },
-  {
-    "id": "mu-317293387",
-    "name": "Let's discuss Bitcoin and the Crypto Sector",
-    "description": "Join us at Austin Bitcoin Meetup for an insightful discussion on Bitcoin, the market, crypto projects and protocols... as well as other topics that may or may not impact crypto. Take your chance to be",
-    "startDate": "2026-11-24T19:00:00-06:00",
-    "endDate": "2026-11-24T19:00:00-06:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/austin-bitcoin-meetup/events/317293387/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "November 2026"
   },
   {
     "id": "mu-317489241",
@@ -6111,20 +6055,6 @@
     "month": "April 2027"
   },
   {
-    "id": "mu-317292735",
-    "name": "Bienvenidos a charla en Español.",
-    "description": "Bienvenidos! Charlamos en Español. Somos buenas gente.",
-    "startDate": "2026-11-24T18:30:00-06:00",
-    "endDate": "2026-11-24T18:30:00-06:00",
-    "city": "West Des Moines",
-    "country": "us",
-    "location": "West Des Moines, us",
-    "url": "https://www.meetup.com/des-moines-spanish-conversation-group/events/317292735/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
     "id": "mu-317271205",
     "name": "NixOS: Functional Programming for Your Operating System",
     "description": "NixOS: Functional Programming for Your Operating System\n\nWhat if your entire operating system, including every package, configuration file, and service, could be defined as the output of a pure functi",
@@ -6370,20 +6300,6 @@
     "url": "https://www.eventbrite.sg/e/urban-sketching-singapore-shophouse-w-watercolour-painting-wed-tickets-1984126764564",
     "coverImage": "/events/eb-1984126764564-44c12b2b.webp",
     "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "mu-317294578",
-    "name": "Portland Underwater Hockey",
-    "description": "Hockey practice, Join us! Your first 3 consecutive practices are Free (for first time hockey players)!\n\n$15 drop in charge.\n\nThese DIRECTIONS should take you to the pool from I-84: The Mt. Hood Commun",
-    "startDate": "2026-11-24T19:00:00-08:00",
-    "endDate": "2026-11-24T19:00:00-08:00",
-    "city": "Gresham",
-    "country": "us",
-    "location": "Gresham, us",
-    "url": "https://www.meetup.com/portland-underwater-hockey/events/317294578/",
-    "coverImage": null,
-    "source": "meetup",
     "month": "November 2026"
   },
   {
@@ -19843,7 +19759,7 @@
     "country": "HK",
     "location": "Global, HK",
     "url": "https://luma.com/conmoag0",
-    "coverImage": "/events/w3v-longitude-hong-kong-2027-02-03-2206770a.webp",
+    "coverImage": null,
     "month": "February 2027"
   },
   {
@@ -20717,5 +20633,19 @@
     "coverImage": "/events/eb-2003809588420-e3b413f9.webp",
     "source": "eventbrite",
     "month": "May 2027"
+  },
+  {
+    "id": "mu-317769272",
+    "name": "Bienvenidos a charla en Español.",
+    "description": "Bienvenidos! Charlamos en Español. Somos buenas gente.",
+    "startDate": "2026-12-29T18:30:00-06:00",
+    "endDate": "2026-12-29T18:30:00-06:00",
+    "city": "West Des Moines",
+    "country": "us",
+    "location": "West Des Moines, us",
+    "url": "https://www.meetup.com/des-moines-spanish-conversation-group/events/317769272/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "December 2026"
   }
 ]
