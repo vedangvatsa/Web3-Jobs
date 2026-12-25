@@ -491,6 +491,7 @@ export function getPublicJobUrl(
 
 export function getCompanySlug(company: string): string {
   const lower = (company || '').toLowerCase().trim();
+  if (['checkout.com', 'checkout-com', 'checkout'].includes(lower)) return 'checkout';
   if (['altitude development partners', 'altitudedp', 'altitude-development-partners'].includes(lower)) return 'altitudedp';
   if (lower.includes('mavryk')) return 'mavryk';
   if (lower === 'eco' || lower === 'eco protocol' || lower === 'eco-protocol') return 'eco-protocol';

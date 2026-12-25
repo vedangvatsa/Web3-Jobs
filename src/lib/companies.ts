@@ -71,6 +71,8 @@ function sanitizeCompanyDomain(url: URL): string {
  * whose job posts point to standard ATS boards.
  */
 export const COMPANY_WEBSITE_OVERRIDES: Record<string, string> = {
+  'checkout': 'https://www.checkout.com',
+  'checkout-com': 'https://www.checkout.com',
   '1inch': 'https://1inch.com',
   'ckba': 'https://www.ckba.build',
   '1inch-network': 'https://1inch.com',

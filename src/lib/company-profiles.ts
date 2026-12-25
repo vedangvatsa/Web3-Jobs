@@ -876,4 +876,6 @@ export const COMPANY_RICH_ABOUT: Record<string, string> = {
 
   "mavryk": `Mavryk Dynamics is the engineering and product builder behind Mavryk Network, a Layer 1 blockchain designed to bridge real-world assets with decentralized finance and power an RWA digital economy. Its product suite includes an investment platform for compliant, fractionalized income-generating real-world assets starting from $50 and the self-custodial Mavryk Wallet for RWAs, DeFi, crypto, and collectibles.`,
 
+  "checkout": `Checkout.com is a global cloud-based payment service provider that helps enterprise businesses boost acceptance rates, cut processing costs, prevent fraud, and deliver seamless payment experiences across digital economies. Operating globally with major hubs including London, San Francisco, and Dubai, Checkout.com processes payments for leading fintechs, crypto platforms, and digital-native merchants, supporting card acquiring, payouts, and stablecoin settlement rails.`,
+
 };

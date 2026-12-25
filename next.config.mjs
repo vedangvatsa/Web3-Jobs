@@ -138,6 +138,11 @@ const nextConfig = {
       ...nomadRedirects,
       ...citizenshipRedirects,
       {
+        source: '/checkout-com',
+        destination: '/checkout',
+        permanent: true,
+      },
+      {
         source: '/:path*',
         has: [
           {
