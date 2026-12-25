@@ -23811,5 +23811,128 @@
     "slotKey": "2026-12-25:evening",
     "messageId": 16782,
     "sentAt": "2026-12-25T20:31:21.628Z"
+  },
+  "9415e9de-2129-44c7-914d-eed7863233c7": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T20:31:23.749Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "e8ac32de82d9",
+          "title": "Chief of Staff, Revenue Organization",
+          "company": "Zero Hash",
+          "link": "https://zero-hash.breezy.hr/p/e8ac32de82d9-chief-of-staff-revenue-organization",
+          "date": "2026-12-18",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Zero Hash [zero-hash]",
+          "location": "Remote (Chicago, IL)",
+          "isRemote": true,
+          "department": "Revenue",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://zero-hash.breezy.hr/p/e8ac32de82d9-chief-of-staff-revenue-organization",
+            "checkedAt": "2026-12-19T01:51:31.758Z",
+            "bodySha256": "f38c21a904f63486fa9770ac62f14491c721bba675e0df5a8a43bff69dbd8a08",
+            "provider": "breezy",
+            "datePosted": "2026-12-18"
+          },
+          "slug": "ro6"
+        },
+        "key": "e8ac32de82d9",
+        "slug": "ro6",
+        "url": "https://hashtagweb3.com/ro6?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Zero Hash",
+        "title": "Chief of Staff"
+      },
+      {
+        "snapshot": {
+          "id": "8445682",
+          "title": "Countries Intern (6 - 12 month Internship)",
+          "company": "Luno",
+          "link": "https://job-boards.greenhouse.io/luno/jobs/8445682",
+          "date": "2026-12-04T03:37:52-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Luno [luno]",
+          "location": "Indonesia",
+          "department": "Countries",
+          "active": true,
+          "dateVerified": true,
+          "slug": "int82"
+        },
+        "key": "8445682",
+        "slug": "int82",
+        "url": "https://hashtagweb3.com/int82?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Luno",
+        "title": "Countries Intern"
+      },
+      {
+        "snapshot": {
+          "id": "8411175",
+          "title": "Product Controller",
+          "company": "Flow Traders",
+          "link": "https://job-boards.greenhouse.io/flowtraders/jobs/8411175",
+          "date": "2026-11-27T06:05:40-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Flow Traders [flowtraders]",
+          "location": "Amsterdam",
+          "department": "Operations and Middle Office",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm476"
+        },
+        "key": "8411175",
+        "slug": "pm476",
+        "url": "https://hashtagweb3.com/pm476?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Flow Traders",
+        "title": "Product Controller"
+      },
+      {
+        "snapshot": {
+          "id": "75fb452d-5394-4db2-ba64-16d751be4764",
+          "title": "Financial Crime Compliance Data Scientist, Bulgaria",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/75fb452d-5394-4db2-ba64-16d751be4764",
+          "date": "2026-12-19",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Sofia)",
+          "workplaceType": "hybrid",
+          "department": "Compliance",
+          "active": true,
+          "slug": "cmp439"
+        },
+        "key": "75fb452d-5394-4db2-ba64-16d751be4764",
+        "slug": "cmp439",
+        "url": "https://hashtagweb3.com/cmp439?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Financial Crime Compliance Data Scientist"
+      },
+      {
+        "snapshot": {
+          "id": "5514635008",
+          "title": "Senior Machine Learning Modeler, Afterpay Fraud",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5514635008?gh_jid=5514635008",
+          "date": "2026-12-18T16:24:27-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Melbourne, Australia",
+          "department": "10109 Risk - Risk ML & DS",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mlma2"
+        },
+        "key": "5514635008",
+        "slug": "mlma2",
+        "url": "https://hashtagweb3.com/mlma2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Senior Machine Learning Modeler"
+      }
+    ],
+    "message": "- Zero Hash is hiring <a href=\"https://hashtagweb3.com/ro6?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Chief of Staff</a>\n- Luno is hiring <a href=\"https://hashtagweb3.com/int82?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Countries Intern</a>\n- Flow Traders is hiring <a href=\"https://hashtagweb3.com/pm476?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Controller</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/cmp439?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Financial Crime Compliance Data Scientist</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/mlma2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Machine Learning Modeler</a>",
+    "slotKey": "2026-12-25:evening"
   }
 }
