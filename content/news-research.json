@@ -323503,7 +323503,39 @@
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 0,
       "expiresAt": "2026-12-27T16:00:43.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "articleSlug": "hmrc",
+      "draftProgress": {
+        "id": "e461f4561499aea7879d",
+        "day": "2026-12-25",
+        "articleSlug": "hmrc",
+        "note": "Read CryptoSlate, TokenPost, EconoTimes and HMRC primary manual pages; drafting next.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.tokenpost.com/news/regulation/81992",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000470",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000475",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000620",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-25T05:53:14.301Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "cb40dc426636d8a7b47a": {
       "source": "BeInCrypto",
@@ -633120,7 +633152,8 @@
       },
       "validationErrors": [
         "Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
-        "Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/"
+        "Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/",
+        "Source link HTTP 403: https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/"
       ]
     }
   }
