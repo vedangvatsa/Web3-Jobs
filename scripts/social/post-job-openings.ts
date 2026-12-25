@@ -229,16 +229,29 @@ function reconcileCompletedPendingSlugs(state: SocialState): boolean {
   return changed;
 }
 
+const BUFFER_RECONCILE_MAX_AGE_MS = 48 * 60 * 60 * 1000;
+
+function isWithinReconcileWindow(postedAt?: string, now = Date.now()): boolean {
+  const ts = Date.parse(postedAt || '');
+  return Number.isFinite(ts) && now - ts <= BUFFER_RECONCILE_MAX_AGE_MS;
+}
+
 function xBufferClient(): BufferXClient {
   return new BufferXClient(process.env.BUFFER_ACCESS_TOKEN || '', process.env.BUFFER_X_CHANNEL_ID || BUFFER_X_CHANNEL_ID);
 }
 
-async function reconcilePendingXPosts(state: SocialState, save: () => Promise<void>): Promise<void> {
+async function reconcilePendingXPosts(state: SocialState, save: () => Promise<void>, targetSlug?: string | null): Promise<void> {
+  const client = xBufferClient();
+  let skippedStale = 0;
   for (const entry of state.history) {
     if (entry.platform !== 'x' || entry.provider !== 'buffer' || entry.verification !== 'pending') continue;
+    if (entry.slug !== targetSlug && !isWithinReconcileWindow(entry.postedAt)) {
+      skippedStale++;
+      continue;
+    }
     try {
       if (!entry.postId || !entry.expectedText) throw new Error('Pending Buffer X receipt is incomplete');
-      entry.permalink = await xBufferClient().verify(entry.postId, entry.expectedText, 1);
+      entry.permalink = await client.verify(entry.postId, entry.expectedText, 1);
       entry.verification = 'verified';
       await save();
       console.log(`X post confirmed through Buffer: ${entry.permalink}`);
@@ -251,6 +264,9 @@ async function reconcilePendingXPosts(state: SocialState, save: () => Promise<vo
         break;
       }
     }
+  }
+  if (skippedStale > 0) {
+    console.log(`Skipped polling ${skippedStale} stale pending Buffer X receipt(s) older than 48h to preserve API quota.`);
   }
 }
 
@@ -809,9 +825,14 @@ export async function postToLinkedInBuffer(
 
 const LINKEDIN_BOT_UA = 'LinkedInBot/1.0 (compatible; Mozilla/5.0; Apache-HttpClient)';
 
-async function reconcilePendingLinkedInPosts(state: SocialState, save: () => Promise<void>) {
+async function reconcilePendingLinkedInPosts(state: SocialState, save: () => Promise<void>, targetSlug?: string | null) {
+  let skippedStale = 0;
   for (const entry of state.history) {
     if (entry.platform !== 'linkedin' || entry.provider !== 'buffer' || entry.verification !== 'pending' || !entry.postId || !entry.expectedText) continue;
+    if (entry.slug !== targetSlug && !isWithinReconcileWindow(entry.postedAt)) {
+      skippedStale++;
+      continue;
+    }
     const target = linkedInTargets().find(target => target.channelId === entry.account);
     if (!target) continue;
     try {
@@ -826,6 +847,9 @@ async function reconcilePendingLinkedInPosts(state: SocialState, save: () => Pro
         break;
       }
     }
+  }
+  if (skippedStale > 0) {
+    console.log(`Skipped polling ${skippedStale} stale pending Buffer LinkedIn receipt(s) older than 48h to preserve API quota.`);
   }
 }
 
@@ -1119,9 +1143,9 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
   const save = () => store.saveState(state);
   if (!isDryRun) {
     await save();
-    if (requestedPlatforms.includes('x')) await reconcilePendingXPosts(state, save);
+    if (requestedPlatforms.includes('x')) await reconcilePendingXPosts(state, save, targetSlug);
     await reconcilePendingThreadsPosts(state, save);
-    if (requestedPlatforms.includes('linkedin')) await reconcilePendingLinkedInPosts(state, save);
+    if (requestedPlatforms.includes('linkedin')) await reconcilePendingLinkedInPosts(state, save, targetSlug);
     if (reconcileCompletedPendingSlugs(state)) await save();
     posting.assertOpen();
   }
@@ -1208,11 +1232,13 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
     return null;
   };
 
-  // Each full run posts two different jobs (6/day across the 3 scheduled runs).
-  // A chosen slug or a single platform stays at one job.
-  const catchUpArmed = !targetSlug && (platform === 'all' || platform === 'both');
+  // Default to 1 job per slot (3/day across morning/afternoon/evening) so Buffer stays
+  // well within its 3,000-request/month API quota. Opt back into 2/slot via BUFFER_POST_SECOND_JOB=true.
+  const catchUpArmed = process.env.BUFFER_POST_SECOND_JOB === 'true' && !targetSlug && (platform === 'all' || platform === 'both');
   if (catchUpArmed) {
     console.log('Second job armed: each network posts two openings on its own.');
+  } else if (!targetSlug && (platform === 'all' || platform === 'both')) {
+    console.log('Quota-friendly cadence: posting 1 job opening per slot (3/day).');
   }
 
   const jobsToPost: Job[] = [selectedJob as Job];
@@ -1521,7 +1547,7 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
                 ? new PersonalLinkedInClient(personalLinkedInConfig(), posting.guardRestMutations(fetch)).create(linkedinPostText, link, beforeSend)
                 : postToLinkedInBuffer(target, linkedinPostText, link, beforeSend),
               {account: target.channelId, provider: target.transport === 'direct' ? 'linkedin-direct' : 'buffer'},
-              target.transport === 'direct' ? undefined : id => verifyLinkedInBuffer(target, id, linkedinPostText));
+              target.transport === 'direct' ? undefined : id => verifyLinkedInBuffer(target, id, linkedinPostText, {attempts: 2}));
             console.log(`LinkedIn ${target.label}: ${entry.verification} ${entry.postId}`);
             postedSuccessCount++;
           } catch (error) {

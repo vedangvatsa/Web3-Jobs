@@ -18,6 +18,7 @@ type BufferPost = {
 };
 
 export class BufferXClient {
+  private channelVerified = false;
   constructor(
     private token: string,
     private channelId = BUFFER_X_CHANNEL_ID,
@@ -51,6 +52,7 @@ export class BufferXClient {
   }
 
   async verifyChannel(): Promise<void> {
+    if (this.channelVerified) return;
     const { channel } = await this.query<{ channel: { id: string; name: string; service: string } | null }>(
       'query XChannel($id: ChannelId!) { channel(input: {id: $id}) { id name service } }',
       { id: this.channelId },
@@ -58,6 +60,7 @@ export class BufferXClient {
     if (channel?.id !== this.channelId || channel.service !== 'twitter' || channel.name.replace(/^@/, '').toLowerCase() !== BUFFER_X_ACCOUNT) {
       throw new Error('Buffer channel does not match X account @hashtag_web3');
     }
+    this.channelVerified = true;
   }
 
   async create(text: string, beforeSend?: () => Promise<void>): Promise<string> {
@@ -71,7 +74,7 @@ export class BufferXClient {
     return createPost.post.id;
   }
 
-  async verify(postId: string, expectedText: string, attempts = 6): Promise<string> {
+  async verify(postId: string, expectedText: string, attempts = 2): Promise<string> {
     for (let attempt = 0; attempt < attempts; attempt++) {
       const { post } = await this.query<{ post: BufferPost | null }>(
         'query XReceipt($id: PostId!) { post(input: {id: $id}) { id text channelId channelService status externalLink error { message } } }',
@@ -88,7 +91,7 @@ export class BufferXClient {
         }
         return post.externalLink;
       }
-      if (attempt + 1 < attempts) await this.sleep(5000);
+      if (attempt + 1 < attempts) await this.sleep(10000);
     }
     throw new Error(`Buffer X post ${postId} is not yet confirmed sent; keeping its receipt pending`);
   }

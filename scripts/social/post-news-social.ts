@@ -460,6 +460,15 @@ async function run() {
     return;
   }
 
+  // Quota-friendly cadence: queue at most 1 news article per UTC day per channel unless --slug is forced.
+  const requiredPlatforms: Array<'x' | 'linkedin'> = targetPlatform === 'all' ? ['x', 'linkedin'] : [targetPlatform];
+  const queuedToday = (platform: 'x' | 'linkedin') =>
+    state.history.some((h) => h.platform === platform && (h.date === date || h.queuedAt?.slice(0, 10) === date));
+  if (!forceSlug && requiredPlatforms.every(queuedToday)) {
+    console.log(`Already queued news for ${requiredPlatforms.join(' & ')} on ${date}; skipping Buffer calls to preserve API quota.`);
+    return;
+  }
+
   // Pre-fetch live Buffer channel history to avoid double-posting even if local state was reset/desynced
   const liveXTexts = bufferToken ? await fetchChannelRecentTexts(bufferToken, xChannelId) : [];
   const liveLiTexts = bufferToken ? await fetchChannelRecentTexts(bufferToken, linkedInChannelId) : [];

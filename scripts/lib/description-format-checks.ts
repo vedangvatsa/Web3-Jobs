@@ -11,7 +11,7 @@ export function descriptionFormattingIssues(html: string): FormattingIssue[] {
     if ($(el).parents('pre,code').length) return;
     const text = $(el).clone().find('ul,ol,pre,code').remove().end().text().trim();
     if (/^h[1-4]$/.test(el.tagName) && (!text || text.length > 180)) add('heading', text);
-    if (el.tagName === 'p' && /^\s*(?:#{1,6}\s+|[-*•▪]\s+|\d+[.)]\s+[A-Z])/.test(text)) add('unformatted-block', text);
+    if (el.tagName === 'p' && /^\s*(?:#{1,6}\s+|[-*•▪]\s+|\d+[.)]\s+[A-Z])/.test(text) && !/^\*\s+[^*\r\n]+\s+\*$/.test(text)) add('unformatted-block', text);
     if (/###(?:HEADING|BLOCK|STRUCTURE:\d+)###|⇧JOBLINK:|<\/?(?:p|div|strong|span)(?:\s|>)/.test(text)) add('markup-leak', text);
     if (el.tagName === 'p' && (text.match(/Zone [A-D]:/g) || []).length > 1) add('salary-rows', text);
     if (el.tagName === 'p' && /compensation\.Application Guidelines/.test(text)) add('fused-heading', text);
