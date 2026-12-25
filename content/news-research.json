@@ -323345,11 +323345,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "effdf2710ef1d72b1b53",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T20:20:02.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate piece is an explainer on IRS tax-lot identification rules and broker interfaces as temporary relief expires Jan 1, 2027; it reports no fresh ruling, filing, or other concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:51:38.770Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "28ba941d13d29c75ab8c": {
       "source": "Unchained",
@@ -632361,6 +632371,18 @@
           ],
           "reviewedAt": "2026-12-25T05:51:17.794Z",
           "articleSlug": "bitdeergaap"
+        },
+        "effdf2710ef1d72b1b53": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate piece is an explainer on IRS tax-lot identification rules and broker interfaces as temporary relief expires Jan 1, 2027; it reports no fresh ruling, filing, or other concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:51:38.770Z"
         }
       },
       "baselineSlugs": [
