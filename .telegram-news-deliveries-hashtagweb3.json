@@ -3720,5 +3720,36 @@
     "slotKey": "2026-12-25:morning",
     "messageId": 156876,
     "sentAt": "2026-12-25T04:44:04.655Z"
+  },
+  "ad571898-b34c-4104-9801-3c787fe1afcc": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T14:38:22.802Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Aave Enables Automated Borrow Caps on Ethereum Market",
+        "summary": "The protocol limited asset borrowing headroom on December 23 following an October withdrawal event linked to Binance.",
+        "link": "https://hashtagweb3.com/aavecaps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Aave activates automated borrowing caps on Ethereum Core market"
+      },
+      {
+        "index": -1,
+        "headline": "Most Bitcoin outputs cannot afford quantum-safe transaction fees",
+        "summary": "Only 11% to 24% of Bitcoin outputs can cover SHRINCS signature fees under 1%, despite holding 99% of funds.",
+        "link": "https://hashtagweb3.com/quantumfee?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Analysis finds most Bitcoin outputs too small for a 1% fee quantum-safe spend"
+      },
+      {
+        "index": -1,
+        "headline": "Butter Network loses $3 million in Router V3 exploit",
+        "summary": "The protocol urged users to cancel contract approvals after security firms traced the attack to lingering permissions.",
+        "link": "https://hashtagweb3.com/butter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Butter Network tells users to revoke Router V3 approvals after exploit drains over $3 million"
+      }
+    ],
+    "slotKey": "2026-12-25:afternoon"
   }
 }
