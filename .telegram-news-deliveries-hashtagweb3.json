@@ -3755,7 +3755,7 @@
     "sentAt": "2026-12-25T14:38:26.393Z"
   },
   "1ad090b3-8540-433e-a3c4-d41a21c23053": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-25T20:33:10.934Z",
     "stories": [
       {
@@ -3783,6 +3783,8 @@
         "originalTitle": "Binance halts KuCoin transfers after EU adopts 22nd Russia sanctions package"
       }
     ],
-    "slotKey": "2026-12-25:evening"
+    "slotKey": "2026-12-25:evening",
+    "messageId": 156890,
+    "sentAt": "2026-12-25T20:33:14.518Z"
   }
 }
