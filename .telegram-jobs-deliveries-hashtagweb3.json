@@ -13156,5 +13156,120 @@
     "slotKey": "2026-12-25:afternoon",
     "messageId": 156884,
     "sentAt": "2026-12-25T14:37:41.504Z"
+  },
+  "7fedd842-345c-4801-83a4-a7c8b42a909a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T20:31:31.950Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "6292156004",
+          "title": "Fraud Surveillance Analyst II",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6292156004",
+          "date": "2026-12-14T15:56:11-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - North America",
+          "department": "Brokerage",
+          "active": true,
+          "dateVerified": true,
+          "slug": "an288"
+        },
+        "key": "6292156004",
+        "slug": "an288",
+        "url": "https://hashtagweb3.com/an288?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Fraud Surveillance Analyst II"
+      },
+      {
+        "snapshot": {
+          "id": "5040704101",
+          "title": "Head of Banking- UK & Europe",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5040704101",
+          "date": "2026-12-21T10:05:04-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "London",
+          "department": "Banking",
+          "active": true,
+          "dateVerified": true,
+          "slug": "be216"
+        },
+        "key": "5040704101",
+        "slug": "be216",
+        "url": "https://hashtagweb3.com/be216?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Head of Banking- UK & Europe"
+      },
+      {
+        "snapshot": {
+          "id": "23337fd9-9525-4a0f-9b71-0f47f9dadec4",
+          "title": "Quantitative Researcher",
+          "company": "Monad Foundation",
+          "link": "https://jobs.ashbyhq.com/monad.foundation/23337fd9-9525-4a0f-9b71-0f47f9dadec4",
+          "date": "2026-12-11T19:11:00.169+00:00",
+          "source": "Ashby: Monad Foundation [monad.foundation]",
+          "location": "Remote",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tr180"
+        },
+        "key": "23337fd9-9525-4a0f-9b71-0f47f9dadec4",
+        "slug": "tr180",
+        "url": "https://hashtagweb3.com/tr180?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Monad Foundation",
+        "title": "Quantitative Researcher"
+      },
+      {
+        "snapshot": {
+          "id": "8958692002",
+          "title": "Pre-Investments Technology - Summer 2027 Intern",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
+          "date": "2026-12-03T09:21:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Pre-Investments Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "int101"
+        },
+        "key": "8958692002",
+        "slug": "int101",
+        "url": "https://hashtagweb3.com/int101?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Pre-Investments Technology"
+      },
+      {
+        "snapshot": {
+          "id": "6223918004",
+          "title": "Sales Director (APAC)",
+          "company": "Elwood Technologies",
+          "link": "https://job-boards.greenhouse.io/elwoodtechnologies/jobs/6223918004",
+          "date": "2026-12-04T06:14:25-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Elwood Technologies [elwoodtechnologies]",
+          "location": "Singapore",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls404"
+        },
+        "key": "6223918004",
+        "slug": "sls404",
+        "url": "https://hashtagweb3.com/sls404?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Elwood Technologies",
+        "title": "Sales Director"
+      }
+    ],
+    "message": "- Alpaca is hiring <a href=\"https://hashtagweb3.com/an288?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Fraud Surveillance Analyst II</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/be216?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Banking- UK &amp; Europe</a>\n- Monad Foundation is hiring <a href=\"https://hashtagweb3.com/tr180?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Quantitative Researcher</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/int101?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Pre-Investments Technology</a>\n- Elwood Technologies is hiring <a href=\"https://hashtagweb3.com/sls404?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Director</a>",
+    "slotKey": "2026-12-25:evening"
   }
 }
