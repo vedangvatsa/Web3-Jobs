@@ -3127,5 +3127,36 @@
     "slotKey": "2026-12-25:afternoon",
     "messageId": 65921,
     "sentAt": "2026-12-25T14:43:55.329Z"
+  },
+  "0fb9f7eb-2df1-4094-9758-a6f18237f391": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T20:34:53.930Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Most Bitcoin outputs cannot afford low-fee quantum signatures",
+        "summary": "Outputs holding 99 percent of bitcoin can cover quantum-safe SHRINCS signature fees under one percent.",
+        "link": "https://hashtagweb3.com/quantumfee?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Analysis finds most Bitcoin outputs too small for a 1% fee quantum-safe spend"
+      },
+      {
+        "index": -1,
+        "headline": "Aptos Network Approves Post-Quantum Signature Support",
+        "summary": "Users can adopt SLH-DSA signatures for their accounts without changing their existing wallet addresses.",
+        "link": "https://hashtagweb3.com/aptosquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Aptos approves post-quantum signatures with 100% support"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC allows Bitcoin and Ether for derivatives capital requirements",
+        "summary": "Registered entities may use these digital assets to satisfy regulatory funding obligations under specific conditions.",
+        "link": "https://hashtagweb3.com/cftccryptoopex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC staff advisory allows crypto assets toward derivatives financial resources"
+      }
+    ],
+    "slotKey": "2026-12-25:evening"
   }
 }
