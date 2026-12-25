@@ -71290,7 +71290,7 @@
     "dateVerified": true
   },
   "workable:fda69f7312": {
-    "date": "2026-12-23T11:54:24.000Z",
+    "date": "2026-12-22T00:00:00.000Z",
     "dateVerified": true
   },
   "ashby:2fd75f10-0238-4b9a-ac36-ab2ce5c3a942": {
@@ -72742,5 +72742,33 @@
     "date": "2026-12-21T17:05:34+00:00",
     "dateVerified": true,
     "dateSource": "Oracle Recruiting"
+  },
+  "ashby:9a99051d-f504-42e5-b7f0-3e41a8bd5d42": {
+    "date": "2026-12-25T11:36:05.000Z",
+    "dateVerified": true
+  },
+  "https://jobs.solana.com/companies/wormhole-2/jobs/103856110-security-engineer-incident-response": {
+    "date": "2026-12-23T11:36:02.000Z",
+    "dateVerified": true
+  },
+  "workable:d121323b18": {
+    "date": "2026-12-22T00:00:00.000Z",
+    "dateVerified": true
+  },
+  "workable:be252805cb": {
+    "date": "2026-12-23",
+    "dateVerified": true
+  },
+  "workable:5c59e3498f": {
+    "date": "2026-12-24",
+    "dateVerified": true
+  },
+  "workable:2838a0f1ac": {
+    "date": "2026-12-24",
+    "dateVerified": true
+  },
+  "https://circle.wd1.myworkdayjobs.com/Circle/job/New-York-City---remote-first-in-US/Principal--Credit-Underwriting_JR101237": {
+    "date": "2026-12-24",
+    "dateVerified": true
   }
 }

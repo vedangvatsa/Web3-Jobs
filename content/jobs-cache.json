@@ -8,8 +8,8 @@
     "source": "Manatal: Mudrex [mudrex]",
     "location": "Bengaluru, India",
     "active": true,
-    "slug": "cse4",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cse4"
   },
   {
     "id": "5088224101",
@@ -22,8 +22,8 @@
     "location": "Hong Kong; Singapore; Taiwan",
     "department": "Security",
     "active": true,
-    "slug": "eng1647",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1647"
   },
   {
     "id": "5088792101",
@@ -36,8 +36,8 @@
     "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
     "department": "Infrastructure",
     "active": true,
-    "slug": "be217",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "be217"
   },
   {
     "id": "5081491101",
@@ -50,8 +50,8 @@
     "location": "Hong Kong; Malaysia; Singapore; Taiwan; United Arab Emirates",
     "department": "Experience & Connectivity Service",
     "active": true,
-    "slug": "arc73",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "arc73"
   },
   {
     "id": "744000168922019",
@@ -63,8 +63,8 @@
     "location": "Chicago, IL",
     "department": "Sales",
     "active": true,
-    "slug": "sls901",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls901"
   },
   {
     "id": "4568780009",
@@ -77,8 +77,8 @@
     "location": "Washington, DC",
     "department": "Sales",
     "active": true,
-    "slug": "cm27",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cm27"
   },
   {
     "id": "4568773009",
@@ -91,8 +91,8 @@
     "location": "Washington, DC",
     "department": "Sales",
     "active": true,
-    "slug": "sls900",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls900"
   },
   {
     "id": "4568766009",
@@ -105,8 +105,8 @@
     "location": "Washington, DC",
     "department": "Client Delivery",
     "active": true,
-    "slug": "cd8",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cd8"
   },
   {
     "id": "832ea3b8-9efd-4407-b38c-18f9ba85907b",
@@ -120,8 +120,8 @@
     "workplaceType": "Remote",
     "department": "Commercial & Marketing",
     "active": true,
-    "slug": "sm8",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sm8"
   },
   {
     "id": "8327546e-d4f5-41c1-937e-203ce21b30b5",
@@ -135,8 +135,8 @@
     "workplaceType": "Remote",
     "department": "Commercial & Marketing",
     "active": true,
-    "slug": "cpsm",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cpsm"
   },
   {
     "id": "8967567002",
@@ -150,8 +150,8 @@
     "department": "Core Operations Technology",
     "active": true,
     "salary": "$140k – $185k/yr",
-    "slug": "aso866",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "aso866"
   },
   {
     "id": "5088757101",
@@ -164,8 +164,8 @@
     "location": "London",
     "department": "Front-Office Engineering ",
     "active": true,
-    "slug": "infra147",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "infra147"
   },
   {
     "id": "5088753101",
@@ -178,8 +178,8 @@
     "location": "London",
     "department": "Front-Office Engineering ",
     "active": true,
-    "slug": "rs40",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "rs40"
   },
   {
     "id": "8242931003",
@@ -192,8 +192,8 @@
     "location": "Singapore",
     "department": "Product Management",
     "active": true,
-    "slug": "cmp483",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp483"
   },
   {
     "id": "8242928003",
@@ -206,8 +206,8 @@
     "location": "Singapore",
     "department": "Product Management",
     "active": true,
-    "slug": "cmp482",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp482"
   },
   {
     "id": "8242868003",
@@ -220,8 +220,8 @@
     "location": "Kazakhstan (Remote)",
     "department": "Global Commercial Center",
     "active": true,
-    "slug": "mkt376",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt376"
   },
   {
     "id": "5088017101",
@@ -234,8 +234,8 @@
     "location": "Hong Kong; Malaysia; Singapore; Taiwan",
     "department": "Marketing Operations",
     "active": true,
-    "slug": "mkt375",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt375"
   },
   {
     "id": "gs-oracle-191860",
@@ -294,8 +294,8 @@
     "location": "Jakarta, Indonesia",
     "department": "STX - People & GA",
     "active": true,
-    "slug": "ops512",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops512"
   },
   {
     "id": "8405454",
@@ -308,8 +308,8 @@
     "location": "Remote (UK)",
     "department": "Customer Operations",
     "active": true,
-    "slug": "de3",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "de3"
   },
   {
     "id": "6295605004",
@@ -322,8 +322,8 @@
     "location": "Remote - APAC",
     "department": "Product",
     "active": true,
-    "slug": "pm965",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "pm965"
   },
   {
     "id": "5074443101",
@@ -337,8 +337,8 @@
     "department": "Case/ SI Team",
     "active": true,
     "salary": "$80k – $120k/yr",
-    "slug": "sis2",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sis2"
   },
   {
     "id": "5088009101",
@@ -351,8 +351,8 @@
     "location": "Singapore",
     "department": "Research",
     "active": true,
-    "slug": "mkt374",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt374"
   },
   {
     "id": "4766820005",
@@ -365,8 +365,8 @@
     "location": "European Union",
     "department": "Revenue Sales and Coverage",
     "active": true,
-    "slug": "sls899",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls899"
   },
   {
     "id": "mudrex-cace4cc3-b3a6-44fc-b8aa-e9698fd72a28",
@@ -392,8 +392,8 @@
     "location": "Kuala Lumpur, Malaysia",
     "department": "STX - People & GA",
     "active": true,
-    "slug": "rec106",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "rec106"
   },
   {
     "id": "5088456101",
@@ -406,8 +406,8 @@
     "location": "Jakarta, Indonesia",
     "department": "STX - People & GA",
     "active": true,
-    "slug": "rec93",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "rec93"
   },
   {
     "id": "5087737101",
@@ -420,8 +420,8 @@
     "location": "Jakarta, Indonesia",
     "department": "STX - People & GA",
     "active": true,
-    "slug": "rec89",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "rec89"
   },
   {
     "id": "5087597101",
@@ -434,8 +434,8 @@
     "location": "Kuala Lumpur, Malaysia",
     "department": "STX - People & GA",
     "active": true,
-    "slug": "rec87",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "rec87"
   },
   {
     "id": "5088388101",
@@ -448,8 +448,8 @@
     "location": "Singapore",
     "department": "Finance Controllership",
     "active": true,
-    "slug": "eng1646",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1646"
   },
   {
     "id": "5088393101",
@@ -462,8 +462,8 @@
     "location": "Kazakhstan",
     "department": "Finance Controllership",
     "active": true,
-    "slug": "sls898",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls898"
   },
   {
     "id": "8faf0d66-7093-408a-b0c6-db1bf7074fe9",
@@ -481,6 +481,44 @@
     "slug": "rmro"
   },
   {
+    "id": "5C59E3498F",
+    "title": "Product Marketing Associate",
+    "company": "Ajaib Crypto",
+    "link": "https://apply.workable.com/j/5C59E3498F",
+    "date": "2026-12-24",
+    "source": "Workable: Ajaib Crypto [ajaib]",
+    "location": "Jakarta, Indonesia",
+    "department": "Marketing",
+    "active": true,
+    "slug": "pm990",
+    "dateVerified": true
+  },
+  {
+    "id": "2838A0F1AC",
+    "title": "Product Marketing Manager",
+    "company": "Ajaib Crypto",
+    "link": "https://apply.workable.com/j/2838A0F1AC",
+    "date": "2026-12-24",
+    "source": "Workable: Ajaib Crypto [ajaib]",
+    "location": "South Jakarta, Indonesia",
+    "department": "Marketing",
+    "active": true,
+    "slug": "pm989",
+    "dateVerified": true
+  },
+  {
+    "id": "JR101237",
+    "title": "Principal, Investment Analyst",
+    "company": "Circle",
+    "link": "https://circle.wd1.myworkdayjobs.com/Circle/job/New-York-City---remote-first-in-US/Principal--Credit-Underwriting_JR101237",
+    "date": "2026-12-24",
+    "source": "Workday: Circle [circle/Circle]",
+    "location": "New York City - remote first in US",
+    "active": true,
+    "slug": "an400",
+    "dateVerified": true
+  },
+  {
     "id": "8458051",
     "title": "Finance & Strategy Senior Analyst",
     "company": "Robinhood",
@@ -492,8 +530,8 @@
     "department": "Finance Division",
     "active": true,
     "salary": "$111k – $130k/yr",
-    "slug": "an388",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "an388"
   },
   {
     "id": "8442877",
@@ -507,8 +545,8 @@
     "department": "Brokerage Operations - RHS",
     "active": true,
     "salary": "$115k – $135k/yr",
-    "slug": "an387",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "an387"
   },
   {
     "id": "8512420",
@@ -521,8 +559,8 @@
     "location": "Singapore",
     "department": "Bitstamp Operations",
     "active": true,
-    "slug": "ops511",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops511"
   },
   {
     "id": "5416f240-8ff8-4bd9-9b1a-720d7f6959f0",
@@ -536,8 +574,8 @@
     "workplaceType": "Remote",
     "department": "Engineering",
     "active": true,
-    "slug": "eng1645",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1645"
   },
   {
     "id": "24cf23b7-03be-4909-9cce-e711299a35b5",
@@ -551,8 +589,8 @@
     "workplaceType": "Hybrid",
     "department": "Sales",
     "active": true,
-    "slug": "sls897",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls897"
   },
   {
     "id": "6afcd2ae-9e49-4d95-a863-12219d40b174",
@@ -579,8 +617,8 @@
     "department": "ENG Data and AI Platform Division",
     "active": true,
     "salary": "$196k – $230k/yr",
-    "slug": "eng1644",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1644"
   },
   {
     "id": "4766666005",
@@ -594,8 +632,8 @@
     "department": "Operations",
     "active": true,
     "salary": "$43.7k – $47.8k/yr",
-    "slug": "mcsm",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mcsm"
   },
   {
     "id": "8512148",
@@ -609,8 +647,8 @@
     "department": "Engineering",
     "active": true,
     "salary": "$220k – $285k/yr",
-    "slug": "sec357",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec357"
   },
   {
     "id": "8512112",
@@ -624,8 +662,8 @@
     "department": "Engineering",
     "active": true,
     "salary": "$220k – $285k/yr",
-    "slug": "sec356",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec356"
   },
   {
     "id": "9b3e7e6b-b89f-4f9f-9a63-fd39e32a3803",
@@ -639,8 +677,8 @@
     "workplaceType": "Remote",
     "department": "Human Resources",
     "active": true,
-    "slug": "rec86",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "rec86"
   },
   {
     "id": "8509491",
@@ -653,8 +691,8 @@
     "location": "Chicago, IL",
     "department": "6370 Office of the General Counsel",
     "active": true,
-    "slug": "cmp480",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp480"
   },
   {
     "id": "8485428",
@@ -667,8 +705,8 @@
     "location": "Paris",
     "department": "1185 Account Executives (EMEA)",
     "active": true,
-    "slug": "sls896",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls896"
   },
   {
     "id": "9dc4850f-064a-40a0-ba50-19f9913b54c2",
@@ -682,8 +720,8 @@
     "workplaceType": "Remote",
     "department": "Altitude",
     "active": true,
-    "slug": "cmp479",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp479"
   },
   {
     "id": "3a5a8b36-67d7-46e2-a285-f388af2a02cb",
@@ -697,8 +735,8 @@
     "workplaceType": "Remote",
     "department": "Services",
     "active": true,
-    "slug": "inv4",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "inv4"
   },
   {
     "id": "8404665",
@@ -711,8 +749,8 @@
     "location": "San Francisco",
     "department": "1653 Startups - Account Executives (NA)",
     "active": true,
-    "slug": "sls895",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls895"
   },
   {
     "id": "8477761",
@@ -725,8 +763,8 @@
     "location": "Singapore",
     "department": "Operations",
     "active": true,
-    "slug": "pf",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "pf"
   },
   {
     "id": "8470904",
@@ -739,8 +777,8 @@
     "location": "New York, NY",
     "department": "8276 Core Connect - Eng",
     "active": true,
-    "slug": "eng1643",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1643"
   },
   {
     "id": "6291725004",
@@ -753,8 +791,8 @@
     "location": "Remote - APAC",
     "department": "Sales",
     "active": true,
-    "slug": "sls894",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls894"
   },
   {
     "id": "6291719004",
@@ -767,8 +805,8 @@
     "location": "Remote - EMEA",
     "department": "Sales",
     "active": true,
-    "slug": "sls893",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls893"
   },
   {
     "id": "5519291008",
@@ -781,8 +819,8 @@
     "location": "London, United Kingdom",
     "department": "30216 Risk - Customer Operations - Commerce Collections",
     "active": true,
-    "slug": "drs3",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "drs3"
   },
   {
     "id": "5087991101",
@@ -795,8 +833,8 @@
     "location": "Abu Dhabi, UAE",
     "department": "Marketing Ops",
     "active": true,
-    "slug": "ops510",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops510"
   },
   {
     "id": "8501492",
@@ -809,8 +847,8 @@
     "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
     "department": "2315 Marketing - Marketing Operations",
     "active": true,
-    "slug": "mkt373",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt373"
   },
   {
     "id": "8241818003",
@@ -824,8 +862,8 @@
     "department": "Treasury",
     "active": true,
     "salary": "$250k – $275k/yr",
-    "slug": "mgr632",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr632"
   },
   {
     "id": "gs-oracle-192114",
@@ -861,8 +899,8 @@
     "location": "Indonesia (Remote); Philippines (Remote); Singapore; Southeast Asia (Remote); Thailand (Remote)",
     "department": "Strategic Markets",
     "active": true,
-    "slug": "mkt372",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt372"
   },
   {
     "id": "d441ad0b-c3aa-4c3a-93b1-298207cd2b1a",
@@ -876,8 +914,8 @@
     "workplaceType": "Hybrid",
     "department": "Security",
     "active": true,
-    "slug": "sec355",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec355"
   },
   {
     "id": "c16c740c-05c2-4c12-b6bc-03e469052f45",
@@ -891,8 +929,8 @@
     "workplaceType": "Hybrid",
     "department": "Security",
     "active": true,
-    "slug": "sec354",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec354"
   },
   {
     "id": "8c65ba98-0c57-4cbc-b5d5-7258308d0342",
@@ -906,8 +944,8 @@
     "workplaceType": "Hybrid",
     "department": "Security",
     "active": true,
-    "slug": "sec353",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec353"
   },
   {
     "id": "5072031101",
@@ -920,8 +958,8 @@
     "location": "Vienna, Austria",
     "department": "Europe",
     "active": true,
-    "slug": "mgr631",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr631"
   },
   {
     "id": "f27b9208-bf9f-4518-86c7-2e102eeda110",
@@ -935,8 +973,8 @@
     "workplaceType": "OnSite",
     "department": "All Departments",
     "active": true,
-    "slug": "sls892",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls892"
   },
   {
     "id": "5086993101",
@@ -949,8 +987,8 @@
     "location": "Vienna, Austria",
     "department": "Europe",
     "active": true,
-    "slug": "an386",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "an386"
   },
   {
     "id": "coindcx-1869",
@@ -977,8 +1015,8 @@
     "location": "Jakarta, Indonesia",
     "department": "STX - Operations",
     "active": true,
-    "slug": "pm963",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "pm963"
   },
   {
     "id": "8508714",
@@ -991,8 +1029,8 @@
     "location": "Amsterdam",
     "department": "Operations and Middle Office",
     "active": true,
-    "slug": "kyc3",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "kyc3"
   },
   {
     "id": "8508980",
@@ -1005,8 +1043,8 @@
     "location": "Amsterdam",
     "department": "Compliance",
     "active": true,
-    "slug": "eor",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eor"
   },
   {
     "id": "5083579101",
@@ -1019,8 +1057,8 @@
     "location": "Jakarta, Indonesia",
     "department": "STX - Operations",
     "active": true,
-    "slug": "aso865",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "aso865"
   },
   {
     "id": "4733022006",
@@ -1033,8 +1071,8 @@
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "department": "Technology & Product",
     "active": true,
-    "slug": "pm962",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "pm962"
   },
   {
     "id": "4010820201",
@@ -1047,8 +1085,8 @@
     "location": "Singapore",
     "department": "Operations",
     "active": true,
-    "slug": "ob62",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ob62"
   },
   {
     "id": "5079319101",
@@ -1061,8 +1099,8 @@
     "location": "Hong Kong; Taiwan",
     "department": "Regional Growth & Operations",
     "active": true,
-    "slug": "sls891",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls891"
   },
   {
     "id": "5079287101",
@@ -1075,8 +1113,8 @@
     "location": "Taiwan",
     "department": "Regional Growth & Operations",
     "active": true,
-    "slug": "sls890",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls890"
   },
   {
     "id": "5079299101",
@@ -1089,8 +1127,8 @@
     "location": "Hong Kong; Taiwan",
     "department": "Regional Growth & Operations",
     "active": true,
-    "slug": "mkt371",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt371"
   },
   {
     "id": "5082432101",
@@ -1103,8 +1141,8 @@
     "location": "Taipei, Taiwan",
     "department": "STX - Engineering",
     "active": true,
-    "slug": "sec352",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec352"
   },
   {
     "id": "5087599101",
@@ -1117,8 +1155,8 @@
     "location": "Kuala Lumpur, Malaysia",
     "department": "STX - Engineering",
     "active": true,
-    "slug": "sec351",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec351"
   },
   {
     "id": "8242251003",
@@ -1131,8 +1169,8 @@
     "location": "Kuala Lumpur, Malaysia",
     "department": "Customer Service Operations",
     "active": true,
-    "slug": "cesw",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cesw"
   },
   {
     "id": "8234036003",
@@ -1145,8 +1183,8 @@
     "location": "Kuala Lumpur, Malaysia",
     "department": "Customer Service Operations",
     "active": true,
-    "slug": "cess3",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cess3"
   },
   {
     "id": "8234013003",
@@ -1159,8 +1197,8 @@
     "location": "Kuala Lumpur, Malaysia",
     "department": "Customer Service Operations",
     "active": true,
-    "slug": "cmp478",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp478"
   },
   {
     "id": "8233972003",
@@ -1173,8 +1211,8 @@
     "location": "Kuala Lumpur, Malaysia",
     "department": "Customer Service Operations",
     "active": true,
-    "slug": "cesc",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cesc"
   },
   {
     "id": "gs-oracle-190232",
@@ -1210,8 +1248,8 @@
     "location": "Chicago, IL",
     "department": "1170 GEO Sales HQ (NA)",
     "active": true,
-    "slug": "sls889",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls889"
   },
   {
     "id": "8984920002",
@@ -1224,8 +1262,8 @@
     "location": "Hong Kong",
     "department": "Legal and Compliance",
     "active": true,
-    "slug": "ccl",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ccl"
   },
   {
     "id": "0c0a5ea3-b922-41df-918d-87e55603bdc6",
@@ -1318,6 +1356,19 @@
     "slug": "ops508"
   },
   {
+    "id": "BE252805CB",
+    "title": "IT Project Manager",
+    "company": "Crypto Finance",
+    "link": "https://apply.workable.com/j/BE252805CB",
+    "date": "2026-12-23",
+    "source": "Workable: Crypto Finance [crypto-finance]",
+    "location": "Zürich, Switzerland",
+    "department": "Crypto Finance AG",
+    "active": true,
+    "slug": "mgr647",
+    "dateVerified": true
+  },
+  {
     "id": "JR1189",
     "title": "Command Center Specialist",
     "company": "Core Scientific",
@@ -1326,8 +1377,8 @@
     "source": "Workday: Core Scientific [corescientificcareers]",
     "location": "Austin, TX (HPC)",
     "active": true,
-    "slug": "ccs",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ccs"
   },
   {
     "id": "8502582",
@@ -1341,8 +1392,8 @@
     "department": "ENG Platforms",
     "active": true,
     "salary": "$154k – $181k/yr",
-    "slug": "eng1642",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1642"
   },
   {
     "id": "8506653",
@@ -1355,8 +1406,8 @@
     "location": "Seattle, San Francisco, Remote",
     "department": "1520 Sales Operations (SS&O)",
     "active": true,
-    "slug": "fdaa",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "fdaa"
   },
   {
     "id": "5493167008",
@@ -1370,8 +1421,8 @@
     "department": "30301 Risk - Compliance - Shared",
     "active": true,
     "salary": "$106.6k – $159.8k/yr",
-    "slug": "si2",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "si2"
   },
   {
     "id": "641082af-8e20-498d-a646-4ec115ac5e6a",
@@ -1385,8 +1436,8 @@
     "workplaceType": "Remote",
     "department": "Security and IT",
     "active": true,
-    "slug": "sec350",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec350"
   },
   {
     "id": "8508139",
@@ -1400,8 +1451,8 @@
     "department": "Customer Care",
     "active": true,
     "salary": "$34 – $40/hr",
-    "slug": "cetm2",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cetm2"
   },
   {
     "id": "8993324002",
@@ -1414,8 +1465,8 @@
     "location": "Remote",
     "department": "Customer Operations",
     "active": true,
-    "slug": "an385",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "an385"
   },
   {
     "id": "bfd37c49-a17a-47a8-ad3e-32d202188a3d",
@@ -1429,8 +1480,8 @@
     "workplaceType": "Remote",
     "department": "Client Services",
     "active": true,
-    "slug": "cmp477",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp477"
   },
   {
     "id": "aabc3a3d-b468-4b08-bad5-11cb31175a09",
@@ -1444,8 +1495,8 @@
     "workplaceType": "Remote",
     "department": "Data Science",
     "active": true,
-    "slug": "ops507",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops507"
   },
   {
     "id": "5515376008",
@@ -1459,8 +1510,8 @@
     "department": "10402 Engineering  - Product Platform Engineering",
     "active": true,
     "salary": "$217.8k – $326.8k/yr",
-    "slug": "eng1641",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1641"
   },
   {
     "id": "380b291b-fa5f-4a4e-aac6-3b902e305d20",
@@ -1474,8 +1525,8 @@
     "workplaceType": "Remote",
     "department": "Client Services",
     "active": true,
-    "slug": "cmp476",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp476"
   },
   {
     "id": "3f1a2960-33ad-4902-aa7d-8c3b83031eb5",
@@ -1489,8 +1540,8 @@
     "workplaceType": "OnSite",
     "department": "Go-To-Market",
     "active": true,
-    "slug": "iwd",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "iwd"
   },
   {
     "id": "8496999",
@@ -1504,8 +1555,8 @@
     "department": "IT",
     "active": true,
     "salary": "$194.0k – $228.2k/yr",
-    "slug": "eng1640",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1640"
   },
   {
     "id": "5515364008",
@@ -1519,8 +1570,8 @@
     "department": "10402 Engineering  - Product Platform Engineering",
     "active": true,
     "salary": "$263.6k – $395.4k/yr",
-    "slug": "eng1639",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1639"
   },
   {
     "id": "5513241008",
@@ -1534,8 +1585,8 @@
     "department": "20415 Business - Marketing - Cash App Growth",
     "active": true,
     "salary": "$163.6k – $245.4k/yr",
-    "slug": "cim",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cim"
   },
   {
     "id": "8509498",
@@ -1549,8 +1600,8 @@
     "department": "Talent Experience",
     "active": true,
     "salary": "$75k – $95k/yr",
-    "slug": "ops506",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops506"
   },
   {
     "id": "8972788002",
@@ -1564,8 +1615,8 @@
     "department": "Fund Finance",
     "active": true,
     "salary": "$70k – $85k/yr",
-    "slug": "ops505",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops505"
   },
   {
     "id": "8972804002",
@@ -1579,8 +1630,8 @@
     "department": "Fund Finance",
     "active": true,
     "salary": "$70k – $85k/yr",
-    "slug": "ops504",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops504"
   },
   {
     "id": "8506240",
@@ -1594,8 +1645,8 @@
     "department": "Brokerage Engineering",
     "active": true,
     "salary": "$200k – $235k/yr",
-    "slug": "eng1638",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1638"
   },
   {
     "id": "8506238",
@@ -1609,8 +1660,8 @@
     "department": "Brokerage Engineering",
     "active": true,
     "salary": "$230k – $270k/yr",
-    "slug": "eng1637",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1637"
   },
   {
     "id": "b2055f5d-c9a9-44aa-b7e4-82c80ccc47b4",
@@ -1624,8 +1675,8 @@
     "workplaceType": "Remote",
     "department": "Solana Mobile",
     "active": true,
-    "slug": "pm957",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "pm957"
   },
   {
     "id": "8498676",
@@ -1638,8 +1689,8 @@
     "location": "Chicago, IL",
     "department": "6320 Commercial Legal",
     "active": true,
-    "slug": "cmp475",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp475"
   },
   {
     "id": "36bc605d-12d6-4cb7-a4a9-afd23644a701",
@@ -1653,8 +1704,8 @@
     "workplaceType": "Remote",
     "department": "R&D",
     "active": true,
-    "slug": "mkt370",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt370"
   },
   {
     "id": "acc30a56-5a4b-47d5-a2d1-7a5afdf8da97",
@@ -1668,8 +1719,8 @@
     "workplaceType": "Remote",
     "department": "Client Services",
     "active": true,
-    "slug": "aso864",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "aso864"
   },
   {
     "id": "f494255c-b47e-4e1c-ae12-9c5f1cd28b77",
@@ -1683,8 +1734,8 @@
     "workplaceType": null,
     "department": "Operations",
     "active": true,
-    "slug": "ops503",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops503"
   },
   {
     "id": "e7a0aca9-f542-4158-95f2-f09778d2db1a",
@@ -1698,8 +1749,8 @@
     "workplaceType": "Remote",
     "department": "Enterprise Security",
     "active": true,
-    "slug": "sec349",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec349"
   },
   {
     "id": "744000168580525",
@@ -1711,8 +1762,8 @@
     "location": "San Francisco, CA",
     "department": "Customer Success",
     "active": true,
-    "slug": "mgr630",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr630"
   },
   {
     "id": "744000168576033",
@@ -1724,8 +1775,8 @@
     "location": "Tysons Corner, VA",
     "department": "Engineering",
     "active": true,
-    "slug": "ops502",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops502"
   },
   {
     "id": "16.77C",
@@ -1753,8 +1804,8 @@
     "workplaceType": "Remote",
     "department": "Corporate Functions",
     "active": true,
-    "slug": "mgr629",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr629"
   },
   {
     "id": "844b46a8-a1c6-4b39-8a66-df395e1e88bb",
@@ -1768,8 +1819,8 @@
     "workplaceType": null,
     "department": "Corporate Functions",
     "active": true,
-    "slug": "mgr628",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr628"
   },
   {
     "id": "8509053",
@@ -1782,8 +1833,8 @@
     "location": "Remote - Brazil",
     "department": "Engineering - Frontend",
     "active": true,
-    "slug": "eng1636",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1636"
   },
   {
     "id": "gs-oracle-192017",
@@ -1820,8 +1871,8 @@
     "department": "Engineering",
     "active": true,
     "salary": "$218.0k – $256.5k/yr",
-    "slug": "rs39",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "rs39"
   },
   {
     "id": "8507347",
@@ -1835,8 +1886,8 @@
     "department": "Engineering",
     "active": true,
     "salary": "$253.9k – $298.7k/yr",
-    "slug": "eng1635",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1635"
   },
   {
     "id": "5073451101",
@@ -1849,8 +1900,8 @@
     "location": "United Arab Emirates",
     "department": "Compliance",
     "active": true,
-    "slug": "aso863",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "aso863"
   },
   {
     "id": "5082985101",
@@ -1863,8 +1914,8 @@
     "location": "Malaysia; Philippines",
     "department": "Ops - KYC",
     "active": true,
-    "slug": "an384",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "an384"
   },
   {
     "id": "8476915",
@@ -1878,8 +1929,8 @@
     "department": "Wonderfi Business Development",
     "active": true,
     "salary": "$64k – $75k/yr",
-    "slug": "sls888",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls888"
   },
   {
     "id": "5085937101",
@@ -1892,8 +1943,8 @@
     "location": "Vienna, Austria",
     "department": "Europe",
     "active": true,
-    "slug": "cdc2",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cdc2"
   },
   {
     "id": "88451b3a-b5aa-40f0-b16a-61fc54389541",
@@ -1907,8 +1958,8 @@
     "workplaceType": "Hybrid",
     "department": "Services",
     "active": true,
-    "slug": "css7",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "css7"
   },
   {
     "id": "5078031101",
@@ -1921,8 +1972,8 @@
     "location": "Singapore; United Arab Emirates; United Kingdom",
     "department": "Compliance MLO",
     "active": true,
-    "slug": "mlop",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mlop"
   },
   {
     "id": "6132132004",
@@ -1935,8 +1986,8 @@
     "location": "Remote - EMEA",
     "department": "Engineering",
     "active": true,
-    "slug": "eng1634",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1634"
   },
   {
     "id": "6290796004",
@@ -1949,8 +2000,8 @@
     "location": "Remote - Americas",
     "department": "Data",
     "active": true,
-    "slug": "eng1633",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1633"
   },
   {
     "id": "8241463003",
@@ -1963,8 +2014,8 @@
     "location": "Budapest, Hungary",
     "department": "Customer Service Operations",
     "active": true,
-    "slug": "acsg",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "acsg"
   },
   {
     "id": "8241519003",
@@ -1977,8 +2028,8 @@
     "location": "Budapest, Hungary",
     "department": "Customer Service Operations",
     "active": true,
-    "slug": "acsp",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "acsp"
   },
   {
     "id": "8241470003",
@@ -1991,8 +2042,8 @@
     "location": "Budapest, Hungary",
     "department": "Customer Service Operations",
     "active": true,
-    "slug": "acsd",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "acsd"
   },
   {
     "id": "8486944",
@@ -2005,8 +2056,8 @@
     "location": "Singapore",
     "department": "1153 Solutions Architecture (APAC)",
     "active": true,
-    "slug": "arc72",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "arc72"
   },
   {
     "id": "5082464101",
@@ -2019,8 +2070,8 @@
     "location": "Hong Kong",
     "department": "Content",
     "active": true,
-    "slug": "pm956",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "pm956"
   },
   {
     "id": "5518287008",
@@ -2028,12 +2079,12 @@
     "company": "Mesh",
     "link": "https://job-boards.greenhouse.io/mesh/jobs/5518287008",
     "date": "2026-12-22T06:18:47-05:00",
-    "dateVerified": true,
     "dateSource": "Greenhouse.first_published",
     "source": "Greenhouse: Mesh [mesh]",
     "location": "APAC - Remote",
     "department": "Engineering",
     "active": true,
+    "dateVerified": true,
     "slug": "eng1632"
   },
   {
@@ -2047,8 +2098,8 @@
     "location": "Brazil",
     "department": "Legal & Compliance",
     "active": true,
-    "slug": "cmp474",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp474"
   },
   {
     "id": "8485370",
@@ -2061,8 +2112,8 @@
     "location": "Remote (UK)",
     "department": "Customer Operations",
     "active": true,
-    "slug": "fcis2",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "fcis2"
   },
   {
     "id": "5086849101",
@@ -2075,8 +2126,8 @@
     "location": "Abu Dhabi, UAE",
     "department": "People",
     "active": true,
-    "slug": "ops501",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops501"
   },
   {
     "id": "gs-oracle-191620",
@@ -2135,8 +2186,8 @@
     "location": "Abu Dhabi, UAE; Dubai, UAE",
     "department": "Legal & Compliance",
     "active": true,
-    "slug": "cmp473",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp473"
   },
   {
     "id": "8996590002",
@@ -2149,8 +2200,8 @@
     "location": "London, England, United Kingdom",
     "department": "Finance",
     "active": true,
-    "slug": "ops500",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops500"
   },
   {
     "id": "5086691101",
@@ -2163,8 +2214,8 @@
     "location": "Remote (Australia; Hong Kong; Japan; Macau; Malaysia; New Zealand; Singapore; Taiwan; Thailand; United Arab Emirates)",
     "department": "Experimental Recruiting Projects",
     "active": true,
-    "slug": "aso862",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "aso862"
   },
   {
     "id": "8462861",
@@ -2177,8 +2228,8 @@
     "location": "Singapore",
     "department": "1195 Account Executives (APAC)",
     "active": true,
-    "slug": "sls887",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls887"
   },
   {
     "id": "5079934101",
@@ -2191,8 +2242,8 @@
     "location": "Hong Kong; Malaysia; Taiwan",
     "department": "Affiliate Relationship Management",
     "active": true,
-    "slug": "mgr627",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr627"
   },
   {
     "id": "744000168457989",
@@ -2204,8 +2255,8 @@
     "location": "Sydney, New South Wales, Australia",
     "department": "Consulting",
     "active": true,
-    "slug": "dps3",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "dps3"
   },
   {
     "id": "5086471101",
@@ -2218,8 +2269,8 @@
     "location": "Hong Kong; Malaysia; Singapore; Taiwan",
     "department": "Product Management",
     "active": true,
-    "slug": "pm955",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "pm955"
   },
   {
     "id": "8505825",
@@ -2232,8 +2283,8 @@
     "location": "Singapore",
     "department": "1153 Solutions Architecture (APAC)",
     "active": true,
-    "slug": "arc71",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "arc71"
   },
   {
     "id": "8505849",
@@ -2246,8 +2297,8 @@
     "location": "Shanghai",
     "department": "Operations",
     "active": true,
-    "slug": "weps",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "weps"
   },
   {
     "id": "4010768201",
@@ -2260,8 +2311,8 @@
     "location": "Singapore",
     "department": "Legal",
     "active": true,
-    "slug": "cmp472",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp472"
   },
   {
     "id": "5085936101",
@@ -2274,8 +2325,8 @@
     "location": "Vienna, Austria",
     "department": "Europe",
     "active": true,
-    "slug": "cmp471",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp471"
   },
   {
     "id": "ba6f1086-f44f-4647-8f68-849f50751e2f",
@@ -2289,8 +2340,8 @@
     "workplaceType": "OnSite",
     "department": "Legal & Compliance",
     "active": true,
-    "slug": "mgr626",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr626"
   },
   {
     "id": "8508296",
@@ -2304,8 +2355,8 @@
     "department": "Engineering - Security",
     "active": true,
     "salary": "$180.4k – $212.2k/yr",
-    "slug": "eng1631",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1631"
   },
   {
     "id": "7adb85de-dc27-44f5-a45b-496b4a95a292",
@@ -2353,6 +2404,38 @@
     "slug": "an383"
   },
   {
+    "id": "FDA69F7312",
+    "title": "Software Engineer, Runtime (JIT/VM)",
+    "company": "Anza",
+    "link": "https://apply.workable.com/j/FDA69F7312",
+    "date": "2026-12-22T00:00:00.000Z",
+    "source": "Workable: Anza [anza-xyz]",
+    "location": "Remote (New York, United States / Singapore / Zürich, Switzerland / San Francisco, United States)",
+    "isRemote": true,
+    "department": [
+      "Engineering"
+    ],
+    "active": true,
+    "dateVerified": true,
+    "slug": "eng1692"
+  },
+  {
+    "id": "D121323B18",
+    "title": "BD Lead - Tokenised Markets",
+    "company": "WalletConnect",
+    "link": "https://apply.workable.com/j/D121323B18",
+    "date": "2026-12-22T00:00:00.000Z",
+    "source": "Workable: WalletConnect [walletconnect]",
+    "location": "Remote (United Kingdom / Netherlands)",
+    "isRemote": true,
+    "department": [
+      "Go-to-Market"
+    ],
+    "active": true,
+    "dateVerified": true,
+    "slug": "sls919"
+  },
+  {
     "id": "8508235",
     "title": "Crypto Compliance Lead, Marketing Communications",
     "company": "Robinhood",
@@ -2364,8 +2447,8 @@
     "department": "[INACTIVE] Crypto Compliance",
     "active": true,
     "salary": "$140k – $165k/yr",
-    "slug": "mkt369",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt369"
   },
   {
     "id": "5512715008",
@@ -2379,8 +2462,8 @@
     "department": "20201 Business - Marketing - Square Demand Generation",
     "active": true,
     "salary": "$239.6k – $359.4k/yr",
-    "slug": "mkt368",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt368"
   },
   {
     "id": "74771410-ec66-4236-9919-3d7308519a9b",
@@ -2394,8 +2477,8 @@
     "workplaceType": "Hybrid",
     "department": "Finance",
     "active": true,
-    "slug": "pm954",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "pm954"
   },
   {
     "id": "8495265",
@@ -2409,8 +2492,8 @@
     "department": "Customer Care",
     "active": true,
     "salary": "$110.5k – $130k/yr",
-    "slug": "mgr625",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr625"
   },
   {
     "id": "8382041",
@@ -2424,8 +2507,8 @@
     "department": "Customer Care",
     "active": true,
     "salary": "$50 – $59/hr",
-    "slug": "sls886",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls886"
   },
   {
     "id": "4bc7db79-7e58-4ece-86d8-062d2a790521",
@@ -2439,8 +2522,8 @@
     "workplaceType": "Remote",
     "department": "R&D",
     "active": true,
-    "slug": "cmp470",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp470"
   },
   {
     "id": "94feae89-04e1-47df-850d-2529427e017f",
@@ -2454,8 +2537,8 @@
     "workplaceType": "Remote",
     "department": "Marketing",
     "active": true,
-    "slug": "mkt367",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt367"
   },
   {
     "id": "f1c78f81-b125-4c76-bc53-6ee828806d2f",
@@ -2469,8 +2552,8 @@
     "workplaceType": "Remote",
     "department": "Marketing",
     "active": true,
-    "slug": "mkt361",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt361"
   },
   {
     "id": "5457339008",
@@ -2483,8 +2566,8 @@
     "location": "Miami, FL",
     "department": "Finance",
     "active": true,
-    "slug": "sls885",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls885"
   },
   {
     "id": "8498670",
@@ -2497,8 +2580,8 @@
     "location": "Chicago",
     "department": "1640 Product Sales - Payments",
     "active": true,
-    "slug": "pm953",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "pm953"
   },
   {
     "id": "bdbaa819-db6e-46d7-9aab-cb2c824dacb5",
@@ -2540,8 +2623,8 @@
     "location": "Remote job",
     "department": "Expansion",
     "active": true,
-    "slug": "mgr624",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr624"
   },
   {
     "id": "gs-oracle-165569",
@@ -2576,8 +2659,8 @@
     "location": "Tysons Corner, VA",
     "department": "Customer Success",
     "active": true,
-    "slug": "dcs3",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "dcs3"
   },
   {
     "id": "8968597002",
@@ -2591,8 +2674,8 @@
     "department": "Legal",
     "active": true,
     "salary": "$75k – $115k/yr",
-    "slug": "cmp469",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp469"
   },
   {
     "id": "8474043",
@@ -2605,8 +2688,8 @@
     "location": "Mexico City",
     "department": "6514 People Operations SDC",
     "active": true,
-    "slug": "rec83",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "rec83"
   },
   {
     "id": "8464636",
@@ -2620,8 +2703,8 @@
     "department": "Corporate Strategy",
     "active": true,
     "salary": "$154k – $181k/yr",
-    "slug": "eng1628",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1628"
   },
   {
     "id": "8502577",
@@ -2635,8 +2718,8 @@
     "department": "Brokerage Engineering",
     "active": true,
     "salary": "$187k – $220k/yr",
-    "slug": "dsb",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "dsb"
   },
   {
     "id": "2e5a40a3-17f8-4c78-8a40-ad7fa2728e8a",
@@ -2666,8 +2749,8 @@
     "workplaceType": "Remote",
     "department": "Commercial & Marketing",
     "active": true,
-    "slug": "epe",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "epe"
   },
   {
     "id": "5086361101",
@@ -2695,8 +2778,8 @@
     "workplaceType": "Remote",
     "department": "Operations",
     "active": true,
-    "slug": "wace",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "wace"
   },
   {
     "id": "5e349498-4914-47ca-83f8-2a868c05e7a5",
@@ -2710,8 +2793,8 @@
     "workplaceType": "Remote",
     "department": "Operations",
     "active": true,
-    "slug": "acet",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "acet"
   },
   {
     "id": "744000168293369",
@@ -2723,8 +2806,8 @@
     "location": "Tysons Corner, VA",
     "department": "Sales",
     "active": true,
-    "slug": "sls884",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls884"
   },
   {
     "id": "8506828",
@@ -2738,8 +2821,8 @@
     "department": "Brokerage Design",
     "active": true,
     "salary": "$221k – $260k/yr",
-    "slug": "mgr623",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr623"
   },
   {
     "id": "681dd2c2-23d7-4bec-abb9-7db65f7b3680",
@@ -2753,8 +2836,8 @@
     "workplaceType": "Hybrid",
     "department": "Customer Office",
     "active": true,
-    "slug": "mgr622",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr622"
   },
   {
     "id": "gs-oracle-191617",
@@ -2813,8 +2896,8 @@
     "location": "Miami, FL",
     "department": "Engineering, Procurement, and Construction",
     "active": true,
-    "slug": "ops499",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops499"
   },
   {
     "id": "672336b7-6e48-4c15-8b68-42d3355c0b60",
@@ -2828,8 +2911,8 @@
     "workplaceType": "Hybrid",
     "department": "Legal & Compliance",
     "active": true,
-    "slug": "cmp467",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp467"
   },
   {
     "id": "6302992004",
@@ -2843,8 +2926,8 @@
     "department": "IT, Infrastructure, Security ",
     "active": true,
     "salary": "$100k/yr",
-    "slug": "sec348",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec348"
   },
   {
     "id": "5040704101",
@@ -2857,8 +2940,8 @@
     "location": "London",
     "department": "Banking",
     "active": true,
-    "slug": "be216",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "be216"
   },
   {
     "id": "8237185003",
@@ -2872,8 +2955,8 @@
     "department": "CRB Securities",
     "active": true,
     "salary": "$275k – $315k/yr",
-    "slug": "dcb2",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "dcb2"
   },
   {
     "id": "5085938101",
@@ -2886,8 +2969,8 @@
     "location": "Vienna, Austria",
     "department": "Europe",
     "active": true,
-    "slug": "cmp466",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp466"
   },
   {
     "id": "8502459",
@@ -2901,8 +2984,8 @@
     "department": "Program Management",
     "active": true,
     "salary": "$130.9k – $154k/yr",
-    "slug": "mkt200",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt200"
   },
   {
     "id": "8318745",
@@ -2915,8 +2998,8 @@
     "location": "Dublin",
     "department": "8125 Core Compute",
     "active": true,
-    "slug": "be215",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "be215"
   },
   {
     "id": "8488438",
@@ -2929,8 +3012,8 @@
     "location": "Madrid",
     "department": "1152 Solutions Architecture (EMEA)",
     "active": true,
-    "slug": "arc70",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "arc70"
   },
   {
     "id": "6302363004",
@@ -2943,8 +3026,8 @@
     "location": "Remote - Americas",
     "department": "Brokerage",
     "active": true,
-    "slug": "cmp465",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp465"
   },
   {
     "id": "387e4c6d-1697-4073-a18d-929dee252505",
@@ -2958,8 +3041,8 @@
     "workplaceType": "Hybrid",
     "department": "Corporate Functions",
     "active": true,
-    "slug": "cmp464",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp464"
   },
   {
     "id": "f238e6a2-7990-4e59-914a-520237d73a06",
@@ -2973,8 +3056,8 @@
     "workplaceType": "OnSite",
     "department": "R&D",
     "active": true,
-    "slug": "eng1627",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1627"
   },
   {
     "id": "8506123",
@@ -3001,8 +3084,8 @@
     "location": "San Francisco, NYC",
     "department": "5813 Product Experience Operations S&O",
     "active": true,
-    "slug": "ops498",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops498"
   },
   {
     "id": "f0dd2ad8-78ee-4b2e-976f-d4bef7242879",
@@ -3016,8 +3099,8 @@
     "workplaceType": "OnSite",
     "department": "R&D",
     "active": true,
-    "slug": "do29",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "do29"
   },
   {
     "id": "5078042101",
@@ -3030,8 +3113,8 @@
     "location": "Singapore; United Arab Emirates; United Kingdom",
     "department": "Compliance",
     "active": true,
-    "slug": "abca",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "abca"
   },
   {
     "id": "5085730101",
@@ -3044,8 +3127,8 @@
     "location": "Madrid",
     "department": "Legal",
     "active": true,
-    "slug": "cmp463",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp463"
   },
   {
     "id": "5072090101",
@@ -3058,8 +3141,8 @@
     "location": "Madrid",
     "department": "Legal",
     "active": true,
-    "slug": "cmp462",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp462"
   },
   {
     "id": "5080168101",
@@ -3719,18 +3802,6 @@
     "slug": "cmp433"
   },
   {
-    "id": "JR101253",
-    "title": "Senior Talent Acquisition Partner (6 Month Fixed Term)",
-    "company": "Circle",
-    "link": "https://circle.wd1.myworkdayjobs.com/Circle/job/Bangalore---remote-first-in-India/Senior-Talent-Acquisition-Partner--6-Month-Fixed-Term-_JR101253-1",
-    "date": "2026-12-19",
-    "source": "Workday: Circle [circle/Circle]",
-    "location": "Bangalore - remote first in India",
-    "active": true,
-    "slug": "rec81",
-    "dateVerified": true
-  },
-  {
     "id": "4586a156-99a0-42cc-8bd4-a63a1ddb048c",
     "title": "Customer Experience Associate with English (Day Shift), Bulgaria",
     "company": "Crypto.com",
@@ -3774,6 +3845,18 @@
     "department": "Compliance",
     "active": true,
     "slug": "mgr570"
+  },
+  {
+    "id": "/job/Bangalore---remote-first-in-India/Senior-Talent-Acquisition-Partner--6-Month-Fixed-Term-_JR101253-1",
+    "title": "Senior Talent Acquisition Partner (6 Month Fixed Term)",
+    "company": "Circle",
+    "link": "https://circle.wd1.myworkdayjobs.com/Circle/job/Bangalore---remote-first-in-India/Senior-Talent-Acquisition-Partner--6-Month-Fixed-Term-_JR101253-1",
+    "date": "2026-12-19",
+    "source": "Workday: Circle [circle/Circle]",
+    "location": "Bangalore - remote first in India",
+    "active": true,
+    "dateVerified": true,
+    "slug": "rec81"
   },
   {
     "id": "5516018008",
@@ -3994,8 +4077,8 @@
     "workplaceType": "Hybrid",
     "department": "Legal & Compliance",
     "active": true,
-    "slug": "cmp461",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp461"
   },
   {
     "id": "8993326002",
@@ -4123,8 +4206,8 @@
     "workplaceType": null,
     "department": "Growth/ Marketing",
     "active": true,
-    "slug": "sup11",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sup11"
   },
   {
     "id": "ee805999-124c-402c-a826-a87bb3c2c980",
@@ -4335,8 +4418,8 @@
     "workplaceType": "OnSite",
     "department": "All Departments",
     "active": true,
-    "slug": "eng1626",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1626"
   },
   {
     "id": "abe0d49c-03e8-4b99-99d2-850561849187",
@@ -4522,8 +4605,8 @@
     "workplaceType": "Hybrid",
     "department": "Growth",
     "active": true,
-    "slug": "mkt190",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt190"
   },
   {
     "id": "8987162002",
@@ -4637,8 +4720,8 @@
     "workplaceType": "Remote",
     "department": "Technology",
     "active": true,
-    "slug": "qa146",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "qa146"
   },
   {
     "id": "16d61b15-6b21-4382-bf24-28bf626d56df",
@@ -4652,8 +4735,8 @@
     "workplaceType": "Hybrid",
     "department": "Finance",
     "active": true,
-    "slug": "tr154",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "tr154"
   },
   {
     "id": "5084233101",
@@ -4681,8 +4764,8 @@
     "workplaceType": "Remote",
     "department": "Technology",
     "active": true,
-    "slug": "eng1625",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1625"
   },
   {
     "id": "8498522",
@@ -5263,13 +5346,13 @@
     "company": "Mesh",
     "link": "https://job-boards.greenhouse.io/mesh/jobs/5513097008",
     "date": "2026-12-17T16:38:16-05:00",
-    "dateVerified": true,
     "dateSource": "Greenhouse.first_published",
     "source": "Greenhouse: Mesh [mesh]",
     "location": "New York, NY, San Francisco, CA",
     "department": "Legal",
     "active": true,
     "salary": "$200k – $225k/yr",
+    "dateVerified": true,
     "slug": "cmp426"
   },
   {
@@ -5619,8 +5702,8 @@
     "workplaceType": "Hybrid",
     "department": "Engineering",
     "active": true,
-    "slug": "ia19",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ia19"
   },
   {
     "id": "8333782",
@@ -6346,22 +6429,6 @@
     "slug": "eng1344"
   },
   {
-    "id": "6046025298",
-    "title": "Senior Cloud & DevOps Engineer",
-    "company": "Crypto Finance",
-    "link": "https://apply.workable.com/j/6046025298",
-    "date": "2026-12-17T00:00:00.000Z",
-    "source": "Workable: Crypto Finance [crypto-finance]",
-    "location": "Zürich, Switzerland",
-    "isRemote": false,
-    "department": [
-      "Crypto Finance AG"
-    ],
-    "active": true,
-    "dateVerified": true,
-    "slug": "do34"
-  },
-  {
     "id": "48c6cabf-8e58-4226-a89b-38176f61d7e5",
     "title": "DevOps Engineer (Security)",
     "company": "Crypto.com",
@@ -6451,6 +6518,19 @@
     "department": "Brokerage Operations",
     "active": true,
     "slug": "tou"
+  },
+  {
+    "id": "6046025298",
+    "title": "Senior Cloud & DevOps Engineer",
+    "company": "Crypto Finance",
+    "link": "https://apply.workable.com/j/6046025298",
+    "date": "2026-12-17T00:00:00.000Z",
+    "source": "Workable: Crypto Finance [crypto-finance]",
+    "location": "Zürich, Switzerland",
+    "department": "Crypto Finance AG",
+    "active": true,
+    "dateVerified": true,
+    "slug": "do34"
   },
   {
     "id": "581df0da468b",
@@ -6715,8 +6795,8 @@
     "workplaceType": "Hybrid",
     "department": "Legal & Compliance",
     "active": true,
-    "slug": "sec344",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec344"
   },
   {
     "id": "9a9bc04b-2a86-436f-8055-e510ef25df64",
@@ -6730,8 +6810,8 @@
     "workplaceType": "Hybrid",
     "department": "Legal & Compliance",
     "active": true,
-    "slug": "cmp460",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp460"
   },
   {
     "id": "5e0ccb9d-352e-42b8-88ab-569b1d6871c1",
@@ -7236,8 +7316,8 @@
     "location": "Remote job",
     "department": "Expansion",
     "active": true,
-    "slug": "mgr621",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr621"
   },
   {
     "id": "4b7e4d57-50e3-4bd6-9ccf-66edc5962eca",
@@ -7377,8 +7457,8 @@
     "workplaceType": "Hybrid",
     "department": "Engineering",
     "active": true,
-    "slug": "sec301",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec301"
   },
   {
     "id": "5080353101",
@@ -7595,44 +7675,6 @@
     "slug": "msms2"
   },
   {
-    "id": "JR101221",
-    "title": "Principal Product Manager",
-    "company": "Circle",
-    "link": "https://circle.wd1.myworkdayjobs.com/Circle/job/San-Francisco---remote-first-in-US/Principal-Product-Manager_JR101221",
-    "date": "2026-12-16",
-    "source": "Workday: Circle [circle/Circle]",
-    "location": "San Francisco - remote first in US",
-    "active": true,
-    "slug": "pm891",
-    "dateVerified": true
-  },
-  {
-    "id": "9EBFE726F1",
-    "title": "Affiliate/CPA Partnerships Manager",
-    "company": "GoMining",
-    "link": "https://apply.workable.com/j/9EBFE726F1",
-    "date": "2026-12-16T00:00:00.000Z",
-    "source": "Workable: GoMining [gomining]",
-    "location": "Poland",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mgr532"
-  },
-  {
-    "id": "E85BE94B04",
-    "title": "Senior Accounting & Finance Associate",
-    "company": "The Tie",
-    "link": "https://apply.workable.com/j/E85BE94B04",
-    "date": "2026-12-16",
-    "source": "Workable: The Tie [thetie]",
-    "location": "New York, NY",
-    "department": "Finance",
-    "active": true,
-    "dateVerified": true,
-    "slug": "sls769"
-  },
-  {
     "id": "f2d6c07a-d6dc-4537-b40e-8c3666c7864c",
     "title": "Application Support Engineer (Weekend Coverage)",
     "company": "Crypto.com",
@@ -7677,6 +7719,44 @@
     "department": "Card Schemes",
     "active": true,
     "slug": "an311"
+  },
+  {
+    "id": "9EBFE726F1",
+    "title": "Affiliate/CPA Partnerships Manager",
+    "company": "GoMining",
+    "link": "https://apply.workable.com/j/9EBFE726F1",
+    "date": "2026-12-16T00:00:00.000Z",
+    "source": "Workable: GoMining [gomining]",
+    "location": "Kazakhstan",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mgr532"
+  },
+  {
+    "id": "E85BE94B04",
+    "title": "Senior Accounting & Finance Associate",
+    "company": "The Tie",
+    "link": "https://apply.workable.com/j/E85BE94B04",
+    "date": "2026-12-16",
+    "source": "Workable: The Tie [thetie]",
+    "location": "New York, NY",
+    "department": "Finance",
+    "active": true,
+    "dateVerified": true,
+    "slug": "sls769"
+  },
+  {
+    "id": "/job/San-Francisco---remote-first-in-US/Principal-Product-Manager_JR101221",
+    "title": "Principal Product Manager",
+    "company": "Circle",
+    "link": "https://circle.wd1.myworkdayjobs.com/Circle/job/San-Francisco---remote-first-in-US/Principal-Product-Manager_JR101221",
+    "date": "2026-12-16",
+    "source": "Workday: Circle [circle/Circle]",
+    "location": "San Francisco - remote first in US",
+    "active": true,
+    "dateVerified": true,
+    "slug": "pm891"
   },
   {
     "id": "df580e10969f",
@@ -9166,8 +9246,8 @@
     "department": "[INACTIVE] Talent Acquisition",
     "active": true,
     "salary": "$289.2k – $332.6k/yr",
-    "slug": "eng1623",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1623"
   },
   {
     "id": "8477964",
@@ -9218,13 +9298,13 @@
     "company": "Mesh",
     "link": "https://job-boards.greenhouse.io/mesh/jobs/5509946008",
     "date": "2026-12-14T14:59:45-05:00",
-    "dateVerified": true,
     "dateSource": "Greenhouse.first_published",
     "source": "Greenhouse: Mesh [mesh]",
     "location": "New York",
     "department": "IT/Security",
     "active": true,
     "salary": "$150k – $180k/yr",
+    "dateVerified": true,
     "slug": "infra119"
   },
   {
@@ -9731,8 +9811,8 @@
     "workplaceType": "Hybrid",
     "department": "Security",
     "active": true,
-    "slug": "sec237",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec237"
   },
   {
     "id": "8980298002",
@@ -10004,8 +10084,8 @@
     "location": "Bangalore, Karnataka, India",
     "department": "Infrastructure",
     "active": true,
-    "slug": "eng1622",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1622"
   },
   {
     "id": "5077757101",
@@ -11254,18 +11334,6 @@
     "slug": "pm733"
   },
   {
-    "id": "JR101242",
-    "title": "Senior Manager, Partner Management, Liquidity Partnerships",
-    "company": "Circle",
-    "link": "https://circle.wd1.myworkdayjobs.com/Circle/job/New-York-City---remote-first-in-US/Senior-Manager--Partner-Management--Liquidity-Partnerships_JR101242",
-    "date": "2026-12-11",
-    "source": "Workday: Circle [circle/Circle]",
-    "location": "New York City - remote first in US",
-    "active": true,
-    "slug": "mgr584",
-    "dateVerified": true
-  },
-  {
     "id": "JR2001351",
     "title": "Director, Product Management, Custody as a Service",
     "company": "Bullish",
@@ -11276,19 +11344,6 @@
     "active": true,
     "slug": "pm895",
     "dateVerified": true
-  },
-  {
-    "id": "C050313C20",
-    "title": "Senior QA Engineer II",
-    "company": "Ajaib Crypto",
-    "link": "https://apply.workable.com/j/C050313C20",
-    "date": "2026-12-11",
-    "source": "Workable: Ajaib Crypto [ajaib]",
-    "location": "Bangkok, Thailand",
-    "department": "Engineering",
-    "active": true,
-    "dateVerified": true,
-    "slug": "qa127"
   },
   {
     "id": "53378888-998f-4e23-9971-ac68a3a78c3e",
@@ -11368,6 +11423,31 @@
     "slug": "fstc"
   },
   {
+    "id": "C050313C20",
+    "title": "Senior QA Engineer II",
+    "company": "Ajaib Crypto",
+    "link": "https://apply.workable.com/j/C050313C20",
+    "date": "2026-12-11",
+    "source": "Workable: Ajaib Crypto [ajaib]",
+    "location": "Bangkok, Thailand",
+    "department": "Engineering",
+    "active": true,
+    "dateVerified": true,
+    "slug": "qa127"
+  },
+  {
+    "id": "/job/New-York-City---remote-first-in-US/Senior-Manager--Partner-Management--Liquidity-Partnerships_JR101242",
+    "title": "Senior Manager, Partner Management, Liquidity Partnerships",
+    "company": "Circle",
+    "link": "https://circle.wd1.myworkdayjobs.com/Circle/job/New-York-City---remote-first-in-US/Senior-Manager--Partner-Management--Liquidity-Partnerships_JR101242",
+    "date": "2026-12-11",
+    "source": "Workday: Circle [circle/Circle]",
+    "location": "New York City - remote first in US",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mgr584"
+  },
+  {
     "id": "81a36617ae1c",
     "title": "Portfolio Analyst",
     "company": "Alliance DAO",
@@ -11398,8 +11478,8 @@
     "source": "Workday: Core Scientific [corescientificcareers]",
     "location": "Pecos, TX",
     "active": true,
-    "slug": "ops497",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ops497"
   },
   {
     "id": "JR1111",
@@ -11856,13 +11936,13 @@
     "company": "Mesh",
     "link": "https://job-boards.greenhouse.io/mesh/jobs/5455668008",
     "date": "2026-12-10T12:04:06-05:00",
-    "dateVerified": true,
     "dateSource": "Greenhouse.first_published",
     "source": "Greenhouse: Mesh [mesh]",
     "location": "New York, NY",
     "department": "Product",
     "active": true,
     "salary": "$230k – $275k/yr",
+    "dateVerified": true,
     "slug": "pm643"
   },
   {
@@ -11943,13 +12023,13 @@
     "company": "Mesh",
     "link": "https://job-boards.greenhouse.io/mesh/jobs/5502150008",
     "date": "2026-12-10T09:37:21-05:00",
-    "dateVerified": true,
     "dateSource": "Greenhouse.first_published",
     "source": "Greenhouse: Mesh [mesh]",
     "location": "New York",
     "department": "Sales",
     "active": true,
     "salary": "$175k – $200k/yr",
+    "dateVerified": true,
     "slug": "pm647"
   },
   {
@@ -12500,32 +12580,6 @@
     "dateVerified": true
   },
   {
-    "id": "4BB209ACA0",
-    "title": "Sr. Data Scientist",
-    "company": "Ajaib Crypto",
-    "link": "https://apply.workable.com/j/4BB209ACA0",
-    "date": "2026-12-10",
-    "source": "Workable: Ajaib Crypto [ajaib]",
-    "location": "Manila, Philippines",
-    "department": "Data",
-    "active": true,
-    "dateVerified": true,
-    "slug": "ds35"
-  },
-  {
-    "id": "13B3511650",
-    "title": "Paralegal",
-    "company": "RockawayX",
-    "link": "https://apply.workable.com/j/13B3511650",
-    "date": "2026-12-10",
-    "source": "Workable: RockawayX [rockawayx]",
-    "location": "Prague, Czechia",
-    "department": "Operations",
-    "active": true,
-    "slug": "cmp456",
-    "dateVerified": true
-  },
-  {
     "id": "4fdca60b-f00b-4ba3-b940-789dfb4cd68c",
     "title": "Solutions Engineer",
     "company": "MoonPay",
@@ -12554,6 +12608,32 @@
     "department": "Engineering",
     "active": true,
     "slug": "tr177"
+  },
+  {
+    "id": "4BB209ACA0",
+    "title": "Sr. Data Scientist",
+    "company": "Ajaib Crypto",
+    "link": "https://apply.workable.com/j/4BB209ACA0",
+    "date": "2026-12-10",
+    "source": "Workable: Ajaib Crypto [ajaib]",
+    "location": "Manila, Philippines",
+    "department": "Data",
+    "active": true,
+    "dateVerified": true,
+    "slug": "ds35"
+  },
+  {
+    "id": "13B3511650",
+    "title": "Paralegal",
+    "company": "RockawayX",
+    "link": "https://apply.workable.com/j/13B3511650",
+    "date": "2026-12-10",
+    "source": "Workable: RockawayX [rockawayx]",
+    "location": "Prague, Czechia",
+    "department": "Operations",
+    "active": true,
+    "dateVerified": true,
+    "slug": "cmp456"
   },
   {
     "id": "8443759",
@@ -13396,8 +13476,8 @@
     "location": "Remote (UK)",
     "department": "Customer Operations",
     "active": true,
-    "slug": "cpf",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cpf"
   },
   {
     "id": "5059025101",
@@ -16902,19 +16982,6 @@
     "dateVerified": true
   },
   {
-    "id": "08309952B0",
-    "title": "Tax Manager",
-    "company": "Ajaib Crypto",
-    "link": "https://apply.workable.com/j/08309952B0",
-    "date": "2026-12-09",
-    "source": "Workable: Ajaib Crypto [ajaib]",
-    "location": "Jakarta, Indonesia",
-    "department": "Finance",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mgr350"
-  },
-  {
     "id": "e292fa7e-4727-4aa6-8681-f051e8364500",
     "title": "Full Stack Engineer (L2)",
     "company": "CoinGecko",
@@ -16942,6 +17009,19 @@
     "department": "People",
     "active": true,
     "slug": "an306"
+  },
+  {
+    "id": "08309952B0",
+    "title": "Tax Manager",
+    "company": "Ajaib Crypto",
+    "link": "https://apply.workable.com/j/08309952B0",
+    "date": "2026-12-09",
+    "source": "Workable: Ajaib Crypto [ajaib]",
+    "location": "Jakarta, Indonesia",
+    "department": "Finance",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mgr350"
   },
   {
     "id": "98a9b4da265d",
@@ -18064,8 +18144,8 @@
     "workplaceType": "OnSite",
     "department": "All Departments",
     "active": true,
-    "slug": "sls880",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls880"
   },
   {
     "id": "5059719101",
@@ -18338,8 +18418,8 @@
     "source": "Workday: Core Scientific [corescientificcareers]",
     "location": "Austin, TX (HPC)",
     "active": true,
-    "slug": "sec236",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec236"
   },
   {
     "id": "71ffed54-bfc8-4e8b-9d29-b73d6a1767cc",
@@ -18789,8 +18869,8 @@
     "workplaceType": "Hybrid",
     "department": "Legal & Compliance",
     "active": true,
-    "slug": "cmp455",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cmp455"
   },
   {
     "id": "8438014",
@@ -19399,19 +19479,6 @@
     "dateVerified": true
   },
   {
-    "id": "C2B5F3B544",
-    "title": "Finance Manager (Accounting Documentation)",
-    "company": "GoMining",
-    "link": "https://apply.workable.com/j/C2B5F3B544",
-    "date": "2026-12-07",
-    "source": "Workable: GoMining [gomining]",
-    "location": "Georgia",
-    "department": "Finance",
-    "active": true,
-    "dateVerified": true,
-    "slug": "sls442"
-  },
-  {
     "id": "7f605f49-2e0c-452d-8ab5-ab4086376784",
     "title": "Assistant Manager, Financial and Management Reporting",
     "company": "Crypto.com",
@@ -19532,6 +19599,19 @@
     "slug": "sls582"
   },
   {
+    "id": "C2B5F3B544",
+    "title": "Finance Manager (Accounting Documentation)",
+    "company": "GoMining",
+    "link": "https://apply.workable.com/j/C2B5F3B544",
+    "date": "2026-12-07",
+    "source": "Workable: GoMining [gomining]",
+    "location": "Serbia",
+    "department": "Finance",
+    "active": true,
+    "dateVerified": true,
+    "slug": "sls442"
+  },
+  {
     "id": "JR1162",
     "title": "Recruiter",
     "company": "Core Scientific",
@@ -19540,8 +19620,8 @@
     "source": "Workday: Core Scientific [corescientificcareers]",
     "location": "Austin, TX (HQ)",
     "active": true,
-    "slug": "rec52",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "rec52"
   },
   {
     "id": "5041201101",
@@ -19643,32 +19723,6 @@
     "slug": "pm370"
   },
   {
-    "id": "D17F44EF2C",
-    "title": "Senior Technical Talent Acquisition",
-    "company": "Ajaib Crypto",
-    "link": "https://apply.workable.com/j/D17F44EF2C",
-    "date": "2026-12-05",
-    "source": "Workable: Ajaib Crypto [ajaib]",
-    "location": "Jakarta, Indonesia",
-    "department": "People",
-    "active": true,
-    "dateVerified": true,
-    "slug": "rec94"
-  },
-  {
-    "id": "E2902D7DB7",
-    "title": "Talent Acquisition",
-    "company": "Ajaib Crypto",
-    "link": "https://apply.workable.com/j/E2902D7DB7",
-    "date": "2026-12-05",
-    "source": "Workable: Ajaib Crypto [ajaib]",
-    "location": "Jakarta, Indonesia",
-    "department": "People",
-    "active": true,
-    "dateVerified": true,
-    "slug": "rec95"
-  },
-  {
     "id": "16f84f8c-512f-4632-bc44-a9484fff7a33",
     "title": "Account Executive, Banks & FIS (LATAM)",
     "company": "Chainlink Labs",
@@ -19683,6 +19737,19 @@
     "slug": "sls419"
   },
   {
+    "id": "D17F44EF2C",
+    "title": "Senior Technical Talent Acquisition",
+    "company": "Ajaib Crypto",
+    "link": "https://apply.workable.com/j/D17F44EF2C",
+    "date": "2026-12-05",
+    "source": "Workable: Ajaib Crypto [ajaib]",
+    "location": "Jakarta, Indonesia",
+    "department": "People",
+    "active": true,
+    "dateVerified": true,
+    "slug": "rec94"
+  },
+  {
     "id": "3626fb30-4970-45b8-8f83-3cba861edca1",
     "title": "Monitoring & Testing Officer",
     "company": "ARQ",
@@ -19694,8 +19761,8 @@
     "workplaceType": "Hybrid",
     "department": "Legal & Compliance",
     "active": true,
-    "slug": "qa145",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "qa145"
   },
   {
     "id": "8223710003",
@@ -19939,13 +20006,13 @@
     "company": "Mesh",
     "link": "https://job-boards.greenhouse.io/mesh/jobs/5503003008",
     "date": "2026-12-04T15:58:47-05:00",
-    "dateVerified": true,
     "dateSource": "Greenhouse.first_published",
     "source": "Greenhouse: Mesh [mesh]",
     "location": "New York, NY, Miami, FL",
     "department": "Sales",
     "active": true,
     "salary": "$90k – $120k/yr",
+    "dateVerified": true,
     "slug": "gc5"
   },
   {
@@ -20195,13 +20262,13 @@
     "company": "Mesh",
     "link": "https://job-boards.greenhouse.io/mesh/jobs/5502039008",
     "date": "2026-12-04T09:42:22-05:00",
-    "dateVerified": true,
     "dateSource": "Greenhouse.first_published",
     "source": "Greenhouse: Mesh [mesh]",
     "location": "New York",
     "department": "Sales",
     "active": true,
     "salary": "$170k – $200k/yr",
+    "dateVerified": true,
     "slug": "pm646"
   },
   {
@@ -20520,18 +20587,6 @@
     "dateVerified": true
   },
   {
-    "id": "/job/San-Francisco---remote-first-in-US/Director--Web-and-Digital-Experiences_JR101236",
-    "title": "Director, Web and Digital Experiences",
-    "company": "Circle",
-    "link": "https://circle.wd1.myworkdayjobs.com/Circle/job/San-Francisco---remote-first-in-US/Director--Web-and-Digital-Experiences_JR101236",
-    "date": "2026-12-04",
-    "source": "Workday: Circle [circle/Circle]",
-    "location": "25 Locations",
-    "active": true,
-    "dateVerified": true,
-    "slug": "dwde"
-  },
-  {
     "id": "5952f310-9f0b-4fe4-9bc4-8ec81977226e",
     "title": "Growth Lead D2C - Acquisition & Lifecycle",
     "company": "Airtm",
@@ -20545,6 +20600,18 @@
     "department": "Growth & Marketing Team",
     "active": true,
     "slug": "mkt207"
+  },
+  {
+    "id": "/job/San-Francisco---remote-first-in-US/Director--Web-and-Digital-Experiences_JR101236",
+    "title": "Director, Web and Digital Experiences",
+    "company": "Circle",
+    "link": "https://circle.wd1.myworkdayjobs.com/Circle/job/San-Francisco---remote-first-in-US/Director--Web-and-Digital-Experiences_JR101236",
+    "date": "2026-12-04",
+    "source": "Workday: Circle [circle/Circle]",
+    "location": "25 Locations",
+    "active": true,
+    "dateVerified": true,
+    "slug": "dwde"
   },
   {
     "id": "9eea230f-bba2-4bda-b03a-a15c3fb567a6",
@@ -20693,8 +20760,8 @@
     "workplaceType": null,
     "department": "Engineering",
     "active": true,
-    "slug": "sec201",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec201"
   },
   {
     "id": "eb119161-9cfe-4db0-ad70-d76c834efca6",
@@ -21844,13 +21911,13 @@
     "company": "Mesh",
     "link": "https://job-boards.greenhouse.io/mesh/jobs/5499582008",
     "date": "2026-12-02T16:28:36-05:00",
-    "dateVerified": true,
     "dateSource": "Greenhouse.first_published",
     "source": "Greenhouse: Mesh [mesh]",
     "location": "New York City, NY, San Francisco, CA, Miami, FL",
     "department": "Sales",
     "active": true,
     "salary": "$250k – $300k/yr",
+    "dateVerified": true,
     "slug": "sls674"
   },
   {
@@ -22261,12 +22328,12 @@
     "company": "Mesh",
     "link": "https://job-boards.greenhouse.io/mesh/jobs/5498744008",
     "date": "2026-12-02T06:57:17-05:00",
-    "dateVerified": true,
     "dateSource": "Greenhouse.first_published",
     "source": "Greenhouse: Mesh [mesh]",
     "location": "San Francisco, CA, New York, NY",
     "department": "Engineering",
     "active": true,
+    "dateVerified": true,
     "slug": "be99"
   },
   {
@@ -22275,12 +22342,12 @@
     "company": "Mesh",
     "link": "https://job-boards.greenhouse.io/mesh/jobs/5498736008",
     "date": "2026-12-02T06:31:10-05:00",
-    "dateVerified": true,
     "dateSource": "Greenhouse.first_published",
     "source": "Greenhouse: Mesh [mesh]",
     "location": "San Francisco, CA, New York, NY",
     "department": "Engineering",
     "active": true,
+    "dateVerified": true,
     "slug": "be98"
   },
   {
@@ -22295,8 +22362,8 @@
     "workplaceType": "Hybrid",
     "department": "All Departments",
     "active": true,
-    "slug": "arc55",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "arc55"
   },
   {
     "id": "5054560101",
@@ -22473,253 +22540,6 @@
     "slug": "ces2"
   },
   {
-    "id": "36A6CB39A8",
-    "title": "Affiliate Manager (Remote) CAC",
-    "company": "GoMining",
-    "link": "https://apply.workable.com/j/36A6CB39A8",
-    "date": "2026-12-02",
-    "source": "Workable: GoMining [gomining]",
-    "location": "Remote (Kyrgyzstan)",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mgr222"
-  },
-  {
-    "id": "88ED499BD0",
-    "title": "Affiliate Manager (Remote) Asia",
-    "company": "GoMining",
-    "link": "https://apply.workable.com/j/88ED499BD0",
-    "date": "2026-12-02",
-    "source": "Workable: GoMining [gomining]",
-    "location": "Remote (Philippines)",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mgr224"
-  },
-  {
-    "id": "E6A4BA8CED",
-    "title": "Affiliate Manager (Remote) EU",
-    "company": "GoMining",
-    "link": "https://apply.workable.com/j/E6A4BA8CED",
-    "date": "2026-12-02",
-    "source": "Workable: GoMining [gomining]",
-    "location": "Remote (Poland)",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mgr225"
-  },
-  {
-    "id": "EDD999A1E2",
-    "title": "Media Buyer (Remote) Asia",
-    "company": "GoMining",
-    "link": "https://apply.workable.com/j/EDD999A1E2",
-    "date": "2026-12-02",
-    "source": "Workable: GoMining [gomining]",
-    "location": "Remote (India)",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mba"
-  },
-  {
-    "id": "5E52DAA7E4",
-    "title": "Media Buyer (Remote) CAC",
-    "company": "GoMining",
-    "link": "https://apply.workable.com/j/5E52DAA7E4",
-    "date": "2026-12-02",
-    "source": "Workable: GoMining [gomining]",
-    "location": "Remote (Kyrgyzstan)",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mbc"
-  },
-  {
-    "id": "5B160546CF",
-    "title": "Media Buyer (Remote) EU",
-    "company": "GoMining",
-    "link": "https://apply.workable.com/j/5B160546CF",
-    "date": "2026-12-02",
-    "source": "Workable: GoMining [gomining]",
-    "location": "Remote (Bulgaria)",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mb"
-  },
-  {
-    "id": "BB4DC52298",
-    "title": "Sr. Backend Engineer II (Team Lead) - Payment",
-    "company": "Ajaib Crypto",
-    "link": "https://apply.workable.com/j/BB4DC52298",
-    "date": "2026-12-02",
-    "source": "Workable: Ajaib Crypto [ajaib]",
-    "location": "Thailand",
-    "department": "Engineering",
-    "active": true,
-    "dateVerified": true,
-    "slug": "be97"
-  },
-  {
-    "id": "F02D596CAF",
-    "title": "Head of Sales HeyBrain - Africa",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/F02D596CAF",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "South Africa",
-    "department": "Business Development",
-    "active": true,
-    "dateVerified": true,
-    "slug": "sls609"
-  },
-  {
-    "id": "60351E0955",
-    "title": "Head of Sales HeyBrain - Americas",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/60351E0955",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Uruguay",
-    "department": "Business Development",
-    "active": true,
-    "dateVerified": true,
-    "slug": "sls606"
-  },
-  {
-    "id": "1FC962F9F9",
-    "title": "Head of Sales HeyBrain - Asia",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/1FC962F9F9",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Indonesia",
-    "department": "Business Development",
-    "active": true,
-    "dateVerified": true,
-    "slug": "sls604"
-  },
-  {
-    "id": "A5DAEF0251",
-    "title": "Head of Sales HeyBrain - Europe",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/A5DAEF0251",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "United Kingdom",
-    "department": "Business Development",
-    "active": true,
-    "dateVerified": true,
-    "slug": "sls607"
-  },
-  {
-    "id": "C9C552C4FF",
-    "title": "Head of Sales HeyBrain - Middle East",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/C9C552C4FF",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "United Arab Emirates",
-    "department": "Business Development",
-    "active": true,
-    "dateVerified": true,
-    "slug": "sls608"
-  },
-  {
-    "id": "7774D8CF14",
-    "title": "Marketing Lead HeyBrain - Africa",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/7774D8CF14",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Morocco",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mkt224"
-  },
-  {
-    "id": "3497511A98",
-    "title": "Head of Sales HeyBrain - North America",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/3497511A98",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Canada",
-    "department": "Business Development",
-    "active": true,
-    "dateVerified": true,
-    "slug": "sls605"
-  },
-  {
-    "id": "955FF45604",
-    "title": "Marketing Lead HeyBrain - Americas",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/955FF45604",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Mexico",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mkt226"
-  },
-  {
-    "id": "C7DD19A6C9",
-    "title": "Marketing Lead HeyBrain - Asia",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/C7DD19A6C9",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Philippines",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mkt227"
-  },
-  {
-    "id": "909930204E",
-    "title": "Marketing Lead HeyBrain - Europe",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/909930204E",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "United Kingdom",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mkt225"
-  },
-  {
-    "id": "5A7EDE72F4",
-    "title": "Marketing Lead HeyBrain - Middle East",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/5A7EDE72F4",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Bahrain",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mkt223"
-  },
-  {
-    "id": "1B4419446B",
-    "title": "Marketing Lead HeyBrain - North America",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/1B4419446B",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "United States",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mkt222"
-  },
-  {
     "id": "75c15a62-23fa-45de-b844-08eca2995d10",
     "title": "Director, Institutional Sales - Derivatives & Digital Asset Markets",
     "company": "Crypto.com",
@@ -22857,26 +22677,251 @@
     "slug": "sls556"
   },
   {
-    "id": "12d7331bbcdc",
-    "title": "Product Manager",
-    "company": "Bitdeer",
-    "link": "https://bitdeer.breezy.hr/p/12d7331bbcdc-product-manager",
+    "id": "88ED499BD0",
+    "title": "Affiliate Manager (Remote) Asia",
+    "company": "GoMining",
+    "link": "https://apply.workable.com/j/88ED499BD0",
     "date": "2026-12-02",
-    "dateVerified": true,
-    "dateSource": "Breezy.JobPosting.datePosted",
-    "source": "Breezy: Bitdeer [bitdeer]",
-    "location": "Singapore, SG",
-    "isRemote": false,
-    "department": "Product Management",
+    "source": "Workable: GoMining [gomining]",
+    "location": "Remote (Turkey)",
+    "department": "Marketing",
     "active": true,
-    "dateEvidence": {
-      "url": "https://bitdeer.breezy.hr/p/12d7331bbcdc-product-manager",
-      "checkedAt": "2026-12-03T09:32:05.348Z",
-      "bodySha256": "c52e0c5d9412dbe3889659c6e48157eb84c4203682497aa05bf1e78552e98bab",
-      "provider": "breezy",
-      "datePosted": "2026-12-02"
-    },
-    "slug": "pm926"
+    "dateVerified": true,
+    "slug": "mgr224"
+  },
+  {
+    "id": "36A6CB39A8",
+    "title": "Affiliate Manager (Remote) CAC",
+    "company": "GoMining",
+    "link": "https://apply.workable.com/j/36A6CB39A8",
+    "date": "2026-12-02",
+    "source": "Workable: GoMining [gomining]",
+    "location": "Remote (Azerbaijan)",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mgr222"
+  },
+  {
+    "id": "E6A4BA8CED",
+    "title": "Affiliate Manager (Remote) EU",
+    "company": "GoMining",
+    "link": "https://apply.workable.com/j/E6A4BA8CED",
+    "date": "2026-12-02",
+    "source": "Workable: GoMining [gomining]",
+    "location": "Remote (Serbia)",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mgr225"
+  },
+  {
+    "id": "EDD999A1E2",
+    "title": "Media Buyer (Remote) Asia",
+    "company": "GoMining",
+    "link": "https://apply.workable.com/j/EDD999A1E2",
+    "date": "2026-12-02",
+    "source": "Workable: GoMining [gomining]",
+    "location": "Remote (Indonesia)",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mba"
+  },
+  {
+    "id": "5E52DAA7E4",
+    "title": "Media Buyer (Remote) CAC",
+    "company": "GoMining",
+    "link": "https://apply.workable.com/j/5E52DAA7E4",
+    "date": "2026-12-02",
+    "source": "Workable: GoMining [gomining]",
+    "location": "Remote (Kazakhstan)",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mbc"
+  },
+  {
+    "id": "5B160546CF",
+    "title": "Media Buyer (Remote) EU",
+    "company": "GoMining",
+    "link": "https://apply.workable.com/j/5B160546CF",
+    "date": "2026-12-02",
+    "source": "Workable: GoMining [gomining]",
+    "location": "Remote (Serbia)",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mb"
+  },
+  {
+    "id": "BB4DC52298",
+    "title": "Sr. Backend Engineer II (Team Lead) - Payment",
+    "company": "Ajaib Crypto",
+    "link": "https://apply.workable.com/j/BB4DC52298",
+    "date": "2026-12-02",
+    "source": "Workable: Ajaib Crypto [ajaib]",
+    "location": "Thailand",
+    "department": "Engineering",
+    "active": true,
+    "dateVerified": true,
+    "slug": "be97"
+  },
+  {
+    "id": "F02D596CAF",
+    "title": "Head of Sales HeyBrain - Africa",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/F02D596CAF",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "Ghana",
+    "department": "Business Development",
+    "active": true,
+    "dateVerified": true,
+    "slug": "sls609"
+  },
+  {
+    "id": "60351E0955",
+    "title": "Head of Sales HeyBrain - Americas",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/60351E0955",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "Colombia",
+    "department": "Business Development",
+    "active": true,
+    "dateVerified": true,
+    "slug": "sls606"
+  },
+  {
+    "id": "1FC962F9F9",
+    "title": "Head of Sales HeyBrain - Asia",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/1FC962F9F9",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "India",
+    "department": "Business Development",
+    "active": true,
+    "dateVerified": true,
+    "slug": "sls604"
+  },
+  {
+    "id": "A5DAEF0251",
+    "title": "Head of Sales HeyBrain - Europe",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/A5DAEF0251",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "Poland",
+    "department": "Business Development",
+    "active": true,
+    "dateVerified": true,
+    "slug": "sls607"
+  },
+  {
+    "id": "C9C552C4FF",
+    "title": "Head of Sales HeyBrain - Middle East",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/C9C552C4FF",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "Saudi Arabia",
+    "department": "Business Development",
+    "active": true,
+    "dateVerified": true,
+    "slug": "sls608"
+  },
+  {
+    "id": "955FF45604",
+    "title": "Marketing Lead HeyBrain - Americas",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/955FF45604",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "Colombia",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mkt226"
+  },
+  {
+    "id": "7774D8CF14",
+    "title": "Marketing Lead HeyBrain - Africa",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/7774D8CF14",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "South Africa",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mkt224"
+  },
+  {
+    "id": "3497511A98",
+    "title": "Head of Sales HeyBrain - North America",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/3497511A98",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "Canada",
+    "department": "Business Development",
+    "active": true,
+    "dateVerified": true,
+    "slug": "sls605"
+  },
+  {
+    "id": "C7DD19A6C9",
+    "title": "Marketing Lead HeyBrain - Asia",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/C7DD19A6C9",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "Indonesia",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mkt227"
+  },
+  {
+    "id": "5A7EDE72F4",
+    "title": "Marketing Lead HeyBrain - Middle East",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/5A7EDE72F4",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "Bahrain",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mkt223"
+  },
+  {
+    "id": "909930204E",
+    "title": "Marketing Lead HeyBrain - Europe",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/909930204E",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "Spain",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mkt225"
+  },
+  {
+    "id": "1B4419446B",
+    "title": "Marketing Lead HeyBrain - North America",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/1B4419446B",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "United States",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mkt222"
   },
   {
     "id": "e6393cca0c9e",
@@ -22899,6 +22944,28 @@
       "datePosted": "2026-12-02"
     },
     "slug": "pm951"
+  },
+  {
+    "id": "12d7331bbcdc",
+    "title": "Product Manager",
+    "company": "Bitdeer",
+    "link": "https://bitdeer.breezy.hr/p/12d7331bbcdc-product-manager",
+    "date": "2026-12-02",
+    "dateVerified": true,
+    "dateSource": "Breezy.JobPosting.datePosted",
+    "source": "Breezy: Bitdeer [bitdeer]",
+    "location": "Singapore, SG",
+    "isRemote": false,
+    "department": "Product Management",
+    "active": true,
+    "dateEvidence": {
+      "url": "https://bitdeer.breezy.hr/p/12d7331bbcdc-product-manager",
+      "checkedAt": "2026-12-03T09:32:05.348Z",
+      "bodySha256": "c52e0c5d9412dbe3889659c6e48157eb84c4203682497aa05bf1e78552e98bab",
+      "provider": "breezy",
+      "datePosted": "2026-12-02"
+    },
+    "slug": "pm926"
   },
   {
     "id": "d5ed72b801f7",
@@ -24824,45 +24891,6 @@
     "slug": "cmp214"
   },
   {
-    "id": "4B5C584DE2",
-    "title": "Backend Engineer - US Stocks",
-    "company": "Ajaib Crypto",
-    "link": "https://apply.workable.com/j/4B5C584DE2",
-    "date": "2026-11-30",
-    "source": "Workable: Ajaib Crypto [ajaib]",
-    "location": "Jakarta, Indonesia",
-    "department": "Engineering",
-    "active": true,
-    "dateVerified": true,
-    "slug": "be192"
-  },
-  {
-    "id": "2FAF91FAEF",
-    "title": "Software Development Engineer in Test",
-    "company": "Ajaib Crypto",
-    "link": "https://apply.workable.com/j/2FAF91FAEF",
-    "date": "2026-11-30",
-    "source": "Workable: Ajaib Crypto [ajaib]",
-    "location": "Jakarta, Indonesia",
-    "department": "Engineering",
-    "active": true,
-    "dateVerified": true,
-    "slug": "eng872"
-  },
-  {
-    "id": "99149F93CD",
-    "title": "Senior Compliance Officer (MLRO and Data Protection Officer Luxembourg (Europe))",
-    "company": "Zodia Custody",
-    "link": "https://apply.workable.com/j/99149F93CD",
-    "date": "2026-11-30",
-    "source": "Workable: Zodia Custody [zodia-custody]",
-    "location": "Luxembourg",
-    "department": "Compliance",
-    "active": true,
-    "dateVerified": true,
-    "slug": "cmp252"
-  },
-  {
     "id": "bbe4458c-9b35-459a-ba77-a691a482afff",
     "title": "Director, Sanctions",
     "company": "Crypto.com",
@@ -24937,6 +24965,45 @@
     "department": "Legal & Compliance",
     "active": true,
     "slug": "cmp297"
+  },
+  {
+    "id": "4B5C584DE2",
+    "title": "Backend Engineer - US Stocks",
+    "company": "Ajaib Crypto",
+    "link": "https://apply.workable.com/j/4B5C584DE2",
+    "date": "2026-11-30",
+    "source": "Workable: Ajaib Crypto [ajaib]",
+    "location": "Jakarta, Indonesia",
+    "department": "Engineering",
+    "active": true,
+    "dateVerified": true,
+    "slug": "be192"
+  },
+  {
+    "id": "2FAF91FAEF",
+    "title": "Software Development Engineer in Test",
+    "company": "Ajaib Crypto",
+    "link": "https://apply.workable.com/j/2FAF91FAEF",
+    "date": "2026-11-30",
+    "source": "Workable: Ajaib Crypto [ajaib]",
+    "location": "Jakarta, Indonesia",
+    "department": "Engineering",
+    "active": true,
+    "dateVerified": true,
+    "slug": "eng872"
+  },
+  {
+    "id": "99149F93CD",
+    "title": "Senior Compliance Officer (MLRO and Data Protection Officer Luxembourg (Europe))",
+    "company": "Zodia Custody",
+    "link": "https://apply.workable.com/j/99149F93CD",
+    "date": "2026-11-30",
+    "source": "Workable: Zodia Custody [zodia-custody]",
+    "location": "Luxembourg",
+    "department": "Compliance",
+    "active": true,
+    "dateVerified": true,
+    "slug": "cmp252"
   },
   {
     "id": "daaa1d43f5f8",
@@ -25397,19 +25464,6 @@
     "slug": "mkt191"
   },
   {
-    "id": "2E1427FBCB",
-    "title": "Head of Product / Principal Product Manager",
-    "company": "norbloc",
-    "link": "https://apply.workable.com/j/2E1427FBCB",
-    "date": "2026-11-27",
-    "source": "Workable: norbloc [norbloc-se]",
-    "location": "Athens, Greece",
-    "department": null,
-    "active": true,
-    "dateVerified": true,
-    "slug": "pm531"
-  },
-  {
     "id": "fa048fdc-8daa-4065-aee5-403d784480f8",
     "title": "Internal Controls and Testing Analyst (Bulgaria)",
     "company": "Crypto.com",
@@ -25438,6 +25492,19 @@
     "department": "Sales",
     "active": true,
     "slug": "sls573"
+  },
+  {
+    "id": "2E1427FBCB",
+    "title": "Head of Product / Principal Product Manager",
+    "company": "norbloc",
+    "link": "https://apply.workable.com/j/2E1427FBCB",
+    "date": "2026-11-27",
+    "source": "Workable: norbloc [norbloc-se]",
+    "location": "Athens, Greece",
+    "department": null,
+    "active": true,
+    "dateVerified": true,
+    "slug": "pm531"
   },
   {
     "id": "8419418",
@@ -26102,13 +26169,13 @@
     "company": "Mesh",
     "link": "https://job-boards.greenhouse.io/mesh/jobs/5494780008",
     "date": "2026-11-25T14:32:59-05:00",
-    "dateVerified": true,
     "dateSource": "Greenhouse.first_published",
     "source": "Greenhouse: Mesh [mesh]",
     "location": "New York, NY, Miami, FL",
     "department": "Sales",
     "active": true,
     "salary": "$160k – $190k/yr",
+    "dateVerified": true,
     "slug": "sls364"
   },
   {
@@ -26132,13 +26199,13 @@
     "company": "Mesh",
     "link": "https://job-boards.greenhouse.io/mesh/jobs/5494766008",
     "date": "2026-11-25T14:24:49-05:00",
-    "dateVerified": true,
     "dateSource": "Greenhouse.first_published",
     "source": "Greenhouse: Mesh [mesh]",
     "location": "United States",
     "department": "Engineering",
     "active": true,
     "salary": "$200k – $240k/yr",
+    "dateVerified": true,
     "slug": "eng1067"
   },
   {
@@ -26212,210 +26279,5 @@
     "active": true,
     "dateVerified": true,
     "slug": "sls344"
-  },
-  {
-    "id": "8958855002",
-    "title": "Natural Gas Scheduler",
-    "company": "Jane Street",
-    "link": "https://www.janestreet.com/join-jane-street/apply/8958855002?gh_jid=8958855002",
-    "date": "2026-11-25T12:31:48-05:00",
-    "dateSource": "Greenhouse.first_published",
-    "source": "Greenhouse: Jane Street [janestreet]",
-    "location": "New York, NY",
-    "department": "Quantitative Trading",
-    "active": true,
-    "dateVerified": true,
-    "slug": "ngs"
-  },
-  {
-    "id": "8397987",
-    "title": "Finance & Strategy Analyst",
-    "company": "Stripe",
-    "link": "https://stripe.com/jobs/search?gh_jid=8397987",
-    "date": "2026-11-25T12:24:23-05:00",
-    "dateSource": "Greenhouse.first_published",
-    "source": "Greenhouse: Stripe [stripe]",
-    "location": "SEA, SF, NYC, CHI",
-    "department": "6453 MaaS F&S",
-    "active": true,
-    "dateVerified": true,
-    "slug": "an171"
-  },
-  {
-    "id": "dc7f3f21-1057-4f61-adb7-3cb34367c912",
-    "title": "Lead Product Manager",
-    "company": "TRM Labs",
-    "link": "https://jobs.ashbyhq.com/trm-labs/dc7f3f21-1057-4f61-adb7-3cb34367c912",
-    "date": "2026-11-25T17:15:01.618+00:00",
-    "source": "Ashby: TRM Labs [trm-labs]",
-    "location": "Remote (United States)",
-    "isRemote": true,
-    "workplaceType": "Remote",
-    "department": "R&D",
-    "active": true,
-    "dateVerified": true,
-    "slug": "pm332"
-  },
-  {
-    "id": "bb550764-270b-40c6-9979-2df01e7e71b3",
-    "title": "Lead Product Manager, Financial Institutions",
-    "company": "TRM Labs",
-    "link": "https://jobs.ashbyhq.com/trm-labs/bb550764-270b-40c6-9979-2df01e7e71b3",
-    "date": "2026-11-25T17:14:52.222+00:00",
-    "source": "Ashby: TRM Labs [trm-labs]",
-    "location": "Remote (United States)",
-    "isRemote": true,
-    "workplaceType": "Remote",
-    "department": "R&D",
-    "active": true,
-    "dateVerified": true,
-    "slug": "pm330"
-  },
-  {
-    "id": "8381244",
-    "title": "Staff Software Engineer, Customer Care Platforms (SupportX & Agentic Systems)",
-    "company": "Robinhood",
-    "link": "https://boards.greenhouse.io/robinhood/jobs/8381244?t=gh_src=&gh_jid=8381244",
-    "date": "2026-11-25T12:08:09-05:00",
-    "dateSource": "Greenhouse.first_published",
-    "source": "Greenhouse: Robinhood [robinhood]",
-    "location": "Menlo Park, CA",
-    "department": "ENG Platforms",
-    "active": true,
-    "salary": "$230k – $270k/yr",
-    "dateVerified": true,
-    "slug": "eng888"
-  },
-  {
-    "id": "5494606008",
-    "title": "Senior Model Risk Analyst, AI & Model Risk",
-    "company": "Block",
-    "link": "http://block.xyz/careers/jobs/5494606008?gh_jid=5494606008",
-    "date": "2026-11-25T12:07:58-05:00",
-    "dateSource": "Greenhouse.first_published",
-    "source": "Greenhouse: Block [block]",
-    "location": "Vancouver, British Columbia, Canada",
-    "department": "30315 Foundational - SFS - Ops",
-    "active": true,
-    "salary": "$132.2k – $198.4k/yr",
-    "dateVerified": true,
-    "slug": "an123"
-  },
-  {
-    "id": "5494600008",
-    "title": "Senior Model Risk Analyst, AI & Model Risk",
-    "company": "Block",
-    "link": "http://block.xyz/careers/jobs/5494600008?gh_jid=5494600008",
-    "date": "2026-11-25T12:07:56-05:00",
-    "dateSource": "Greenhouse.first_published",
-    "source": "Greenhouse: Block [block]",
-    "location": "Bay Area, CA, United States of America",
-    "department": "30315 Foundational - SFS - Ops",
-    "active": true,
-    "salary": "$163.6k – $245.4k/yr",
-    "dateVerified": true,
-    "slug": "an110"
-  },
-  {
-    "id": "8417238",
-    "title": "Senior Software Engineer, Global Trading Operations (Clojure)",
-    "company": "DRW",
-    "link": "https://job-boards.greenhouse.io/drweng/jobs/8417238",
-    "date": "2026-11-25T12:00:10-05:00",
-    "dateSource": "Greenhouse.first_published",
-    "source": "Greenhouse: DRW [drweng]",
-    "location": "Chicago",
-    "department": "UP - Trade Operations",
-    "active": true,
-    "salary": "$175k – $250k/yr",
-    "dateVerified": true,
-    "slug": "eng887"
-  },
-  {
-    "id": "aecf779d-8058-4b2a-93cb-755441897383",
-    "title": "Customer Success Manager, Public Sector EMEA (French Speaking)",
-    "company": "TRM Labs",
-    "link": "https://jobs.ashbyhq.com/trm-labs/aecf779d-8058-4b2a-93cb-755441897383",
-    "date": "2026-11-25T16:58:17.134+00:00",
-    "source": "Ashby: TRM Labs [trm-labs]",
-    "location": "Remote (EMEA)",
-    "isRemote": true,
-    "workplaceType": "Remote",
-    "department": "Go-To-Market",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mgr233"
-  },
-  {
-    "id": "a452baa2-c75e-4f21-9bc6-abcdafd10cf2",
-    "title": "Principal DevSecOps Engineer",
-    "company": "Ava Labs",
-    "link": "https://jobs.ashbyhq.com/ava-labs/a452baa2-c75e-4f21-9bc6-abcdafd10cf2",
-    "date": "2026-11-25T15:52:28.214+00:00",
-    "source": "Ashby: Ava Labs [ava-labs]",
-    "location": "Remote (USA)",
-    "isRemote": true,
-    "workplaceType": "Remote",
-    "department": "Information Security",
-    "active": true,
-    "dateVerified": true,
-    "slug": "eng649"
-  },
-  {
-    "id": "8336697",
-    "title": "Solutions Architect, Enterprise, UK",
-    "company": "Stripe",
-    "link": "https://stripe.com/jobs/search?gh_jid=8336697",
-    "date": "2026-11-25T10:44:22-05:00",
-    "dateSource": "Greenhouse.first_published",
-    "source": "Greenhouse: Stripe [stripe]",
-    "location": "",
-    "department": "1152 Solutions Architecture (EMEA)",
-    "active": true,
-    "dateVerified": true,
-    "slug": "arc56"
-  },
-  {
-    "id": "792eb3b2-50de-4ca4-8506-686381723b97",
-    "title": "Senior Backend Engineer, Data Platform",
-    "company": "Helius",
-    "link": "https://talent.superteam.fun/jobs/senior-backend-engineer-data-platform-at-helius-792eb3b2-50de-4ca4-8506-686381723b97",
-    "date": "2026-11-25T15:16:57.488229+00:00",
-    "source": "Superteam: Helius [superteam]",
-    "location": "Remote · North America",
-    "department": "Full-Time",
-    "active": true,
-    "dateVerified": true,
-    "slug": "be92"
-  },
-  {
-    "id": "0768b6d4-465d-4cc9-a440-ecc2a969c830",
-    "title": "Senior Product Manager - Payments & Settlement",
-    "company": "Velocity",
-    "link": "https://jobs.ashbyhq.com/velocity/0768b6d4-465d-4cc9-a440-ecc2a969c830",
-    "date": "2026-11-25T15:08:54.868+00:00",
-    "source": "Ashby: Velocity [velocity]",
-    "location": "Hybrid (London)",
-    "isRemote": true,
-    "workplaceType": "Hybrid",
-    "department": "Product",
-    "active": true,
-    "dateVerified": true,
-    "slug": "pm329"
-  },
-  {
-    "id": "e1273f65-f60c-4de0-af35-ec36f691e8bc",
-    "title": "MLRO - Australia",
-    "company": "Velocity",
-    "link": "https://jobs.ashbyhq.com/velocity/e1273f65-f60c-4de0-af35-ec36f691e8bc",
-    "date": "2026-11-25T15:06:15.205+00:00",
-    "source": "Ashby: Velocity [velocity]",
-    "location": "Australia",
-    "isRemote": null,
-    "workplaceType": null,
-    "department": "Legal & Compliance",
-    "active": true,
-    "dateVerified": true,
-    "slug": "cmp203"
   }
 ]
