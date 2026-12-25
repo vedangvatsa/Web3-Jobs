@@ -323282,9 +323282,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "62e38f90a650d563d2b7",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T21:30:14.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
       "articleSlug": "bitdeergaap",
@@ -323310,7 +323310,25 @@
         "updatedAt": "2026-12-25T05:41:06.154Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec 23 Form 6-K and reports from CryptoSlate and Crypto500; drafted 608-word article with local hero image and passed quality/format audits.",
+      "sourceChecks": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026132446/ea0315379-6k_bitdeer.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto500.news/bitdeer-us-gaap-2025-loss-convertible-notes",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:51:17.794Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "effdf2710ef1d72b1b53": {
       "source": "CryptoSlate",
@@ -632322,6 +632340,27 @@
           "note": "Routine Deribit options expiry preview and historical volatility analysis; market/price speculation rather than a concrete news event.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-25T05:39:08.374Z"
+        },
+        "62e38f90a650d563d2b7": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec 23 Form 6-K and reports from CryptoSlate and Crypto500; drafted 608-word article with local hero image and passed quality/format audits.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026132446/ea0315379-6k_bitdeer.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto500.news/bitdeer-us-gaap-2025-loss-convertible-notes",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:51:17.794Z",
+          "articleSlug": "bitdeergaap"
         }
       },
       "baselineSlugs": [
