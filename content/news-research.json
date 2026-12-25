@@ -323671,11 +323671,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "85ca94c387255b322a1d",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T13:17:43.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "price-chatter",
+      "note": "The CoinDesk URL returned HTTP 429 on read. Its headline identifies a live Bitcoin price update, matching the price move covered in the Cointelegraph article read this round; it is market price chatter without a distinct concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:04:18.842Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "aa5c994825205f46d004": {
       "source": "Unchained",
@@ -632582,6 +632596,22 @@
             }
           ],
           "reviewedAt": "2026-12-25T06:04:09.809Z"
+        },
+        "85ca94c387255b322a1d": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "The CoinDesk URL returned HTTP 429 on read. Its headline identifies a live Bitcoin price update, matching the price move covered in the Cointelegraph article read this round; it is market price chatter without a distinct concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:04:18.842Z"
         }
       },
       "baselineSlugs": [
