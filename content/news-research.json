@@ -323490,11 +323490,25 @@
         "BeInCrypto"
       ],
       "id": "51bc9e2a244eb56d8530",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T07:41:12.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "price-chatter",
+      "note": "CoinDesk item is technical-analysis and price-prediction commentary on bitcoin's move from $60,000, and the BeInCrypto companion is a dollar-index/bitcoin market-history piece, not a concrete event. Both URLs also returned 429/403 on access attempts.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:03:10.982Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "7001fcd228a13bc72d42": {
       "source": "CoinDesk",
@@ -631942,6 +631956,22 @@
           ],
           "reviewedAt": "2026-12-25T05:02:41.560Z",
           "articleSlug": "butter"
+        },
+        "51bc9e2a244eb56d8530": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "CoinDesk item is technical-analysis and price-prediction commentary on bitcoin's move from $60,000, and the BeInCrypto companion is a dollar-index/bitcoin market-history piece, not a concrete event. Both URLs also returned 429/403 on access attempts.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:03:10.982Z"
         }
       },
       "baselineSlugs": [
