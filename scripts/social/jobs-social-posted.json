@@ -344124,7 +344124,8 @@
       },
       "account": "channel:web3",
       "attemptId": "36049198-bbd0-46ca-844d-668cb6a927fc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf82ecf4a9361edd9385fb9573fb398ba1237c350"
     }
   ]
 }
