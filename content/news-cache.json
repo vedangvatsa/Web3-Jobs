@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-25T14:37:17.832Z",
+  "generatedAt": "2026-12-25T17:53:27.199Z",
   "items": [
+    {
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000",
+      "creator": "Francisco Rodrigues",
+      "contentSnippet": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request dep...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 25 Dec 2026 16:04:58 +0000",
+      "creator": "William Suberg",
+      "contentSnippet": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "pubDate": "Fri, 25 Dec 2026 15:01:03 +0000",
+      "creator": "Brian Danga",
+      "contentSnippet": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
+      "source": "The Block"
+    },
     {
       "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
       "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
@@ -88,14 +112,6 @@
       "creator": "Felix Ng",
       "contentSnippet": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "The year in data: 5 charts that show how crypto changed in 2026",
-      "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
-      "pubDate": "Thu, 24 Dec 2026 20:01:02 +0000",
-      "creator": "James Hunt",
-      "contentSnippet": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
-      "source": "The Block"
     },
     {
       "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
@@ -354,14 +370,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-      "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-      "pubDate": "Wed, 23 Dec 2026 12:09:01 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half ...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
       "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 23 Dec 2026 11:46:08 +0000",
@@ -376,14 +384,6 @@
       "creator": "Agent",
       "contentSnippet": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-      "link": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-      "pubDate": "Wed, 23 Dec 2026 11:05:30 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Options positioning on Deribit shows caution prevailing after a bruising fourth-quarter slide.",
-      "source": "Coindesk"
     },
     {
       "title": "How to survive a merry little crypto interrogation this Christmas",
@@ -424,14 +424,6 @@
       "creator": "Kyle Baird",
       "contentSnippet": "Zcash rallied",
       "source": "The Block"
-    },
-    {
-      "title": "Gemini expands prediction market business as crypto trading slows",
-      "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 20:29:20 +0000",
-      "creator": "Isabelle Castro",
-      "contentSnippet": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -599,14 +591,6 @@
       "pubDate": "Fri, 18 Dec 2026 12:55:58 +0000",
       "creator": "Agent",
       "contentSnippet": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "pubDate": "Fri, 18 Dec 2026 11:40:30 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
       "source": "Decrypt"
     },
     {
