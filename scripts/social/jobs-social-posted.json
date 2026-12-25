@@ -345125,7 +345125,8 @@
       },
       "account": "channel:base",
       "attemptId": "22f7c73d-5e84-4ea0-9ba4-dfe50eda9990",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x8e80a6db0937ed681be942d06167febfbdf1af78"
     }
   ]
 }
