@@ -344196,7 +344196,8 @@
       },
       "account": "channel:crypto",
       "attemptId": "959ff345-a433-47e2-a658-0ad17c9cc604",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfe7a1c93960672e3748f1e823affdb3e9ca0fc5e"
     }
   ]
 }
