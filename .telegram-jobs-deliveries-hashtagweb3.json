@@ -13158,7 +13158,7 @@
     "sentAt": "2026-12-25T14:37:41.504Z"
   },
   "7fedd842-345c-4801-83a4-a7c8b42a909a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-25T20:31:31.950Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -13270,6 +13270,8 @@
       }
     ],
     "message": "- Alpaca is hiring <a href=\"https://hashtagweb3.com/an288?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Fraud Surveillance Analyst II</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/be216?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Banking- UK &amp; Europe</a>\n- Monad Foundation is hiring <a href=\"https://hashtagweb3.com/tr180?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Quantitative Researcher</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/int101?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Pre-Investments Technology</a>\n- Elwood Technologies is hiring <a href=\"https://hashtagweb3.com/sls404?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Director</a>",
-    "slotKey": "2026-12-25:evening"
+    "slotKey": "2026-12-25:evening",
+    "messageId": 156888,
+    "sentAt": "2026-12-25T20:31:35.781Z"
   }
 }
