@@ -324281,11 +324281,25 @@
         "Chainwire"
       ],
       "id": "0f01f022964bd344cd98",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T12:13:04.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "promotional",
+      "note": "Chainwire item is a paid press release from LBank announcing its own 35 million user milestone and marketing its products, with promotional claims and no independent reporting. BeInCrypto URL returned 403 and appears to be the same release.",
+      "sourceChecks": [
+        {
+          "url": "https://chainwire.org/2026/12/24/lbank-surpasses-35-million-users-worldwide-as-youth-focused-strategy-and-product-innovation-gain-momentum/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/lbank-surpasses-35-million-users/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:03:43.864Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "a6af807086141992b621": {
       "source": "The Defiant",
@@ -632002,6 +632016,22 @@
             }
           ],
           "reviewedAt": "2026-12-25T05:03:26.510Z"
+        },
+        "0f01f022964bd344cd98": {
+          "status": "rejected",
+          "reason": "promotional",
+          "note": "Chainwire item is a paid press release from LBank announcing its own 35 million user milestone and marketing its products, with promotional claims and no independent reporting. BeInCrypto URL returned 403 and appears to be the same release.",
+          "sourceChecks": [
+            {
+              "url": "https://chainwire.org/2026/12/24/lbank-surpasses-35-million-users-worldwide-as-youth-focused-strategy-and-product-innovation-gain-momentum/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/lbank-surpasses-35-million-users/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:03:43.864Z"
         }
       },
       "baselineSlugs": [
