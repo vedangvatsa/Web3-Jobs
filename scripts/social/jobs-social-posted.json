@@ -344160,7 +344160,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "554a852f-8fe1-431d-b8ff-c5943ff45f1c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4094383d5b10c4b14a131e8385be5067c1033fb2"
     }
   ]
 }
