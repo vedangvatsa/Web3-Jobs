@@ -23570,7 +23570,7 @@
     "sentAt": "2026-12-25T14:37:28.457Z"
   },
   "a216afbb-3b4b-4fcf-9700-23eeedfa061f": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-25T14:37:30.369Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -23683,6 +23683,8 @@
       }
     ],
     "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/sec304?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Program Manager, Security Business Enablement</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mkt193?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Global VIP Growth Associate</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/ops140?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Card Operations Lead</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/sls610?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Channel Partner Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm750?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Android Engineer II, Government Products</a>",
-    "slotKey": "2026-12-25:afternoon"
+    "slotKey": "2026-12-25:afternoon",
+    "messageId": 289,
+    "sentAt": "2026-12-25T14:37:32.835Z"
   }
 }
