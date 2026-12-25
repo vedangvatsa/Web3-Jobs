@@ -322898,7 +322898,27 @@
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 0,
       "expiresAt": "2026-12-27T17:31:54.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "articleSlug": "butter",
+      "draftProgress": {
+        "id": "3b8b44e91fce244e89f8",
+        "day": "2026-12-25",
+        "articleSlug": "butter",
+        "note": "Read Cointelegraph and Unchained reports on Butter Network Router V3 exploit; drafting next.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/butter-network-tells-users-to-revoke-router-approvals-after-exploit-put-at-over-3-million/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-25T04:54:15.660Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "a238559be321e8454d58": {
       "source": "The Block",
