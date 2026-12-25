@@ -3722,7 +3722,7 @@
     "sentAt": "2026-12-25T04:44:04.655Z"
   },
   "ad571898-b34c-4104-9801-3c787fe1afcc": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-25T14:38:22.802Z",
     "stories": [
       {
@@ -3750,6 +3750,8 @@
         "originalTitle": "Butter Network tells users to revoke Router V3 approvals after exploit drains over $3 million"
       }
     ],
-    "slotKey": "2026-12-25:afternoon"
+    "slotKey": "2026-12-25:afternoon",
+    "messageId": 156885,
+    "sentAt": "2026-12-25T14:38:26.393Z"
   }
 }

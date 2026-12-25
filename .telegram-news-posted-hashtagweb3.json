@@ -336,6 +336,9 @@
   "https://hashtagweb3.com/validatorlocation?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/utexomainnet?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cryptolaw?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/aavecaps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/quantumfee?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/butter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1007,6 +1010,12 @@
   "Utexo issues zero-supply USDT genesis on Bitcoin mainnet",
   "Ukraine President signs crypto tax and licensing law",
   "Zelenskyy signs Ukraine crypto tax and licensing law",
+  "Aave Enables Automated Borrow Caps on Ethereum Market",
+  "Aave activates automated borrowing caps on Ethereum Core market",
+  "Most Bitcoin outputs cannot afford quantum-safe transaction fees",
+  "Analysis finds most Bitcoin outputs too small for a 1% fee quantum-safe spend",
+  "Butter Network loses $3 million in Router V3 exploit",
+  "Butter Network tells users to revoke Router V3 approvals after exploit drains over $3 million",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1343,5 +1352,8 @@
   "fp:384m|asset|authority|hour|loss|multipl|polic|recover|retrieve96|singapor",
   "fp:account|activation|draft|futur|gat|location|merg|network|onchain|pend",
   "fp:asset|bridg|creat|currently|december23|genesis|initial|issu|issuanc|mainnet",
-  "fp:2027|asset|establish|july1|law|licens|no5085|president|regulatory|requirement"
+  "fp:2027|asset|establish|july1|law|licens|no5085|president|regulatory|requirement",
+  "fp:aav|activat|asset|automat|binanc|borrow|cap|cor|december23|enabl",
+  "fp:afford|analysis|can|cannot|cover|despit|fee|find|holding99|most",
+  "fp:approval|attack|butter|cancel|contract|drain|exploit|firm|linger|los"
 ]
