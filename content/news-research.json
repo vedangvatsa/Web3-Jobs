@@ -323499,9 +323499,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "e461f4561499aea7879d",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T16:00:43.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
       "articleSlug": "hmrc",
@@ -323535,7 +323535,45 @@
         "updatedAt": "2026-12-25T05:53:14.301Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 31, 2026 HMRC deadline and penalty figures against HMRC's manual pages and reporting guidance, plus CryptoSlate and TokenPost reporting.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/regulation/81992",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000470",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000475",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000520",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000620",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000650",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.gov.uk/guidance/reporting-cryptoasset-user-and-transaction-data",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:03:51.682Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "cb40dc426636d8a7b47a": {
       "source": "BeInCrypto",
@@ -632459,6 +632497,47 @@
             }
           ],
           "reviewedAt": "2026-12-25T05:51:57.161Z"
+        },
+        "e461f4561499aea7879d": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 31, 2026 HMRC deadline and penalty figures against HMRC's manual pages and reporting guidance, plus CryptoSlate and TokenPost reporting.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/regulation/81992",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000470",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000475",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000520",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000620",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000650",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/guidance/reporting-cryptoasset-user-and-transaction-data",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:03:51.682Z",
+          "articleSlug": "hmrc"
         }
       },
       "baselineSlugs": [
