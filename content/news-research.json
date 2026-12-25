@@ -323105,9 +323105,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "82b01ecf2fce055ac313",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T12:07:22.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
       "articleSlug": "nxprotocol",
@@ -323133,7 +323133,33 @@
         "updatedAt": "2026-12-25T05:29:31.298Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified launch details in Brale's Introducing Nx blog, Chainwire release, and independent reports from TokenPost, ITBusinessToday and Observatorio Blockchain; draft passed article quality and formatting audits with a self-hosted Wikimedia hero.",
+      "sourceChecks": [
+        {
+          "url": "https://brale.xyz/blog/introducing-nx",
+          "outcome": "read"
+        },
+        {
+          "url": "https://chainwire.org/2026/12/24/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/technology/81632",
+          "outcome": "read"
+        },
+        {
+          "url": "https://itbusinesstoday.com/fintech/blockchain/brale-connects-nx-protocol-to-stablecoin-clearing/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:38:48.079Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "81c706193eefe6651e1f": {
       "source": "The Defiant",
@@ -632231,6 +632257,35 @@
           "note": "The Block Tokenization Briefing newsletter is a multi-item market roundup and analysis (tokenized ETF totals, Kraken xPO, JMWH share of commodities), with no single fresh event and no independent corroboration; the underlying items are prior developments covered as commentary.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-25T05:28:42.859Z"
+        },
+        "82b01ecf2fce055ac313": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified launch details in Brale's Introducing Nx blog, Chainwire release, and independent reports from TokenPost, ITBusinessToday and Observatorio Blockchain; draft passed article quality and formatting audits with a self-hosted Wikimedia hero.",
+          "sourceChecks": [
+            {
+              "url": "https://brale.xyz/blog/introducing-nx",
+              "outcome": "read"
+            },
+            {
+              "url": "https://chainwire.org/2026/12/24/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/technology/81632",
+              "outcome": "read"
+            },
+            {
+              "url": "https://itbusinesstoday.com/fintech/blockchain/brale-connects-nx-protocol-to-stablecoin-clearing/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:38:48.079Z",
+          "articleSlug": "nxprotocol"
         }
       },
       "baselineSlugs": [
