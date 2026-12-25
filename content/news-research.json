@@ -323974,9 +323974,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "97bff9405ece9dcf3a58",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T05:28:15.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
       "articleSlug": "sollenders",
@@ -323994,7 +323994,41 @@
         "updatedAt": "2026-12-25T06:11:52.459Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified SOL Strategies' 35% treasury reduction and December sales against its SEC Form 20-F, Dec. 21 SEC exhibit and company release, and CryptoSlate reporting. CoinDesk returned 429 and a Vercel checkpoint.",
+      "sourceChecks": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1846839/000110465926140239/stke-20260930x20f.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006624/exhibit99-1.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006611/exhibit99-1.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://solstrategies.io/press-releases/sol-strategies-terminates-at-the-market-equity-program-and-sells-70000-sol",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptonews.mobile/news/sol-strategies-sells-solana-pay-lenders",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:16:29.263Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "fa0f85cafbe3d730907f": {
       "source": "BeInCrypto",
@@ -324051,11 +324085,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "ef5efc53456a8c8474ab",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T02:01:02.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "out-of-scope",
+      "note": "The Block piece is a year-end regional review of tokenization activity across 2026 and a 2027 outlook built from previously reported launches, not a new concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:16:29.264Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "33f04a93406b1a229cc1": {
       "source": "Cointelegraph",
@@ -324072,11 +324116,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "33f04a93406b1a229cc1",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T01:49:00.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "out-of-scope",
+      "note": "Cointelegraph magazine feature is a year-end Q&A roundup of security themes and expert advice, not a concrete news event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:16:29.264Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "50912f46093b1f2dda1f": {
       "source": "The Block",
@@ -324093,11 +324147,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "50912f46093b1f2dda1f",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T20:01:02.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "out-of-scope",
+      "note": "The Block article is a year-in-data charts roundup of 2026 market trends, not a fresh concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T06:16:29.264Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "ccfa7d67c09b480e9de8": {
       "source": "Decrypt",
@@ -632798,6 +632862,79 @@
           "reviewedAt": "2026-12-25T06:10:51.424Z",
           "duplicateOf": "quantumfee",
           "mergedInto": "aa5c994825205f46d004"
+        },
+        "97bff9405ece9dcf3a58": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified SOL Strategies' 35% treasury reduction and December sales against its SEC Form 20-F, Dec. 21 SEC exhibit and company release, and CryptoSlate reporting. CoinDesk returned 429 and a Vercel checkpoint.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1846839/000110465926140239/stke-20260930x20f.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006624/exhibit99-1.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006611/exhibit99-1.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://solstrategies.io/press-releases/sol-strategies-terminates-at-the-market-equity-program-and-sells-70000-sol",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptonews.mobile/news/sol-strategies-sells-solana-pay-lenders",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:16:29.263Z",
+          "articleSlug": "sollenders"
+        },
+        "ef5efc53456a8c8474ab": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "The Block piece is a year-end regional review of tokenization activity across 2026 and a 2027 outlook built from previously reported launches, not a new concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:16:29.264Z"
+        },
+        "33f04a93406b1a229cc1": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Cointelegraph magazine feature is a year-end Q&A roundup of security themes and expert advice, not a concrete news event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:16:29.264Z"
+        },
+        "50912f46093b1f2dda1f": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "The Block article is a year-in-data charts roundup of 2026 market trends, not a fresh concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T06:16:29.264Z"
         }
       },
       "baselineSlugs": [
