@@ -3094,5 +3094,36 @@
     "slotKey": "2026-12-25:morning",
     "messageId": 65920,
     "sentAt": "2026-12-25T04:48:28.369Z"
+  },
+  "8e3b5277-7812-4527-a25c-b2c54fc8d347": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T14:43:52.193Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Butter Network suffers $3 million exploit via Router V3",
+        "summary": "The protocol urged users to revoke permissions after security firms traced the breach to lingering smart contract approvals.",
+        "link": "https://hashtagweb3.com/butter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Butter Network tells users to revoke Router V3 approvals after exploit drains over $3 million"
+      },
+      {
+        "index": -1,
+        "headline": "Anthropic publishes 222 cryptography notes created by Claude",
+        "summary": "The public repository includes reviews of post-quantum security proposals for Bitcoin and Zcash.",
+        "link": "https://hashtagweb3.com/claudenotes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Anthropic publishes 222 Claude cryptography notes covering Bitcoin and Zcash quantum designs"
+      },
+      {
+        "index": 1,
+        "headline": "Coinbase loses $80 million to deposit processing bug",
+        "summary": "An attacker stole USDC and cbBTC using a system flaw, but customer funds remain safe.",
+        "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+        "source": "CoinDesk",
+        "originalTitle": "Coinbase exploited for more than $80 million through deposit-processing bug"
+      }
+    ],
+    "slotKey": "2026-12-25:afternoon"
   }
 }
