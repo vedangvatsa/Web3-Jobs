@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-25T11:00:05.599Z",
+  "generatedAt": "2026-12-25T14:37:17.832Z",
   "items": [
+    {
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "pubDate": "Fri, 25 Dec 2026 14:24:30 +0000",
+      "creator": "Sheldon Reback",
+      "contentSnippet": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 25 Dec 2026 13:31:41 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accoun...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
+      "creator": "Krisztian Sandor",
+      "contentSnippet": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based ma...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "pubDate": "Fri, 25 Dec 2026 12:30:00 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "pubDate": "Fri, 25 Dec 2026 11:30:00 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year.",
+      "source": "Coindesk"
+    },
     {
       "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -34,11 +74,11 @@
       "source": "Coindesk"
     },
     {
-      "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
       "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
       "pubDate": "Fri, 25 Dec 2026 06:12:21 +0000",
       "creator": "Shaurya Malwa",
-      "contentSnippet": "Bitcoin rose nearly 5% to just under $49,700, its highest level in two weeks, as falling crude prices and a rebound in tech shares lifted risk appetit...",
+      "contentSnippet": "Bitcoin rose almost 5% over 24 hours to reach its highest level in two weeks after President Trump ruled out attacks on Iran in the immediate future.",
       "source": "Coindesk"
     },
     {
@@ -82,14 +122,6 @@
       "source": "The Block"
     },
     {
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 24 Dec 2026 16:26:00 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
       "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
       "pubDate": "Thu, 24 Dec 2026 16:01:02 +0000",
@@ -120,14 +152,6 @@
       "creator": "Stephen Alpher",
       "contentSnippet": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
       "source": "Coindesk"
-    },
-    {
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 24 Dec 2026 12:24:16 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
@@ -394,30 +418,6 @@
       "source": "The Block"
     },
     {
-      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "pubDate": "Wed, 23 Dec 2026 06:02:31 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepare...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-      "pubDate": "Wed, 23 Dec 2026 05:21:39 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much r...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "pubDate": "Tue, 22 Dec 2026 22:04:29 +0000",
-      "creator": "Stephen Alpher",
-      "contentSnippet": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovere...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
       "pubDate": "Tue, 22 Dec 2026 21:25:07 +0000",
@@ -431,14 +431,6 @@
       "pubDate": "Tue, 22 Dec 2026 20:29:20 +0000",
       "creator": "Isabelle Castro",
       "contentSnippet": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-      "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 19:45:13 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit...",
       "source": "Cointelegraph"
     },
     {
