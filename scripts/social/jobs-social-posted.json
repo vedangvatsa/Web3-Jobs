@@ -344090,6 +344090,41 @@
       "attemptId": "c397e1cc-d4f7-4897-947b-37c8e9a2c7b9",
       "verification": "verified",
       "postId": "0xe066e1e80d50cdcdada9c00dfe242fd515b83338"
+    },
+    {
+      "slug": "eng1090",
+      "company": "0x",
+      "title": "Senior Smart Contract Engineer",
+      "platform": "farcaster",
+      "postedAt": "2026-12-25T04:44:59.370Z",
+      "expectedText": "0x is hiring Senior Smart Contract Engineer\n\nhttps://hashtagweb3.com/eng1090/fc",
+      "snapshot": {
+        "id": "2e757d9e-0ecc-4720-a505-c632360fe54f",
+        "title": "Senior Smart Contract Engineer",
+        "company": "0x",
+        "link": "https://jobs.ashbyhq.com/0x/2e757d9e-0ecc-4720-a505-c632360fe54f",
+        "date": "2026-12-10T13:47:42.342+00:00",
+        "source": "Ashby: 0x [0x]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1090"
+      },
+      "payload": {
+        "text": "0x is hiring Senior Smart Contract Engineer\n\nhttps://hashtagweb3.com/eng1090/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng1090/fc"
+          }
+        ],
+        "channel_id": "web3"
+      },
+      "account": "channel:web3",
+      "attemptId": "36049198-bbd0-46ca-844d-668cb6a927fc",
+      "verification": "creating"
     }
   ]
 }
