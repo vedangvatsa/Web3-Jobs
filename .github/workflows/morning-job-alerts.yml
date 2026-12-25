@@ -22,11 +22,15 @@ on:
         default: false
 
 jobs:
-  send-job-alerts:
-    if: ${{ vars.RESEND_BROADCASTS_PAUSED != 'true' || vars.SES_JOB_ALERTS_ONLY == 'true' }}
+  send-job-alerts-schedule:
+    if: ${{ github.event_name == 'schedule' && (vars.RESEND_BROADCASTS_PAUSED != 'true' || vars.SES_JOB_ALERTS_ONLY == 'true') }}
+    uses: ./.github/workflows/daily-job-alerts.yml
+    secrets: inherit
+
+  send-job-alerts-manual:
+    if: ${{ github.event_name == 'workflow_dispatch' && (vars.RESEND_BROADCASTS_PAUSED != 'true' || vars.SES_JOB_ALERTS_ONLY == 'true') }}
     uses: ./.github/workflows/daily-job-alerts.yml
     with:
-      # `inputs` does not exist on schedule and fails the run before any job starts.
-      dry_run: ${{ github.event.inputs.dry_run == true || github.event.inputs.dry_run == 'true' }}
-      force_send: ${{ github.event.inputs.force_send == true || github.event.inputs.force_send == 'true' }}
+      dry_run: ${{ inputs.dry_run }}
+      force_send: ${{ inputs.force_send }}
     secrets: inherit

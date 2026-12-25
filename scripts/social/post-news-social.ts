@@ -13,6 +13,11 @@ import * as path from 'path';
 import { fileURLToPath } from 'url';
 import dotenv from 'dotenv';
 import { parseGeminiJsonResponse } from './gemini-json.mjs';
+import {
+  cappedBufferRetryDelayMs,
+  formatBufferRateLimitDetail,
+  isBufferQuotaExhausted,
+} from './buffer-rate-limit';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -386,15 +391,15 @@ export async function queuePostToBuffer(params: {
       body: JSON.stringify({ query, variables: { input } }),
       signal: AbortSignal.timeout(30000),
     });
-    if (res.status !== 429 || attempt === 3) break;
-    const retryAfterSec = Number(res.headers?.get?.('retry-after'));
-    const waitMs = Number.isFinite(retryAfterSec) && retryAfterSec > 0
-      ? Math.min(retryAfterSec * 1000, 30000)
-      : 3000 * Math.pow(2, attempt);
+    if (res.status !== 429 || attempt === 3 || isBufferQuotaExhausted(res)) break;
+    const waitMs = cappedBufferRetryDelayMs(res, 3000 * Math.pow(2, attempt));
     await new Promise((resolve) => setTimeout(resolve, waitMs));
   }
 
-  if (!res.ok) throw new Error(`Buffer API request failed: HTTP ${res.status}`);
+  if (!res.ok) {
+    const detail = res.status === 429 ? formatBufferRateLimitDetail(res) : '';
+    throw new Error(`Buffer API request failed: HTTP ${res.status}${detail}`);
+  }
   const data = (await res.json()) as {
     data?: { createPost?: { post?: { id: string; status?: string }; message?: string } };
     errors?: { message: string }[];
@@ -517,6 +522,7 @@ async function run() {
   }
 
   const now = new Date().toISOString();
+  let bufferQuotaExhausted = false;
 
   // Queue to X
   if (targetPlatform === 'x' || targetPlatform === 'all') {
@@ -542,7 +548,9 @@ async function run() {
           queuedAt: now,
         });
       } catch (err) {
-        console.error(`✗ Failed to queue to X: ${(err as Error).message}`);
+        const message = (err as Error).message;
+        if (/HTTP 429\b.*(?:remaining 0|retry-after)/.test(message)) bufferQuotaExhausted = true;
+        console.error(`✗ Failed to queue to X: ${message}`);
       }
     } else {
       console.log('Article already queued or live on X.');
@@ -553,7 +561,9 @@ async function run() {
   if (targetPlatform === 'linkedin' || targetPlatform === 'all') {
     const alreadyQueued = state.history.some((h) => h.slug === article.slug && h.platform === 'linkedin');
     const alreadyLiveOnLi = liveLiTexts.some((t) => t.includes(`/${article.slug}`));
-    if ((!alreadyQueued && !alreadyLiveOnLi) || forceSlug) {
+    if (bufferQuotaExhausted) {
+      console.warn('Skipping LinkedIn queue this run because Buffer quota is exhausted.');
+    } else if ((!alreadyQueued && !alreadyLiveOnLi) || forceSlug) {
       try {
         console.log(`\nQueuing to Buffer LinkedIn channel (${linkedInChannelId})...`);
         const articleUrl = `${SITE_URL}/${article.slug}/li`;

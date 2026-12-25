@@ -1,3 +1,9 @@
+import {
+  cappedBufferRetryDelayMs,
+  formatBufferRateLimitDetail,
+  isBufferQuotaExhausted,
+} from './buffer-rate-limit';
+
 export const BUFFER_X_CHANNEL_ID = '6ab62682ea19ca0bdee284bd';
 export const BUFFER_X_ACCOUNT = 'hashtag_web3';
 
@@ -31,9 +37,13 @@ export class BufferXClient {
         signal: AbortSignal.timeout(30000),
       });
       if (response.ok || (response.status !== 429 && response.status !== 503)) break;
-      if (attempt + 1 < attempts) await this.sleep(5000);
+      if (isBufferQuotaExhausted(response)) break;
+      if (attempt + 1 < attempts) await this.sleep(cappedBufferRetryDelayMs(response, 5000));
     }
-    if (!response!.ok) throw new Error(`Buffer X request failed: HTTP ${response!.status}`);
+    if (!response!.ok) {
+      const detail = response!.status === 429 ? formatBufferRateLimitDetail(response!) : '';
+      throw new Error(`Buffer X request failed: HTTP ${response!.status}${detail}`);
+    }
     const result = await response.json() as { data?: T; errors?: { message: string }[] };
     if (result.errors?.length) throw new Error(`Buffer X: ${result.errors.map((error) => error.message).join('; ')}`);
     if (!result.data) throw new Error('Buffer X response missing data');

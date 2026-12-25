@@ -61,6 +61,7 @@ concurrency:
 jobs:
   post-opening:
     runs-on: ubuntu-latest
+    timeout-minutes: 35
     permissions:
       contents: write
       checks: read

@@ -678,8 +678,15 @@ export async function postToFarcaster(
 
 // ── LinkedIn / Buffer ──
 
+import {
+  cappedBufferRetryDelayMs,
+  formatBufferRateLimitDetail,
+  isBufferQuotaExhausted,
+} from './buffer-rate-limit';
+
 const BUFFER_GRAPHQL_URL = 'https://api.buffer.com/graphql';
 const verifiedBufferChannels = new Map<string, boolean>();
+let bufferQuotaExhaustedThisRun = false;
 
 async function bufferGraphqlRequest(
   token: string,
@@ -697,8 +704,12 @@ async function bufferGraphqlRequest(
     });
     if (res.ok || (res.status !== 429 && res.status !== 503)) return res;
     last = res;
-    const retryAfterSec = Number(res.headers.get('retry-after') || 0);
-    const delayMs = Math.max(retryAfterSec * 1000, sleepMs * (attempt + 1));
+    if (isBufferQuotaExhausted(res)) {
+      bufferQuotaExhaustedThisRun = true;
+      console.warn(`Buffer API quota exhausted: HTTP 429${formatBufferRateLimitDetail(res)}; failing fast without sleeping.`);
+      return res;
+    }
+    const delayMs = cappedBufferRetryDelayMs(res, sleepMs * (attempt + 1));
     if (attempt + 1 < attempts) await new Promise((resolve) => setTimeout(resolve, delayMs));
   }
   return last!;
@@ -726,7 +737,10 @@ export async function postToLinkedInBuffer(
       query: 'query LinkedInChannel($id: ChannelId!) { channel(input: {id: $id}) { id name service } }',
       variables: { id: channelId },
     });
-    if (!channelResponse.ok) throw new Error(`Buffer channel check failed: HTTP ${channelResponse.status}`);
+    if (!channelResponse.ok) {
+      const detail = channelResponse.status === 429 ? formatBufferRateLimitDetail(channelResponse) : '';
+      throw new Error(`Buffer channel check failed: HTTP ${channelResponse.status}${detail}`);
+    }
     const channelData = await channelResponse.json();
     const channel = channelData.data?.channel;
     if (channelData.errors?.length || channel?.id !== channelId || channel?.service !== 'linkedin' || channel?.name !== target.name) {
@@ -777,7 +791,10 @@ export async function postToLinkedInBuffer(
   await beforeSend();
   const res = await bufferGraphqlRequest(token, { query, variables: { input } });
 
-  if (!res.ok) throw new Error(`Buffer LinkedIn ${target.label} request failed: HTTP ${res.status}`);
+  if (!res.ok) {
+    const detail = res.status === 429 ? formatBufferRateLimitDetail(res) : '';
+    throw new Error(`Buffer LinkedIn ${target.label} request failed: HTTP ${res.status}${detail}`);
+  }
   const data = await res.json();
   if (data.errors) {
     throw new Error(`Buffer GraphQL error: ${JSON.stringify(data.errors)}`);
@@ -802,7 +819,12 @@ async function reconcilePendingLinkedInPosts(state: SocialState, save: () => Pro
       await save();
     } catch (error) {
       if (error instanceof SocialStateError) throw error;
-      console.warn((error as Error).message);
+      const message = (error as Error).message;
+      console.warn(message);
+      if (/\b429\b/.test(message)) {
+        console.warn('Buffer rate limited during LinkedIn reconciliation; skipping remaining LinkedIn lookups this run.');
+        break;
+      }
     }
   }
 }
@@ -1400,6 +1422,7 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
     } catch (err) {
       if (err instanceof SocialStateError) throw err;
       const message = (err as Error).message;
+      if (/HTTP 429\b.*(?:remaining 0|retry-after)/.test(message)) bufferQuotaExhaustedThisRun = true;
       console.error(`✗ Failed to post to X:`, message);
     }
   }
@@ -1487,6 +1510,10 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
         }
         for (const target of targets) {
           if (hasLinkedInReceipt(state.history, slug, target)) continue;
+          if (target.transport !== 'direct' && bufferQuotaExhaustedThisRun) {
+            console.warn(`LinkedIn ${target.label}: skipped because Buffer quota is exhausted this run.`);
+            continue;
+          }
           try {
             const link = {url: linkedinUrl, title: preview.title, description: preview.description || undefined, thumbnail: preview.image};
             const entry = await deliver('linkedin', linkedinPostText, {text: linkedinPostText, link, target},

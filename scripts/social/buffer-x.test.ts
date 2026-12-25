@@ -59,3 +59,24 @@ test('surfaces HTTP, GraphQL, mutation errors and missing receipts', async () =>
     await assert.rejects(client.create(text), /creation failed/);
   }
 });
+
+test('fails fast without retrying when Buffer quota is exhausted', async () => {
+  let calls = 0;
+  let sleeps = 0;
+  const request: typeof fetch = async () => {
+    calls++;
+    return new Response(JSON.stringify({ errors: [{ message: 'Too many requests' }] }), {
+      status: 429,
+      headers: {
+        'retry-after': '380307',
+        'x-ratelimit-limit': '3000',
+        'x-ratelimit-remaining': '0',
+        'x-ratelimit-reset': '1798581544',
+      },
+    });
+  };
+  const client = new BufferXClient('test-token', BUFFER_X_CHANNEL_ID, request, async () => { sleeps++; });
+  await assert.rejects(client.verifyChannel(), /HTTP 429 \(retry-after 380307s, remaining 0\/3000, resets 2026-12-29T21:59:04\.000Z\)/);
+  assert.equal(calls, 1);
+  assert.equal(sleeps, 0);
+});

@@ -1077,7 +1077,8 @@
   },
   "ashby:wynd-labs": {
     "companies": [
-      "Grass"
+      "Grass",
+      "Wynd Labs"
     ],
     "organizationId": "21a5ab5f-8e77-4c78-b350-0170e69b5f05",
     "owner": "Wynd Labs",
@@ -1622,5 +1623,61 @@
     "organizationId": "07f483de-9b7d-4b91-accf-c8fe8cc03914",
     "owner": "Wealthsimple Technologies",
     "website": "https://www.wealthsimple.com/en-ca"
+  },
+  "ashby:arq": {
+    "companies": [
+      "ARQ"
+    ],
+    "organizationId": "ef02ab37-5cdd-45c8-b491-cab681cdc97b",
+    "owner": "ARQ",
+    "website": "https://arqfinance.com"
+  },
+  "ashby:hamsa": {
+    "companies": [
+      "Hamsa"
+    ],
+    "organizationId": "ecb6be69-e9a6-455f-b6eb-3c14d05ad9e0",
+    "owner": "Hamsa",
+    "website": "https://www.hamsa.com/"
+  },
+  "ashby:checkout.com": {
+    "companies": [
+      "Checkout.com"
+    ],
+    "organizationId": "d555e649-8084-4f6c-b396-4fd8d9812e9a",
+    "owner": "Checkout.com",
+    "website": "https://www.checkout.com/"
+  },
+  "ashby:trustly": {
+    "companies": [
+      "Trustly"
+    ],
+    "organizationId": "6b078eb9-1ec4-41e1-93f1-c5652badf297",
+    "owner": "Trustly",
+    "website": "https://www.trustly.com/"
+  },
+  "ashby:footprint": {
+    "companies": [
+      "Footprint"
+    ],
+    "organizationId": "957121d9-9ffe-4ce6-9f1d-edbef507b8d2",
+    "owner": "Footprint",
+    "website": "https://onefootprint.com"
+  },
+  "ashby:rainforest-pay": {
+    "companies": [
+      "Rainforest"
+    ],
+    "organizationId": "613f6f9b-f578-4b11-9a6a-287f558dad9c",
+    "owner": "Rainforest",
+    "website": "https://rainforestpay.com"
+  },
+  "ashby:astra": {
+    "companies": [
+      "Astra"
+    ],
+    "organizationId": "cbbbf01c-afdf-437f-871a-7ea5ca9422c0",
+    "owner": "Astra",
+    "website": "https://astra.finance/"
   }
 }

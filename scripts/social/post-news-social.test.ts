@@ -248,3 +248,30 @@ test('loadNewsState and saveNewsState roundtrip cleanly', () => {
 
   fs.rmSync(tempDir, { recursive: true });
 });
+
+test('queuePostToBuffer fails fast when Buffer quota is exhausted', async () => {
+  let calls = 0;
+  const mockFetch: typeof fetch = async () => {
+    calls++;
+    return new Response('Too many requests', {
+      status: 429,
+      headers: {
+        'retry-after': '380307',
+        'x-ratelimit-limit': '3000',
+        'x-ratelimit-remaining': '0',
+        'x-ratelimit-reset': '1798581544',
+      },
+    });
+  };
+
+  await assert.rejects(
+    queuePostToBuffer({
+      token: 'tok',
+      channelId: 'ch1',
+      text: 'text',
+      fetchFn: mockFetch,
+    }),
+    /HTTP 429 \(retry-after 380307s, remaining 0\/3000, resets 2026-12-29T21:59:04\.000Z\)/,
+  );
+  assert.equal(calls, 1);
+});
