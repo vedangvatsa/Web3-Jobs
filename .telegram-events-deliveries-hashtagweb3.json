@@ -3975,5 +3975,49 @@
     "slotKey": "2026-12-24:evening",
     "messageId": 156870,
     "sentAt": "2026-12-24T22:39:30.081Z"
+  },
+  "7dbcbf60-836e-425a-b368-0eb94981e397": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T04:43:21.488Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-cyprus-fintech-week",
+        "slug": "cyprus-fintech-week-geroskipou",
+        "name": "Cyprus FinTech Week 2027",
+        "startDate": "2027-05-05T09:00:00.000Z",
+        "keys": [
+          "premier-cyprus-fintech-week",
+          "page:cyprus-fintech-week-geroskipou:2027-05-05",
+          "event:cyprusfintechweek2027:2027-05-05:geroskipou"
+        ]
+      },
+      {
+        "id": "premier-fintech-revolution-summit-philippines",
+        "slug": "fintech-revolution-summit-philippines-manila",
+        "name": "Fintech Revolution Summit Philippines 2027",
+        "startDate": "2027-05-05T09:00:00.000Z",
+        "keys": [
+          "premier-fintech-revolution-summit-philippines",
+          "page:fintech-revolution-summit-philippines-manila:2027-05-05",
+          "url:fintechrevolutionseries.com/philippines:2027-05-05",
+          "event:fintechrevolutionsummitphilippines2027:2027-05-05:manila"
+        ]
+      },
+      {
+        "id": "w3v-btc-prague-27-05-06",
+        "slug": "btcprague",
+        "name": "BTC Prague 2027",
+        "startDate": "2027-05-06",
+        "keys": [
+          "w3v-btc-prague-27-05-06",
+          "btc-prague",
+          "page:btcprague:2027-05-06",
+          "event:btcprague2027:2027-05-06:prague"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-25:morning"
   }
 }
