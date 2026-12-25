@@ -323109,7 +323109,31 @@
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 0,
       "expiresAt": "2026-12-27T12:07:22.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "articleSlug": "nxprotocol",
+      "draftProgress": {
+        "id": "82b01ecf2fce055ac313",
+        "day": "2026-12-25",
+        "articleSlug": "nxprotocol",
+        "note": "Read Brale's Introducing Nx blog, Chainwire release and TokenPost report; confirming independent source and hero image before drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://brale.xyz/blog/introducing-nx",
+            "outcome": "read"
+          },
+          {
+            "url": "https://chainwire.org/2026/12/24/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.tokenpost.com/news/technology/81632",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-25T05:29:31.298Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "81c706193eefe6651e1f": {
       "source": "The Defiant",
