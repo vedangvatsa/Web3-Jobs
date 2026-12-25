@@ -345017,7 +345017,8 @@
       },
       "account": "channel:developers",
       "attemptId": "4f22143f-79c0-4397-83d5-0737dd8d4aae",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x6efc9735a7fbdcd2ecfc10b1e2b112f9dbd99447"
     }
   ]
 }
