@@ -323039,11 +323039,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "a238559be321e8454d58",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T17:00:00.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "out-of-scope",
+      "note": "The Block Tokenization Briefing newsletter is a multi-item market roundup and analysis (tokenized ETF totals, Kraken xPO, JMWH share of commodities), with no single fresh event and no independent corroboration; the underlying items are prior developments covered as commentary.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-25T05:28:42.859Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "68c94e96026de96f3e90": {
       "source": "The Defiant",
@@ -632195,6 +632200,13 @@
             }
           ],
           "reviewedAt": "2026-12-25T05:27:28.608Z"
+        },
+        "a238559be321e8454d58": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "The Block Tokenization Briefing newsletter is a multi-item market roundup and analysis (tokenized ETF totals, Kraken xPO, JMWH share of commodities), with no single fresh event and no independent corroboration; the underlying items are prior developments covered as commentary.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-25T05:28:42.859Z"
         }
       },
       "baselineSlugs": [
@@ -632886,7 +632898,9 @@
         "total": 72,
         "checkedAt": "2026-12-25T04:53:18.788Z"
       },
-      "validationErrors": []
+      "validationErrors": [
+        "Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/"
+      ]
     }
   }
 }
