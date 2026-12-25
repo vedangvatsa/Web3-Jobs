@@ -4021,5 +4021,50 @@
     "slotKey": "2026-12-25:morning",
     "messageId": 156875,
     "sentAt": "2026-12-25T04:43:54.699Z"
+  },
+  "f1b3b3da-b3a3-4f8a-ab04-556785668a77": {
+    "status": "reserved",
+    "reservedAt": "2026-12-25T14:37:11.957Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-international-conference-ai-blockchain-cybersecurity",
+        "slug": "international-conference-ai-blockchain-cybersecurity-funabashi",
+        "name": "International Conference on AI Blockchain and Cybersecurity 2027",
+        "startDate": "2027-05-17T09:00:00.000Z",
+        "keys": [
+          "premier-international-conference-ai-blockchain-cybersecurity",
+          "page:international-conference-ai-blockchain-cybersecurity-funabashi:2027-05-17",
+          "url:cognitionconferences.com/cybersecurity:2027-05-17",
+          "event:internationalconferenceonaiblockchainandcybersecurity2027:2027-05-17:funabashi"
+        ]
+      },
+      {
+        "id": "premier-digital-money-summit",
+        "slug": "digital-money-summit-2027",
+        "name": "Digital Money Summit 2027",
+        "startDate": "2027-05-18T09:00:00.000Z",
+        "keys": [
+          "premier-digital-money-summit",
+          "page:digital-money-summit-2027:2027-05-18",
+          "url:omfif.org/dms2027:2027-05-18",
+          "event:digitalmoneysummit2027:2027-05-18:"
+        ]
+      },
+      {
+        "id": "ma-dutch-blockchain-week-2027",
+        "slug": "dutchblsu",
+        "name": "Dutch Blockchain Week 2027",
+        "startDate": "2027-05-19T00:00:00.000Z",
+        "keys": [
+          "ma-dutch-blockchain-week-2027",
+          "dutch-blockchain-week-summit",
+          "page:dutchblsu:2027-05-19",
+          "event:dutchblockchainweek2027:2027-05-19:amsterdam"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-25:afternoon"
   }
 }
