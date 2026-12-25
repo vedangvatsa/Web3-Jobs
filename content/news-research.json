@@ -323286,7 +323286,23 @@
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 0,
       "expiresAt": "2026-12-27T21:30:14.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "articleSlug": "bitdeergaap",
+      "draftProgress": {
+        "id": "62e38f90a650d563d2b7",
+        "day": "2026-12-25",
+        "articleSlug": "bitdeergaap",
+        "note": "Read CryptoSlate report on Bitdeer's US GAAP transition and restated 2025 loss; SEC Form 6-K URL identified for primary verification, plus Globe and Mail/Tipranks coverage. No draft started before time budget ended.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-25T05:39:41.446Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "effdf2710ef1d72b1b53": {
       "source": "CryptoSlate",
