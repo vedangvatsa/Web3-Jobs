@@ -343985,6 +343985,39 @@
       "attemptId": "8afa37df-487d-400d-b837-1beb86d5f672",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 24-Dec-26 20:45:46 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AUXV1cl2KYCjieS0snSWlap\"}"
+    },
+    {
+      "slug": "eng1090",
+      "company": "0x",
+      "title": "Senior Smart Contract Engineer",
+      "platform": "bluesky",
+      "postedAt": "2026-12-25T04:44:59.370Z",
+      "expectedText": "0x is hiring Senior Smart Contract Engineer: https://hashtagweb3.com/eng1090/bsky",
+      "snapshot": {
+        "id": "2e757d9e-0ecc-4720-a505-c632360fe54f",
+        "title": "Senior Smart Contract Engineer",
+        "company": "0x",
+        "link": "https://jobs.ashbyhq.com/0x/2e757d9e-0ecc-4720-a505-c632360fe54f",
+        "date": "2026-12-10T13:47:42.342+00:00",
+        "source": "Ashby: 0x [0x]",
+        "location": "Remote",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Engineering",
+        "active": true,
+        "dateVerified": true,
+        "slug": "eng1090"
+      },
+      "payload": {
+        "text": "0x is hiring Senior Smart Contract Engineer: https://hashtagweb3.com/eng1090/bsky",
+        "linkUrl": "https://hashtagweb3.com/eng1090/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/eng1090.png?v=8",
+        "company": "0x",
+        "title": "Senior Smart Contract Engineer",
+        "description": "Join 0x as Senior Smart Contract Engineer. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "d19dcb35-f020-4da9-8dae-9f748a01ce10",
+      "verification": "creating"
     }
   ]
 }
