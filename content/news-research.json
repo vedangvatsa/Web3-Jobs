@@ -322894,9 +322894,9 @@
         "Unchained"
       ],
       "id": "3b8b44e91fce244e89f8",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T17:31:54.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
       "articleSlug": "butter",
@@ -322918,7 +322918,21 @@
         "updatedAt": "2026-12-25T04:54:15.660Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph and Unchained reports; verified exploit figures, Router V3 address, revocation warning and onchain timeline. Draft and image complete, audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/butter-network-tells-users-to-revoke-router-approvals-after-exploit-put-at-over-3-million/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-25T05:02:41.560Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "a238559be321e8454d58": {
       "source": "The Block",
@@ -631911,6 +631925,23 @@
             "Find independent reporting confirming the event in: “Fear as a Service”: Why AI Labs are Cryptic About Crypto Risks",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "3b8b44e91fce244e89f8": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph and Unchained reports; verified exploit figures, Router V3 address, revocation warning and onchain timeline. Draft and image complete, audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/butter-network-tells-users-to-revoke-router-approvals-after-exploit-put-at-over-3-million/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-25T05:02:41.560Z",
+          "articleSlug": "butter"
         }
       },
       "baselineSlugs": [
