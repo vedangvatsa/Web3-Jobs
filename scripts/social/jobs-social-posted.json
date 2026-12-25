@@ -344340,7 +344340,8 @@
       },
       "account": "channel:founders",
       "attemptId": "b04473c3-105e-422f-9e17-7061e4d4e204",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x21a30ec33c85cc1ebd9418bb9263ab6c2bd5a791"
     }
   ]
 }
