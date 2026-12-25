@@ -323256,11 +323256,16 @@
       ],
       "alsoCoveredBy": [],
       "id": "1eda88b25f823f64d7d6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T23:50:54.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "price-chatter",
+      "note": "Routine Deribit options expiry preview and historical volatility analysis; market/price speculation rather than a concrete news event.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-25T05:39:08.374Z",
+      "lastReviewedDay": "2026-12-25"
     },
     "62e38f90a650d563d2b7": {
       "source": "CryptoSlate",
@@ -632286,6 +632291,13 @@
           ],
           "reviewedAt": "2026-12-25T05:38:48.079Z",
           "articleSlug": "nxprotocol"
+        },
+        "1eda88b25f823f64d7d6": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Routine Deribit options expiry preview and historical volatility analysis; market/price speculation rather than a concrete news event.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-25T05:39:08.374Z"
         }
       },
       "baselineSlugs": [
