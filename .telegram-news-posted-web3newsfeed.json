@@ -274,6 +274,9 @@
   "https://hashtagweb3.com/tetherrecover?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+  "https://hashtagweb3.com/butter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/claudenotes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -821,6 +824,12 @@
   "6 of the biggest crypto security questions this year",
   "Singapore and Hong Kong lead Asian asset tokenization efforts",
   "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+  "Butter Network suffers $3 million exploit via Router V3",
+  "Butter Network tells users to revoke Router V3 approvals after exploit drains over $3 million",
+  "Anthropic publishes 222 cryptography notes created by Claude",
+  "Anthropic publishes 222 Claude cryptography notes covering Bitcoin and Zcash quantum designs",
+  "Coinbase loses $80 million to deposit processing bug",
+  "Coinbase exploited for more than $80 million through deposit-processing bug",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1095,5 +1104,8 @@
   "fp:2027|approv|asset|enact|establish|july1|law|licens|no5085|president",
   "fp:384m|asset|authority|hour|loss|multipl|polic|recover|retrieve96|singapor",
   "fp:000|access|application6|bank|biggest|cryptocurrency|enabl|ether|largest|mobil",
-  "fp:are|asia|asian|asset|both|city|develop|digital|effort|gain"
+  "fp:are|asia|asian|asset|both|city|develop|digital|effort|gain",
+  "fp:approval|breach|butter|contract|drain|exploit|firm|linger|network|permission",
+  "fp:anthropic|cover|creat|cryptography|design|includ|not|post|proposal|public",
+  "fp:80m|attacker|bug|but|cbbtc|coinbas|customer|deposit|exploit|flaw"
 ]
