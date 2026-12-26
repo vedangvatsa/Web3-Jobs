@@ -13395,7 +13395,7 @@
     "sentAt": "2026-12-26T10:33:02.677Z"
   },
   "24a9c9db-1202-4cbc-b673-8d8079af32c4": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-26T14:01:59.448Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -13516,6 +13516,8 @@
       }
     ],
     "message": "- Mudrex is hiring <a href=\"https://hashtagweb3.com/an389?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Crypto Trading Analyst</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/aso866?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technology Delivery Lead - Assistant Vice President</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/arc69?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">HPC Server Hardware Architect</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/an298?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Vulnerability Management Analyst</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mgr625?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Experience Manager, Core Services</a>",
-    "slotKey": "2026-12-26:afternoon"
+    "slotKey": "2026-12-26:afternoon",
+    "messageId": 156910,
+    "sentAt": "2026-12-26T14:02:04.890Z"
   }
 }
