@@ -326168,9 +326168,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "c4c3733815fd5ecb28de",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T09:37:58.000Z",
       "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "articleSlug": "cardvote",
@@ -326196,7 +326196,25 @@
         "updatedAt": "2026-12-26T03:23:53.187Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified CAP-12 v11 details across Cardano Foundation digest, crypto.news and Intersect weekly update; primary documents agree on scope, thresholds and deadlines.",
+      "sourceChecks": [
+        {
+          "url": "https://cardano.org/news/2026-12-23-community-digest/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/cardano-constitution-vote-dijkstra-upgrade/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://intersectmbo.org/weekly-update-142-dec-20-2026/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:32:39.337Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "06cbe9d7dc87c0beb93a": {
       "source": "CoinDesk",
@@ -637838,6 +637856,27 @@
           ],
           "reviewedAt": "2026-12-26T03:22:38.129Z",
           "articleSlug": "occbackstop"
+        },
+        "c4c3733815fd5ecb28de": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified CAP-12 v11 details across Cardano Foundation digest, crypto.news and Intersect weekly update; primary documents agree on scope, thresholds and deadlines.",
+          "sourceChecks": [
+            {
+              "url": "https://cardano.org/news/2026-12-23-community-digest/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/cardano-constitution-vote-dijkstra-upgrade/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://intersectmbo.org/weekly-update-142-dec-20-2026/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:32:39.337Z",
+          "articleSlug": "cardvote"
         }
       },
       "baselineSlugs": [
