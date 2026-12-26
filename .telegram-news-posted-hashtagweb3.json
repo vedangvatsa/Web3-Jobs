@@ -345,6 +345,9 @@
   "https://hashtagweb3.com/escrowburn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/driftsuit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/sberapp?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/launchnodes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/a7sanctions?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/focildrop?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1034,6 +1037,12 @@
   "Judge keeps Drift hack lawsuit against Circle alive for state court review",
   "Sberbank adds bitcoin and ether trading to mobile app",
   "Sberbank opens bitcoin and ether trading inside its banking app",
+  "Lido Exits Launchnodes Validators Following Infrastructure Compromise",
+  "Lido begins exiting all Launchnodes validators after infrastructure compromise",
+  "Western Regulators Issued 73 Crypto Sanctions in 2026",
+  "TRM Labs reports record 73 crypto sanctions in 2026 as sanctioned inflows fall 32%",
+  "Ethereum developers remove FOCIL from Hegotá upgrade",
+  "Ethereum developers drop FOCIL from Hegotá upgrade as post-quantum work takes priority",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1379,5 +1388,8 @@
   "fp:22nd|adopt|against|binanc|european|exchang|follow|halt|kucoin|packag",
   "fp:308b|allow|burn|despit|destroy|engineer|escrow|escrowburn|lack|lock",
   "fp:against|aliv|bridg|circl|court|determin|dismiss|drift|dur|exploit",
-  "fp:add|app|bank|can|cryptocurrency|customer|early2027|ether|exchang|external"
+  "fp:add|app|bank|can|cryptocurrency|customer|early2027|ether|exchang|external",
+  "fp:affect|all|alternativ|begin|compromis|exit|follow|infrastructur|launchnod|lido",
+  "fp:599b|entity|fall32|fell32|in2026|inflow|issued73|lab|record73|regulator",
+  "fp:agr|censorship|client|drop|dur|execution|focil|hegot|meet|post"
 ]
