@@ -13521,7 +13521,7 @@
     "sentAt": "2026-12-26T14:02:04.890Z"
   },
   "6a34bc4b-1254-4710-9633-b88100ac0597": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-26T22:57:47.904Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -13636,6 +13636,8 @@
       }
     ],
     "message": "- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/ds24?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Sanctions</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/an197?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Treasury Analyst</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/ops367?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Binance Accelerator Program</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/eng1623?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Engineering Manager</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/pm736?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Manager, DEX Institution Trading</a>",
-    "slotKey": "2026-12-26:evening"
+    "slotKey": "2026-12-26:evening",
+    "messageId": 156912,
+    "sentAt": "2026-12-26T22:57:50.700Z"
   }
 }
