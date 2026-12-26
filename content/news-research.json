@@ -326942,11 +326942,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "8187af5f11fc7023af95",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T15:00:00.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "opinion",
+      "note": "CoinDesk opinion column under /opinion/ arguing for a new store-of-value definition; commentary rather than a reported concrete event. Page returned a Vercel security checkpoint 429 on fetch.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:50:00.365Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "cb209eb59e3cf4d62125": {
       "source": "Decrypt",
@@ -638235,6 +638245,18 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:49:54.793Z"
+        },
+        "8187af5f11fc7023af95": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "CoinDesk opinion column under /opinion/ arguing for a new store-of-value definition; commentary rather than a reported concrete event. Page returned a Vercel security checkpoint 429 on fetch.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:50:00.365Z"
         }
       },
       "baselineSlugs": [
