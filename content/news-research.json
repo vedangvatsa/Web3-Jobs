@@ -638636,6 +638636,8 @@
         "checkedAt": "2026-12-26T02:57:29.217Z"
       },
       "validationErrors": [
+        "aexsale.md: under 600 words",
+        "cardvote.md: under 600 words",
         "Source link HTTP 403: https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
         "Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
         "Source link HTTP 403: https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
