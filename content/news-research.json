@@ -325895,11 +325895,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "3b631cd065cd8ab4af5b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T14:00:05.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "opinion",
+      "note": "Video commentary by BMTV host Sean Hagan arguing the Fed stole Christmas and Bitcoin's fixed supply suits savers; the page carries an explicit disclaimer that views are opinion, not a concrete news event.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:11:34.956Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "3e0d8a6fa54e5c5ba757": {
       "source": "Cointelegraph",
@@ -637622,6 +637632,18 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:11:25.911Z"
+        },
+        "3b631cd065cd8ab4af5b": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Video commentary by BMTV host Sean Hagan arguing the Fed stole Christmas and Bitcoin's fixed supply suits savers; the page carries an explicit disclaimer that views are opinion, not a concrete news event.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:11:34.956Z"
         }
       },
       "baselineSlugs": [
