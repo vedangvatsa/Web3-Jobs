@@ -3160,5 +3160,36 @@
     "slotKey": "2026-12-25:evening",
     "messageId": 65922,
     "sentAt": "2026-12-25T20:34:57.192Z"
+  },
+  "68b43f2d-fa3d-49f6-8291-2ef3b0d16685": {
+    "status": "reserved",
+    "reservedAt": "2026-12-26T10:35:10.013Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Judge Denies Circle's Dismissal Motion in Drift Hack Lawsuit",
+        "summary": "A state court will determine whether the stablecoin issuer had an obligation to freeze stolen USDC funds.",
+        "link": "https://hashtagweb3.com/driftsuit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Judge keeps Drift hack lawsuit against Circle alive for state court review"
+      },
+      {
+        "index": -1,
+        "headline": "Lido removes Launchnodes validators after infrastructure compromise",
+        "summary": "Staked assets from the affected operator are being transferred to other providers on the network.",
+        "link": "https://hashtagweb3.com/launchnodes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Lido begins exiting all Launchnodes validators after infrastructure compromise"
+      },
+      {
+        "index": -1,
+        "headline": "Treasury finalizes stablecoin safe harbor for state-licensed issuers",
+        "summary": "The rule establishes criteria for state oversight and offers current issuers twelve months to meet federal requirements.",
+        "link": "https://hashtagweb3.com/stateharbor?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Treasury finalizes GENIUS Act safe harbor for state-licensed stablecoin issuers"
+      }
+    ],
+    "slotKey": "2026-12-26:morning"
   }
 }
