@@ -3193,5 +3193,36 @@
     "slotKey": "2026-12-26:morning",
     "messageId": 65923,
     "sentAt": "2026-12-26T10:35:12.518Z"
+  },
+  "05373cd7-ddd7-46f3-8732-8b81aa631ff0": {
+    "status": "reserved",
+    "reservedAt": "2026-12-26T14:06:36.094Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Record 73 crypto sanctions issued in 2026 as inflows decline",
+        "summary": "US, UK, and EU enforcement reduced funds sent to sanctioned entities by 32% to $59.9 billion.",
+        "link": "https://hashtagweb3.com/a7sanctions?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "TRM Labs reports record 73 crypto sanctions in 2026 as sanctioned inflows fall 32%"
+      },
+      {
+        "index": -1,
+        "headline": "Aave enables automated borrowing caps for Ethereum Core market",
+        "summary": "The protocol activated a rate limiter on December 23 to cap new borrowing per asset for risk management.",
+        "link": "https://hashtagweb3.com/aavecaps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Aave activates automated borrowing caps on Ethereum Core market"
+      },
+      {
+        "index": -1,
+        "headline": "Aragon launches post-quantum security layer for multisig wallets",
+        "summary": "This setup combines standard ECDSA multisigs with post-quantum approvals, currently used by Zama.",
+        "link": "https://hashtagweb3.com/aragon?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Aragon adds post-quantum approval layer to existing multisigs"
+      }
+    ],
+    "slotKey": "2026-12-26:afternoon"
   }
 }
