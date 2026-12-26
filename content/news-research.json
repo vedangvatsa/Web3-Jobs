@@ -326113,9 +326113,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "1cef478e93f0c682c760",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T12:30:46.000Z",
       "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "articleSlug": "occbackstop",
@@ -326133,7 +326133,25 @@
         "updatedAt": "2026-12-26T03:17:35.121Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified OCC Bulletin 2026-67 text and cross-checked calculation, Circle figures and 12-month backstop details with CryptoSlate and Cryptonews.",
+      "sourceChecks": [
+        {
+          "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:22:38.129Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "c4c3733815fd5ecb28de": {
       "source": "CoinDesk",
@@ -637775,6 +637793,27 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:16:26.118Z"
+        },
+        "1cef478e93f0c682c760": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified OCC Bulletin 2026-67 text and cross-checked calculation, Circle figures and 12-month backstop details with CryptoSlate and Cryptonews.",
+          "sourceChecks": [
+            {
+              "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:22:38.129Z",
+          "articleSlug": "occbackstop"
         }
       },
       "baselineSlugs": [
