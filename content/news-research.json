@@ -325386,9 +325386,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "facb7256c2bc5d5fe2b5",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-27T12:24:16.000Z",
       "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "articleSlug": "sberapp",
@@ -325414,7 +325414,25 @@
         "updatedAt": "2026-12-26T03:58:02.314Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec 24 Sberbank app launch across Cointelegraph, Anadolu Agency and Finance Magnates: Android and web trading for BTC/ETH in rubles, 40,000+ wallet applications since Dec 1, investor test limits, iOS pending, USDT and external wallet transfers planned for early 2027.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+          "outcome": "read"
+        },
+        {
+          "url": "https://aa.com.tr/en/eurasia/russia-s-largest-bank-sber-launches-cryptocurrency-trading/4169754",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.financemagnates.com/cryptocurrency/russias-largest-bank-widens-access-to-bitcoin-and-ether-trading-in-its-banking-app/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T04:01:40.003Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "0f9a8a2617fd39b53874": {
       "source": "BeInCrypto",
@@ -638366,6 +638384,27 @@
           ],
           "reviewedAt": "2026-12-26T03:56:56.623Z",
           "articleSlug": "stateharbor"
+        },
+        "facb7256c2bc5d5fe2b5": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec 24 Sberbank app launch across Cointelegraph, Anadolu Agency and Finance Magnates: Android and web trading for BTC/ETH in rubles, 40,000+ wallet applications since Dec 1, investor test limits, iOS pending, USDT and external wallet transfers planned for early 2027.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+              "outcome": "read"
+            },
+            {
+              "url": "https://aa.com.tr/en/eurasia/russia-s-largest-bank-sber-launches-cryptocurrency-trading/4169754",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.financemagnates.com/cryptocurrency/russias-largest-bank-widens-access-to-bitcoin-and-ether-trading-in-its-banking-app/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T04:01:40.003Z",
+          "articleSlug": "sberapp"
         }
       },
       "baselineSlugs": [
