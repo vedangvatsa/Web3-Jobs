@@ -321574,29 +321574,19 @@
         "BeInCrypto"
       ],
       "id": "c61dc4ded388b1361707",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-26T05:21:39.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
-      "reason": "source-blocked",
-      "note": "Both listed URLs denied access: CoinDesk returned HTTP 429 with the readiness User-Agent and BeInCrypto returned HTTP 403. Also the BeInCrypto listed URL appears to concern European gas prices and Iran tanker attacks rather than Zcash, so corroboration needs reassignment.",
-      "sourceChecks": [
-        {
-          "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-          "outcome": "blocked"
-        },
-        {
-          "url": "https://beincrypto.com/european-gas-prices-trump-iran-tanker-attacks/",
-          "outcome": "blocked"
-        }
-      ],
-      "reviewedAt": "2026-12-24T03:34:03.122Z",
+      "reason": "price-chatter",
+      "note": "The source item is analysis of Zcash outperforming bitcoin during a market bounce, not a concrete event such as a launch, vote, ruling, filing, hack or upgrade. Its listed corroborating URL concerns European gas prices and tanker attacks, not Zcash, so it does not supply independent corroboration.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T04:03:19.596Z",
       "retrySearches": [
         "Find independent reporting on Zcash's recent outperformance and confirm whether the story reports a concrete event or only price movement"
       ],
-      "lastReviewedDay": "2026-12-24",
-      "nextReviewDate": "2026-12-25"
+      "lastReviewedDay": "2026-12-26"
     },
     "09f1f2c5d097e31fdaf9": {
       "source": "BeInCrypto",
@@ -638421,6 +638411,13 @@
           "sourceChecks": [],
           "reviewedAt": "2026-12-26T04:03:08.752Z",
           "duplicateOf": "evernode"
+        },
+        "c61dc4ded388b1361707": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "The source item is analysis of Zcash outperforming bitcoin during a market bounce, not a concrete event such as a launch, vote, ruling, filing, hack or upgrade. Its listed corroborating URL concerns European gas prices and tanker attacks, not Zcash, so it does not supply independent corroboration.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T04:03:19.596Z"
         }
       },
       "baselineSlugs": [
