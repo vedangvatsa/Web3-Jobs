@@ -789,7 +789,7 @@
       "firstSeenAt": "2026-10-05T03:31:38.041Z",
       "attempts": 1,
       "expiresAt": "2026-10-07T18:51:50.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "reason": "not-a-concrete-event",
       "note": "Daily three-item recap recycling the Clayton, El Salvador, and NEAR stories; roundup with no standalone event.",
       "sourceChecks": [],
@@ -316261,11 +316261,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "80c3bd0de6126bb768d6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T01:10:05.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "fcb6088159dc4afa1475": {
       "source": "The Defiant",
@@ -316282,30 +316288,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "fcb6088159dc4afa1475",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T14:54:28.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Metis Reopens Ethereum Bridge With Reserve Gap Unfilled\": https://thedefiant.io/news/hacks/metis-reopens-ethereum-bridge-with-reserve-gap-unfilled -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/hacks/metis-reopens-ethereum-bridge-with-reserve-gap-unfilled",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.205Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Metis Reopens Ethereum Bridge With Reserve Gap Unfilled\": https://thedefiant.io/news/hacks/metis-reopens-ethereum-bridge-with-reserve-gap-unfilled -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Metis Reopens Ethereum Bridge With Reserve Gap Unfilled",
         "Find independent reporting confirming the event in: Metis Reopens Ethereum Bridge With Reserve Gap Unfilled",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "281b9b5350f706e43daf": {
       "source": "The Defiant",
@@ -316327,30 +316326,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "281b9b5350f706e43daf",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T02:27:48.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"OCC Weighs Changes to Stablecoin Expense Backstop\": https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.239Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"OCC Weighs Changes to Stablecoin Expense Backstop\": https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: OCC Weighs Changes to Stablecoin Expense Backstop",
         "Find independent reporting confirming the event in: OCC Weighs Changes to Stablecoin Expense Backstop",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "8f8a1f8abf7f5fbb7ef3": {
       "source": "The Defiant",
@@ -316367,30 +316359,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "8f8a1f8abf7f5fbb7ef3",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T01:32:52.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Geth Ships Mainnet Support for Ethereum’s Glamsterdam\": https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.270Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Geth Ships Mainnet Support for Ethereum’s Glamsterdam\": https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Geth Ships Mainnet Support for Ethereum’s Glamsterdam",
         "Find independent reporting confirming the event in: Geth Ships Mainnet Support for Ethereum’s Glamsterdam",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "d36ecb2d771704f26a32": {
       "source": "The Defiant",
@@ -316417,30 +316402,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "d36ecb2d771704f26a32",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T23:43:03.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"House Leaders Press Finance on Post-Quantum Security\": https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.304Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"House Leaders Press Finance on Post-Quantum Security\": https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: House Leaders Press Finance on Post-Quantum Security",
         "Find independent reporting confirming the event in: House Leaders Press Finance on Post-Quantum Security",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "63aacf53701829713fc7": {
       "source": "Bitcoin Magazine",
@@ -316457,11 +316435,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "63aacf53701829713fc7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T21:45:28.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "83568b81e48413864eb8": {
       "source": "The Defiant",
@@ -316478,30 +316462,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "83568b81e48413864eb8",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T19:39:36.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"White House Tells Agencies to Use Existing Laws on AI\": https://thedefiant.io/frontier/regulation/white-house-tells-agencies-to-use-existing-laws-on-ai -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/frontier/regulation/white-house-tells-agencies-to-use-existing-laws-on-ai",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.356Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"White House Tells Agencies to Use Existing Laws on AI\": https://thedefiant.io/frontier/regulation/white-house-tells-agencies-to-use-existing-laws-on-ai -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: White House Tells Agencies to Use Existing Laws on AI",
         "Find independent reporting confirming the event in: White House Tells Agencies to Use Existing Laws on AI",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "5e87a86a3e12302d9477": {
       "source": "The Defiant",
@@ -316518,30 +316495,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "5e87a86a3e12302d9477",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T19:21:40.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Telos Says AI Audit Missed Key Flaw Before 23.2M TLOS Theft\": https://thedefiant.io/news/hacks/telos-says-ai-audit-missed-key-flaw-before-23-2m-tlos-theft -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/hacks/telos-says-ai-audit-missed-key-flaw-before-23-2m-tlos-theft",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.429Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Telos Says AI Audit Missed Key Flaw Before 23.2M TLOS Theft\": https://thedefiant.io/news/hacks/telos-says-ai-audit-missed-key-flaw-before-23-2m-tlos-theft -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Telos Says AI Audit Missed Key Flaw Before 23.2M TLOS Theft",
         "Find independent reporting confirming the event in: Telos Says AI Audit Missed Key Flaw Before 23.2M TLOS Theft",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "ed25613ffb681e61e751": {
       "source": "Cointelegraph",
@@ -316558,11 +316528,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "ed25613ffb681e61e751",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T19:09:44.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "843ad0f69d0713026b96": {
       "source": "CoinDesk",
@@ -316690,11 +316666,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "eab17db583997ffa346e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T16:00:32.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "717a1f5827342d54c8aa": {
       "source": "The Defiant",
@@ -316711,30 +316693,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "717a1f5827342d54c8aa",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T15:23:20.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Jupiter DAO Votes on Halving or Ending Staking Rewards\": https://thedefiant.io/news/defi/jupiter-dao-votes-on-halving-or-ending-staking-rewards -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/defi/jupiter-dao-votes-on-halving-or-ending-staking-rewards",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.587Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Jupiter DAO Votes on Halving or Ending Staking Rewards\": https://thedefiant.io/news/defi/jupiter-dao-votes-on-halving-or-ending-staking-rewards -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Jupiter DAO Votes on Halving or Ending Staking Rewards",
         "Find independent reporting confirming the event in: Jupiter DAO Votes on Halving or Ending Staking Rewards",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "3c20ee186bd9f86d4ec7": {
       "source": "Cointelegraph",
@@ -316751,11 +316726,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "3c20ee186bd9f86d4ec7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T12:21:50.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "3405757a8b44b985c8d0": {
       "source": "Unchained",
@@ -316801,11 +316782,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "6ded3288e6dadb363fc5",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T06:27:57.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "d9010dd1f05f5c810e72": {
       "source": "CoinDesk",
@@ -316822,11 +316809,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "d9010dd1f05f5c810e72",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T12:23:21.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "07bd35c8a427a8ffd9a1": {
       "source": "BeInCrypto",
@@ -316892,7 +316885,7 @@
         "CryptoSlate"
       ],
       "id": "7b416b319d23686a299b",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-25T10:53:12.000Z",
@@ -316917,24 +316910,11 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "quality-gate",
-      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/. Draft and original source checks are retained for repair; this article was not published.",
-      "sourceChecks": [
-        {
-          "url": "https://docs.eclipse.xyz/eclipse-mainnet-winddown-notice.md",
-          "outcome": "read"
-        },
-        {
-          "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch",
-          "outcome": "read"
-        },
-        {
-          "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
-          "outcome": "read"
-        }
-      ],
-      "reviewedAt": "2026-12-23T05:15:27.701Z",
-      "lastReviewedDay": "2026-12-23",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/. Draft and original source checks are retained for repair; this article was not published.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "lastReviewedDay": "2026-12-26",
       "retrySearches": [
         "Repair and revalidate the preserved eclipsewinddown draft against its original sources: Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/"
       ],
@@ -316965,7 +316945,8 @@
           "Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/"
         ],
         "isolatedAt": "2026-12-23T05:15:27.701Z"
-      }
+      },
+      "automatic": true
     },
     "6df9ab6e3d92df00764f": {
       "source": "The Defiant",
@@ -317066,37 +317047,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "b747384cccea3a17d2ac",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T00:55:04.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Zcash Jumps 41%, Outpacing Bitcoin as AI Notes Surface\": https://thedefiant.io/news/markets/zcash-jumps-41-outpacing-bitcoin-as-ai-notes-surface -> HTTP 403; https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/markets/zcash-jumps-41-outpacing-bitcoin-as-ai-notes-surface",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.696Z"
-        },
-        {
-          "url": "https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash",
-          "outcome": "blocked",
-          "status": 429,
-          "method": "GET",
-          "checkedAt": "2026-12-23T03:13:20.744Z"
-        }
-      ],
-      "reviewedAt": "2026-12-23T03:13:31.981Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Zcash Jumps 41%, Outpacing Bitcoin as AI Notes Surface\": https://thedefiant.io/news/markets/zcash-jumps-41-outpacing-bitcoin-as-ai-notes-surface -> HTTP 403; https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Zcash Jumps 41%, Outpacing Bitcoin as AI Notes Surface",
         "Find independent reporting confirming the event in: Zcash Jumps 41%, Outpacing Bitcoin as AI Notes Surface",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-23",
-      "nextReviewDate": "2026-12-24"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-24",
+      "automatic": true
     },
     "728b930b57223038f769": {
       "source": "BeInCrypto",
@@ -317113,30 +317080,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "728b930b57223038f769",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 3,
       "expiresAt": "2026-12-25T23:55:03.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave\": https://beincrypto.com/bitcoin-price-short-squeeze-50000-rally/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/bitcoin-price-short-squeeze-50000-rally/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-25T04:53:34.685Z"
-        }
-      ],
-      "reviewedAt": "2026-12-25T04:53:41.415Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave\": https://beincrypto.com/bitcoin-price-short-squeeze-50000-rally/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave",
         "Find independent reporting confirming the event in: Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-25",
-      "nextReviewDate": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-26",
+      "automatic": true
     },
     "e5abdfd410135ed06f5c": {
       "source": "The Defiant",
@@ -317184,11 +317144,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "92cdbf4655675fc16ce7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T22:40:49.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "8dc1da112e6b161c2064": {
       "source": "Bitcoin Magazine",
@@ -317205,11 +317171,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "8dc1da112e6b161c2064",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T22:30:34.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "5627f2f371c7b3674d93": {
       "source": "Bitcoin Magazine",
@@ -317226,11 +317198,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "5627f2f371c7b3674d93",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T22:30:00.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "53eddcd724a9ccf27b08": {
       "source": "CoinDesk",
@@ -317310,11 +317288,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "f629d7daf1c0f1b42e6f",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T21:56:40.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "842a4ef20e07ef367253": {
       "source": "Bitcoin Magazine",
@@ -317331,11 +317315,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "842a4ef20e07ef367253",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T21:45:00.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "ce5eb5aebd74ba034e87": {
       "source": "Bankless",
@@ -317352,11 +317342,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "ce5eb5aebd74ba034e87",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T21:00:00.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "58c3eb8765ebd5c68a24": {
       "source": "CryptoSlate",
@@ -317373,11 +317369,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "58c3eb8765ebd5c68a24",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T20:10:22.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "b3c7e383f91603e87d89": {
       "source": "BeInCrypto",
@@ -317394,30 +317396,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "b3c7e383f91603e87d89",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 3,
       "expiresAt": "2026-12-25T19:06:50.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Beyond Bitcoin: How WEEX Expanded Into Global Markets and AI Trading in 2026\": https://beincrypto.com/weex-2026-review-tradfi-ai-trading-expansion/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/weex-2026-review-tradfi-ai-trading-expansion/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-25T04:53:34.766Z"
-        }
-      ],
-      "reviewedAt": "2026-12-25T04:53:41.415Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Beyond Bitcoin: How WEEX Expanded Into Global Markets and AI Trading in 2026\": https://beincrypto.com/weex-2026-review-tradfi-ai-trading-expansion/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Beyond Bitcoin: How WEEX Expanded Into Global Markets and AI Trading in 2026",
         "Find independent reporting confirming the event in: Beyond Bitcoin: How WEEX Expanded Into Global Markets and AI Trading in 2026",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-25",
-      "nextReviewDate": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-26",
+      "automatic": true
     },
     "773262d66ce9da6f9774": {
       "source": "Bitcoin Magazine",
@@ -317434,11 +317429,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "773262d66ce9da6f9774",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T17:23:27.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "36246616d34816dd7a32": {
       "source": "Bankless",
@@ -317455,11 +317456,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "36246616d34816dd7a32",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T16:30:52.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "dd3fcb7ec872f3b15dc4": {
       "source": "CoinDesk",
@@ -317564,37 +317571,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "321b0bd4f2e6cf58346e",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 3,
       "expiresAt": "2026-12-25T16:12:43.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Why Bitcoin’s Quantum Problem May Need Satoshi Nakamoto to Return\": https://beincrypto.com/bitcoin-quantum-threat-satoshi-nakamoto-return/ -> HTTP 403; https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/bitcoin-quantum-threat-satoshi-nakamoto-return/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-25T04:53:33.845Z"
-        },
-        {
-          "url": "https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-25T04:53:33.882Z"
-        }
-      ],
-      "reviewedAt": "2026-12-25T04:53:41.414Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Why Bitcoin’s Quantum Problem May Need Satoshi Nakamoto to Return\": https://beincrypto.com/bitcoin-quantum-threat-satoshi-nakamoto-return/ -> HTTP 403; https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Why Bitcoin’s Quantum Problem May Need Satoshi Nakamoto to Return",
         "Find independent reporting confirming the event in: Why Bitcoin’s Quantum Problem May Need Satoshi Nakamoto to Return",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-25",
-      "nextReviewDate": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-26",
+      "automatic": true
     },
     "5458a3d4f310a7374ac2": {
       "source": "Chainwire",
@@ -317611,11 +317604,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "5458a3d4f310a7374ac2",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T16:03:39.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "4ccf3ebbb015e446e164": {
       "source": "CryptoSlate",
@@ -317632,11 +317631,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "4ccf3ebbb015e446e164",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T16:00:34.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "b9f914117685ff0f53e0": {
       "source": "Bitcoin Magazine",
@@ -317692,11 +317697,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "585c968cc9c29884e189",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T15:00:00.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "3272149f3f2d075ad331": {
       "source": "Cointelegraph",
@@ -317891,11 +317902,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "a57b66a1379a1665b3c5",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T09:27:56.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "eeed9982fb6535047a63": {
       "source": "The Defiant",
@@ -317912,11 +317929,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "eeed9982fb6535047a63",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T08:45:05.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "b6d44da75d55be7abfc7": {
       "source": "CoinJournal",
@@ -317933,11 +317956,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "b6d44da75d55be7abfc7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T08:19:24.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "40df6ab250d17c90ddb2": {
       "source": "CoinDesk",
@@ -318041,11 +318070,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "25add226617efe8fdec7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T05:28:05.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "5293240148df8c51e534": {
       "source": "CoinDesk",
@@ -318067,11 +318102,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "5293240148df8c51e534",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T05:21:53.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "8bf29d8e932e75b8b5be": {
       "source": "The Defiant",
@@ -318109,11 +318150,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "d557f510905e8330731e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T02:49:14.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "711eaf62870b7c3f459b": {
       "source": "CryptoSlate",
@@ -318130,11 +318177,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "711eaf62870b7c3f459b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T02:30:51.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "5f7202e0484b15cc78a0": {
       "source": "Cointelegraph",
@@ -318156,11 +318209,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "5f7202e0484b15cc78a0",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T00:55:18.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z"
+      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "3d1a7afb57301a0df44b": {
       "source": "The Defiant",
@@ -318177,11 +318236,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "3d1a7afb57301a0df44b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T23:52:46.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "1ab383681e2f064b4396": {
       "source": "CryptoSlate",
@@ -318198,11 +318263,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "1ab383681e2f064b4396",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T23:50:41.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "9c77b1d3f789e01137fe": {
       "source": "BeInCrypto",
@@ -318219,30 +318290,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "9c77b1d3f789e01137fe",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 3,
       "expiresAt": "2026-12-25T23:47:26.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Anthropic May Be Unable to Stop Its Own AI From Going Rogue\": https://beincrypto.com/anthropic-rogue-ai-agent-safety-report/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/anthropic-rogue-ai-agent-safety-report/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-25T04:53:34.854Z"
-        }
-      ],
-      "reviewedAt": "2026-12-25T04:53:41.415Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Anthropic May Be Unable to Stop Its Own AI From Going Rogue\": https://beincrypto.com/anthropic-rogue-ai-agent-safety-report/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Anthropic May Be Unable to Stop Its Own AI From Going Rogue",
         "Find independent reporting confirming the event in: Anthropic May Be Unable to Stop Its Own AI From Going Rogue",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-25",
-      "nextReviewDate": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-26",
+      "automatic": true
     },
     "a14a8994e0430c047ce3": {
       "source": "Cointelegraph",
@@ -318350,11 +318414,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "07e7c1486e01261990d8",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T22:57:12.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "b045abf4ca596381a324": {
       "source": "The Defiant",
@@ -318371,11 +318441,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "b045abf4ca596381a324",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T22:17:00.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "36143768816c30d7efdb": {
       "source": "The Defiant",
@@ -318470,11 +318546,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "f19358eff04161c0a8f5",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T21:16:47.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "fb0aca7c547fce679866": {
       "source": "BeInCrypto",
@@ -318491,30 +318573,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "fb0aca7c547fce679866",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 3,
       "expiresAt": "2026-12-25T21:13:26.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"S&P 500 Faces Worst Losing Streak in 85 Years\": https://beincrypto.com/sp-500-four-month-losing-streak/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/sp-500-four-month-losing-streak/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-25T04:53:34.881Z"
-        }
-      ],
-      "reviewedAt": "2026-12-25T04:53:41.415Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"S&P 500 Faces Worst Losing Streak in 85 Years\": https://beincrypto.com/sp-500-four-month-losing-streak/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: S&P 500 Faces Worst Losing Streak in 85 Years",
         "Find independent reporting confirming the event in: S&P 500 Faces Worst Losing Streak in 85 Years",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-25",
-      "nextReviewDate": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-26",
+      "automatic": true
     },
     "d2de03f8c317dec793fa": {
       "source": "BeInCrypto",
@@ -318531,30 +318606,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "d2de03f8c317dec793fa",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 3,
       "expiresAt": "2026-12-25T20:57:30.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design\": https://beincrypto.com/zcash-anthropic-cryptography-zec-rally/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/zcash-anthropic-cryptography-zec-rally/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-25T04:53:34.911Z"
-        }
-      ],
-      "reviewedAt": "2026-12-25T04:53:41.415Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design\": https://beincrypto.com/zcash-anthropic-cryptography-zec-rally/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design",
         "Find independent reporting confirming the event in: Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-25",
-      "nextReviewDate": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-26",
+      "automatic": true
     },
     "492516342095bfa6397f": {
       "source": "The Defiant",
@@ -318571,11 +318639,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "492516342095bfa6397f",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T20:49:11.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "3cd9e2c30c83945bfcb8": {
       "source": "The Defiant",
@@ -318592,11 +318666,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "3cd9e2c30c83945bfcb8",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T20:46:27.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "f10225753893e72fe968": {
       "source": "Cointelegraph",
@@ -318613,11 +318693,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "f10225753893e72fe968",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T20:29:20.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "a38b03ef59aafb256c27": {
       "source": "The Defiant",
@@ -318634,11 +318720,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "a38b03ef59aafb256c27",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T19:53:02.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "af2af4ed68a425088d83": {
       "source": "Cointelegraph",
@@ -318655,11 +318747,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "af2af4ed68a425088d83",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T19:45:13.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "e4cf2a63dcd6f42bc619": {
       "source": "The Defiant",
@@ -318676,11 +318774,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "e4cf2a63dcd6f42bc619",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T19:39:44.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "2f7651491a9cd7a90b09": {
       "source": "The Defiant",
@@ -318697,11 +318801,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "2f7651491a9cd7a90b09",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T19:35:55.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "5186f260580d44703930": {
       "source": "Cointelegraph",
@@ -318718,11 +318828,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "5186f260580d44703930",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T19:22:24.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "e56ec7f7e4f1b57ad1eb": {
       "source": "CryptoSlate",
@@ -318739,11 +318855,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "e56ec7f7e4f1b57ad1eb",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T19:00:54.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "92ac56653d6cf9018c06": {
       "source": "CryptoSlate",
@@ -318760,11 +318882,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "92ac56653d6cf9018c06",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T18:00:14.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "f34e654d1cf10371abc7": {
       "source": "The Defiant",
@@ -318781,11 +318909,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "f34e654d1cf10371abc7",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T17:27:40.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "b3e22e5055319e3a3dae": {
       "source": "The Defiant",
@@ -318802,11 +318936,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "b3e22e5055319e3a3dae",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T17:16:39.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "f1de7506a0bf351cce4f": {
       "source": "BeInCrypto",
@@ -318833,44 +318973,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "f1de7506a0bf351cce4f",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 3,
       "expiresAt": "2026-12-25T17:07:07.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Why Wall Street Giants are Bullish on Solar Energy Stocks for 2027\": https://beincrypto.com/solar-stocks-wall-street-bullish-2027/ -> HTTP 403; https://beincrypto.com/bitcoin-market-warning-mcglone-scaramucci/ -> HTTP 403; https://beincrypto.com/altcoins-wall-street-stock-trading/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/solar-stocks-wall-street-bullish-2027/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-25T04:53:33.932Z"
-        },
-        {
-          "url": "https://beincrypto.com/bitcoin-market-warning-mcglone-scaramucci/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-25T04:53:34.012Z"
-        },
-        {
-          "url": "https://beincrypto.com/altcoins-wall-street-stock-trading/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-25T04:53:34.063Z"
-        }
-      ],
-      "reviewedAt": "2026-12-25T04:53:41.414Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Why Wall Street Giants are Bullish on Solar Energy Stocks for 2027\": https://beincrypto.com/solar-stocks-wall-street-bullish-2027/ -> HTTP 403; https://beincrypto.com/bitcoin-market-warning-mcglone-scaramucci/ -> HTTP 403; https://beincrypto.com/altcoins-wall-street-stock-trading/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Why Wall Street Giants are Bullish on Solar Energy Stocks for 2027",
         "Find independent reporting confirming the event in: Why Wall Street Giants are Bullish on Solar Energy Stocks for 2027",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-25",
-      "nextReviewDate": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-26",
+      "automatic": true
     },
     "ea7d5491f63d71691cf0": {
       "source": "CryptoSlate",
@@ -318887,11 +319006,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "ea7d5491f63d71691cf0",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T17:00:44.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "bb4a3ed3e00ca34129ab": {
       "source": "Unchained",
@@ -318908,11 +319033,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "bb4a3ed3e00ca34129ab",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T16:55:00.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "284212fa0f89487aa738": {
       "source": "The Defiant",
@@ -318929,11 +319060,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "284212fa0f89487aa738",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T16:16:55.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "965413cc0a8722308d78": {
       "source": "The Defiant",
@@ -318950,11 +319087,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "965413cc0a8722308d78",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T16:06:27.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "d1579af163e736856e35": {
       "source": "Decrypt",
@@ -318971,11 +319114,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "d1579af163e736856e35",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T16:01:02.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "7abb6dcbe62fa200c238": {
       "source": "The Defiant",
@@ -318992,11 +319141,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "7abb6dcbe62fa200c238",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T15:14:40.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "abb97369ee716f8b8c9d": {
       "source": "Chainwire",
@@ -319013,11 +319168,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "abb97369ee716f8b8c9d",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T15:00:04.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "c3dbaba6db60f3cebaf9": {
       "source": "The Defiant",
@@ -319105,11 +319266,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "83744ad929312b68772e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T14:20:07.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "1e4d76f9d5e0816b4160": {
       "source": "BeInCrypto",
@@ -319126,30 +319293,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "1e4d76f9d5e0816b4160",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 3,
       "expiresAt": "2026-12-25T14:11:48.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Chinese Companies May Soon Buy Intel AI Chips Instead of Nvidia's\": https://beincrypto.com/nvidia-china-chip-ban-intel-ai-deals/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/nvidia-china-chip-ban-intel-ai-deals/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-25T04:53:34.973Z"
-        }
-      ],
-      "reviewedAt": "2026-12-25T04:53:41.415Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Chinese Companies May Soon Buy Intel AI Chips Instead of Nvidia's\": https://beincrypto.com/nvidia-china-chip-ban-intel-ai-deals/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Chinese Companies May Soon Buy Intel AI Chips Instead of Nvidia's",
         "Find independent reporting confirming the event in: Chinese Companies May Soon Buy Intel AI Chips Instead of Nvidia's",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-25",
-      "nextReviewDate": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-26",
+      "automatic": true
     },
     "fbd7ca57b93461508ed9": {
       "source": "The Defiant",
@@ -319166,11 +319326,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "fbd7ca57b93461508ed9",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T13:49:23.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "880bb2ec890961156882": {
       "source": "CoinDesk",
@@ -319274,30 +319440,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "b14faab65e8b06bbcd16",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 3,
       "expiresAt": "2026-12-25T13:24:23.000Z",
       "lastSeenAt": "2026-12-23T03:13:02.880Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Zoomex Users And Partners Share Their Stories As Platform Turns Five\": https://beincrypto.com/zoomex-users-partners-share-stories-platform-turns-five/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://beincrypto.com/zoomex-users-partners-share-stories-platform-turns-five/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-25T04:53:35.035Z"
-        }
-      ],
-      "reviewedAt": "2026-12-25T04:53:41.415Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Zoomex Users And Partners Share Their Stories As Platform Turns Five\": https://beincrypto.com/zoomex-users-partners-share-stories-platform-turns-five/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Zoomex Users And Partners Share Their Stories As Platform Turns Five",
         "Find independent reporting confirming the event in: Zoomex Users And Partners Share Their Stories As Platform Turns Five",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-25",
-      "nextReviewDate": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-26",
+      "automatic": true
     },
     "4e20b15c874bd0772f6a": {
       "source": "The Defiant",
@@ -319314,11 +319473,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "4e20b15c874bd0772f6a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T13:22:28.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "f680cdd345982ced3373": {
       "source": "The Defiant",
@@ -319335,11 +319500,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "f680cdd345982ced3373",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T12:53:24.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "0f8f751cb7521bd3b600": {
       "source": "The Defiant",
@@ -319356,11 +319527,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "0f8f751cb7521bd3b600",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T12:32:41.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "f1ef406e195b27c2f475": {
       "source": "The Defiant",
@@ -319377,11 +319554,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "f1ef406e195b27c2f475",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T12:13:34.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "76c765e8fb600d99ac65": {
       "source": "The Defiant",
@@ -319398,11 +319581,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "76c765e8fb600d99ac65",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T11:43:22.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "a4e9baef15b7a7b387d3": {
       "source": "The Defiant",
@@ -319419,11 +319608,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "a4e9baef15b7a7b387d3",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T11:32:50.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "87b08123b032ca5cd81e": {
       "source": "The Defiant",
@@ -319440,11 +319635,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "87b08123b032ca5cd81e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T11:18:59.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "9a1c0423f31dbcded211": {
       "source": "The Defiant",
@@ -319461,11 +319662,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "9a1c0423f31dbcded211",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T08:52:04.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "6ee78fbb061d77052e25": {
       "source": "Unchained",
@@ -319511,11 +319718,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "4a03059dd7448ac3dc15",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T08:17:11.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "b83c385fe4632bf8eef2": {
       "source": "The Defiant",
@@ -319532,11 +319745,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "b83c385fe4632bf8eef2",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T08:12:17.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "7dcb2b7bbb94811e1a48": {
       "source": "The Defiant",
@@ -319553,11 +319772,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "7dcb2b7bbb94811e1a48",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T07:52:22.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "77f3bd3f2f8a9c271039": {
       "source": "The Defiant",
@@ -319574,11 +319799,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "77f3bd3f2f8a9c271039",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T06:56:24.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "526499495e4990190ccf": {
       "source": "The Defiant",
@@ -319595,11 +319826,17 @@
       ],
       "alsoCoveredBy": [],
       "id": "526499495e4990190ccf",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-23T03:13:02.880Z",
       "attempts": 0,
       "expiresAt": "2026-12-25T06:20:39.000Z",
-      "lastSeenAt": "2026-12-23T03:13:02.880Z"
+      "lastSeenAt": "2026-12-23T03:13:02.880Z",
+      "reason": "stale",
+      "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T02:57:29.217Z",
+      "automatic": true,
+      "lastReviewedDay": "2026-12-26"
     },
     "86e46d52b15b574d4e16": {
       "source": "The Defiant",
@@ -319879,6 +320116,11 @@
           "name": "BeInCrypto",
           "url": "https://beincrypto.com/china-crypto-mining-ban-equipment/",
           "published": "2026-12-23T16:50:24.000Z"
+        },
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+          "published": "2026-12-25T06:45:19.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -319887,7 +320129,7 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T16:50:24.000Z",
-      "lastSeenAt": "2026-12-24T03:10:21.574Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "reason": "duplicate",
       "note": "Already covered by /rigban; matched this story's URL or headline.",
       "sourceChecks": [],
@@ -324255,7 +324497,7 @@
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 1,
       "expiresAt": "2026-12-28T03:45:03.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "reason": "source-blocked",
       "note": "Availability-only GET checks for \"Google Stock Always Bounced Back After a Red Year. Can It in 2027?\": https://beincrypto.com/google-stock-red-year-rebound-2027/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
       "sourceChecks": [
@@ -324349,6 +324591,11 @@
           "name": "The Block",
           "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
           "published": "2026-12-24T20:01:02.000Z"
+        },
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+          "published": "2026-12-25T15:01:03.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -324357,7 +324604,7 @@
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T20:01:02.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "reason": "out-of-scope",
       "note": "The Block article is a year-in-data charts roundup of 2026 market trends, not a fresh concrete event.",
       "sourceChecks": [
@@ -324953,6 +325200,11 @@
           "name": "Cointelegraph",
           "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "published": "2026-12-24T12:24:16.000Z"
+        },
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+          "published": "2026-12-25T12:30:00.000Z"
         }
       ],
       "alsoCoveredBy": [],
@@ -324961,7 +325213,7 @@
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 0,
       "expiresAt": "2026-12-27T12:24:16.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "articleSlug": "sberapp",
       "draftProgress": {
         "id": "facb7256c2bc5d5fe2b5",
@@ -325373,6 +325625,783 @@
       "attempts": 0,
       "expiresAt": "2026-12-27T19:30:24.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z"
+    },
+    "1a682654b56ca92beea3": {
+      "source": "CoinDesk",
+      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "published": "2026-12-25T11:30:00.000Z",
+      "score": 6,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+          "published": "2026-12-25T11:30:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "1a682654b56ca92beea3",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T11:30:00.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "6421e8cf34b559301744": {
+      "source": "The Block",
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "published": "2026-12-25T19:01:02.000Z",
+      "score": 5,
+      "sources": [
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+          "published": "2026-12-25T19:01:02.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "6421e8cf34b559301744",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T19:01:02.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "3b631cd065cd8ab4af5b": {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "published": "2026-12-25T14:00:05.000Z",
+      "score": 4,
+      "sources": [
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+          "published": "2026-12-25T14:00:05.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "3b631cd065cd8ab4af5b",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T14:00:05.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "3e0d8a6fa54e5c5ba757": {
+      "source": "Cointelegraph",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-25T21:50:46.000Z",
+      "score": 3,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-25T21:50:46.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "3e0d8a6fa54e5c5ba757",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T21:50:46.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "f4832b3bc9bb82170a96": {
+      "source": "CryptoSlate",
+      "title": "Crypto won the White House but its biggest political battle is moving to Congress",
+      "link": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+      "published": "2026-12-25T16:30:37.000Z",
+      "score": 3,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+          "published": "2026-12-25T16:30:37.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "f4832b3bc9bb82170a96",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T16:30:37.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "700616ca4445bc2565c6": {
+      "source": "Cointelegraph",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-25T13:31:41.000Z",
+      "score": 3,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-25T13:31:41.000Z"
+        },
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+          "published": "2026-12-25T19:00:16.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "CryptoSlate"
+      ],
+      "id": "700616ca4445bc2565c6",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T13:31:41.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "d0d2ddd3cdadafbf664a": {
+      "source": "CoinDesk",
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "published": "2026-12-25T13:00:00.000Z",
+      "score": 3,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+          "published": "2026-12-25T13:00:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "d0d2ddd3cdadafbf664a",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T13:00:00.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "1cef478e93f0c682c760": {
+      "source": "CryptoSlate",
+      "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
+      "link": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+      "published": "2026-12-25T12:30:46.000Z",
+      "score": 3,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+          "published": "2026-12-25T12:30:46.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "1cef478e93f0c682c760",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T12:30:46.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "c4c3733815fd5ecb28de": {
+      "source": "CoinDesk",
+      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+      "link": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+      "published": "2026-12-25T09:37:58.000Z",
+      "score": 2,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+          "published": "2026-12-25T09:37:58.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "c4c3733815fd5ecb28de",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T09:37:58.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "06cbe9d7dc87c0beb93a": {
+      "source": "CoinDesk",
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "published": "2026-12-26T02:00:00.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+          "published": "2026-12-26T02:00:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "06cbe9d7dc87c0beb93a",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-29T02:00:00.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "4e01ce80f9a48fa92c18": {
+      "source": "CryptoSlate",
+      "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
+      "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
+      "published": "2026-12-25T22:00:12.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
+          "published": "2026-12-25T22:00:12.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "4e01ce80f9a48fa92c18",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T22:00:12.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "b6cb09f440930e517b42": {
+      "source": "Cointelegraph",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-25T18:00:00.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-25T18:00:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "b6cb09f440930e517b42",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T18:00:00.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "62129a5d2cd85652ae15": {
+      "source": "CryptoSlate",
+      "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
+      "link": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
+      "published": "2026-12-25T17:30:19.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
+          "published": "2026-12-25T17:30:19.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "62129a5d2cd85652ae15",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T17:30:19.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "51fe21a76c0f033ce288": {
+      "source": "CoinDesk",
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "published": "2026-12-25T17:00:00.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+          "published": "2026-12-25T17:00:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "51fe21a76c0f033ce288",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T17:00:00.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "78c44f7a5150e3e476ca": {
+      "source": "Cointelegraph",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-25T16:04:58.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-25T16:04:58.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "78c44f7a5150e3e476ca",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T16:04:58.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "70aaf40bd86e0fec7e97": {
+      "source": "BeInCrypto",
+      "title": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
+      "link": "https://beincrypto.com/coinbase-christmas-hack-q3-profit/",
+      "published": "2026-12-25T16:02:37.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/coinbase-christmas-hack-q3-profit/",
+          "published": "2026-12-25T16:02:37.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "70aaf40bd86e0fec7e97",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T16:02:37.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "6b01ddbe3217ea9e1cab": {
+      "source": "CoinDesk",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "published": "2026-12-25T14:24:30.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+          "published": "2026-12-25T14:24:30.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "6b01ddbe3217ea9e1cab",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T14:24:30.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "b6e677704a38f77275e4": {
+      "source": "CryptoSlate",
+      "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
+      "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
+      "published": "2026-12-25T13:30:13.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
+          "published": "2026-12-25T13:30:13.000Z"
+        },
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/",
+          "published": "2026-12-25T04:24:13.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "BeInCrypto"
+      ],
+      "id": "b6e677704a38f77275e4",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T13:30:13.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "640e4d5809e69f5fbcef": {
+      "source": "Cointelegraph",
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-25T09:42:25.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-25T09:42:25.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "640e4d5809e69f5fbcef",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T09:42:25.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "0bf1fef1459354af4cda": {
+      "source": "Cointelegraph",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-25T08:44:07.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-25T08:44:07.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "0bf1fef1459354af4cda",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T08:44:07.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "5e27dd84f2d822ae2080": {
+      "source": "BeInCrypto",
+      "title": "Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next?",
+      "link": "https://beincrypto.com/bitcoin-price-santa-rally-50000/",
+      "published": "2026-12-25T07:59:17.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/bitcoin-price-santa-rally-50000/",
+          "published": "2026-12-25T07:59:17.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "5e27dd84f2d822ae2080",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T07:59:17.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "1b4e2463b3179455f100": {
+      "source": "BeInCrypto",
+      "title": "Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It?",
+      "link": "https://beincrypto.com/bitcoin-price-breaking-yearly-pattern/",
+      "published": "2026-12-25T07:07:27.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/bitcoin-price-breaking-yearly-pattern/",
+          "published": "2026-12-25T07:07:27.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "1b4e2463b3179455f100",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T07:07:27.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "cef6586ed1ccac19e2c2": {
+      "source": "CoinDesk",
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
+      "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "published": "2026-12-25T06:12:21.000Z",
+      "score": 1,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+          "published": "2026-12-25T06:12:21.000Z"
+        },
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/",
+          "published": "2026-12-25T15:00:50.000Z"
+        }
+      ],
+      "alsoCoveredBy": [
+        "CryptoSlate"
+      ],
+      "id": "cef6586ed1ccac19e2c2",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T06:12:21.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "ce6221df93a9d8a46eea": {
+      "source": "BeInCrypto",
+      "title": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
+      "link": "https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/",
+      "published": "2026-12-25T21:04:37.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/",
+          "published": "2026-12-25T21:04:37.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "ce6221df93a9d8a46eea",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T21:04:37.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "75d76b3abcb384815115": {
+      "source": "CryptoSlate",
+      "title": "Finland’s plan to automate crypto taxes has one big problem",
+      "link": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
+      "published": "2026-12-25T20:30:24.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
+          "published": "2026-12-25T20:30:24.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "75d76b3abcb384815115",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T20:30:24.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "22282baa35f488707d82": {
+      "source": "Decrypt",
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "published": "2026-12-25T18:01:02.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Decrypt",
+          "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+          "published": "2026-12-25T18:01:02.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "22282baa35f488707d82",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T18:01:02.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "cc9be4e27b7c21926b69": {
+      "source": "BeInCrypto",
+      "title": "5 Stocks That Historically Rally After Christmas",
+      "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/",
+      "published": "2026-12-25T16:32:57.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/",
+          "published": "2026-12-25T16:32:57.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "cc9be4e27b7c21926b69",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T16:32:57.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "2886b269e3dbaed63209": {
+      "source": "Decrypt",
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "published": "2026-12-25T16:01:04.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Decrypt",
+          "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+          "published": "2026-12-25T16:01:04.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "2886b269e3dbaed63209",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T16:01:04.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "8187af5f11fc7023af95": {
+      "source": "CoinDesk",
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "published": "2026-12-25T15:00:00.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+          "published": "2026-12-25T15:00:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "8187af5f11fc7023af95",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T15:00:00.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "cb209eb59e3cf4d62125": {
+      "source": "Decrypt",
+      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+      "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+      "published": "2026-12-25T14:01:03.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "Decrypt",
+          "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+          "published": "2026-12-25T14:01:03.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "cb209eb59e3cf4d62125",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T14:01:03.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "515d1430a448b9c317b9": {
+      "source": "BeInCrypto",
+      "title": "Starknet (STRK) Jumps 18% on Christmas, Beating Every Other Top 100 Coin",
+      "link": "https://beincrypto.com/starknet-price-rally-bitcoin-miners-vote/",
+      "published": "2026-12-25T11:19:51.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/starknet-price-rally-bitcoin-miners-vote/",
+          "published": "2026-12-25T11:19:51.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "515d1430a448b9c317b9",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T11:19:51.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "82f7d69854d0dc013eff": {
+      "source": "BeInCrypto",
+      "title": "Indian Banks Are Under Attack. Who Pays for the Stolen Money?",
+      "link": "https://beincrypto.com/indian-banks-cyberattacks-rbi-fraud-rules/",
+      "published": "2026-12-25T10:25:21.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/indian-banks-cyberattacks-rbi-fraud-rules/",
+          "published": "2026-12-25T10:25:21.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "82f7d69854d0dc013eff",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T10:25:21.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "da46cacdfa5b68b00150": {
+      "source": "BeInCrypto",
+      "title": "Who Is the Richest Person in Crypto? The Answer Depends on Who's Counting",
+      "link": "https://beincrypto.com/crypto-rich-list-binance-tether-owners/",
+      "published": "2026-12-25T09:00:00.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/crypto-rich-list-binance-tether-owners/",
+          "published": "2026-12-25T09:00:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "da46cacdfa5b68b00150",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T09:00:00.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "97db2f57d25e805dc8ae": {
+      "source": "CryptoSlate",
+      "title": "The US government is now DeFi’s toughest competitor",
+      "link": "https://cryptoslate.com/defi-us-government-competition/",
+      "published": "2026-12-25T08:30:42.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/defi-us-government-competition/",
+          "published": "2026-12-25T08:30:42.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "97db2f57d25e805dc8ae",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T08:30:42.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "c76125c69e5ce78321d0": {
+      "source": "BeInCrypto",
+      "title": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns",
+      "link": "https://beincrypto.com/sp-500-march-low-retest-rally/",
+      "published": "2026-12-25T08:00:00.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/sp-500-march-low-retest-rally/",
+          "published": "2026-12-25T08:00:00.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "c76125c69e5ce78321d0",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T08:00:00.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+    },
+    "a9a17dd60c97bd1550a8": {
+      "source": "BeInCrypto",
+      "title": "Two Market Experts Look Beyond AI Winners for 2027 Stock Picks",
+      "link": "https://beincrypto.com/non-ai-stocks-to-watch-2027/",
+      "published": "2026-12-25T05:56:39.000Z",
+      "score": 0,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://beincrypto.com/non-ai-stocks-to-watch-2027/",
+          "published": "2026-12-25T05:56:39.000Z"
+        }
+      ],
+      "alsoCoveredBy": [],
+      "id": "a9a17dd60c97bd1550a8",
+      "status": "pending",
+      "firstSeenAt": "2026-12-26T02:57:29.217Z",
+      "attempts": 0,
+      "expiresAt": "2026-12-28T05:56:39.000Z",
+      "lastSeenAt": "2026-12-26T02:57:29.217Z"
     }
   },
   "runs": {
@@ -634303,6 +635332,1579 @@
           "aecec02b8ae7a69c3cab",
           "a0ffce70ff5a46d4b2e9"
         ]
+      }
+    },
+    "2026-12-26": {
+      "day": "2026-12-26",
+      "startedAt": "2026-12-26T02:57:29.217Z",
+      "status": "prepared",
+      "candidateIds": [
+        "fa0f85cafbe3d730907f",
+        "facb7256c2bc5d5fe2b5",
+        "1a682654b56ca92beea3",
+        "6421e8cf34b559301744",
+        "3b631cd065cd8ab4af5b",
+        "3e0d8a6fa54e5c5ba757",
+        "f4832b3bc9bb82170a96",
+        "700616ca4445bc2565c6",
+        "d0d2ddd3cdadafbf664a",
+        "1cef478e93f0c682c760",
+        "c4c3733815fd5ecb28de",
+        "06cbe9d7dc87c0beb93a",
+        "4e01ce80f9a48fa92c18",
+        "b6cb09f440930e517b42",
+        "62129a5d2cd85652ae15",
+        "51fe21a76c0f033ce288",
+        "78c44f7a5150e3e476ca",
+        "70aaf40bd86e0fec7e97",
+        "6b01ddbe3217ea9e1cab",
+        "b6e677704a38f77275e4",
+        "640e4d5809e69f5fbcef",
+        "0bf1fef1459354af4cda",
+        "5e27dd84f2d822ae2080",
+        "1b4e2463b3179455f100",
+        "cef6586ed1ccac19e2c2",
+        "ce6221df93a9d8a46eea",
+        "75d76b3abcb384815115",
+        "22282baa35f488707d82",
+        "cc9be4e27b7c21926b69",
+        "2886b269e3dbaed63209",
+        "8187af5f11fc7023af95",
+        "cb209eb59e3cf4d62125",
+        "515d1430a448b9c317b9",
+        "82f7d69854d0dc013eff",
+        "da46cacdfa5b68b00150",
+        "97db2f57d25e805dc8ae",
+        "c76125c69e5ce78321d0",
+        "a9a17dd60c97bd1550a8",
+        "80c3bd0de6126bb768d6",
+        "fcb6088159dc4afa1475",
+        "281b9b5350f706e43daf",
+        "8f8a1f8abf7f5fbb7ef3",
+        "d36ecb2d771704f26a32",
+        "63aacf53701829713fc7",
+        "83568b81e48413864eb8",
+        "5e87a86a3e12302d9477",
+        "ed25613ffb681e61e751",
+        "eab17db583997ffa346e",
+        "717a1f5827342d54c8aa",
+        "3c20ee186bd9f86d4ec7",
+        "6ded3288e6dadb363fc5",
+        "d9010dd1f05f5c810e72",
+        "7b416b319d23686a299b",
+        "b747384cccea3a17d2ac",
+        "728b930b57223038f769",
+        "92cdbf4655675fc16ce7",
+        "8dc1da112e6b161c2064",
+        "5627f2f371c7b3674d93",
+        "f629d7daf1c0f1b42e6f",
+        "842a4ef20e07ef367253",
+        "ce5eb5aebd74ba034e87",
+        "58c3eb8765ebd5c68a24",
+        "b3c7e383f91603e87d89",
+        "773262d66ce9da6f9774",
+        "36246616d34816dd7a32",
+        "321b0bd4f2e6cf58346e",
+        "5458a3d4f310a7374ac2",
+        "4ccf3ebbb015e446e164",
+        "585c968cc9c29884e189",
+        "a57b66a1379a1665b3c5",
+        "eeed9982fb6535047a63",
+        "b6d44da75d55be7abfc7",
+        "25add226617efe8fdec7",
+        "5293240148df8c51e534",
+        "8bf29d8e932e75b8b5be",
+        "d557f510905e8330731e",
+        "711eaf62870b7c3f459b",
+        "5f7202e0484b15cc78a0",
+        "3d1a7afb57301a0df44b",
+        "1ab383681e2f064b4396",
+        "9c77b1d3f789e01137fe",
+        "07e7c1486e01261990d8",
+        "b045abf4ca596381a324",
+        "f19358eff04161c0a8f5",
+        "fb0aca7c547fce679866",
+        "d2de03f8c317dec793fa",
+        "492516342095bfa6397f",
+        "3cd9e2c30c83945bfcb8",
+        "f10225753893e72fe968",
+        "a38b03ef59aafb256c27",
+        "af2af4ed68a425088d83",
+        "e4cf2a63dcd6f42bc619",
+        "2f7651491a9cd7a90b09",
+        "5186f260580d44703930",
+        "e56ec7f7e4f1b57ad1eb",
+        "92ac56653d6cf9018c06",
+        "f34e654d1cf10371abc7",
+        "b3e22e5055319e3a3dae",
+        "f1de7506a0bf351cce4f",
+        "ea7d5491f63d71691cf0",
+        "bb4a3ed3e00ca34129ab",
+        "284212fa0f89487aa738",
+        "965413cc0a8722308d78",
+        "d1579af163e736856e35",
+        "7abb6dcbe62fa200c238",
+        "abb97369ee716f8b8c9d",
+        "83744ad929312b68772e",
+        "1e4d76f9d5e0816b4160",
+        "fbd7ca57b93461508ed9",
+        "b14faab65e8b06bbcd16",
+        "4e20b15c874bd0772f6a",
+        "f680cdd345982ced3373",
+        "0f8f751cb7521bd3b600",
+        "f1ef406e195b27c2f475",
+        "76c765e8fb600d99ac65",
+        "a4e9baef15b7a7b387d3",
+        "87b08123b032ca5cd81e",
+        "9a1c0423f31dbcded211",
+        "4a03059dd7448ac3dc15",
+        "b83c385fe4632bf8eef2",
+        "7dcb2b7bbb94811e1a48",
+        "77f3bd3f2f8a9c271039",
+        "526499495e4990190ccf",
+        "2765c3b90d64dd69f9dd",
+        "de10da47ec9c2853c1c2",
+        "d7238cf5182739107096",
+        "48d7d1b70310c1a812a8",
+        "358908d4ddd802b17e5c",
+        "373548a81192bac60a98",
+        "79b0090116ae19c70bf8",
+        "444c9b168cbaea95d2ff",
+        "86fb4126c47bae11c0fe",
+        "a9831b63ce5b31e351f1",
+        "c61dc4ded388b1361707",
+        "09f1f2c5d097e31fdaf9",
+        "541702021063f9449bca",
+        "fe27f98bc02f6949f565",
+        "8492786b4c05559efdc0",
+        "b3ee1629dcb39622a6f6",
+        "5596ed8e09ac1e8730e6",
+        "e79f55e0b37da6e8f3fb",
+        "8511d754b0f8b34a5204",
+        "196817623d685e97ce9c",
+        "7bdf1bc4df378beeaad0",
+        "353924ba9afb6bea61c2",
+        "6021911d13d89c2b581c",
+        "93a61c12b438378e5813",
+        "0dfe44a65e9ba64a8204",
+        "dab4e97ae6286bf68375",
+        "61c9ea0ab6d0d1168ce0",
+        "1675551c40708f4d3f8c",
+        "96817ae4a648176d5033",
+        "f6aa0cc9b6bd1b9651fe",
+        "6722b33106ca1efcf869",
+        "e228d8ba999da22ad8e4",
+        "908516149e37c7ed8f8d",
+        "d7d18734ac40044a80d2",
+        "a27f91e9edbb62aba661",
+        "1c0fdefb4bfda82dc636",
+        "3c029f78f325be1a2598",
+        "b44a0d280d4f11618389",
+        "2b5e34a5c5d84ce73ad7",
+        "9c95807376d290da99df",
+        "aecec02b8ae7a69c3cab",
+        "a0ffce70ff5a46d4b2e9",
+        "9f744919221a41f4765a",
+        "9f9a80329a8fe595abe8",
+        "84472dbc066e017cc4b7",
+        "68c94e96026de96f3e90",
+        "82b01ecf2fce055ac313",
+        "81c706193eefe6651e1f",
+        "36a5e95948f53ede296d",
+        "62e38f90a650d563d2b7",
+        "d8d8c2ab36e553fc1426",
+        "e461f4561499aea7879d",
+        "cb40dc426636d8a7b47a",
+        "50f0fe6cd687161712ce",
+        "97bff9405ece9dcf3a58",
+        "79e6cb1669701e150f42",
+        "c152fb979b4e483cc767",
+        "2218b02d6bc742531877",
+        "97143b59572057e497a9",
+        "9ca641436b4013936454",
+        "bf5025ab780b3cf6b051",
+        "9ddfc14663ce1bfa5146",
+        "0336cb072bb1f0c0f8e4",
+        "cf7e3e6cc891e62e4806",
+        "bb99e756c27f865a7d0d",
+        "60d2154d113872994ecb",
+        "0f9a8a2617fd39b53874",
+        "a6af807086141992b621",
+        "06cca0be241f78b95c4d",
+        "50103ee3a54ad2da5aeb",
+        "804afe329d7626f8cd0c",
+        "be3a00dee8dff772f701",
+        "630ac406bc51af26e081",
+        "042c5569424aebb667fb",
+        "ba6704bd192d4b0a2aa9",
+        "c64976c4223215c7d624",
+        "fc074f46eee7f0bb31c7"
+      ],
+      "outcomes": {
+        "80c3bd0de6126bb768d6": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "fcb6088159dc4afa1475": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Metis Reopens Ethereum Bridge With Reserve Gap Unfilled\": https://thedefiant.io/news/hacks/metis-reopens-ethereum-bridge-with-reserve-gap-unfilled -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "281b9b5350f706e43daf": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"OCC Weighs Changes to Stablecoin Expense Backstop\": https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "8f8a1f8abf7f5fbb7ef3": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Geth Ships Mainnet Support for Ethereum’s Glamsterdam\": https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "d36ecb2d771704f26a32": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"House Leaders Press Finance on Post-Quantum Security\": https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "63aacf53701829713fc7": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "83568b81e48413864eb8": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"White House Tells Agencies to Use Existing Laws on AI\": https://thedefiant.io/frontier/regulation/white-house-tells-agencies-to-use-existing-laws-on-ai -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "5e87a86a3e12302d9477": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Telos Says AI Audit Missed Key Flaw Before 23.2M TLOS Theft\": https://thedefiant.io/news/hacks/telos-says-ai-audit-missed-key-flaw-before-23-2m-tlos-theft -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "ed25613ffb681e61e751": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "eab17db583997ffa346e": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "717a1f5827342d54c8aa": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Jupiter DAO Votes on Halving or Ending Staking Rewards\": https://thedefiant.io/news/defi/jupiter-dao-votes-on-halving-or-ending-staking-rewards -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "3c20ee186bd9f86d4ec7": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "6ded3288e6dadb363fc5": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "d9010dd1f05f5c810e72": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "7b416b319d23686a299b": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/. Draft and original source checks are retained for repair; this article was not published.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "b747384cccea3a17d2ac": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Zcash Jumps 41%, Outpacing Bitcoin as AI Notes Surface\": https://thedefiant.io/news/markets/zcash-jumps-41-outpacing-bitcoin-as-ai-notes-surface -> HTTP 403; https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "728b930b57223038f769": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave\": https://beincrypto.com/bitcoin-price-short-squeeze-50000-rally/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "92cdbf4655675fc16ce7": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "8dc1da112e6b161c2064": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "5627f2f371c7b3674d93": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "f629d7daf1c0f1b42e6f": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "842a4ef20e07ef367253": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "ce5eb5aebd74ba034e87": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "58c3eb8765ebd5c68a24": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "b3c7e383f91603e87d89": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Beyond Bitcoin: How WEEX Expanded Into Global Markets and AI Trading in 2026\": https://beincrypto.com/weex-2026-review-tradfi-ai-trading-expansion/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "773262d66ce9da6f9774": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "36246616d34816dd7a32": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "321b0bd4f2e6cf58346e": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Why Bitcoin’s Quantum Problem May Need Satoshi Nakamoto to Return\": https://beincrypto.com/bitcoin-quantum-threat-satoshi-nakamoto-return/ -> HTTP 403; https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "5458a3d4f310a7374ac2": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "4ccf3ebbb015e446e164": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "585c968cc9c29884e189": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "a57b66a1379a1665b3c5": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "eeed9982fb6535047a63": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "b6d44da75d55be7abfc7": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "25add226617efe8fdec7": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "5293240148df8c51e534": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "d557f510905e8330731e": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "711eaf62870b7c3f459b": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "5f7202e0484b15cc78a0": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "3d1a7afb57301a0df44b": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "1ab383681e2f064b4396": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "9c77b1d3f789e01137fe": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Anthropic May Be Unable to Stop Its Own AI From Going Rogue\": https://beincrypto.com/anthropic-rogue-ai-agent-safety-report/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "07e7c1486e01261990d8": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "b045abf4ca596381a324": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "f19358eff04161c0a8f5": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "fb0aca7c547fce679866": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"S&P 500 Faces Worst Losing Streak in 85 Years\": https://beincrypto.com/sp-500-four-month-losing-streak/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "d2de03f8c317dec793fa": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design\": https://beincrypto.com/zcash-anthropic-cryptography-zec-rally/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "492516342095bfa6397f": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "3cd9e2c30c83945bfcb8": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "f10225753893e72fe968": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "a38b03ef59aafb256c27": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "af2af4ed68a425088d83": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "e4cf2a63dcd6f42bc619": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "2f7651491a9cd7a90b09": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "5186f260580d44703930": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "e56ec7f7e4f1b57ad1eb": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "92ac56653d6cf9018c06": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "f34e654d1cf10371abc7": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "b3e22e5055319e3a3dae": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "f1de7506a0bf351cce4f": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Why Wall Street Giants are Bullish on Solar Energy Stocks for 2027\": https://beincrypto.com/solar-stocks-wall-street-bullish-2027/ -> HTTP 403; https://beincrypto.com/bitcoin-market-warning-mcglone-scaramucci/ -> HTTP 403; https://beincrypto.com/altcoins-wall-street-stock-trading/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "ea7d5491f63d71691cf0": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "bb4a3ed3e00ca34129ab": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "284212fa0f89487aa738": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "965413cc0a8722308d78": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "d1579af163e736856e35": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "7abb6dcbe62fa200c238": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "abb97369ee716f8b8c9d": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "83744ad929312b68772e": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "1e4d76f9d5e0816b4160": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Chinese Companies May Soon Buy Intel AI Chips Instead of Nvidia's\": https://beincrypto.com/nvidia-china-chip-ban-intel-ai-deals/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "fbd7ca57b93461508ed9": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "b14faab65e8b06bbcd16": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: Availability-only GET checks for \"Zoomex Users And Partners Share Their Stories As Platform Turns Five\": https://beincrypto.com/zoomex-users-partners-share-stories-platform-turns-five/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "4e20b15c874bd0772f6a": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "f680cdd345982ced3373": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "0f8f751cb7521bd3b600": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "f1ef406e195b27c2f475": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "76c765e8fb600d99ac65": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "a4e9baef15b7a7b387d3": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "87b08123b032ca5cd81e": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "9a1c0423f31dbcded211": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "4a03059dd7448ac3dc15": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "b83c385fe4632bf8eef2": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "7dcb2b7bbb94811e1a48": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "77f3bd3f2f8a9c271039": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        },
+        "526499495e4990190ccf": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Verification window ended after 72 hours. Previous blocker: No completed review",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T02:57:29.217Z",
+          "automatic": true
+        }
+      },
+      "baselineSlugs": [
+        "aavebtc",
+        "aavecaps",
+        "abstract-shutdown",
+        "acrosshack",
+        "adamiza",
+        "aeromerge",
+        "agentpay",
+        "aifccourt",
+        "akash",
+        "alpacatok",
+        "alpenglow",
+        "alpenglowlive",
+        "amplitude",
+        "anchorage-cuts",
+        "animoca-currenc",
+        "anthropicipo",
+        "anthropicmath",
+        "anton",
+        "anzalinux",
+        "aptosquantum",
+        "aragon",
+        "arbitrum-usdg",
+        "ark-venture",
+        "arkansaskalshi",
+        "atom",
+        "au10tixcut",
+        "avalanche-uae",
+        "aztectierra",
+        "b14gcore",
+        "babylonstake",
+        "backpackcftc",
+        "backpackfcm",
+        "bambooadmin",
+        "bankchecks",
+        "bankrestore",
+        "base-wallet",
+        "bastion-charter",
+        "bbitlisting",
+        "bcatax",
+        "bessentnvidia",
+        "bhutan",
+        "binance-etfs",
+        "binance-mica",
+        "binanceaipro",
+        "binancebr",
+        "binancecfo",
+        "binancecover",
+        "binancefull",
+        "binanceint",
+        "binancekucoin",
+        "binanceorder",
+        "binanceperp",
+        "binanceseal",
+        "binancewithdrawals",
+        "bitbank-sanctions",
+        "bitcoin-reserve",
+        "bitfinex-move",
+        "bitget-breach",
+        "bitgetsec",
+        "bitgetthai",
+        "bitgo-suit",
+        "bitgojupiter",
+        "bitgostacks",
+        "bithumbnotice",
+        "bithumbraid",
+        "bitmax",
+        "bitminecap",
+        "bitmineeth",
+        "bitmineloss",
+        "bittensorpq",
+        "blast-shutdown",
+        "blumenthaldeadline",
+        "blur-shutdown",
+        "boestablecoincap",
+        "bojrate",
+        "bojspeech",
+        "bokforex",
+        "bolt12receive",
+        "brazil-depository",
+        "brooklyn",
+        "buchanansentence",
+        "butter",
+        "bybitvara",
+        "cakeflip",
+        "california-memecoins",
+        "canadastablecoin",
+        "cantonstock",
+        "cantor-probe",
+        "cardanolang",
+        "cardanomica",
+        "carf",
+        "casabreach",
+        "cash-fx",
+        "cbbrasil",
+        "cbnstablecoin",
+        "cboetoken",
+        "cftc-leverage",
+        "cftc-markets",
+        "cftc-relief",
+        "cftc-swaps",
+        "cftc247",
+        "cftccryptoopex",
+        "cftcframework",
+        "cftchack",
+        "cftchearing",
+        "cftcperps",
+        "cftcprobe",
+        "cftcreserves",
+        "cftcutah",
+        "cfxhalt",
+        "chainlink-ccip",
+        "charonupgrade",
+        "chatgptplug",
+        "china-p2p",
+        "cielo",
+        "circle-arc",
+        "circle-borrow",
+        "circlemargin",
+        "circlemarkets",
+        "cirg",
+        "citi-coinbase",
+        "clarity-act",
+        "claudenotes",
+        "clayton-ai",
+        "cleanspark-debt",
+        "cloudflarepq",
+        "cmudap",
+        "cnbbond",
+        "cobalt",
+        "codexstudy",
+        "coinbase-clearing",
+        "coinbase-moov",
+        "coinbase-oura",
+        "coinbase-sentencing",
+        "coinbaseagent",
+        "coinbasebaseetfs",
+        "coinbasequantum",
+        "coinbasequantumdates",
+        "coinbasestockperps",
+        "coinbasetrust",
+        "coinbasew9",
+        "coindcxfutures",
+        "coinex-shutdown",
+        "coinonehack",
+        "coldcardx",
+        "comeback",
+        "comer",
+        "core-fix",
+        "corecves",
+        "corepqc",
+        "crossriverbtcloans",
+        "cryptolaw",
+        "custodia",
+        "customsfreeze",
+        "cyberbridge",
+        "cyberczar",
+        "cysicmint",
+        "dailydividends",
+        "davis-bill",
+        "dbcustody",
+        "dbskinexys",
+        "dcmaccess",
+        "deathbets",
+        "deathhouse",
+        "defiamicus",
+        "demat-2",
+        "depositbug",
+        "difficultycut",
+        "digitalcommodity",
+        "dogebrandlicense",
+        "dogecoinlabs",
+        "dojseizure",
+        "dolrule",
+        "dprk74b",
+        "drift-claims",
+        "driftrancho",
+        "dtccsolana",
+        "dtcpay-funding",
+        "duelbits-hack",
+        "duffyperps",
+        "ecb-pontes",
+        "ecbcyber",
+        "ecdlogpaper",
+        "eclairpatches",
+        "eden-exploit",
+        "eez-atomic",
+        "efbn254",
+        "efcurvebreak",
+        "efsale",
+        "efwarmode",
+        "eigenlayer-slashing",
+        "emudhra",
+        "ensemble",
+        "eqibank-seizure",
+        "equityperps",
+        "esma-eu",
+        "esma-innovation",
+        "esma-stablecoins",
+        "etf-inflows",
+        "etffraud",
+        "etfoutflows",
+        "ethbench",
+        "ethena-tron",
+        "ether-staking",
+        "etherfi-stablecoin",
+        "ethpostquantum",
+        "euhib",
+        "euro-pilot",
+        "eurodeal",
+        "eustolen",
+        "eventcontracts",
+        "evernode",
+        "evernorth-listing",
+        "evernorthcantor",
+        "fairshake-house",
+        "fairshake-ohio",
+        "faro",
+        "fbiwarn",
+        "fca-gateway",
+        "fca-perimeter",
+        "fcadefi",
+        "fearlesswallet",
+        "fed-stablecoin",
+        "fetch-hack",
+        "fincen-withdrawal",
+        "fireblocksvisa",
+        "focildrop",
+        "formation",
+        "france-taxes",
+        "francetax",
+        "francevote",
+        "franklinhype",
+        "frenchhill",
+        "frenchprivacy",
+        "frenchsenate",
+        "fundrating",
+        "fundsz",
+        "garantex-sanctions",
+        "geminiorder",
+        "genesis-ai",
+        "geniusletter",
+        "gilt-pilot",
+        "glamsterdam",
+        "gnosisbreach",
+        "gptwallet",
+        "greecetax",
+        "hamas-sanctions",
+        "hana-bond",
+        "harkintrust",
+        "hashi",
+        "hashratehijack",
+        "hashsmash",
+        "heart-arrest",
+        "heliusmoney",
+        "hkbroker",
+        "hktaxbreak",
+        "holidaylockdown",
+        "honeyb",
+        "hong-kong",
+        "hoodidelay",
+        "hoodiupgrade",
+        "house-probe",
+        "hsmvault",
+        "huangreturn",
+        "hyloexploit",
+        "hyperliquidplea",
+        "illinois-tax",
+        "imf-salvador",
+        "india-inflows",
+        "indiacryptotaxreview",
+        "initiareserve",
+        "injectivekrw",
+        "iphone-spyware",
+        "iran-forfeiture",
+        "iranusdtburn",
+        "izar",
+        "japantaxtrust",
+        "jeonbuk-loans",
+        "jio-perpetuals",
+        "jpmcoin",
+        "kalshi-appeal",
+        "kalshi-perps",
+        "kalshi-probe",
+        "kalshibitgo",
+        "kalshicali",
+        "kalshihalt",
+        "kalshimarketing",
+        "kalshitrump",
+        "kamino-ceo",
+        "kavalendhack",
+        "kelp-intercept",
+        "kelp-lawsuit",
+        "keystonebreach",
+        "kimjong",
+        "koreacold",
+        "koreatax",
+        "kraken-dubai",
+        "kraken-settlement",
+        "krakentribe",
+        "kucoinrussia",
+        "kztg-stablecoin",
+        "latitudeats",
+        "latticebreak",
+        "latviatax",
+        "ldk-fix",
+        "ldkprobe",
+        "ledger-implant",
+        "ledgerberlin",
+        "libra-ruling",
+        "lighterhalt",
+        "liquid-ransom",
+        "liquidbacking",
+        "liquidgap",
+        "luxorai",
+        "luxorhack",
+        "maharashtra-assets",
+        "malayssds",
+        "maradebt",
+        "masbills",
+        "mashinsky-ban",
+        "masskalshi",
+        "mastercardrisk",
+        "meanwhile-raise",
+        "megacuts",
+        "megaspeed",
+        "megaspeedlist",
+        "mercadobitcoin",
+        "metamask-split",
+        "metaplanetpolicy",
+        "metr",
+        "mevacquittal",
+        "mexcorder",
+        "mica-lending",
+        "mica-review",
+        "milpred",
+        "mining-pool",
+        "moexcrypto",
+        "moleculedesci",
+        "monadvisa",
+        "moneygram-stablecoin",
+        "moodyspilot",
+        "moonpaycharter",
+        "morpho-stocks",
+        "msci",
+        "mscidelete",
+        "mscidelete2",
+        "msquantum",
+        "mtgoxdelay",
+        "mump2p",
+        "nairobimininglab",
+        "nakamotoloan",
+        "nasdaq-tokens",
+        "nba",
+        "nbubill",
+        "near-bitget",
+        "near-etf",
+        "near-exploit",
+        "near-recovery",
+        "nearissuance",
+        "nearmemecoin",
+        "nearvote",
+        "njstaking",
+        "novatechjudgment",
+        "novatechruling",
+        "novig",
+        "novigrule",
+        "nsaclearance",
+        "nsapause",
+        "nsaquantum",
+        "nsfarcaster",
+        "nvidiasuccession",
+        "nyseavalanche",
+        "occ-lawsuit",
+        "occgenius",
+        "ofac41",
+        "okx-money",
+        "okx-raise",
+        "okx-venue",
+        "okxgcsa",
+        "okxice",
+        "okxicedebut",
+        "okxobjections",
+        "okxshield",
+        "omsbase",
+        "onchainrights",
+        "ondo-private",
+        "ondo-shares",
+        "ondoruling",
+        "openbrl",
+        "openzeppelin-acquisition",
+        "oslbusinesscheckout",
+        "osmosis",
+        "paperlock",
+        "papertrade",
+        "paribuhalt",
+        "paristoken",
+        "paywardq3",
+        "pbit",
+        "peirce-exit",
+        "phpctf",
+        "phppanic",
+        "polycards",
+        "polymarket-cfo",
+        "polymarket-lawsuit",
+        "polymarket-v2",
+        "polymarkethearing",
+        "polymarketohio",
+        "potsmoney",
+        "pqorbit",
+        "prysm-fix",
+        "pumpbridge",
+        "quantum-bitcoin",
+        "quantum-cost",
+        "quantumalliance",
+        "quantumattack",
+        "quantumfee",
+        "quantummove",
+        "qubichalt",
+        "qubicreclaim",
+        "radix-halt",
+        "rain-charter",
+        "ramptrust",
+        "regcrypto",
+        "resellers",
+        "revolutgib",
+        "rigban",
+        "riot-loan",
+        "ripple-prime",
+        "rlusd-custody",
+        "robinhood-tokens",
+        "robinhooddubai",
+        "ruble-wages",
+        "safe-complaint",
+        "safubtc",
+        "saldo-bank",
+        "satoshisweep",
+        "sberbank-crypto",
+        "sbiglobal",
+        "sec-buybacks",
+        "sec-custody",
+        "sec-exemption",
+        "sec-transfer",
+        "secdraft",
+        "secfirms",
+        "secnoms",
+        "secperp",
+        "secstocks",
+        "sectokenization",
+        "securitybits",
+        "seized-bitcoin",
+        "sejmbill",
+        "selig",
+        "sepolia-fork",
+        "sharebridge",
+        "shib-solana",
+        "shinhanstable",
+        "simbolon",
+        "simdnonces",
+        "skyaitender",
+        "slot-times",
+        "solana-dvp",
+        "solana-hires",
+        "solana-slots",
+        "solanaquantum",
+        "solflareincident",
+        "soloblock",
+        "sophon",
+        "spacexstake",
+        "spacextesla",
+        "spainsepblac",
+        "sparkasse",
+        "spiko-raise",
+        "stablecoinpay",
+        "stablesfp",
+        "staking-queue",
+        "stakingrecord",
+        "stanchartjapanrwa",
+        "starknet-upgrade",
+        "starknet-vote",
+        "starknetresearch",
+        "starknetvault",
+        "startale-bond",
+        "strategy-buyback",
+        "strategy485",
+        "strategy5b",
+        "strategystrc",
+        "strive-bitcoin",
+        "strive-buyback",
+        "strive48",
+        "strivesats",
+        "stusds",
+        "sui-data",
+        "suipostquantum",
+        "sun-prize",
+        "sunsanction",
+        "superplanet",
+        "swisscarf",
+        "swissetf",
+        "symbiosis-bridge",
+        "tax-bills",
+        "tda-sanctions",
+        "techpqc",
+        "telegramwallets",
+        "tether-freeze",
+        "tetherbtc",
+        "tethergold",
+        "tetherhines",
+        "tethermdk",
+        "tethermural",
+        "tetherq3",
+        "tetherrecover",
+        "thailand-etfs",
+        "thailand-stablecoin",
+        "thailandapplicants",
+        "thorchain-bitget",
+        "thorchain-freeze",
+        "tokenizedaml",
+        "tradertraitor",
+        "trezorleak",
+        "triple-funds",
+        "trumpcollateral",
+        "trumpdebt",
+        "twentyoneq3",
+        "uk-sanctions",
+        "ukexchangemarketmaking",
+        "umia-raise",
+        "uniswap-hook",
+        "upbitresign",
+        "usd1occ",
+        "usdcforfeit",
+        "usdkg-shutdown",
+        "utahkalshi",
+        "utahkalshidismiss",
+        "utexomainnet",
+        "utexomint",
+        "validatorlocation",
+        "vaneck-withdrawal",
+        "vaneckbuilder",
+        "vaneckgemini",
+        "variational",
+        "vechain-interstellar",
+        "visa-memecoins",
+        "visamesh",
+        "visastablecoins",
+        "vitalikquantum",
+        "wallerrate",
+        "warrenpred",
+        "warshforum",
+        "wastakingorder",
+        "waterplum",
+        "watersgavel",
+        "waystone",
+        "whcyber",
+        "winklevosspac",
+        "wisdomtreeetf",
+        "witt-exit",
+        "wlfirepay",
+        "worldbankusdc",
+        "wtiperp",
+        "x-payout",
+        "xbotsued",
+        "xlsvote",
+        "xmr1collapse",
+        "xpo",
+        "xrpl-batch",
+        "xrpl-delegation",
+        "xrpl-overflow",
+        "xrplaunder",
+        "xrplending",
+        "xstockseu",
+        "yaroch",
+        "yccrypto",
+        "zachxbt-syndicate",
+        "zcash-lobbyist",
+        "zcash-split",
+        "zcash-testnet",
+        "zcash-upgrade",
+        "zcash-vote",
+        "zcashgrants",
+        "zcashnu7",
+        "zcashnu8",
+        "zcashquantum",
+        "zcgstream",
+        "zec-etf",
+        "zecetf",
+        "zeta-solana",
+        "zkapi",
+        "zodia"
+      ],
+      "discovery": {
+        "feeds": [
+          {
+            "source": "CoinDesk",
+            "url": "https://www.coindesk.com/arc/outboundfeeds/rss",
+            "ok": true,
+            "items": 15
+          },
+          {
+            "source": "Cointelegraph",
+            "url": "https://cointelegraph.com/rss",
+            "ok": true,
+            "items": 30
+          },
+          {
+            "source": "The Block",
+            "url": "https://www.theblock.co/rss.xml",
+            "ok": true,
+            "items": 19
+          },
+          {
+            "source": "Blockworks",
+            "url": "https://blockworks.com/feed",
+            "ok": true,
+            "items": 50
+          },
+          {
+            "source": "Decrypt",
+            "url": "https://decrypt.co/feed",
+            "ok": true,
+            "items": 36
+          },
+          {
+            "source": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/feed/",
+            "ok": true,
+            "items": 0
+          },
+          {
+            "source": "CryptoSlate",
+            "url": "https://cryptoslate.com/feed/",
+            "ok": true,
+            "items": 10
+          },
+          {
+            "source": "BeInCrypto",
+            "url": "https://beincrypto.com/feed/",
+            "ok": true,
+            "items": 12
+          },
+          {
+            "source": "Bitcoin Magazine",
+            "url": "https://bitcoinmagazine.com/feed",
+            "ok": true,
+            "items": 10
+          },
+          {
+            "source": "CoinJournal",
+            "url": "https://coinjournal.net/feed/",
+            "ok": true,
+            "items": 9
+          },
+          {
+            "source": "The Defiant",
+            "url": "https://thedefiant.io/api/feed",
+            "ok": true,
+            "items": 100
+          },
+          {
+            "source": "Unchained",
+            "url": "https://unchainedcrypto.com/feed/",
+            "ok": true,
+            "items": 10
+          },
+          {
+            "source": "Bankless",
+            "url": "https://www.bankless.com/rss/feed",
+            "ok": true,
+            "items": 100
+          },
+          {
+            "source": "SEC Press Releases",
+            "url": "https://www.sec.gov/news/pressreleases.rss",
+            "ok": true,
+            "items": 25
+          },
+          {
+            "source": "Chainwire",
+            "url": "https://chainwire.org/feed/",
+            "ok": true,
+            "items": 6
+          },
+          {
+            "source": "Ethereum Foundation",
+            "url": "https://blog.ethereum.org/en/feed.xml",
+            "ok": true,
+            "items": 654
+          }
+        ],
+        "total": 41,
+        "checkedAt": "2026-12-26T02:57:29.217Z"
       }
     }
   }
