@@ -326231,11 +326231,34 @@
       ],
       "alsoCoveredBy": [],
       "id": "06cbe9d7dc87c0beb93a",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T02:00:00.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "verified-event",
+      "note": "Verified share transfer from Agile Energy X website notice and PDF plus independent Bloomberg/ChainCatcher reports; CoinDesk was 429 blocked.",
+      "sourceChecks": [
+        {
+          "url": "https://agileenergyx.co.jp/en/news/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://agileenergyx.co.jp/wp-content/uploads/2026/08/antifragile.pdf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://en.bloomingbit.io/feed/news/127389",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.chaincatcher.com/en/article/2315541",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:37:01.714Z",
+      "articleSlug": "aexsale",
+      "lastReviewedDay": "2026-12-26"
     },
     "4e01ce80f9a48fa92c18": {
       "source": "CryptoSlate",
@@ -637877,6 +637900,31 @@
           ],
           "reviewedAt": "2026-12-26T03:32:39.337Z",
           "articleSlug": "cardvote"
+        },
+        "06cbe9d7dc87c0beb93a": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified share transfer from Agile Energy X website notice and PDF plus independent Bloomberg/ChainCatcher reports; CoinDesk was 429 blocked.",
+          "sourceChecks": [
+            {
+              "url": "https://agileenergyx.co.jp/en/news/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://agileenergyx.co.jp/wp-content/uploads/2026/08/antifragile.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://en.bloomingbit.io/feed/news/127389",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.chaincatcher.com/en/article/2315541",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:37:01.714Z",
+          "articleSlug": "aexsale"
         }
       },
       "baselineSlugs": [
