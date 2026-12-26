@@ -13273,5 +13273,123 @@
     "slotKey": "2026-12-25:evening",
     "messageId": 156888,
     "sentAt": "2026-12-25T20:31:35.781Z"
+  },
+  "4be7fa0b-ad2f-4553-aceb-f1e9d2f1d936": {
+    "status": "reserved",
+    "reservedAt": "2026-12-26T10:32:59.770Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5478747008",
+          "title": "Partner Success Manager, Growth Partnerships",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5478747008?gh_jid=5478747008",
+          "date": "2026-12-08T22:29:03-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Bay Area, CA, United States of America",
+          "department": "20244 S&M - Marketing - Square Partnerships",
+          "active": true,
+          "salary": "$163.6k – $245.4k/yr",
+          "dateVerified": true,
+          "slug": "mkt228"
+        },
+        "key": "5478747008",
+        "slug": "mkt228",
+        "url": "https://hashtagweb3.com/mkt228?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Partner Success Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5518287008",
+          "title": "Forward Deployed Engineer",
+          "company": "Mesh",
+          "link": "https://job-boards.greenhouse.io/mesh/jobs/5518287008",
+          "date": "2026-12-22T06:18:47-05:00",
+          "dateVerified": true,
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Mesh [mesh]",
+          "location": "APAC - Remote",
+          "department": "Engineering",
+          "active": true,
+          "slug": "eng1632"
+        },
+        "key": "5518287008",
+        "slug": "eng1632",
+        "url": "https://hashtagweb3.com/eng1632?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Mesh",
+        "title": "Forward Deployed Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "c4e8320d-9032-4777-84d5-95abc29f8ad8",
+          "title": "Junior Software/Data Engineer",
+          "company": "CoW DAO",
+          "link": "https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8",
+          "date": "2026-12-15T14:42:28.813+00:00",
+          "source": "Ashby: CoW DAO [cow-dao]",
+          "location": "Remote",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering ",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1290"
+        },
+        "key": "c4e8320d-9032-4777-84d5-95abc29f8ad8",
+        "slug": "eng1290",
+        "url": "https://hashtagweb3.com/eng1290?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "CoW DAO",
+        "title": "Junior Software/Data Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8987162002",
+          "title": "Transactional Operations -Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8987162002",
+          "date": "2026-12-18T09:59:17-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "Salt Lake City, UT",
+          "department": "Transactional Operations",
+          "active": true,
+          "salary": "$125k – $140k/yr",
+          "dateVerified": true,
+          "slug": "ops431"
+        },
+        "key": "8987162002",
+        "slug": "ops431",
+        "url": "https://hashtagweb3.com/ops431?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Transactional Operations -Vice President"
+      },
+      {
+        "snapshot": {
+          "id": "4e1f72a1-1893-47f5-b921-f9f76ffbe7d0",
+          "title": "Content Video Producer (Contract, Part-Time)",
+          "company": "Stronghold",
+          "link": "https://jobs.ashbyhq.com/stronghold/4e1f72a1-1893-47f5-b921-f9f76ffbe7d0",
+          "date": "2026-11-30T20:04:18.644+00:00",
+          "source": "Ashby: Stronghold [stronghold]",
+          "location": "Hybrid (San Francisco, CA)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cvp"
+        },
+        "key": "4e1f72a1-1893-47f5-b921-f9f76ffbe7d0",
+        "slug": "cvp",
+        "url": "https://hashtagweb3.com/cvp?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stronghold",
+        "title": "Content Video Producer"
+      }
+    ],
+    "message": "- Block is hiring <a href=\"https://hashtagweb3.com/mkt228?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Partner Success Manager, Growth Partnerships</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/eng1632?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Forward Deployed Engineer</a>\n- CoW DAO is hiring <a href=\"https://hashtagweb3.com/eng1290?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Engineer</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/ops431?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Transactional Operations -Vice President</a>\n- Stronghold is hiring <a href=\"https://hashtagweb3.com/cvp?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Content Video Producer</a>",
+    "slotKey": "2026-12-26:morning"
   }
 }
