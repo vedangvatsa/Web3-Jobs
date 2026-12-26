@@ -24292,5 +24292,121 @@
     "slotKey": "2026-12-26:afternoon",
     "messageId": 16785,
     "sentAt": "2026-12-26T14:01:49.629Z"
+  },
+  "0f8c9474-b215-498f-aefb-0dc452352f66": {
+    "status": "reserved",
+    "reservedAt": "2026-12-26T14:01:51.575Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8498696",
+          "title": "Staff Security Engineer, Product Security",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8498696?gh_jid=8498696",
+          "date": "2026-12-17T15:39:46-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "New York, NY, United States",
+          "department": "Engineering",
+          "active": true,
+          "salary": "$220k – $275k/yr",
+          "dateVerified": true,
+          "slug": "sec307"
+        },
+        "key": "8498696",
+        "slug": "sec307",
+        "url": "https://hashtagweb3.com/sec307?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Staff Security Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "f494255c-b47e-4e1c-ae12-9c5f1cd28b77",
+          "title": "Senior Manager, Technology Operations",
+          "company": "Talos",
+          "link": "https://jobs.ashbyhq.com/Talos-Trading/f494255c-b47e-4e1c-ae12-9c5f1cd28b77",
+          "date": "2026-12-22T17:29:21.259+00:00",
+          "source": "Ashby: Talos [Talos-Trading]",
+          "location": "London, NYC",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops503"
+        },
+        "key": "f494255c-b47e-4e1c-ae12-9c5f1cd28b77",
+        "slug": "ops503",
+        "url": "https://hashtagweb3.com/ops503?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Talos",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8498676",
+          "title": "Contracts Manager, Commercial Legal",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8498676",
+          "date": "2026-12-22T13:34:04-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Chicago, IL",
+          "department": "6320 Commercial Legal",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp475"
+        },
+        "key": "8498676",
+        "slug": "cmp475",
+        "url": "https://hashtagweb3.com/cmp475?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Contracts Manager"
+      },
+      {
+        "snapshot": {
+          "id": "4010120201",
+          "title": "Senior Forward Deployed Product Manager",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4010120201",
+          "date": "2026-12-01T12:55:40-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Singapore",
+          "department": "AI Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm490"
+        },
+        "key": "4010120201",
+        "slug": "pm490",
+        "url": "https://hashtagweb3.com/pm490?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Senior Forward Deployed Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5518287008",
+          "title": "Forward Deployed Engineer",
+          "company": "Mesh",
+          "link": "https://job-boards.greenhouse.io/mesh/jobs/5518287008",
+          "date": "2026-12-22T06:18:47-05:00",
+          "dateVerified": true,
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Mesh [mesh]",
+          "location": "APAC - Remote",
+          "department": "Engineering",
+          "active": true,
+          "slug": "eng1632"
+        },
+        "key": "5518287008",
+        "slug": "eng1632",
+        "url": "https://hashtagweb3.com/eng1632?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Mesh",
+        "title": "Forward Deployed Engineer"
+      }
+    ],
+    "message": "- Ripple is hiring <a href=\"https://hashtagweb3.com/sec307?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Security Engineer, Product Security</a>\n- Talos is hiring <a href=\"https://hashtagweb3.com/ops503?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Technology Operations</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/cmp475?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Contracts Manager, Commercial Legal</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/pm490?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Forward Deployed Product Manager</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/eng1632?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Forward Deployed Engineer</a>",
+    "slotKey": "2026-12-26:afternoon"
   }
 }
