@@ -3786,5 +3786,36 @@
     "slotKey": "2026-12-25:evening",
     "messageId": 156890,
     "sentAt": "2026-12-25T20:33:14.518Z"
+  },
+  "f56b7fd8-6c0e-40f4-b116-5f628eb5a752": {
+    "status": "reserved",
+    "reservedAt": "2026-12-26T10:37:25.579Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Developer Proposes Burning 30.8 Billion Escrowed XRP",
+        "summary": "The EscrowBurn proposal would allow validators to vote on destroying locked tokens, despite lacking protocol engineer reviews.",
+        "link": "https://hashtagweb3.com/escrowburn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Developer Proposes Burning Ripple's 30.8 Billion Escrowed XRP"
+      },
+      {
+        "index": -1,
+        "headline": "Judge Refuses to Dismiss Circle Lawsuit Over Drift Hack",
+        "summary": "A state court will determine if Circle was required to freeze bridged USDC stolen during the Drift exploit.",
+        "link": "https://hashtagweb3.com/driftsuit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Judge keeps Drift hack lawsuit against Circle alive for state court review"
+      },
+      {
+        "index": -1,
+        "headline": "Sberbank adds bitcoin and ether trading to mobile app",
+        "summary": "Customers can now exchange cryptocurrencies for rubles, with tether and external transfers scheduled for early 2027.",
+        "link": "https://hashtagweb3.com/sberapp?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Sberbank opens bitcoin and ether trading inside its banking app"
+      }
+    ],
+    "slotKey": "2026-12-26:morning"
   }
 }
