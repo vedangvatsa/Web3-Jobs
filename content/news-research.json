@@ -325864,11 +325864,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "6421e8cf34b559301744",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T19:01:02.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "out-of-scope",
+      "note": "Year-end roundup listing 12 previously reported 2026 stories (bitcoin bear market, SEC/CFTC guidance, Kraken Fed account, Tether audit, Binance hack, BitBoy judgment etc.), not a concrete new event.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:11:25.911Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "3b631cd065cd8ab4af5b": {
       "source": "Bitcoin Magazine",
@@ -637600,6 +637610,18 @@
           ],
           "reviewedAt": "2026-12-26T03:10:37.506Z",
           "articleSlug": "xrplquantum"
+        },
+        "6421e8cf34b559301744": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Year-end roundup listing 12 previously reported 2026 stories (bitcoin bear market, SEC/CFTC guidance, Kraken Fed account, Tether audit, Binance hack, BitBoy judgment etc.), not a concrete new event.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:11:25.911Z"
         }
       },
       "baselineSlugs": [
@@ -638293,7 +638315,11 @@
         ],
         "total": 41,
         "checkedAt": "2026-12-26T02:57:29.217Z"
-      }
+      },
+      "validationErrors": [
+        "Source link HTTP 403: https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
+        "Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+      ]
     }
   }
 }
