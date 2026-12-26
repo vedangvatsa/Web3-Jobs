@@ -319960,9 +319960,9 @@
         "The Defiant"
       ],
       "id": "2765c3b90d64dd69f9dd",
-      "status": "deferred",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-27T01:00:50.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "articleSlug": "driftsuit",
@@ -319989,24 +319989,23 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "quality-gate",
-      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/. Draft and original source checks are retained for repair; this article was not published.",
+      "reason": "verified-event",
+      "note": "Read TokenPost and The Inference on the Dec 21 ruling denying Circle's motion to dismiss, the three questions certified to the Massachusetts Supreme Judicial Court, the April Drift hack USDC flows, and the October Binance freeze. Rebuilt the preserved slug with accessible sources; previous CryptoSlate 403 link removed.",
       "sourceChecks": [
-        {
-          "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
-          "outcome": "read"
-        },
         {
           "url": "https://www.tokenpost.com/news/regulation/81612",
           "outcome": "read"
+        },
+        {
+          "url": "https://theinference.org/article/circle-faces-a-230-million-question-over-the-drift-hack-it-chose-not-to-freeze",
+          "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-24T05:12:53.221Z",
-      "lastReviewedDay": "2026-12-24",
+      "reviewedAt": "2026-12-26T04:02:59.270Z",
+      "lastReviewedDay": "2026-12-26",
       "retrySearches": [
         "Repair and revalidate the preserved driftsuit draft against its original sources: Source link HTTP 403: https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/"
       ],
-      "nextReviewDate": "2026-12-25",
       "qualityIsolation": {
         "previousReview": {
           "status": "ready",
@@ -638405,6 +638404,23 @@
           ],
           "reviewedAt": "2026-12-26T04:01:40.003Z",
           "articleSlug": "sberapp"
+        },
+        "2765c3b90d64dd69f9dd": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read TokenPost and The Inference on the Dec 21 ruling denying Circle's motion to dismiss, the three questions certified to the Massachusetts Supreme Judicial Court, the April Drift hack USDC flows, and the October Binance freeze. Rebuilt the preserved slug with accessible sources; previous CryptoSlate 403 link removed.",
+          "sourceChecks": [
+            {
+              "url": "https://www.tokenpost.com/news/regulation/81612",
+              "outcome": "read"
+            },
+            {
+              "url": "https://theinference.org/article/circle-faces-a-230-million-question-over-the-drift-hack-it-chose-not-to-freeze",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T04:02:59.270Z",
+          "articleSlug": "driftsuit"
         }
       },
       "baselineSlugs": [
