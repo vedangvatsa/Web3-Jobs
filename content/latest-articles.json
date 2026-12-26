@@ -1,42 +1,42 @@
 [
   {
-    "slug": "aavecaps",
-    "title": "Aave activates automated borrowing caps on Ethereum Core market",
-    "description": "Aave turned on an automated borrow rate limiter for its V3 Ethereum Core market on Dec. 23, capping new borrowing headroom per asset after the October Binance-linked draw.",
+    "slug": "a7sanctions",
+    "title": "TRM Labs reports record 73 crypto sanctions in 2026 as sanctioned inflows fall 32%",
+    "description": "US, UK and EU authorities issued 73 crypto-linked sanctions in 2026 while inflows to sanctioned entities fell about 32% to $59.9 billion, according to TRM Labs.",
     "category": "News",
-    "publishedDate": "2026-12-25",
-    "image": "/images/news/aavecaps.jpg"
+    "publishedDate": "2026-12-26",
+    "image": "/images/news/a7sanctions.jpg"
   },
   {
-    "slug": "butter",
-    "title": "Butter Network tells users to revoke Router V3 approvals after exploit drains over $3 million",
-    "description": "Butter Network urged users to revoke approvals for its Router V3 contract after security firms traced an exploit to lingering permissions and estimated losses above $3 million.",
+    "slug": "driftsuit",
+    "title": "Judge keeps Drift hack lawsuit against Circle alive for state court review",
+    "description": "A federal judge denied Circle's motion to dismiss a lawsuit over USDC bridged after the Drift hack and asked Massachusetts' top court whether the stablecoin issuer owed victims a duty to freeze the funds.",
     "category": "News",
-    "publishedDate": "2026-12-25",
-    "image": "/images/news/butter.jpg"
+    "publishedDate": "2026-12-26",
+    "image": "/images/news/driftsuit.jpg"
   },
   {
-    "slug": "quantumfee",
-    "title": "Analysis finds most Bitcoin outputs too small for a 1% fee quantum-safe spend",
-    "description": "A Delving Bitcoin analysis estimates that only 11.37% to 23.92% of unspent outputs could pay for a full-size SHRINCS signature while keeping fees within 1% of the output value, though those outputs hold over 99% of bitcoin.",
+    "slug": "escrowburn",
+    "title": "Developer Proposes Burning Ripple's 30.8 Billion Escrowed XRP",
+    "description": "An XRP Ledger proposal called EscrowBurn would let validators vote to destroy 30.8 billion XRP held in Ripple's escrows, using a draft implementation that no protocol engineer has reviewed.",
     "category": "News",
-    "publishedDate": "2026-12-25",
-    "image": "/images/news/quantumfee.jpg"
+    "publishedDate": "2026-12-26",
+    "image": "/images/news/escrowburn.jpg"
   },
   {
-    "slug": "cielo",
-    "title": "Cielo to shut down wallet tracker and trading platform by Dec. 31",
-    "description": "Cielo Finance began winding down its wallet tracking and trading services on Dec. 23, giving users until Jan. 20, 2027, to withdraw funds and export their data.",
+    "slug": "launchnodes",
+    "title": "Lido begins exiting all Launchnodes validators after infrastructure compromise",
+    "description": "Launchnodes and Lido's Curated Module Committee started exiting every Launchnodes validator on the protocol after an infrastructure compromise, with most stake set to move to other operators.",
     "category": "News",
-    "publishedDate": "2026-12-24",
-    "image": "/images/news/cielo.jpg"
+    "publishedDate": "2026-12-26",
+    "image": "/images/news/launchnodes.jpg"
   },
   {
-    "slug": "cryptolaw",
-    "title": "Zelenskyy signs Ukraine crypto tax and licensing law",
-    "description": "Ukrainian President Volodymyr Zelenskyy signed Law No. 5085-IX on Dec. 23, setting licensing and tax rules for virtual assets that take effect July 1, 2027.",
+    "slug": "sberapp",
+    "title": "Sberbank opens bitcoin and ether trading inside its banking app",
+    "description": "Sberbank customers can buy and sell bitcoin and ether for rubles in Sberbank Online after more than 40,000 wallet applications during a phased rollout, with USDT and external transfers planned for early 2027.",
     "category": "News",
-    "publishedDate": "2026-12-24",
-    "image": "/images/news/cryptolaw.jpg"
+    "publishedDate": "2026-12-26",
+    "image": "/images/news/sberapp.jpg"
   }
 ]

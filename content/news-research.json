@@ -319960,7 +319960,7 @@
         "The Defiant"
       ],
       "id": "2765c3b90d64dd69f9dd",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 2,
       "expiresAt": "2026-12-27T01:00:50.000Z",
@@ -320028,7 +320028,8 @@
           "Source link HTTP 403: https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/"
         ],
         "isolatedAt": "2026-12-24T05:12:53.222Z"
-      }
+      },
+      "publishedAt": "2026-12-26T05:00:09.008Z"
     },
     "bd23dcc4f99a058c10c2": {
       "source": "Bitcoin Magazine",
@@ -320194,7 +320195,7 @@
         "The Defiant"
       ],
       "id": "de10da47ec9c2853c1c2",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 2,
       "expiresAt": "2026-12-27T00:19:21.000Z",
@@ -320245,7 +320246,8 @@
         "updatedAt": "2026-12-26T03:52:35.669Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "publishedAt": "2026-12-26T05:00:09.008Z"
     },
     "0cd6c7c683dcbebe1e9e": {
       "source": "The Block",
@@ -321936,7 +321938,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "e79f55e0b37da6e8f3fb",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 1,
       "expiresAt": "2026-12-26T21:12:47.000Z",
@@ -321982,7 +321984,8 @@
         }
       ],
       "reviewedAt": "2026-12-26T04:12:51.215Z",
-      "lastReviewedDay": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "publishedAt": "2026-12-26T05:00:09.008Z"
     },
     "8511d754b0f8b34a5204": {
       "source": "BeInCrypto",
@@ -325409,7 +325412,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "facb7256c2bc5d5fe2b5",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 1,
       "expiresAt": "2026-12-27T12:24:16.000Z",
@@ -325455,7 +325458,8 @@
         }
       ],
       "reviewedAt": "2026-12-26T04:01:40.003Z",
-      "lastReviewedDay": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "publishedAt": "2026-12-26T05:00:09.008Z"
     },
     "0f9a8a2617fd39b53874": {
       "source": "BeInCrypto",
@@ -325859,7 +325863,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "1a682654b56ca92beea3",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 1,
       "expiresAt": "2026-12-28T11:30:00.000Z",
@@ -325892,8 +325896,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Read primary xrpl.org Dec. 23 roadmap update and independent CryptoSlate and crypto.news reports; drafted article on the March 2027 quantum-safe validator vote target with verified details, three source sites, and self-hosted image. Quality and formatting audits clean.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://xrpl.org/blog/2026/accelerating-post-quantum-readiness-on-xrpl",
@@ -325912,8 +325916,43 @@
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-26T03:10:37.506Z",
-      "lastReviewedDay": "2026-12-26"
+      "reviewedAt": "2026-12-26T04:59:47.005Z",
+      "lastReviewedDay": "2026-12-26",
+      "retrySearches": [
+        "Repair and revalidate the preserved xrplquantum draft against its original sources: Source link HTTP 403: https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/"
+      ],
+      "nextReviewDate": "2026-12-27",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read primary xrpl.org Dec. 23 roadmap update and independent CryptoSlate and crypto.news reports; drafted article on the March 2027 quantum-safe validator vote target with verified details, three source sites, and self-hosted image. Quality and formatting audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://xrpl.org/blog/2026/accelerating-post-quantum-readiness-on-xrpl",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/xrp-ledger-post-quantum-upgrade-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:10:37.506Z",
+          "articleSlug": "xrplquantum"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/"
+        ],
+        "isolatedAt": "2026-12-26T04:59:47.005Z"
+      }
     },
     "6421e8cf34b559301744": {
       "source": "The Block",
@@ -325992,7 +326031,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "3e0d8a6fa54e5c5ba757",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 1,
       "expiresAt": "2026-12-28T21:50:46.000Z",
@@ -326038,7 +326077,8 @@
         }
       ],
       "reviewedAt": "2026-12-26T03:15:34.168Z",
-      "lastReviewedDay": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "publishedAt": "2026-12-26T05:00:09.008Z"
     },
     "f4832b3bc9bb82170a96": {
       "source": "CryptoSlate",
@@ -326093,7 +326133,7 @@
         "CryptoSlate"
       ],
       "id": "700616ca4445bc2565c6",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 1,
       "expiresAt": "2026-12-28T13:31:41.000Z",
@@ -326118,8 +326158,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Read Cointelegraph and CryptoSlate reports on Coinbase's Dec. 25 deposit-processing exploit; drafted article with verified figures, distinct sources, and self-hosted image; quality and formatting audits clean.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
@@ -326130,8 +326170,35 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-26T03:07:44.483Z",
-      "lastReviewedDay": "2026-12-26"
+      "reviewedAt": "2026-12-26T04:59:47.005Z",
+      "lastReviewedDay": "2026-12-26",
+      "retrySearches": [
+        "Repair and revalidate the preserved deposit draft against its original sources: Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+      ],
+      "nextReviewDate": "2026-12-27",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph and CryptoSlate reports on Coinbase's Dec. 25 deposit-processing exploit; drafted article with verified figures, distinct sources, and self-hosted image; quality and formatting audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:07:44.483Z",
+          "articleSlug": "deposit"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+        ],
+        "isolatedAt": "2026-12-26T04:59:47.005Z"
+      }
     },
     "d0d2ddd3cdadafbf664a": {
       "source": "CoinDesk",
@@ -326179,7 +326246,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "1cef478e93f0c682c760",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 1,
       "expiresAt": "2026-12-28T12:30:46.000Z",
@@ -326200,8 +326267,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified OCC Bulletin 2026-67 text and cross-checked calculation, Circle figures and 12-month backstop details with CryptoSlate and Cryptonews.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/; Source link HTTP 403: https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
@@ -326216,8 +326283,40 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-26T03:22:38.129Z",
-      "lastReviewedDay": "2026-12-26"
+      "reviewedAt": "2026-12-26T04:59:47.005Z",
+      "lastReviewedDay": "2026-12-26",
+      "retrySearches": [
+        "Repair and revalidate the preserved occbackstop draft against its original sources: Source link HTTP 403: https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/; Source link HTTP 403: https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/"
+      ],
+      "nextReviewDate": "2026-12-27",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified OCC Bulletin 2026-67 text and cross-checked calculation, Circle figures and 12-month backstop details with CryptoSlate and Cryptonews.",
+          "sourceChecks": [
+            {
+              "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:22:38.129Z",
+          "articleSlug": "occbackstop"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
+          "Source link HTTP 403: https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/"
+        ],
+        "isolatedAt": "2026-12-26T04:59:47.005Z"
+      }
     },
     "c4c3733815fd5ecb28de": {
       "source": "CoinDesk",
@@ -326234,7 +326333,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "c4c3733815fd5ecb28de",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 1,
       "expiresAt": "2026-12-28T09:37:58.000Z",
@@ -326263,8 +326362,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified CAP-12 v11 details across Cardano Foundation digest, crypto.news and Intersect weekly update; primary documents agree on scope, thresholds and deadlines.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: cardvote.md: under 600 words. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cardano.org/news/2026-12-23-community-digest/",
@@ -326279,8 +326378,39 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-26T03:32:39.337Z",
-      "lastReviewedDay": "2026-12-26"
+      "reviewedAt": "2026-12-26T04:59:47.005Z",
+      "lastReviewedDay": "2026-12-26",
+      "retrySearches": [
+        "Repair and revalidate the preserved cardvote draft against its original sources: cardvote.md: under 600 words"
+      ],
+      "nextReviewDate": "2026-12-27",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified CAP-12 v11 details across Cardano Foundation digest, crypto.news and Intersect weekly update; primary documents agree on scope, thresholds and deadlines.",
+          "sourceChecks": [
+            {
+              "url": "https://cardano.org/news/2026-12-23-community-digest/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/cardano-constitution-vote-dijkstra-upgrade/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://intersectmbo.org/weekly-update-142-dec-20-2026/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:32:39.337Z",
+          "articleSlug": "cardvote"
+        },
+        "validationErrors": [
+          "cardvote.md: under 600 words"
+        ],
+        "isolatedAt": "2026-12-26T04:59:47.005Z"
+      }
     },
     "06cbe9d7dc87c0beb93a": {
       "source": "CoinDesk",
@@ -326297,13 +326427,13 @@
       ],
       "alsoCoveredBy": [],
       "id": "06cbe9d7dc87c0beb93a",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 1,
       "expiresAt": "2026-12-29T02:00:00.000Z",
       "lastSeenAt": "2026-12-26T02:57:29.217Z",
-      "reason": "verified-event",
-      "note": "Verified share transfer from Agile Energy X website notice and PDF plus independent Bloomberg/ChainCatcher reports; CoinDesk was 429 blocked.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: aexsale.md: under 600 words. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://agileenergyx.co.jp/en/news/",
@@ -326322,9 +326452,44 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-26T03:37:01.714Z",
+      "reviewedAt": "2026-12-26T04:59:47.005Z",
       "articleSlug": "aexsale",
-      "lastReviewedDay": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "retrySearches": [
+        "Repair and revalidate the preserved aexsale draft against its original sources: aexsale.md: under 600 words"
+      ],
+      "nextReviewDate": "2026-12-27",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified share transfer from Agile Energy X website notice and PDF plus independent Bloomberg/ChainCatcher reports; CoinDesk was 429 blocked.",
+          "sourceChecks": [
+            {
+              "url": "https://agileenergyx.co.jp/en/news/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://agileenergyx.co.jp/wp-content/uploads/2026/08/antifragile.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://en.bloomingbit.io/feed/news/127389",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.chaincatcher.com/en/article/2315541",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:37:01.714Z",
+          "articleSlug": "aexsale"
+        },
+        "validationErrors": [
+          "aexsale.md: under 600 words"
+        ],
+        "isolatedAt": "2026-12-26T04:59:47.005Z"
+      }
     },
     "4e01ce80f9a48fa92c18": {
       "source": "CryptoSlate",
@@ -326341,7 +326506,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "4e01ce80f9a48fa92c18",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 1,
       "expiresAt": "2026-12-28T22:00:12.000Z",
@@ -326383,7 +326548,8 @@
         }
       ],
       "reviewedAt": "2026-12-26T03:46:15.329Z",
-      "lastReviewedDay": "2026-12-26"
+      "lastReviewedDay": "2026-12-26",
+      "publishedAt": "2026-12-26T05:00:09.008Z"
     },
     "b6cb09f440930e517b42": {
       "source": "Cointelegraph",
@@ -636220,7 +636386,7 @@
     "2026-12-26": {
       "day": "2026-12-26",
       "startedAt": "2026-12-26T02:57:29.217Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "fa0f85cafbe3d730907f",
         "facb7256c2bc5d5fe2b5",
@@ -637957,9 +638123,9 @@
           ]
         },
         "700616ca4445bc2565c6": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read Cointelegraph and CryptoSlate reports on Coinbase's Dec. 25 deposit-processing exploit; drafted article with verified figures, distinct sources, and self-hosted image; quality and formatting audits clean.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
@@ -637970,8 +638136,34 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-26T03:07:44.483Z",
-          "articleSlug": "deposit"
+          "reviewedAt": "2026-12-26T04:59:47.005Z",
+          "articleSlug": "deposit",
+          "retrySearches": [
+            "Repair and revalidate the preserved deposit draft against its original sources: Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Read Cointelegraph and CryptoSlate reports on Coinbase's Dec. 25 deposit-processing exploit; drafted article with verified figures, distinct sources, and self-hosted image; quality and formatting audits clean.",
+              "sourceChecks": [
+                {
+                  "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-26T03:07:44.483Z",
+              "articleSlug": "deposit"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+            ],
+            "isolatedAt": "2026-12-26T04:59:47.005Z"
+          }
         },
         "b6e677704a38f77275e4": {
           "status": "rejected",
@@ -638006,9 +638198,9 @@
           "reviewedAt": "2026-12-26T03:08:12.169Z"
         },
         "1a682654b56ca92beea3": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read primary xrpl.org Dec. 23 roadmap update and independent CryptoSlate and crypto.news reports; drafted article on the March 2027 quantum-safe validator vote target with verified details, three source sites, and self-hosted image. Quality and formatting audits clean.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://xrpl.org/blog/2026/accelerating-post-quantum-readiness-on-xrpl",
@@ -638027,8 +638219,42 @@
               "outcome": "blocked"
             }
           ],
-          "reviewedAt": "2026-12-26T03:10:37.506Z",
-          "articleSlug": "xrplquantum"
+          "reviewedAt": "2026-12-26T04:59:47.005Z",
+          "articleSlug": "xrplquantum",
+          "retrySearches": [
+            "Repair and revalidate the preserved xrplquantum draft against its original sources: Source link HTTP 403: https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Read primary xrpl.org Dec. 23 roadmap update and independent CryptoSlate and crypto.news reports; drafted article on the March 2027 quantum-safe validator vote target with verified details, three source sites, and self-hosted image. Quality and formatting audits clean.",
+              "sourceChecks": [
+                {
+                  "url": "https://xrpl.org/blog/2026/accelerating-post-quantum-readiness-on-xrpl",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://crypto.news/xrp-ledger-post-quantum-upgrade-2027/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+                  "outcome": "blocked"
+                }
+              ],
+              "reviewedAt": "2026-12-26T03:10:37.506Z",
+              "articleSlug": "xrplquantum"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/"
+            ],
+            "isolatedAt": "2026-12-26T04:59:47.005Z"
+          }
         },
         "6421e8cf34b559301744": {
           "status": "rejected",
@@ -638067,7 +638293,7 @@
           "reviewedAt": "2026-12-26T03:11:59.700Z"
         },
         "3e0d8a6fa54e5c5ba757": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Lido forum disclosure, blockpinned onchain estimates, follow-up reply, Cointelegraph and crypto.news coverage; drafted 671-word article with local Wikimedia hero; quality, formatting and tsc gates pass.",
           "sourceChecks": [
@@ -638093,7 +638319,8 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:15:34.168Z",
-          "articleSlug": "launchnodes"
+          "articleSlug": "launchnodes",
+          "publishedAt": "2026-12-26T05:00:09.008Z"
         },
         "d0d2ddd3cdadafbf664a": {
           "status": "rejected",
@@ -638108,9 +638335,9 @@
           "reviewedAt": "2026-12-26T03:16:26.118Z"
         },
         "1cef478e93f0c682c760": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified OCC Bulletin 2026-67 text and cross-checked calculation, Circle figures and 12-month backstop details with CryptoSlate and Cryptonews.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/; Source link HTTP 403: https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
@@ -638125,13 +638352,44 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-26T03:22:38.129Z",
-          "articleSlug": "occbackstop"
+          "reviewedAt": "2026-12-26T04:59:47.005Z",
+          "articleSlug": "occbackstop",
+          "retrySearches": [
+            "Repair and revalidate the preserved occbackstop draft against its original sources: Source link HTTP 403: https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/; Source link HTTP 403: https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified OCC Bulletin 2026-67 text and cross-checked calculation, Circle figures and 12-month backstop details with CryptoSlate and Cryptonews.",
+              "sourceChecks": [
+                {
+                  "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-26T03:22:38.129Z",
+              "articleSlug": "occbackstop"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
+              "Source link HTTP 403: https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/"
+            ],
+            "isolatedAt": "2026-12-26T04:59:47.005Z"
+          }
         },
         "c4c3733815fd5ecb28de": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified CAP-12 v11 details across Cardano Foundation digest, crypto.news and Intersect weekly update; primary documents agree on scope, thresholds and deadlines.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: cardvote.md: under 600 words. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cardano.org/news/2026-12-23-community-digest/",
@@ -638146,13 +638404,43 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-26T03:32:39.337Z",
-          "articleSlug": "cardvote"
+          "reviewedAt": "2026-12-26T04:59:47.005Z",
+          "articleSlug": "cardvote",
+          "retrySearches": [
+            "Repair and revalidate the preserved cardvote draft against its original sources: cardvote.md: under 600 words"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified CAP-12 v11 details across Cardano Foundation digest, crypto.news and Intersect weekly update; primary documents agree on scope, thresholds and deadlines.",
+              "sourceChecks": [
+                {
+                  "url": "https://cardano.org/news/2026-12-23-community-digest/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://crypto.news/cardano-constitution-vote-dijkstra-upgrade/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://intersectmbo.org/weekly-update-142-dec-20-2026/",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-26T03:32:39.337Z",
+              "articleSlug": "cardvote"
+            },
+            "validationErrors": [
+              "cardvote.md: under 600 words"
+            ],
+            "isolatedAt": "2026-12-26T04:59:47.005Z"
+          }
         },
         "06cbe9d7dc87c0beb93a": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified share transfer from Agile Energy X website notice and PDF plus independent Bloomberg/ChainCatcher reports; CoinDesk was 429 blocked.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: aexsale.md: under 600 words. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://agileenergyx.co.jp/en/news/",
@@ -638171,11 +638459,45 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-26T03:37:01.714Z",
-          "articleSlug": "aexsale"
+          "reviewedAt": "2026-12-26T04:59:47.005Z",
+          "articleSlug": "aexsale",
+          "retrySearches": [
+            "Repair and revalidate the preserved aexsale draft against its original sources: aexsale.md: under 600 words"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified share transfer from Agile Energy X website notice and PDF plus independent Bloomberg/ChainCatcher reports; CoinDesk was 429 blocked.",
+              "sourceChecks": [
+                {
+                  "url": "https://agileenergyx.co.jp/en/news/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://agileenergyx.co.jp/wp-content/uploads/2026/08/antifragile.pdf",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://en.bloomingbit.io/feed/news/127389",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.chaincatcher.com/en/article/2315541",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-26T03:37:01.714Z",
+              "articleSlug": "aexsale"
+            },
+            "validationErrors": [
+              "aexsale.md: under 600 words"
+            ],
+            "isolatedAt": "2026-12-26T04:59:47.005Z"
+          }
         },
         "4e01ce80f9a48fa92c18": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read GitHub discussion 817, TokenPost and KuCoin summary; verified EscrowBurn proposal, 30.8B XRP across 97 escrows, 20 accounts, AI-written code, and 35-validator test results. Audits clean, all outbound links return 200.",
           "sourceChecks": [
@@ -638197,7 +638519,8 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:46:15.329Z",
-          "articleSlug": "escrowburn"
+          "articleSlug": "escrowburn",
+          "publishedAt": "2026-12-26T05:00:09.008Z"
         },
         "b6cb09f440930e517b42": {
           "status": "rejected",
@@ -638388,7 +638711,7 @@
           ]
         },
         "de10da47ec9c2853c1c2": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Treasury press release sb0721, Cointelegraph and Unchained. Verified the Dec. 23 final rule, 12-month safe harbor for pre-Dec. 1 state-licensed issuers, 0B threshold, 200% issuance cap, committee structure and Jan. 18, 2028 certification deadline. Drafted stateharbor with a self-hosted Wikimedia Treasury photo; quality, formatting, tsc, ASCII and outbound link checks passed.",
           "sourceChecks": [
@@ -638406,10 +638729,11 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:56:56.623Z",
-          "articleSlug": "stateharbor"
+          "articleSlug": "stateharbor",
+          "publishedAt": "2026-12-26T05:00:09.008Z"
         },
         "facb7256c2bc5d5fe2b5": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec 24 Sberbank app launch across Cointelegraph, Anadolu Agency and Finance Magnates: Android and web trading for BTC/ETH in rubles, 40,000+ wallet applications since Dec 1, investor test limits, iOS pending, USDT and external wallet transfers planned for early 2027.",
           "sourceChecks": [
@@ -638427,10 +638751,11 @@
             }
           ],
           "reviewedAt": "2026-12-26T04:01:40.003Z",
-          "articleSlug": "sberapp"
+          "articleSlug": "sberapp",
+          "publishedAt": "2026-12-26T05:00:09.008Z"
         },
         "2765c3b90d64dd69f9dd": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read TokenPost and The Inference on the Dec 21 ruling denying Circle's motion to dismiss, the three questions certified to the Massachusetts Supreme Judicial Court, the April Drift hack USDC flows, and the October Binance freeze. Rebuilt the preserved slug with accessible sources; previous CryptoSlate 403 link removed.",
           "sourceChecks": [
@@ -638444,7 +638769,8 @@
             }
           ],
           "reviewedAt": "2026-12-26T04:02:59.270Z",
-          "articleSlug": "driftsuit"
+          "articleSlug": "driftsuit",
+          "publishedAt": "2026-12-26T05:00:09.008Z"
         },
         "358908d4ddd802b17e5c": {
           "status": "rejected",
@@ -638462,7 +638788,7 @@
           "reviewedAt": "2026-12-26T04:03:19.596Z"
         },
         "e79f55e0b37da6e8f3fb": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read the Dec 23 TRM Labs report and The Block report; verified record 73 sanctions, $59.9B inflows, A7A5 decline and enforcement details. Drafted 707-word article with local hero image; quality audit clean and links return 200.",
           "sourceChecks": [
@@ -638480,7 +638806,8 @@
             }
           ],
           "reviewedAt": "2026-12-26T04:12:51.215Z",
-          "articleSlug": "a7sanctions"
+          "articleSlug": "a7sanctions",
+          "publishedAt": "2026-12-26T05:00:09.008Z"
         }
       },
       "baselineSlugs": [
@@ -639175,14 +639502,119 @@
         "total": 41,
         "checkedAt": "2026-12-26T02:57:29.217Z"
       },
-      "validationErrors": [
-        "aexsale.md: under 600 words",
-        "cardvote.md: under 600 words",
-        "Source link HTTP 403: https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
-        "Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
-        "Source link HTTP 403: https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
-        "Source link HTTP 403: https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-26T05:00:09.008Z",
+        "publishedIds": [
+          "facb7256c2bc5d5fe2b5",
+          "3e0d8a6fa54e5c5ba757",
+          "4e01ce80f9a48fa92c18",
+          "2765c3b90d64dd69f9dd",
+          "de10da47ec9c2853c1c2",
+          "e79f55e0b37da6e8f3fb"
+        ],
+        "articleSlugs": [
+          "sberapp",
+          "launchnodes",
+          "escrowburn",
+          "driftsuit",
+          "stateharbor",
+          "a7sanctions"
+        ],
+        "pendingIds": [
+          "fa0f85cafbe3d730907f",
+          "1a682654b56ca92beea3",
+          "700616ca4445bc2565c6",
+          "1cef478e93f0c682c760",
+          "c4c3733815fd5ecb28de",
+          "06cbe9d7dc87c0beb93a",
+          "51fe21a76c0f033ce288",
+          "70aaf40bd86e0fec7e97",
+          "5e27dd84f2d822ae2080",
+          "1b4e2463b3179455f100",
+          "ce6221df93a9d8a46eea",
+          "cc9be4e27b7c21926b69",
+          "515d1430a448b9c317b9",
+          "82f7d69854d0dc013eff",
+          "da46cacdfa5b68b00150",
+          "c76125c69e5ce78321d0",
+          "a9a17dd60c97bd1550a8",
+          "8bf29d8e932e75b8b5be",
+          "d7238cf5182739107096",
+          "48d7d1b70310c1a812a8",
+          "373548a81192bac60a98",
+          "79b0090116ae19c70bf8",
+          "444c9b168cbaea95d2ff",
+          "86fb4126c47bae11c0fe",
+          "a9831b63ce5b31e351f1",
+          "09f1f2c5d097e31fdaf9",
+          "541702021063f9449bca",
+          "fe27f98bc02f6949f565",
+          "8492786b4c05559efdc0",
+          "b3ee1629dcb39622a6f6",
+          "5596ed8e09ac1e8730e6",
+          "8511d754b0f8b34a5204",
+          "196817623d685e97ce9c",
+          "7bdf1bc4df378beeaad0",
+          "353924ba9afb6bea61c2",
+          "6021911d13d89c2b581c",
+          "93a61c12b438378e5813",
+          "0dfe44a65e9ba64a8204",
+          "dab4e97ae6286bf68375",
+          "61c9ea0ab6d0d1168ce0",
+          "1675551c40708f4d3f8c",
+          "96817ae4a648176d5033",
+          "f6aa0cc9b6bd1b9651fe",
+          "6722b33106ca1efcf869",
+          "e228d8ba999da22ad8e4",
+          "908516149e37c7ed8f8d",
+          "d7d18734ac40044a80d2",
+          "a27f91e9edbb62aba661",
+          "1c0fdefb4bfda82dc636",
+          "3c029f78f325be1a2598",
+          "b44a0d280d4f11618389",
+          "2b5e34a5c5d84ce73ad7",
+          "9c95807376d290da99df",
+          "aecec02b8ae7a69c3cab",
+          "a0ffce70ff5a46d4b2e9",
+          "9f744919221a41f4765a",
+          "9f9a80329a8fe595abe8",
+          "84472dbc066e017cc4b7",
+          "68c94e96026de96f3e90",
+          "82b01ecf2fce055ac313",
+          "81c706193eefe6651e1f",
+          "36a5e95948f53ede296d",
+          "62e38f90a650d563d2b7",
+          "d8d8c2ab36e553fc1426",
+          "e461f4561499aea7879d",
+          "cb40dc426636d8a7b47a",
+          "50f0fe6cd687161712ce",
+          "97bff9405ece9dcf3a58",
+          "79e6cb1669701e150f42",
+          "c152fb979b4e483cc767",
+          "2218b02d6bc742531877",
+          "97143b59572057e497a9",
+          "9ca641436b4013936454",
+          "bf5025ab780b3cf6b051",
+          "9ddfc14663ce1bfa5146",
+          "0336cb072bb1f0c0f8e4",
+          "cf7e3e6cc891e62e4806",
+          "bb99e756c27f865a7d0d",
+          "60d2154d113872994ecb",
+          "0f9a8a2617fd39b53874",
+          "a6af807086141992b621",
+          "06cca0be241f78b95c4d",
+          "50103ee3a54ad2da5aeb",
+          "804afe329d7626f8cd0c",
+          "be3a00dee8dff772f701",
+          "630ac406bc51af26e081",
+          "042c5569424aebb667fb",
+          "ba6704bd192d4b0a2aa9",
+          "c64976c4223215c7d624",
+          "fc074f46eee7f0bb31c7"
+        ]
+      }
     }
   }
 }
