@@ -4211,5 +4211,50 @@
     "slotKey": "2026-12-26:afternoon",
     "messageId": 156909,
     "sentAt": "2026-12-26T14:01:46.364Z"
+  },
+  "2a32bcf0-906e-49c5-9b33-b0e4a13c0bad": {
+    "status": "reserved",
+    "reservedAt": "2026-12-26T22:58:04.945Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-signal-week-2027",
+        "slug": "signalweek",
+        "name": "Signal Week 2027",
+        "startDate": "2027-07-06T09:00:00+02:00",
+        "keys": [
+          "premier-signal-week-2027",
+          "signal-week",
+          "page:signalweek:2027-07-06",
+          "event:signalweek2027:2027-07-06:paris"
+        ]
+      },
+      {
+        "id": "premier-paris-blockchain-week",
+        "slug": "paris-blockchain-week-2027",
+        "name": "Paris Blockchain Week 2027",
+        "startDate": "2027-07-06T19:38:00.000Z",
+        "keys": [
+          "premier-paris-blockchain-week",
+          "page:paris-blockchain-week-2027:2027-07-06",
+          "url:theblock.co/press-releases/397583/paris-blockchain-week-becomes-signal-week-europes-premier-institutional-digital-assets-summit-announces-strategic-elevation-and-new-identity:2027-07-06",
+          "event:parisblockchainweek2027:2027-07-06:paris"
+        ]
+      },
+      {
+        "id": "w3v-bitcoin-27-07-15",
+        "slug": "bitcoin3",
+        "name": "Bitcoin 2027",
+        "startDate": "2027-07-15",
+        "keys": [
+          "w3v-bitcoin-27-07-15",
+          "bitcoin-nashville",
+          "page:bitcoin3:2027-07-15",
+          "event:bitcoin2027:2027-07-15:nashville"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-26:evening"
   }
 }
