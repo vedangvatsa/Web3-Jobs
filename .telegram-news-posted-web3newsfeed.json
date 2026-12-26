@@ -283,6 +283,9 @@
   "https://hashtagweb3.com/driftsuit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/launchnodes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/stateharbor?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/a7sanctions?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/aavecaps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/aragon?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -848,6 +851,12 @@
   "Lido begins exiting all Launchnodes validators after infrastructure compromise",
   "Treasury finalizes stablecoin safe harbor for state-licensed issuers",
   "Treasury finalizes GENIUS Act safe harbor for state-licensed stablecoin issuers",
+  "Record 73 crypto sanctions issued in 2026 as inflows decline",
+  "TRM Labs reports record 73 crypto sanctions in 2026 as sanctioned inflows fall 32%",
+  "Aave enables automated borrowing caps for Ethereum Core market",
+  "Aave activates automated borrowing caps on Ethereum Core market",
+  "Aragon launches post-quantum security layer for multisig wallets",
+  "Aragon adds post-quantum approval layer to existing multisigs",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1131,5 +1140,8 @@
   "fp:advisory|allow|asset|capital|cftc|condition|derivativ|digital|entity|ether",
   "fp:against|aliv|circl|court|deny|determin|dismissal|drift|freez|hack",
   "fp:affect|all|are|asset|begin|compromis|exit|infrastructur|launchnod|lido",
-  "fp:act|criteria|current|establish|federal|finaliz|genius|harbor|issuer|licens"
+  "fp:act|criteria|current|establish|federal|finaliz|genius|harbor|issuer|licens",
+  "fp:599b|by32|declin|enforcement|entity|fall32|in2026|inflow|issu|lab",
+  "fp:aav|activat|asset|automat|borrow|cap|cor|december23|enabl|limiter",
+  "fp:add|approval|aragon|combin|currently|ecdsa|exist|layer|multisig|post"
 ]

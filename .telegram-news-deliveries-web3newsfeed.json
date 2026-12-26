@@ -3195,7 +3195,7 @@
     "sentAt": "2026-12-26T10:35:12.518Z"
   },
   "05373cd7-ddd7-46f3-8732-8b81aa631ff0": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-26T14:06:36.094Z",
     "stories": [
       {
@@ -3223,6 +3223,8 @@
         "originalTitle": "Aragon adds post-quantum approval layer to existing multisigs"
       }
     ],
-    "slotKey": "2026-12-26:afternoon"
+    "slotKey": "2026-12-26:afternoon",
+    "messageId": 65924,
+    "sentAt": "2026-12-26T14:06:38.682Z"
   }
 }
