@@ -23938,7 +23938,7 @@
     "sentAt": "2026-12-25T20:31:26.391Z"
   },
   "694df0fe-df12-4962-9a52-ff99cd824650": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-26T10:32:49.092Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -24052,6 +24052,8 @@
       }
     ],
     "message": "- EY is hiring <a href=\"https://hashtagweb3.com/cdaf?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Consultant, Digital Assets, FinTech</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mkt376?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Kazakh Language Manager</a>\n- Luno is hiring <a href=\"https://hashtagweb3.com/dg?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Programme Delivery Lead</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/mgr419?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">General Manager, Ukraine</a>\n- HIFI is hiring <a href=\"https://hashtagweb3.com/an317?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Card Disputes and Chargeback Analyst</a>",
-    "slotKey": "2026-12-26:morning"
+    "slotKey": "2026-12-26:morning",
+    "messageId": 16784,
+    "sentAt": "2026-12-26T10:32:51.682Z"
   }
 }
