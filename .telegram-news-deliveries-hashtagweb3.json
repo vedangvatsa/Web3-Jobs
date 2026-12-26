@@ -3852,5 +3852,36 @@
     "slotKey": "2026-12-26:afternoon",
     "messageId": 156911,
     "sentAt": "2026-12-26T14:06:32.082Z"
+  },
+  "bc140368-3180-4b1d-9826-8e016727e506": {
+    "status": "reserved",
+    "reservedAt": "2026-12-26T23:01:07.389Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "AI Paper Claims Encryption Attack, But Bitcoin Remains Secure",
+        "summary": "A Tsinghua study proposes a faster algorithm against Bitcoin's underlying cryptography, though developers report no immediate security risk.",
+        "link": "https://hashtagweb3.com/ecdlogpaper?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "AI-assisted preprint claims faster elliptic-curve attack, developers see no practical Bitcoin threat"
+      },
+      {
+        "index": -1,
+        "headline": "NSA asks OpenAI and Anthropic to pause cryptography research",
+        "summary": "The agency requested that future work be limited to small teams coordinating directly with its staff.",
+        "link": "https://hashtagweb3.com/nsapause?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NSA asked OpenAI and Anthropic to pause cryptography research, report says"
+      },
+      {
+        "index": -1,
+        "headline": "Tech companies block eMudhra certificates over security flaws",
+        "summary": "Major browsers and tech firms revoked certificates, leaving some crypto applications vulnerable to security risks.",
+        "link": "https://hashtagweb3.com/emudhra?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Tech giants block eMudhra certificates as CertiK warns crypto apps may stay exposed"
+      }
+    ],
+    "slotKey": "2026-12-26:evening"
   }
 }
