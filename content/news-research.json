@@ -326396,11 +326396,33 @@
       ],
       "alsoCoveredBy": [],
       "id": "51fe21a76c0f033ce288",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T17:00:00.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "source-blocked",
+      "note": "CoinDesk returned HTTP 429 to WebFetch and to a bounded curl GET with the readiness User-Agent; the saved page is a Vercel security checkpoint. Mirrors Blockdeck and TraceFeed carry only the headline and summary, not the full article.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://blockdeck.app/news/inside-venice-bitcoin-pioneer-erik-voorhees-1-billion-private-ai-company",
+          "outcome": "unavailable"
+        },
+        {
+          "url": "https://tracefeed.com/stories/1027166",
+          "outcome": "unavailable"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:47:10.876Z",
+      "retrySearches": [
+        "Find an accessible full copy or independent reporting on Venice's reported 6 million users, profitability, and early-December data center launch"
+      ],
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-27"
     },
     "78c44f7a5150e3e476ca": {
       "source": "Cointelegraph",
@@ -638032,6 +638054,29 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:46:42.505Z"
+        },
+        "51fe21a76c0f033ce288": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "CoinDesk returned HTTP 429 to WebFetch and to a bounded curl GET with the readiness User-Agent; the saved page is a Vercel security checkpoint. Mirrors Blockdeck and TraceFeed carry only the headline and summary, not the full article.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://blockdeck.app/news/inside-venice-bitcoin-pioneer-erik-voorhees-1-billion-private-ai-company",
+              "outcome": "unavailable"
+            },
+            {
+              "url": "https://tracefeed.com/stories/1027166",
+              "outcome": "unavailable"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:47:10.876Z",
+          "retrySearches": [
+            "Find an accessible full copy or independent reporting on Venice's reported 6 million users, profitability, and early-December data center launch"
+          ]
         }
       },
       "baselineSlugs": [
