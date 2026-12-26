@@ -321940,7 +321940,31 @@
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
       "attempts": 0,
       "expiresAt": "2026-12-26T21:12:47.000Z",
-      "lastSeenAt": "2026-12-25T04:53:18.788Z"
+      "lastSeenAt": "2026-12-25T04:53:18.788Z",
+      "articleSlug": "a7sanctions",
+      "draftProgress": {
+        "id": "e79f55e0b37da6e8f3fb",
+        "day": "2026-12-26",
+        "articleSlug": "a7sanctions",
+        "note": "Read TRM Labs report, The Block and CryptoSlate; drafting article on 2026 crypto sanctions inflows.",
+        "sourceChecks": [
+          {
+            "url": "https://www.trmlabs.com/resources/blog/us-uk-and-eu-crypto-sanctions-designations-rose-70-in-2026-as-enforcement-moved-to-networks",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-26T04:04:58.749Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "8511d754b0f8b34a5204": {
       "source": "BeInCrypto",
