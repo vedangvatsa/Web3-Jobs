@@ -326616,11 +326616,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "0bf1fef1459354af4cda",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T08:44:07.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "price-chatter",
+      "note": "Routine daily ETF flow data (81.7 million on Dec. 24, .6 million for the week) plus BTC price moves and analyst rate commentary; market-flow and price-chatter item from one outlet, not a distinct concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:48:52.836Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "5e27dd84f2d822ae2080": {
       "source": "BeInCrypto",
@@ -638147,6 +638157,18 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:48:41.272Z"
+        },
+        "0bf1fef1459354af4cda": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Routine daily ETF flow data (81.7 million on Dec. 24, .6 million for the week) plus BTC price moves and analyst rate commentary; market-flow and price-chatter item from one outlet, not a distinct concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:48:52.836Z"
         }
       },
       "baselineSlugs": [
