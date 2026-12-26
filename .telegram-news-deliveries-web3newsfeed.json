@@ -3226,5 +3226,36 @@
     "slotKey": "2026-12-26:afternoon",
     "messageId": 65924,
     "sentAt": "2026-12-26T14:06:38.682Z"
+  },
+  "91ec6c36-776b-430f-8e60-50dafe4b043d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-26T23:00:56.750Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Microsoft moves post-quantum encryption deadline to 2027",
+        "summary": "The company accelerated its transition to hybrid post-quantum cryptography by two years due to rising security risks.",
+        "link": "https://hashtagweb3.com/msquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Microsoft moves post-quantum encryption deadline to end of 2027"
+      },
+      {
+        "index": -1,
+        "headline": "SEC approves Bullish and Equiniti tokenized share conversion plan",
+        "summary": "Regulators will not penalize companies using this program to convert traditional stocks into digital tokens starting in 2027.",
+        "link": "https://hashtagweb3.com/sharebridge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SEC grants no-action relief for Bullish, Equiniti share conversion bridge"
+      },
+      {
+        "index": -1,
+        "headline": "NSA Requested OpenAI and Anthropic Limit Cryptography Research",
+        "summary": "The agency asked both companies to restrict development work to a small team coordinating directly with them.",
+        "link": "https://hashtagweb3.com/nsapause?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "NSA asked OpenAI and Anthropic to pause cryptography research, report says"
+      }
+    ],
+    "slotKey": "2026-12-26:evening"
   }
 }
