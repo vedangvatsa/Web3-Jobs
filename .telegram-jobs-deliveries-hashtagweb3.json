@@ -13393,5 +13393,129 @@
     "slotKey": "2026-12-26:morning",
     "messageId": 156902,
     "sentAt": "2026-12-26T10:33:02.677Z"
+  },
+  "24a9c9db-1202-4cbc-b673-8d8079af32c4": {
+    "status": "reserved",
+    "reservedAt": "2026-12-26T14:01:59.448Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "mudrex-cace4cc3-b3a6-44fc-b8aa-e9698fd72a28",
+          "title": "Crypto Trading Analyst",
+          "company": "Mudrex",
+          "link": "https://mudrex.careers-page.com/jobs/cace4cc3-b3a6-44fc-b8aa-e9698fd72a28",
+          "date": "2026-12-24T06:51:43.168839+00:00",
+          "dateVerified": true,
+          "dateSource": "Manatal.JobPosting.datePosted",
+          "source": "Manatal: Mudrex [mudrex]",
+          "location": "Bangalore, India",
+          "active": true,
+          "slug": "an389"
+        },
+        "key": "mudrex-cace4cc3-b3a6-44fc-b8aa-e9698fd72a28",
+        "slug": "an389",
+        "url": "https://hashtagweb3.com/an389?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Mudrex",
+        "title": "Crypto Trading Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "8967567002",
+          "title": "Technology Delivery Lead - Assistant Vice President / Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8967567002",
+          "date": "2026-12-24T11:27:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Core Operations Technology",
+          "active": true,
+          "salary": "$140k – $185k/yr",
+          "dateVerified": true,
+          "slug": "aso866"
+        },
+        "key": "8967567002",
+        "slug": "aso866",
+        "url": "https://hashtagweb3.com/aso866?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Technology Delivery Lead"
+      },
+      {
+        "snapshot": {
+          "id": "581df0da468b",
+          "title": "HPC Server Hardware Architect",
+          "company": "Bitdeer",
+          "link": "https://bitdeer.breezy.hr/p/581df0da468b-hpc-server-hardware-architect",
+          "date": "2026-12-17",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Bitdeer [bitdeer]",
+          "location": "Singapore, SG",
+          "isRemote": false,
+          "department": "IC Lab",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://bitdeer.breezy.hr/p/581df0da468b-hpc-server-hardware-architect",
+            "checkedAt": "2026-12-18T01:54:54.547Z",
+            "bodySha256": "f53d645cb82a7805f5ea9b62980bdd38e9b54e10d4c6adc15f8e9ca2b041e2bb",
+            "provider": "breezy",
+            "datePosted": "2026-12-17"
+          },
+          "slug": "arc69"
+        },
+        "key": "581df0da468b",
+        "slug": "arc69",
+        "url": "https://hashtagweb3.com/arc69?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bitdeer",
+        "title": "HPC Server Hardware Architect"
+      },
+      {
+        "snapshot": {
+          "id": "8477538",
+          "title": "Senior Vulnerability Management Analyst",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8477538",
+          "date": "2026-12-15T15:02:23-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "Chicago",
+          "department": "Security",
+          "active": true,
+          "salary": "$130k – $170k/yr",
+          "dateVerified": true,
+          "slug": "an298"
+        },
+        "key": "8477538",
+        "slug": "an298",
+        "url": "https://hashtagweb3.com/an298?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Senior Vulnerability Management Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "8495265",
+          "title": "Customer Experience Manager, Core Services",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8495265?t=gh_src=&gh_jid=8495265",
+          "date": "2026-12-21T17:27:22-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Denver, CO; Westlake, TX",
+          "department": "Customer Care",
+          "active": true,
+          "salary": "$110.5k – $130k/yr",
+          "dateVerified": true,
+          "slug": "mgr625"
+        },
+        "key": "8495265",
+        "slug": "mgr625",
+        "url": "https://hashtagweb3.com/mgr625?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Customer Experience Manager"
+      }
+    ],
+    "message": "- Mudrex is hiring <a href=\"https://hashtagweb3.com/an389?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Crypto Trading Analyst</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/aso866?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technology Delivery Lead - Assistant Vice President</a>\n- Bitdeer is hiring <a href=\"https://hashtagweb3.com/arc69?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">HPC Server Hardware Architect</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/an298?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Vulnerability Management Analyst</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mgr625?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Experience Manager, Core Services</a>",
+    "slotKey": "2026-12-26:afternoon"
   }
 }
