@@ -326840,11 +326840,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "22282baa35f488707d82",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T18:01:02.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "not-a-concrete-event",
+      "note": "Decrypt's year-end listicle ranking 10 hyped crypto projects through Dec 16, 2026; it is a retrospective roundup rather than a new event.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:49:49.090Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "cc9be4e27b7c21926b69": {
       "source": "BeInCrypto",
@@ -638191,6 +638201,18 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:49:43.333Z"
+        },
+        "22282baa35f488707d82": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Decrypt's year-end listicle ranking 10 hyped crypto projects through Dec 16, 2026; it is a retrospective roundup rather than a new event.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:49:49.090Z"
         }
       },
       "baselineSlugs": [
