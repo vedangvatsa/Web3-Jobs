@@ -326172,7 +326172,31 @@
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 0,
       "expiresAt": "2026-12-28T09:37:58.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "articleSlug": "cardvote",
+      "draftProgress": {
+        "id": "c4c3733815fd5ecb28de",
+        "day": "2026-12-26",
+        "articleSlug": "cardvote",
+        "note": "Confirmed CAP-12 vote details via crypto.news, SIPO and Cardano community digest; drafting after reading primary digest.",
+        "sourceChecks": [
+          {
+            "url": "https://crypto.news/cardano-constitution-vote-dijkstra-upgrade/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cardano.org/news/2026-12-23-community-digest/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://sipo.tokyo/language/en/weekly-brief-38-en/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-26T03:22:53.149Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "06cbe9d7dc87c0beb93a": {
       "source": "CoinDesk",
