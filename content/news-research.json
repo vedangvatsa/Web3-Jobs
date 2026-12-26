@@ -326585,11 +326585,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "640e4d5809e69f5fbcef",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T09:42:25.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "price-chatter",
+      "note": "Covers BTC ticking to 0,200 and a trader's technical warning about a possible weekly death cross; daily price action and chart prediction, not a concrete news event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:48:41.272Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "0bf1fef1459354af4cda": {
       "source": "Cointelegraph",
@@ -638125,6 +638135,18 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:48:29.569Z"
+        },
+        "640e4d5809e69f5fbcef": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Covers BTC ticking to 0,200 and a trader's technical warning about a possible weekly death cross; daily price action and chart prediction, not a concrete news event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:48:41.272Z"
         }
       },
       "baselineSlugs": [
