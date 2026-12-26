@@ -326082,11 +326082,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "d0d2ddd3cdadafbf664a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T13:00:00.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "opinion",
+      "note": "CoinDesk Tokenization Weekly column, a personal commentary roundup of three earlier regulatory developments rather than reporting a new concrete event; the original URL returned HTTP 429 to direct reads.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:16:26.118Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "1cef478e93f0c682c760": {
       "source": "CryptoSlate",
@@ -637737,6 +637747,18 @@
           ],
           "reviewedAt": "2026-12-26T03:15:34.168Z",
           "articleSlug": "launchnodes"
+        },
+        "d0d2ddd3cdadafbf664a": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "CoinDesk Tokenization Weekly column, a personal commentary roundup of three earlier regulatory developments rather than reporting a new concrete event; the original URL returned HTTP 429 to direct reads.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:16:26.118Z"
         }
       },
       "baselineSlugs": [
