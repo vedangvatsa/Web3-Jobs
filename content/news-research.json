@@ -326439,11 +326439,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "78c44f7a5150e3e476ca",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T16:04:58.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "price-chatter",
+      "note": "The article reports BTC hitting 0,000 and relays Glassnode historical analysis that the December low could be retested; it is market-price commentary and prediction from a single outlet, not a concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:48:29.569Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "70aaf40bd86e0fec7e97": {
       "source": "BeInCrypto",
@@ -638103,6 +638113,18 @@
           "reviewedAt": "2026-12-26T03:48:17.995Z",
           "duplicateOf": "deposit",
           "mergedInto": "700616ca4445bc2565c6"
+        },
+        "78c44f7a5150e3e476ca": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "The article reports BTC hitting 0,000 and relays Glassnode historical analysis that the December low could be retested; it is market-price commentary and prediction from a single outlet, not a concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:48:29.569Z"
         }
       },
       "baselineSlugs": [
