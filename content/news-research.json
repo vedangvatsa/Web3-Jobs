@@ -320195,37 +320195,34 @@
         "The Defiant"
       ],
       "id": "de10da47ec9c2853c1c2",
-      "status": "deferred",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-27T00:19:21.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"US Treasury Clarifies State Pathway for Stablecoin Issuers Under GENIUS Act\": https://beincrypto.com/treasury-state-stablecoin-transition-rules/ -> HTTP 403; https://thedefiant.io/converge/regulation/treasury-sets-rules-for-state-licensed-stablecoin-issuers -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "reason": "verified-event",
+      "note": "Read Treasury press release sb0721, Cointelegraph and Unchained. Verified the Dec. 23 final rule, 12-month safe harbor for pre-Dec. 1 state-licensed issuers, 0B threshold, 200% issuance cap, committee structure and Jan. 18, 2028 certification deadline. Drafted stateharbor with a self-hosted Wikimedia Treasury photo; quality, formatting, tsc, ASCII and outbound link checks passed.",
       "sourceChecks": [
         {
-          "url": "https://beincrypto.com/treasury-state-stablecoin-transition-rules/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-24T03:10:40.440Z"
+          "url": "https://home.treasury.gov/news/press-releases/sb0721",
+          "outcome": "read"
         },
         {
-          "url": "https://thedefiant.io/converge/regulation/treasury-sets-rules-for-state-licensed-stablecoin-issuers",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-24T03:10:35.868Z"
+          "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/treasury-limits-genius-act-safe-harbor-to-state-stablecoin-issuers-active-before-dec-1/",
+          "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-24T03:10:51.598Z",
+      "reviewedAt": "2026-12-26T03:56:56.623Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: US Treasury Clarifies State Pathway for Stablecoin Issuers Under GENIUS Act",
         "Find independent reporting confirming the event in: US Treasury Clarifies State Pathway for Stablecoin Issuers Under GENIUS Act",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-24",
-      "nextReviewDate": "2026-12-25",
+      "lastReviewedDay": "2026-12-26",
       "articleSlug": "stateharbor",
       "draftProgress": {
         "id": "de10da47ec9c2853c1c2",
@@ -638348,6 +638345,27 @@
           "retrySearches": [
             "Find a second independent news outlet reporting on Network Broker opening its Native XRP Yield and Trade Finance vaults on XRPL Lending Network, beyond TokenPost"
           ]
+        },
+        "de10da47ec9c2853c1c2": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Treasury press release sb0721, Cointelegraph and Unchained. Verified the Dec. 23 final rule, 12-month safe harbor for pre-Dec. 1 state-licensed issuers, 0B threshold, 200% issuance cap, committee structure and Jan. 18, 2028 certification deadline. Drafted stateharbor with a self-hosted Wikimedia Treasury photo; quality, formatting, tsc, ASCII and outbound link checks passed.",
+          "sourceChecks": [
+            {
+              "url": "https://home.treasury.gov/news/press-releases/sb0721",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/treasury-limits-genius-act-safe-harbor-to-state-stablecoin-issuers-active-before-dec-1/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:56:56.623Z",
+          "articleSlug": "stateharbor"
         }
       },
       "baselineSlugs": [
