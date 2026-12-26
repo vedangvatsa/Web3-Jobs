@@ -326973,11 +326973,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "cb209eb59e3cf4d62125",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T14:01:03.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the Decrypt feature in full. It is a year-in-review roundup of Dogecoin's 2026 price performance and earlier events (ETF launch, SEC/CFTC commodity label, X Money, DogeOS), not reporting of a new concrete development within the lookback window.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:50:47.203Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "515d1430a448b9c317b9": {
       "source": "BeInCrypto",
@@ -638257,6 +638267,18 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:50:00.365Z"
+        },
+        "cb209eb59e3cf4d62125": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the Decrypt feature in full. It is a year-in-review roundup of Dogecoin's 2026 price performance and earlier events (ETF launch, SEC/CFTC commodity label, X Money, DogeOS), not reporting of a new concrete development within the lookback window.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:50:47.203Z"
         }
       },
       "baselineSlugs": [
