@@ -325963,11 +325963,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "f4832b3bc9bb82170a96",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T16:30:37.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "opinion",
+      "note": "CryptoSlate labels this an Analysis piece arguing crypto's political fight shifts to Congress after Dec. 16 committee chair announcements; commentary rather than a concrete new event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:11:59.700Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "700616ca4445bc2565c6": {
       "source": "Cointelegraph",
@@ -637660,6 +637670,18 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:11:34.956Z"
+        },
+        "f4832b3bc9bb82170a96": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "CryptoSlate labels this an Analysis piece arguing crypto's political fight shifts to Congress after Dec. 16 committee chair announcements; commentary rather than a concrete new event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:11:59.700Z"
         }
       },
       "baselineSlugs": [
