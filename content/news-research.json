@@ -325797,7 +325797,35 @@
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 0,
       "expiresAt": "2026-12-28T11:30:00.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "articleSlug": "xrplquantum",
+      "draftProgress": {
+        "id": "1a682654b56ca92beea3",
+        "day": "2026-12-26",
+        "articleSlug": "xrplquantum",
+        "note": "Read primary xrpl.org Dec. 23 roadmap update plus CryptoSlate and crypto.news reports on the Q1 2027 post-quantum signature vote target. CoinDesk URL returned 429; enough independent sources read. Preparing image and draft.",
+        "sourceChecks": [
+          {
+            "url": "https://xrpl.org/blog/2026/accelerating-post-quantum-readiness-on-xrpl",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://crypto.news/xrp-ledger-post-quantum-upgrade-2027/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-26T03:08:41.876Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "6421e8cf34b559301744": {
       "source": "The Block",
