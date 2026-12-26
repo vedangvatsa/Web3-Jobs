@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-26T10:32:34.804Z",
+  "generatedAt": "2026-12-26T14:01:44.110Z",
   "items": [
+    {
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "pubDate": "Sat, 26 Dec 2026 12:30:00 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.2...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system...",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
       "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
@@ -255,14 +271,6 @@
       "pubDate": "Thu, 24 Dec 2026 05:59:43 +0000",
       "creator": "Shaurya Malwa",
       "contentSnippet": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis’s assumptions, disproportionately affect...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-      "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-      "pubDate": "Thu, 24 Dec 2026 05:28:15 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 30...",
       "source": "Coindesk"
     },
     {
