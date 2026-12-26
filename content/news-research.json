@@ -325905,9 +325905,9 @@
         "CryptoSlate"
       ],
       "id": "700616ca4445bc2565c6",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T13:31:41.000Z",
       "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "articleSlug": "deposit",
@@ -325929,7 +325929,21 @@
         "updatedAt": "2026-12-26T03:00:51.594Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph and CryptoSlate reports on Coinbase's Dec. 25 deposit-processing exploit; drafted article with verified figures, distinct sources, and self-hosted image; quality and formatting audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:07:44.483Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "d0d2ddd3cdadafbf664a": {
       "source": "CoinDesk",
@@ -637434,6 +637448,23 @@
             "Find independent reporting confirming the event in: PopDEX Launches Joint Post-Quantum Security Initiative and Unveils 2027 Roadmap for On-Chain Trading Infrastructure",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "700616ca4445bc2565c6": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph and CryptoSlate reports on Coinbase's Dec. 25 deposit-processing exploit; drafted article with verified figures, distinct sources, and self-hosted image; quality and formatting audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:07:44.483Z",
+          "articleSlug": "deposit"
         }
       },
       "baselineSlugs": [
