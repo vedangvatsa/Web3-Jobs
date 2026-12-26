@@ -3788,7 +3788,7 @@
     "sentAt": "2026-12-25T20:33:14.518Z"
   },
   "f56b7fd8-6c0e-40f4-b116-5f628eb5a752": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-26T10:37:25.579Z",
     "stories": [
       {
@@ -3816,6 +3816,8 @@
         "originalTitle": "Sberbank opens bitcoin and ether trading inside its banking app"
       }
     ],
-    "slotKey": "2026-12-26:morning"
+    "slotKey": "2026-12-26:morning",
+    "messageId": 156903,
+    "sentAt": "2026-12-26T10:37:28.871Z"
   }
 }

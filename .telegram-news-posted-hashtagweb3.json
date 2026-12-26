@@ -342,6 +342,9 @@
   "https://hashtagweb3.com/kalshicali?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bitmax?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/binancekucoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/escrowburn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/driftsuit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/sberapp?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1025,6 +1028,12 @@
   "South Korea's Bitmax to sell all 551.5 BTC for USDT as shares hit 30% limit",
   "Binance Halts Transfers to KuCoin After EU Sanctions Update",
   "Binance halts KuCoin transfers after EU adopts 22nd Russia sanctions package",
+  "Developer Proposes Burning 30.8 Billion Escrowed XRP",
+  "Developer Proposes Burning Ripple's 30.8 Billion Escrowed XRP",
+  "Judge Refuses to Dismiss Circle Lawsuit Over Drift Hack",
+  "Judge keeps Drift hack lawsuit against Circle alive for state court review",
+  "Sberbank adds bitcoin and ether trading to mobile app",
+  "Sberbank opens bitcoin and ether trading inside its banking app",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1367,5 +1376,8 @@
   "fp:approval|attack|butter|cancel|contract|drain|exploit|firm|linger|los",
   "fp:against|agency|attorney|block|board|bonta|california|cas|cftc|effort",
   "fp:all5515|approv|bitmax|board|btc|cryptocurrency|daily|end|firm|hit",
-  "fp:22nd|adopt|against|binanc|european|exchang|follow|halt|kucoin|packag"
+  "fp:22nd|adopt|against|binanc|european|exchang|follow|halt|kucoin|packag",
+  "fp:308b|allow|burn|despit|destroy|engineer|escrow|escrowburn|lack|lock",
+  "fp:against|aliv|bridg|circl|court|determin|dismiss|drift|dur|exploit",
+  "fp:add|app|bank|can|cryptocurrency|customer|early2027|ether|exchang|external"
 ]
