@@ -24410,5 +24410,120 @@
     "slotKey": "2026-12-26:afternoon",
     "messageId": 292,
     "sentAt": "2026-12-26T14:01:53.967Z"
+  },
+  "cbd9bef0-5a42-4754-873c-9a8035d7347b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-26T22:57:35.148Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "6ddf3b02-058e-42e0-b5f6-796a2b44a10a",
+          "title": "Staff Data Scientist",
+          "company": "Fomo Labs",
+          "link": "https://jobs.ashbyhq.com/fomo-labs/6ddf3b02-058e-42e0-b5f6-796a2b44a10a",
+          "date": "2026-12-17T18:32:38.888+00:00",
+          "source": "Ashby: Fomo Labs [fomo-labs]",
+          "location": "New York City",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ds58"
+        },
+        "key": "6ddf3b02-058e-42e0-b5f6-796a2b44a10a",
+        "slug": "ds58",
+        "url": "https://hashtagweb3.com/ds58?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fomo Labs",
+        "title": "Staff Data Scientist"
+      },
+      {
+        "snapshot": {
+          "id": "8461052",
+          "title": "Market Researcher, Pricing Strategy",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8461052",
+          "date": "2026-12-08T11:18:21-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "United States",
+          "department": "8812 UX Research",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mrps"
+        },
+        "key": "8461052",
+        "slug": "mrps",
+        "url": "https://hashtagweb3.com/mrps?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Market Researcher"
+      },
+      {
+        "snapshot": {
+          "id": "641082af-8e20-498d-a646-4ec115ac5e6a",
+          "title": "GRC Security Analyst",
+          "company": "Sardine",
+          "link": "https://jobs.ashbyhq.com/sardine/641082af-8e20-498d-a646-4ec115ac5e6a",
+          "date": "2026-12-22T22:17:44.744+00:00",
+          "source": "Ashby: Sardine [Sardine]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Security and IT",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec350"
+        },
+        "key": "641082af-8e20-498d-a646-4ec115ac5e6a",
+        "slug": "sec350",
+        "url": "https://hashtagweb3.com/sec350?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Sardine",
+        "title": "GRC Security Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "sygnum-VN308",
+          "title": "Front Risk Manager",
+          "company": "Sygnum Bank",
+          "link": "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN308",
+          "date": "2026-12-21T00:15:02.487Z",
+          "source": "Salesforce: Sygnum Bank [sygnum]",
+          "location": "Singapore",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr587"
+        },
+        "key": "sygnum-VN308",
+        "slug": "mgr587",
+        "url": "https://hashtagweb3.com/mgr587?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Sygnum Bank",
+        "title": "Front Risk Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8977356002",
+          "title": "Broker Dealer Compliance, Annuities - Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8977356002",
+          "date": "2026-12-16T10:21:53-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "Greenwich, CT",
+          "department": "Regulatory and Compliance",
+          "active": true,
+          "salary": "$150k – $175k/yr",
+          "dateVerified": true,
+          "slug": "cmp414"
+        },
+        "key": "8977356002",
+        "slug": "cmp414",
+        "url": "https://hashtagweb3.com/cmp414?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Broker Dealer Compliance"
+      }
+    ],
+    "message": "- Fomo Labs is hiring <a href=\"https://hashtagweb3.com/ds58?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Data Scientist</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/mrps?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Market Researcher</a>\n- Sardine is hiring <a href=\"https://hashtagweb3.com/sec350?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">GRC Security Analyst</a>\n- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/mgr587?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Front Risk Manager</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/cmp414?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Broker Dealer Compliance</a>",
+    "slotKey": "2026-12-26:evening"
   }
 }
