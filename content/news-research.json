@@ -325930,7 +325930,23 @@
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 0,
       "expiresAt": "2026-12-28T21:50:46.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "articleSlug": "launchnodes",
+      "draftProgress": {
+        "id": "3e0d8a6fa54e5c5ba757",
+        "day": "2026-12-26",
+        "articleSlug": "launchnodes",
+        "note": "Read Cointelegraph report on Launchnodes exiting Lido validators; now reading Lido forum primary disclosure and seeking independent outlet coverage.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-26T03:11:44.040Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "f4832b3bc9bb82170a96": {
       "source": "CryptoSlate",
