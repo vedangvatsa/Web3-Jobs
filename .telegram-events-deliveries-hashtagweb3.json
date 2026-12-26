@@ -4165,5 +4165,49 @@
     "slotKey": "2026-12-26:morning",
     "messageId": 156901,
     "sentAt": "2026-12-26T10:33:00.929Z"
+  },
+  "e6f4b21d-a2b0-4050-9347-2439d085d141": {
+    "status": "reserved",
+    "reservedAt": "2026-12-26T14:01:43.549Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-africapredict",
+        "slug": "africa2",
+        "name": "Africa Prediction Markets Summit 2027",
+        "startDate": "2027-06-03",
+        "keys": [
+          "premier-africapredict",
+          "africa-prediction-markets-summit",
+          "page:africa2:2027-06-03",
+          "event:africapredictionmarketssummit2027:2027-06-03:cape town"
+        ]
+      },
+      {
+        "id": "premier-financial-grc-summit",
+        "slug": "financial-grc-summit-oak-brook",
+        "name": "Financial GRC Summit 2027",
+        "startDate": "2027-06-08T09:00:00.000Z",
+        "keys": [
+          "premier-financial-grc-summit",
+          "page:financial-grc-summit-oak-brook:2027-06-08",
+          "event:financialgrcsummit2027:2027-06-08:oak brook"
+        ]
+      },
+      {
+        "id": "luma-host-evt-evt-r6tADv4L8KdncKD",
+        "slug": "ethconf",
+        "name": "ETHConf 2027",
+        "startDate": "2027-06-14T12:30:00.000Z",
+        "keys": [
+          "luma-host-evt-evt-r6tadv4l8kdnckd",
+          "page:ethconf:2027-06-14",
+          "luma-url:/ethconf2027",
+          "event:ethconf2027:2027-06-14:new york"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-26:afternoon"
   }
 }
