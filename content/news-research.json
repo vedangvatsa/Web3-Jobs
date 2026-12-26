@@ -326500,11 +326500,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "6b01ddbe3217ea9e1cab",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T14:24:30.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "duplicate",
+      "note": "Same Dec. 25 Coinbase deposit-processing exploit already covered by the ready article deposit; this CoinDesk feed item is the underlying event, not a new development.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:47:54.868Z",
+      "duplicateOf": "deposit",
+      "mergedInto": "700616ca4445bc2565c6",
+      "lastReviewedDay": "2026-12-26"
     },
     "b6e677704a38f77275e4": {
       "source": "CryptoSlate",
@@ -638077,6 +638089,20 @@
           "retrySearches": [
             "Find an accessible full copy or independent reporting on Venice's reported 6 million users, profitability, and early-December data center launch"
           ]
+        },
+        "6b01ddbe3217ea9e1cab": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same Dec. 25 Coinbase deposit-processing exploit already covered by the ready article deposit; this CoinDesk feed item is the underlying event, not a new development.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:47:54.868Z",
+          "duplicateOf": "deposit",
+          "mergedInto": "700616ca4445bc2565c6"
         }
       },
       "baselineSlugs": [
