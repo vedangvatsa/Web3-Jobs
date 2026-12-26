@@ -326117,7 +326117,23 @@
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 0,
       "expiresAt": "2026-12-28T12:30:46.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "articleSlug": "occbackstop",
+      "draftProgress": {
+        "id": "1cef478e93f0c682c760",
+        "day": "2026-12-26",
+        "articleSlug": "occbackstop",
+        "note": "Read CryptoSlate and located OCC Bulletin 2026-67; confirming primary text and second independent outlet, then draft.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-26T03:17:35.121Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "c4c3733815fd5ecb28de": {
       "source": "CoinDesk",
