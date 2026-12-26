@@ -3228,7 +3228,7 @@
     "sentAt": "2026-12-26T14:06:38.682Z"
   },
   "91ec6c36-776b-430f-8e60-50dafe4b043d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-26T23:00:56.750Z",
     "stories": [
       {
@@ -3256,6 +3256,8 @@
         "originalTitle": "NSA asked OpenAI and Anthropic to pause cryptography research, report says"
       }
     ],
-    "slotKey": "2026-12-26:evening"
+    "slotKey": "2026-12-26:evening",
+    "messageId": 65925,
+    "sentAt": "2026-12-26T23:00:59.568Z"
   }
 }

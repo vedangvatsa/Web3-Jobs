@@ -286,6 +286,9 @@
   "https://hashtagweb3.com/a7sanctions?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/aavecaps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/aragon?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/msquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/sharebridge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/nsapause?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -857,6 +860,12 @@
   "Aave activates automated borrowing caps on Ethereum Core market",
   "Aragon launches post-quantum security layer for multisig wallets",
   "Aragon adds post-quantum approval layer to existing multisigs",
+  "Microsoft moves post-quantum encryption deadline to 2027",
+  "Microsoft moves post-quantum encryption deadline to end of 2027",
+  "SEC approves Bullish and Equiniti tokenized share conversion plan",
+  "SEC grants no-action relief for Bullish, Equiniti share conversion bridge",
+  "NSA Requested OpenAI and Anthropic Limit Cryptography Research",
+  "NSA asked OpenAI and Anthropic to pause cryptography research, report says",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1143,5 +1152,8 @@
   "fp:act|criteria|current|establish|federal|finaliz|genius|harbor|issuer|licens",
   "fp:599b|by32|declin|enforcement|entity|fall32|in2026|inflow|issu|lab",
   "fp:aav|activat|asset|automat|borrow|cap|cor|december23|enabl|limiter",
-  "fp:add|approval|aragon|combin|currently|ecdsa|exist|layer|multisig|post"
+  "fp:add|approval|aragon|combin|currently|ecdsa|exist|layer|multisig|post",
+  "fp:accelerat|cryptography|deadlin|due|encryption|end|hybrid|microsoft|mov|of2027",
+  "fp:action|approv|bridg|bullish|conversion|convert|digital|equiniti|grant|in2027",
+  "fp:agency|anthropic|ask|both|coordinat|cryptography|directly|limit|nsa|openai"
 ]
