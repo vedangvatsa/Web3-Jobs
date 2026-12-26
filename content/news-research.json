@@ -326911,11 +326911,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "2886b269e3dbaed63209",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T16:01:04.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "not-a-concrete-event",
+      "note": "Decrypt's year-in-review roundup of AI security incidents across 2026; no single new event on the publication date.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:49:54.793Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "8187af5f11fc7023af95": {
       "source": "CoinDesk",
@@ -638213,6 +638223,18 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:49:49.090Z"
+        },
+        "2886b269e3dbaed63209": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Decrypt's year-in-review roundup of AI security incidents across 2026; no single new event on the publication date.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:49:54.793Z"
         }
       },
       "baselineSlugs": [
