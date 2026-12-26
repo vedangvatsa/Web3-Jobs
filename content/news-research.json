@@ -326279,7 +326279,23 @@
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 0,
       "expiresAt": "2026-12-28T22:00:12.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "articleSlug": "escrowburn",
+      "draftProgress": {
+        "id": "4e01ce80f9a48fa92c18",
+        "day": "2026-12-26",
+        "articleSlug": "escrowburn",
+        "note": "Read CryptoSlate report on EscrowBurn proposal; seeking primary GitHub discussion and second outlet.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-26T03:37:14.014Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "b6cb09f440930e517b42": {
       "source": "Cointelegraph",
