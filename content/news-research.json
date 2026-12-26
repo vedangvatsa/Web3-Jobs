@@ -325909,7 +325909,27 @@
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 0,
       "expiresAt": "2026-12-28T13:31:41.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "articleSlug": "deposit",
+      "draftProgress": {
+        "id": "700616ca4445bc2565c6",
+        "day": "2026-12-26",
+        "articleSlug": "deposit",
+        "note": "Read Cointelegraph and CryptoSlate reports on the Dec. 25 Coinbase deposit-processing exploit; confirm primary X posts and figures, then draft.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-26T03:00:51.594Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "d0d2ddd3cdadafbf664a": {
       "source": "CoinDesk",
