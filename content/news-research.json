@@ -326217,11 +326217,25 @@
         "BeInCrypto"
       ],
       "id": "b6e677704a38f77275e4",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T13:30:13.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate piece is an analysis built on a Dec. 24 Saylor prediction and hypothetical halving revenue calculations, not a concrete news event. BeInCrypto companion URL is unrelated and returned HTTP 403.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:07:59.367Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "640e4d5809e69f5fbcef": {
       "source": "Cointelegraph",
@@ -637465,6 +637479,22 @@
           ],
           "reviewedAt": "2026-12-26T03:07:44.483Z",
           "articleSlug": "deposit"
+        },
+        "b6e677704a38f77275e4": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate piece is an analysis built on a Dec. 24 Saylor prediction and hypothetical halving revenue calculations, not a concrete news event. BeInCrypto companion URL is unrelated and returned HTTP 403.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:07:59.367Z"
         }
       },
       "baselineSlugs": [
