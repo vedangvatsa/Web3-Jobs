@@ -3819,5 +3819,36 @@
     "slotKey": "2026-12-26:morning",
     "messageId": 156903,
     "sentAt": "2026-12-26T10:37:28.871Z"
+  },
+  "277220c5-f1fb-4ff8-a6c6-5432ba94a9e5": {
+    "status": "reserved",
+    "reservedAt": "2026-12-26T14:06:29.112Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Lido Exits Launchnodes Validators Following Infrastructure Compromise",
+        "summary": "Most affected stake will be transferred to alternative node operators within the protocol.",
+        "link": "https://hashtagweb3.com/launchnodes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Lido begins exiting all Launchnodes validators after infrastructure compromise"
+      },
+      {
+        "index": -1,
+        "headline": "Western Regulators Issued 73 Crypto Sanctions in 2026",
+        "summary": "Inflows to sanctioned entities fell 32% to $59.9 billion, according to TRM Labs.",
+        "link": "https://hashtagweb3.com/a7sanctions?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "TRM Labs reports record 73 crypto sanctions in 2026 as sanctioned inflows fall 32%"
+      },
+      {
+        "index": -1,
+        "headline": "Ethereum developers remove FOCIL from Hegotá upgrade",
+        "summary": "Six execution-client teams agreed to prioritize post-quantum security over the censorship-resistance feature during a recent meeting.",
+        "link": "https://hashtagweb3.com/focildrop?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum developers drop FOCIL from Hegotá upgrade as post-quantum work takes priority"
+      }
+    ],
+    "slotKey": "2026-12-26:afternoon"
   }
 }
