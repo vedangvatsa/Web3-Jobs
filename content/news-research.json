@@ -320409,30 +320409,22 @@
       ],
       "alsoCoveredBy": [],
       "id": "358908d4ddd802b17e5c",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-27T01:46:00.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Evernode Plans Shutdown and Relaunch After Hack\": https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
-      "sourceChecks": [
-        {
-          "url": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-24T03:10:35.946Z"
-        }
-      ],
-      "reviewedAt": "2026-12-24T03:10:51.598Z",
+      "reason": "duplicate",
+      "note": "Existing article evernode.md already covers the same hack, host shutdown order, EVR/XAH drain and stated relaunch with a new token. The Defiant source URL returned HTTP 403 in earlier readiness checks; the event is already published under slug evernode.",
+      "sourceChecks": [],
+      "reviewedAt": "2026-12-26T04:03:08.752Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Evernode Plans Shutdown and Relaunch After Hack",
         "Find independent reporting confirming the event in: Evernode Plans Shutdown and Relaunch After Hack",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-24",
-      "nextReviewDate": "2026-12-25"
+      "lastReviewedDay": "2026-12-26",
+      "duplicateOf": "evernode"
     },
     "19983b6a3956b1878aeb": {
       "source": "Cointelegraph",
@@ -638421,6 +638413,14 @@
           ],
           "reviewedAt": "2026-12-26T04:02:59.270Z",
           "articleSlug": "driftsuit"
+        },
+        "358908d4ddd802b17e5c": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Existing article evernode.md already covers the same hack, host shutdown order, EVR/XAH drain and stated relaunch with a new token. The Defiant source URL returned HTTP 403 in earlier readiness checks; the event is already published under slug evernode.",
+          "sourceChecks": [],
+          "reviewedAt": "2026-12-26T04:03:08.752Z",
+          "duplicateOf": "evernode"
         }
       },
       "baselineSlugs": [
