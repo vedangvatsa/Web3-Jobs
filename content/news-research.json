@@ -326365,11 +326365,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "62129a5d2cd85652ae15",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T17:30:19.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "out-of-scope",
+      "note": "Read the CryptoSlate report and the underlying Dec. 23 Delving Bitcoin forum research. The item is a data analysis of UTXO age bands and quantum exposure, not a concrete protocol change, launch, vote, filing, or ruling.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:46:42.505Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "51fe21a76c0f033ce288": {
       "source": "CoinDesk",
@@ -638010,6 +638020,18 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:46:27.408Z"
+        },
+        "62129a5d2cd85652ae15": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the CryptoSlate report and the underlying Dec. 23 Delving Bitcoin forum research. The item is a data analysis of UTXO age bands and quantum exposure, not a concrete protocol change, launch, vote, filing, or ruling.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:46:42.505Z"
         }
       },
       "baselineSlugs": [
