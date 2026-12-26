@@ -3854,7 +3854,7 @@
     "sentAt": "2026-12-26T14:06:32.082Z"
   },
   "bc140368-3180-4b1d-9826-8e016727e506": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-26T23:01:07.389Z",
     "stories": [
       {
@@ -3882,6 +3882,8 @@
         "originalTitle": "Tech giants block eMudhra certificates as CertiK warns crypto apps may stay exposed"
       }
     ],
-    "slotKey": "2026-12-26:evening"
+    "slotKey": "2026-12-26:evening",
+    "messageId": 156914,
+    "sentAt": "2026-12-26T23:01:10.269Z"
   }
 }
