@@ -321936,9 +321936,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "e79f55e0b37da6e8f3fb",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-26T21:12:47.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
       "articleSlug": "a7sanctions",
@@ -321964,7 +321964,25 @@
         "updatedAt": "2026-12-26T04:04:58.749Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the Dec 23 TRM Labs report and The Block report; verified record 73 sanctions, $59.9B inflows, A7A5 decline and enforcement details. Drafted 707-word article with local hero image; quality audit clean and links return 200.",
+      "sourceChecks": [
+        {
+          "url": "https://www.trmlabs.com/resources/blog/us-uk-and-eu-crypto-sanctions-designations-rose-70-in-2026-as-enforcement-moved-to-networks",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T04:12:51.215Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "8511d754b0f8b34a5204": {
       "source": "BeInCrypto",
@@ -638442,6 +638460,27 @@
           "note": "The source item is analysis of Zcash outperforming bitcoin during a market bounce, not a concrete event such as a launch, vote, ruling, filing, hack or upgrade. Its listed corroborating URL concerns European gas prices and tanker attacks, not Zcash, so it does not supply independent corroboration.",
           "sourceChecks": [],
           "reviewedAt": "2026-12-26T04:03:19.596Z"
+        },
+        "e79f55e0b37da6e8f3fb": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the Dec 23 TRM Labs report and The Block report; verified record 73 sanctions, $59.9B inflows, A7A5 decline and enforcement details. Drafted 707-word article with local hero image; quality audit clean and links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://www.trmlabs.com/resources/blog/us-uk-and-eu-crypto-sanctions-designations-rose-70-in-2026-as-enforcement-moved-to-networks",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T04:12:51.215Z",
+          "articleSlug": "a7sanctions"
         }
       },
       "baselineSlugs": [
