@@ -13275,7 +13275,7 @@
     "sentAt": "2026-12-25T20:31:35.781Z"
   },
   "4be7fa0b-ad2f-4553-aceb-f1e9d2f1d936": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-26T10:32:59.770Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -13390,6 +13390,8 @@
       }
     ],
     "message": "- Block is hiring <a href=\"https://hashtagweb3.com/mkt228?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Partner Success Manager, Growth Partnerships</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/eng1632?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Forward Deployed Engineer</a>\n- CoW DAO is hiring <a href=\"https://hashtagweb3.com/eng1290?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Engineer</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/ops431?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Transactional Operations -Vice President</a>\n- Stronghold is hiring <a href=\"https://hashtagweb3.com/cvp?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Content Video Producer</a>",
-    "slotKey": "2026-12-26:morning"
+    "slotKey": "2026-12-26:morning",
+    "messageId": 156902,
+    "sentAt": "2026-12-26T10:33:02.677Z"
   }
 }
