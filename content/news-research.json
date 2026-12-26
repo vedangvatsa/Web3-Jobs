@@ -325394,9 +325394,9 @@
       "articleSlug": "sberapp",
       "draftProgress": {
         "id": "facb7256c2bc5d5fe2b5",
-        "day": "2026-12-25",
+        "day": "2026-12-26",
         "articleSlug": "sberapp",
-        "note": "Read Cointelegraph, Anadolu Agency and Finance Magnates reports on the Dec 24 app rollout; image and draft pending.",
+        "note": "Re-read Cointelegraph, Anadolu Agency and Finance Magnates on the Dec 24 Sberbank app rollout; writing draft and sourcing hero image.",
         "sourceChecks": [
           {
             "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
@@ -325411,7 +325411,7 @@
             "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-25T06:20:00.648Z",
+        "updatedAt": "2026-12-26T03:58:02.314Z",
         "approved": false,
         "mustReview": true
       }
