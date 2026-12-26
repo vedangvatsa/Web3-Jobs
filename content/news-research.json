@@ -320225,7 +320225,31 @@
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
       "lastReviewedDay": "2026-12-24",
-      "nextReviewDate": "2026-12-25"
+      "nextReviewDate": "2026-12-25",
+      "articleSlug": "stateharbor",
+      "draftProgress": {
+        "id": "de10da47ec9c2853c1c2",
+        "day": "2026-12-26",
+        "articleSlug": "stateharbor",
+        "note": "Read Treasury press release sb0721, Cointelegraph and Unchained reports on the GENIUS Act state-similarity final rule; drafting the article and preparing the Wikimedia Treasury image.",
+        "sourceChecks": [
+          {
+            "url": "https://home.treasury.gov/news/press-releases/sb0721",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/treasury-limits-genius-act-safe-harbor-to-state-stablecoin-issuers-active-before-dec-1/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-26T03:52:35.669Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "0cd6c7c683dcbebe1e9e": {
       "source": "The Block",
