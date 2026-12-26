@@ -24412,7 +24412,7 @@
     "sentAt": "2026-12-26T14:01:53.967Z"
   },
   "cbd9bef0-5a42-4754-873c-9a8035d7347b": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-26T22:57:35.148Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -24524,6 +24524,8 @@
       }
     ],
     "message": "- Fomo Labs is hiring <a href=\"https://hashtagweb3.com/ds58?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Data Scientist</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/mrps?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Market Researcher</a>\n- Sardine is hiring <a href=\"https://hashtagweb3.com/sec350?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">GRC Security Analyst</a>\n- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/mgr587?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Front Risk Manager</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/cmp414?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Broker Dealer Compliance</a>",
-    "slotKey": "2026-12-26:evening"
+    "slotKey": "2026-12-26:evening",
+    "messageId": 16786,
+    "sentAt": "2026-12-26T22:57:37.623Z"
   }
 }
