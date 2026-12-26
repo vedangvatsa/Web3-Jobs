@@ -24294,7 +24294,7 @@
     "sentAt": "2026-12-26T14:01:49.629Z"
   },
   "0f8c9474-b215-498f-aefb-0dc452352f66": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-26T14:01:51.575Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -24407,6 +24407,8 @@
       }
     ],
     "message": "- Ripple is hiring <a href=\"https://hashtagweb3.com/sec307?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Security Engineer, Product Security</a>\n- Talos is hiring <a href=\"https://hashtagweb3.com/ops503?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Technology Operations</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/cmp475?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Contracts Manager, Commercial Legal</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/pm490?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Forward Deployed Product Manager</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/eng1632?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Forward Deployed Engineer</a>",
-    "slotKey": "2026-12-26:afternoon"
+    "slotKey": "2026-12-26:afternoon",
+    "messageId": 292,
+    "sentAt": "2026-12-26T14:01:53.967Z"
   }
 }
