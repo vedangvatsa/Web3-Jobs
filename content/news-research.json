@@ -326809,11 +326809,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "75d76b3abcb384815115",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T20:30:24.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate tags this as Analysis; it explains how Finland's spring 2027 prefilled crypto tax returns interact with missing purchase records under a 2025 reporting law, with no new event or announcement.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:49:43.333Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "22282baa35f488707d82": {
       "source": "Decrypt",
@@ -638169,6 +638179,18 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:48:52.836Z"
+        },
+        "75d76b3abcb384815115": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate tags this as Analysis; it explains how Finland's spring 2027 prefilled crypto tax returns interact with missing purchase records under a 2025 reporting law, with no new event or announcement.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:49:43.333Z"
         }
       },
       "baselineSlugs": [
