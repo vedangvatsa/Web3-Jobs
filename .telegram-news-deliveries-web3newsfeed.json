@@ -3162,7 +3162,7 @@
     "sentAt": "2026-12-25T20:34:57.192Z"
   },
   "68b43f2d-fa3d-49f6-8291-2ef3b0d16685": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-26T10:35:10.013Z",
     "stories": [
       {
@@ -3190,6 +3190,8 @@
         "originalTitle": "Treasury finalizes GENIUS Act safe harbor for state-licensed stablecoin issuers"
       }
     ],
-    "slotKey": "2026-12-26:morning"
+    "slotKey": "2026-12-26:morning",
+    "messageId": 65923,
+    "sentAt": "2026-12-26T10:35:12.518Z"
   }
 }

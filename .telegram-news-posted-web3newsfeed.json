@@ -280,6 +280,9 @@
   "https://hashtagweb3.com/quantumfee?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/aptosquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cftccryptoopex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/driftsuit?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/launchnodes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/stateharbor?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -839,6 +842,12 @@
   "Aptos approves post-quantum signatures with 100% support",
   "CFTC allows Bitcoin and Ether for derivatives capital requirements",
   "CFTC staff advisory allows crypto assets toward derivatives financial resources",
+  "Judge Denies Circle's Dismissal Motion in Drift Hack Lawsuit",
+  "Judge keeps Drift hack lawsuit against Circle alive for state court review",
+  "Lido removes Launchnodes validators after infrastructure compromise",
+  "Lido begins exiting all Launchnodes validators after infrastructure compromise",
+  "Treasury finalizes stablecoin safe harbor for state-licensed issuers",
+  "Treasury finalizes GENIUS Act safe harbor for state-licensed stablecoin issuers",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1119,5 +1128,8 @@
   "fp:80m|attacker|bug|but|cbbtc|coinbas|customer|deposit|exploit|flaw",
   "fp:afford|analysis|can|cannot|cover|fee|find|holding99|low|most",
   "fp:account|address|adopt|approv|apto|can|chang|dsa|exist|network",
-  "fp:advisory|allow|asset|capital|cftc|condition|derivativ|digital|entity|ether"
+  "fp:advisory|allow|asset|capital|cftc|condition|derivativ|digital|entity|ether",
+  "fp:against|aliv|circl|court|deny|determin|dismissal|drift|freez|hack",
+  "fp:affect|all|are|asset|begin|compromis|exit|infrastructur|launchnod|lido",
+  "fp:act|criteria|current|establish|federal|finaliz|genius|harbor|issuer|licens"
 ]
