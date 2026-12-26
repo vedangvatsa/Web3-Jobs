@@ -325926,9 +325926,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "3e0d8a6fa54e5c5ba757",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T21:50:46.000Z",
       "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "articleSlug": "launchnodes",
@@ -325946,7 +325946,33 @@
         "updatedAt": "2026-12-26T03:11:44.040Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Lido forum disclosure, blockpinned onchain estimates, follow-up reply, Cointelegraph and crypto.news coverage; drafted 671-word article with local Wikimedia hero; quality, formatting and tsc gates pass.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+          "outcome": "read"
+        },
+        {
+          "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340",
+          "outcome": "read"
+        },
+        {
+          "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340/2",
+          "outcome": "read"
+        },
+        {
+          "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340/3",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/launchnodes-validator-exits-lido-security-breach/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:15:34.168Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "f4832b3bc9bb82170a96": {
       "source": "CryptoSlate",
@@ -637682,6 +637708,35 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:11:59.700Z"
+        },
+        "3e0d8a6fa54e5c5ba757": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Lido forum disclosure, blockpinned onchain estimates, follow-up reply, Cointelegraph and crypto.news coverage; drafted 671-word article with local Wikimedia hero; quality, formatting and tsc gates pass.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+              "outcome": "read"
+            },
+            {
+              "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340",
+              "outcome": "read"
+            },
+            {
+              "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340/2",
+              "outcome": "read"
+            },
+            {
+              "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340/3",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/launchnodes-validator-exits-lido-security-breach/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:15:34.168Z",
+          "articleSlug": "launchnodes"
         }
       },
       "baselineSlugs": [
