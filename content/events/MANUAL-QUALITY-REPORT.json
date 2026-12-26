@@ -5,12 +5,6 @@
   "flagged": 0,
   "rows": [
     {
-      "slug": "tbw",
-      "name": "Toronto Blockchain Week 2026",
-      "words": 227,
-      "flags": []
-    },
-    {
       "slug": "planx",
       "name": "PlanX Conference 2026",
       "words": 150,
@@ -38,48 +32,6 @@
       "slug": "wtc",
       "name": "World Token Congress 2026",
       "words": 174,
-      "flags": []
-    },
-    {
-      "slug": "czechsol",
-      "name": "Meet the Czech Solana Builders | 3 Teams, 3 Ideas",
-      "words": 259,
-      "flags": []
-    },
-    {
-      "slug": "swccup",
-      "name": "SWC Cup | Crypto Padel League Final",
-      "words": 149,
-      "flags": []
-    },
-    {
-      "slug": "communit4",
-      "name": "Community Roundtable",
-      "words": 50,
-      "flags": []
-    },
-    {
-      "slug": "postbreak",
-      "name": "Post BreakPoint Con La Familia",
-      "words": 88,
-      "flags": []
-    },
-    {
-      "slug": "samefund",
-      "name": "Same Fund, New Rails: Money Markets Meet Tokenisation, powered by CryptoMondays Ireland",
-      "words": 288,
-      "flags": []
-    },
-    {
-      "slug": "bitdevs55",
-      "name": "BitDevs - Socratic Seminar #55",
-      "words": 242,
-      "flags": []
-    },
-    {
-      "slug": "uspolicy",
-      "name": "American Crypto Policy: What's Next - Workshop Wednesday - Phoenix - November 25",
-      "words": 183,
       "flags": []
     },
     {

@@ -1695,20 +1695,6 @@
     "month": "February 2027"
   },
   {
-    "id": "luma-host-evt-evt-Pu0xIMyxnGt10dp",
-    "name": "Beyond Lemonade & Tractable: How Insurers Win with AI",
-    "description": "",
-    "startDate": "2026-11-25T18:30:00.000Z",
-    "endDate": "2026-11-25T21:00:00.000Z",
-    "city": "London",
-    "country": "United Kingdom",
-    "location": "London, United Kingdom",
-    "url": "https://luma.com/encode-r77e",
-    "coverImage": "/events/luma-host-evt-evt-pu0ximyxngt10dp-11d2e92c.webp",
-    "source": "luma-trusted",
-    "month": "November 2026"
-  },
-  {
     "id": "w3v-accelerate-tomorrow-ai-summit-2027-1790863301186",
     "name": "Accelerate Tomorrow AI Summit 2027",
     "description": "Web3 event in Berlin",
@@ -1893,20 +1879,6 @@
     "month": "December 2026"
   },
   {
-    "id": "mu-315045051",
-    "name": "BitPlebs: Bitcoin Pub Night @ Manuel's Tavern",
-    "description": "Join us at Manuel's Tavern for another fun BitPlebs meetup. Atlanta BitPlebs meetups are casual events geared towards helping you learn about how to get bitcoin, use bitcoin, and understand where it f",
-    "startDate": "2026-11-25T18:00:00-05:00",
-    "endDate": "2026-11-25T18:00:00-05:00",
-    "city": "Atlanta",
-    "country": "us",
-    "location": "Atlanta, us",
-    "url": "https://www.meetup.com/atlantabitdevs/events/315045051/",
-    "coverImage": "/events/mu-315045051-4482839e.webp",
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
     "id": "mu-317194380",
     "name": "Bitcoin Builders #12",
     "description": "**Bitcoin Builders** is a meetup for people exploring Bitcoin from a *product* perspective.\n\nThis event is about the tools, apps, and services that make Bitcoin usable, expressive, and valuable to rea",
@@ -2015,20 +1987,6 @@
     "location": "Barcelona, Spain",
     "url": "https://lu.ma/q6syo244",
     "coverImage": "/events/luma-evt-dn4abuq6srjffac-0fde69b6.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-jHrFElxFntbinJP",
-    "name": "dizrupt Web3 CFO Roundtable #8",
-    "description": "",
-    "startDate": "2026-11-25T17:30:00.000Z",
-    "endDate": "2026-11-25T21:30:00.000Z",
-    "city": "Zug",
-    "country": "Switzerland",
-    "location": "Zug, Switzerland",
-    "url": "https://lu.ma/fiylw54q",
-    "coverImage": "/events/luma-evt-jhrfelxfntbinjp-8e0cf59a.webp",
     "source": "luma",
     "month": "November 2026"
   },
@@ -2297,20 +2255,6 @@
     "month": "November 2026"
   },
   {
-    "id": "luma-evt-13WH0lUCgcznSeW",
-    "name": "Toronto Blockchain Week 2026",
-    "description": "",
-    "startDate": "2026-11-24T14:00:00.000Z",
-    "endDate": "2026-11-26T04:30:00.000Z",
-    "city": "Toronto",
-    "country": "Canada",
-    "location": "Toronto, Canada",
-    "url": "https://lu.ma/blockchainweekto",
-    "coverImage": "/events/luma-evt-13wh0lucgcznsew-9e59c57a.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-ByPj9IuvAUH1Ydp",
     "name": "The Art Angle – Artnet Airwaves Podcast Festival",
     "description": "",
@@ -2363,20 +2307,6 @@
     "location": "London, United Kingdom",
     "url": "https://lu.ma/6im7wujt",
     "coverImage": "/events/luma-evt-f5dyvmhqx3gmqut-9c940701.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-0ZlrAFPfJpWredR",
-    "name": "Crypto Drinks - Amsterdam",
-    "description": "",
-    "startDate": "2026-11-25T17:30:00.000Z",
-    "endDate": "2026-11-25T21:30:00.000Z",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Amsterdam, Netherlands",
-    "url": "https://lu.ma/o97gbshj",
-    "coverImage": "/events/luma-evt-0zlrafpfjpwredr-6426c4c1.webp",
     "source": "luma",
     "month": "November 2026"
   },
@@ -2645,121 +2575,6 @@
     "coverImage": "/events/luma-evt-tnhwddrhmz6h1ew-8eb9b415.webp",
     "source": "luma",
     "month": "February 2027"
-  },
-  {
-    "id": "eb-1353234985269",
-    "name": "Bitcoin Reading Club",
-    "description": "Every 4th Wednesday of the month we meet on Discord to read Bitcoin books and discuss privacy, cypherpunk culture and bitcoin news.\n\nJoin us!",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.eventbrite.com/e/bitcoin-reading-club-tickets-1353234985269",
-    "coverImage": "/events/eb-1353234985269-359ea8b6.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-1996092550552",
-    "name": "London Crypto + HNWI Industry November City Networking Lunch",
-    "description": "City Crypto + FinTechs Sector Networking Lunch with Industry Leaders, Exchange Ideas & Spark Innovation Over Food+Drinks - Join Now!",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "London",
-    "country": "GB",
-    "location": "London, GB",
-    "url": "https://www.eventbrite.co.uk/e/london-crypto-hnwi-industry-november-city-networking-lunch-tickets-1996092550552",
-    "coverImage": "/events/eb-1996092550552-1fc9e715.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-1995477720579",
-    "name": "Blockchain and Business Networking | Elevating Your Potential - London",
-    "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Lucky Pig! Event is 18+. Limited Tickets.",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "London",
-    "country": "GB",
-    "location": "London, GB",
-    "url": "https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-london-tickets-1995477720579",
-    "coverImage": "/events/eb-1995477720579-a806a223.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-2002896535454",
-    "name": "Blockchain and Business Networking | Elevating Your Potential - Vancouver",
-    "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Blarney Stone! Event is 19+.",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "Vancouver",
-    "country": "CA",
-    "location": "Vancouver, CA",
-    "url": "https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-vancouver-tickets-2002896535454",
-    "coverImage": "/events/eb-2002896535454-8bd862d5.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-2003450515423",
-    "name": "Bitcoin Basics - Bitcoin for Business",
-    "description": "Live event with Q&A focused on Bitcoin Basics- Bitcoin for Business. Learn about Bitcoin. Network with like minded people. Reserve a seat.",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "Carlton",
-    "country": "AU",
-    "location": "Carlton, AU",
-    "url": "https://www.eventbrite.com.au/e/bitcoin-basics-bitcoin-for-business-tickets-2003450515423",
-    "coverImage": "/events/eb-2003450515423-6e8e3ab0.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-1995609865829",
-    "name": "SP Semiconductor Awareness Day 2026",
-    "description": "Take your first step into the semiconductor industry! Meet leading companies, gain industry insights, and discover career opportunities.",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "Singapore",
-    "country": "SG",
-    "location": "Singapore, SG",
-    "url": "https://www.eventbrite.sg/e/sp-semiconductor-awareness-day-2026-tickets-1995609865829",
-    "coverImage": "/events/eb-1995609865829-3bc14175.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-1968879923853",
-    "name": "Certified Crypto Associate | San Francisco",
-    "description": "2-hours live online training on the introduction to cryptocurrency trading!",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "San Francisco",
-    "country": "US",
-    "location": "San Francisco, US",
-    "url": "https://www.eventbrite.com/e/certified-crypto-associate-san-francisco-tickets-1968879923853",
-    "coverImage": "/events/eb-1968879923853-c748f78c.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-2002048436768",
-    "name": "Intelligente Roboter als KI-Systeme: Deutschlands Zukunft!",
-    "description": "Fachkonferenz",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "Garching bei München",
-    "country": "DE",
-    "location": "Garching bei München, DE",
-    "url": "https://www.eventbrite.de/e/intelligente-roboter-als-ki-systeme-deutschlands-zukunft-tickets-2002048436768",
-    "coverImage": "/events/eb-2002048436768-b638f65b.webp",
-    "source": "eventbrite",
-    "month": "November 2026",
-    "speakers": [
-      "Referenten und Redner"
-    ]
   },
   {
     "id": "eb-2002061757611",
@@ -4446,20 +4261,6 @@
     "month": "October 2027"
   },
   {
-    "id": "mu-317449479",
-    "name": "Phoenix World Blockchain Group : RWA,Defi,DefAi and More ..",
-    "description": "🌐 Let's Meetup and Build a Blockchain Community in Phoenix City 🌐\nWho are we : Phoenix World Blockchain Group\n\nnote if rsvp fills up you can still attend venue can hold alot of people!)\n\nJoin the Ph",
-    "startDate": "2026-11-25T19:00:00-07:00",
-    "endDate": "2026-11-25T19:00:00-07:00",
-    "city": "Phoenix",
-    "country": "us",
-    "location": "Phoenix, us",
-    "url": "https://www.meetup.com/phoenix-wbc-meetup-group/events/317449479/",
-    "coverImage": null,
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
     "id": "mu-317454520",
     "name": "The Basics of Options: From Definitions to Your First Trade ",
     "description": "**Traders of all levels are welcome to join and learn!**\n\n**Options are the most strategic and dynamic product to trade because they allow the most flexibility and cost-efficiency. However, learning t",
@@ -4472,62 +4273,6 @@
     "coverImage": "/events/mu-317454520-e6de4e78.webp",
     "source": "meetup",
     "month": "December 2026"
-  },
-  {
-    "id": "eb-1968898226597",
-    "name": "Certified Blockchain Associate | Seattle",
-    "description": "2-hours live online training on the introduction to blockchain technology!",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "Seattle",
-    "country": "US",
-    "location": "Seattle, US",
-    "url": "https://www.eventbrite.com/e/certified-blockchain-associate-seattle-tickets-1968898226597",
-    "coverImage": "/events/eb-1968898226597-7e6a39ac.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-1998644200606",
-    "name": "Blockchain and Business Networking - Colorado Springs",
-    "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at COATI! Event is 21+. Limited Tickets.",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "Colorado Springs",
-    "country": "US",
-    "location": "Colorado Springs, US",
-    "url": "https://www.eventbrite.com/e/blockchain-and-business-networking-colorado-springs-tickets-1998644200606",
-    "coverImage": "/events/eb-1998644200606-5ad0824d.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-1981802466526",
-    "name": "Blockchain and Business Networking|Elevating Your Potential-Ventura County",
-    "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at The Mighty Axe! Event is 21+.",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "Oxnard",
-    "country": "US",
-    "location": "Oxnard, US",
-    "url": "https://www.eventbrite.com/e/blockchain-and-business-networkingelevating-your-potential-ventura-county-tickets-1981802466526",
-    "coverImage": "/events/eb-1981802466526-3b7911a0.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-2002956486770",
-    "name": "Blockchain and Business Networking | Multi-Industry Event - NYC",
-    "description": "Strive welcomes you to 'Blockchain and Business Networking',an event for tenured and newcomers at 5th&Mad! Event is 21+. Limited Tickets",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "New York",
-    "country": "US",
-    "location": "New York, US",
-    "url": "https://www.eventbrite.com/e/blockchain-and-business-networking-multi-industry-event-nyc-tickets-2002956486770",
-    "coverImage": "/events/eb-2002956486770-97d9a519.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
   },
   {
     "id": "eb-2003697828142",
@@ -5289,20 +5034,6 @@
     "month": "April 2027"
   },
   {
-    "id": "mu-315044573",
-    "name": "BitPlebs: Bitcoin Pub Night @ Manuel's Tavern",
-    "description": "Join us at Manuel's Tavern for another fun BitPlebs meetup. Atlanta BitPlebs meetups are casual events geared towards helping you learn about how to get bitcoin, use bitcoin, and understand where it f",
-    "startDate": "2026-11-25T18:00:00-05:00",
-    "endDate": "2026-11-25T18:00:00-05:00",
-    "city": "Atlanta",
-    "country": "us",
-    "location": "Atlanta, us",
-    "url": "https://www.meetup.com/atlbitlab/events/315044573/",
-    "coverImage": "/events/mu-315044573-11ede32e.webp",
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
     "id": "w3v-privacy--web3-networking-night",
     "name": "Privacy & Web3 Networking Night",
     "description": "Privacy & Web3 Networking Night: a Barcelona meetup by Club Zcash Barcelona, ETH Spain and Axol focused on privacy, Zero-Knowledge technology and Web3 collaboration.",
@@ -5468,34 +5199,6 @@
     "month": "November 2026"
   },
   {
-    "id": "eb-2004879693132",
-    "name": "Phoenix World Blockchain Meetup Group",
-    "description": "Lets Meetup and Build a Blockchain Community in Phoenix Arizona\n\nThis will be a great place to learn and network with locals on blockchain",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "Phoenix",
-    "country": "US",
-    "location": "Phoenix, US",
-    "url": "https://www.eventbrite.com/e/phoenix-world-blockchain-meetup-group-tickets-2004879693132",
-    "coverImage": "/events/eb-2004879693132-5572e333.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-1997552134206",
-    "name": "DiGiCo 101 - Advanced Console Operation  - November 2026",
-    "description": "Continuing from our Basics course, our Advanced course takes a deeper dive into DiGiCo console operation and more advanced features.",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "Chessington",
-    "country": "GB",
-    "location": "Chessington, GB",
-    "url": "https://www.eventbrite.co.uk/e/digico-101-advanced-console-operation-november-2026-tickets-1997552134206",
-    "coverImage": "/events/eb-1997552134206-a86607e5.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
     "id": "eb-2003003421152",
     "name": "PORTUGAL MOBI SUMMIT 2026 | Mobilidade é Poder",
     "description": "A mobilidade não é neutra. Define quem tem acesso, quem beneficia e quem fica para trás. Isto é sobre pessoas - e sobre o futuro que escolhe",
@@ -5548,20 +5251,6 @@
     "url": "https://www.eventbrite.com/e/talleres-gastronomicos-entre-sabores-tickets-1996610792628",
     "coverImage": "/events/eb-1996610792628-ce23ddc7.webp",
     "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "mu-316047406",
-    "name": "Open Bitcoin Q&A chat!",
-    "description": "Open Bitcoin Q&A Chat!\n\nAll are Welcome! This week is \"Intro to Bitcoin with Q&A discussion\". Bring your questions! *Link below*\n\nResources:\n\n* Bitcoin.rocks\n* Bitcoin-Only.com\n* Bitcoiner.\n\nGuide\n* The",
-    "startDate": "2026-11-25T20:00:00-05:00",
-    "endDate": "2026-11-25T20:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/philadelphia-bitcoin-club/events/316047406/",
-    "coverImage": "/events/mu-316047406-5580b0aa.webp",
-    "source": "meetup",
     "month": "November 2026"
   },
   {
@@ -6230,34 +5919,6 @@
     "location": "Global",
     "url": "https://www.loops.house/agents-open-for-business",
     "coverImage": "/events/w3v-agents-open-for-business-dbd3cda2.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-1968898124291",
-    "name": "Certified Blockchain Associate | San Francisco",
-    "description": "2-hours live online training on the introduction to blockchain technology!",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "San Francisco",
-    "country": "US",
-    "location": "San Francisco, US",
-    "url": "https://www.eventbrite.com/e/certified-blockchain-associate-san-francisco-tickets-1968898124291",
-    "coverImage": "/events/eb-1968898124291-2e3d905e.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-1984126764564",
-    "name": "Urban Sketching - Singapore Shophouse w. Watercolour Painting 城市速写(Wed.周三)",
-    "description": "1-hour urban sketching tour of Singapore icons. Learn perspective & watercolour, and bring home your own cityscape sketch.",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "Singapore",
-    "country": "SG",
-    "location": "Singapore, SG",
-    "url": "https://www.eventbrite.sg/e/urban-sketching-singapore-shophouse-w-watercolour-painting-wed-tickets-1984126764564",
-    "coverImage": "/events/eb-1984126764564-44c12b2b.webp",
-    "source": "eventbrite",
     "month": "November 2026"
   },
   {
@@ -8202,20 +7863,6 @@
     "month": "September 2027"
   },
   {
-    "id": "eb-2002550900651",
-    "name": "City of London’s History of Money & Power - Babylon to Bitcoin",
-    "description": "Follow the story of Money & Power from Ancient temples, Knights Templar, through the Banking, Wars, Lloyd's, all the way to Bitcoin.",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "London",
-    "country": "GB",
-    "location": "London, GB",
-    "url": "https://www.eventbrite.co.uk/e/city-of-londons-history-of-money-power-babylon-to-bitcoin-tickets-2002550900651",
-    "coverImage": "/events/eb-2002550900651-b9cb81da.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
     "id": "eb-2002188805615",
     "name": "INSPIRE! Female Finance Summit",
     "description": "Frauen.\n\nFinanzen.\n\nZukunft",
@@ -8528,21 +8175,6 @@
     "coverImage": "/events/eb-2004808927470-2c5f4bad.webp",
     "source": "eventbrite",
     "month": "January 2027"
-  },
-  {
-    "id": "dev-events-deai-summit",
-    "name": "DEAI Summit",
-    "description": "Web3 conference in Valletta, Malta",
-    "startDate": "2026-11-25T00:00:00.000+00:00",
-    "endDate": "2026-11-26T00:00:00.000+00:00",
-    "city": "Valletta",
-    "country": "",
-    "location": "Valletta",
-    "url": "https://dev.events/conferences/deai-summit-3crxkoev",
-    "coverImage": "/events/dev-events-deai-summit-67b5306a.webp",
-    "source": "dev-events",
-    "bypassedFilter": true,
-    "month": "November 2026"
   },
   {
     "id": "dev-events-the-principal-dev---masterclass-for-tech-leads",
@@ -8867,62 +8499,6 @@
     "coverImage": "/events/eb-2003779378060-be07f030.webp",
     "source": "eventbrite",
     "month": "December 2026"
-  },
-  {
-    "id": "eb-1968901145327",
-    "name": "Certified Blockchain Associate | Washington DC",
-    "description": "2-hours live online training on the introduction to blockchain technology!",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "Washington",
-    "country": "US",
-    "location": "Washington, US",
-    "url": "https://www.eventbrite.com/e/certified-blockchain-associate-washington-dc-tickets-1968901145327",
-    "coverImage": "/events/eb-1968901145327-27f44822.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-2001069590011",
-    "name": "Access NFTS | Insight",
-    "description": "Access NFTS: Insight are introductory sessions for anyone wanting to discover the wide range of career opportunities behind the camera",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.eventbrite.co.uk/e/access-nfts-insight-tickets-2001069590011",
-    "coverImage": "/events/eb-2001069590011-6e56d557.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-2005073880953",
-    "name": "Industry Insiders: Virtual Production with VP specialist Rhys Murphy",
-    "description": "Login to hear VP Specialist Rhys Murphy in discussion with NFTS Head of Virtual Production, Cristen Caine",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.eventbrite.co.uk/e/industry-insiders-virtual-production-with-vp-specialist-rhys-murphy-tickets-2005073880953",
-    "coverImage": "/events/eb-2005073880953-a1ffec76.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-1968898391089",
-    "name": "Certified Blockchain Associate | New York City",
-    "description": "2-hours live online training on the introduction to blockchain technology!",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "city": "New York",
-    "country": "US",
-    "location": "New York, US",
-    "url": "https://www.eventbrite.com/e/certified-blockchain-associate-new-york-city-tickets-1968898391089",
-    "coverImage": "/events/eb-1968898391089-0c47cdd2.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
   },
   {
     "id": "eb-2001069024319",
@@ -9360,20 +8936,6 @@
     }
   },
   {
-    "id": "luma-evt-6UeGSmo8wdzg2ov",
-    "name": "Bitcoin Meetup - November 2026",
-    "description": "",
-    "startDate": "2026-11-26T00:00:00.000Z",
-    "endDate": "2026-11-26T02:00:00.000Z",
-    "city": "Mississauga",
-    "country": "Canada",
-    "location": "Mississauga, Canada",
-    "url": "https://lu.ma/fces32ug",
-    "coverImage": "/events/luma-evt-6uegsmo8wdzg2ov-93b83e23.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-1JqwZlvcnXdGHCH",
     "name": "Aikido Security Networking Happy Hour",
     "description": "",
@@ -9591,20 +9153,6 @@
     "location": "Dubai, AE",
     "url": "https://luma.com/8fxpc418",
     "coverImage": "/events/w3v-future-capital-private-dinner-26-11-26-9f2837c3.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "mu-316047313",
-    "name": "Open Bitcoin Q&A Chat!",
-    "description": "Open Bitcoin Q&A Chat!\n\nAll are Welcome! This week is \"Intro to Bitcoin with Q&A discussion\". Bring your questions! *Link below*\n\nResources:\n\n* \n* \n* https",
-    "startDate": "2026-11-25T19:00:00-06:00",
-    "endDate": "2026-11-25T19:00:00-06:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/satoshi-service-center/events/316047313/",
-    "coverImage": null,
-    "source": "meetup",
     "month": "November 2026"
   },
   {
@@ -10701,34 +10249,6 @@
       "adfw"
     ],
     "slug": "padel"
-  },
-  {
-    "id": "luma-evt-5OPstH1MPNx1ySS",
-    "name": "🥂 Workday x Unicorn Bakery – Exclusive Scale-up Founder Dinner",
-    "description": "",
-    "startDate": "2026-11-25T17:30:00.000Z",
-    "endDate": "2026-11-25T21:00:00.000Z",
-    "city": "Berlin",
-    "country": "Germany",
-    "location": "Berlin, Germany",
-    "url": "https://lu.ma/founder-dinner-25-11",
-    "coverImage": "/events/luma-evt-5opsth1mpnx1yss-f57e78e5.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-qejDoKqLkEYSumg",
-    "name": "SWC Cup | Crypto Padel League Final",
-    "description": "",
-    "startDate": "2026-11-25T17:45:00.000Z",
-    "endDate": "2026-11-25T21:45:00.000Z",
-    "city": "London",
-    "country": "United Kingdom",
-    "location": "London, United Kingdom",
-    "url": "https://lu.ma/p2y6kowo",
-    "coverImage": "/events/luma-evt-qejdokqlkeysumg-91d4c6ac.webp",
-    "source": "luma",
-    "month": "November 2026"
   },
   {
     "id": "luma-evt-bAD8Wpsn5OYqC4u",
@@ -17050,7 +16570,10 @@
     "url": "https://www.meetup.com/innovate-qa-seattle-meetup-group/events/317045834/",
     "coverImage": "/events/mu-317045834-f62fd867.webp",
     "source": "meetup",
-    "month": "January 2027"
+    "month": "January 2027",
+    "speakers": [
+      "Taran Agrawal"
+    ]
   },
   {
     "id": "mu-317704568",
@@ -19564,7 +19087,7 @@
     "country": "us",
     "location": "Chicago, us",
     "url": "https://www.meetup.com/bitcoin-open-blockchain-community-chicago/events/316884600/",
-    "coverImage": null,
+    "coverImage": "/events/mu-316884600-4d5e116d.webp",
     "source": "meetup",
     "month": "January 2027"
   },
@@ -19675,7 +19198,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-north-carolina/events/317415603/",
-    "coverImage": "/events/mu-317415603-adba9a57.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "January 2027"
   },
@@ -19826,7 +19349,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-silicon-valley/events/317704610/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317704610-cc123eae.webp",
     "source": "meetup",
     "month": "January 2027"
   },
@@ -20898,10 +20421,7 @@
     "url": "https://www.meetup.com/lfdt-washington-dc/events/317704593/",
     "coverImage": "/events/mu-317704593-df6fcdb6.webp",
     "source": "meetup",
-    "month": "January 2027",
-    "speakers": [
-      "Ghan Vashishtha"
-    ]
+    "month": "January 2027"
   },
   {
     "id": "mu-317415696",
@@ -20915,10 +20435,7 @@
     "url": "https://www.meetup.com/lfdt-washington-dc/events/317415696/",
     "coverImage": "/events/mu-317415696-d382b316.webp",
     "source": "meetup",
-    "month": "January 2027",
-    "speakers": [
-      "Wenrui Zuo"
-    ]
+    "month": "January 2027"
   },
   {
     "id": "eb-2006739034472",

@@ -10,20 +10,6 @@
   },
   "events": [
     {
-      "id": "luma-crypto-13WH0lUCgcznSeW",
-      "name": "Toronto Blockchain Week 2026",
-      "url": "https://hashtagweb3.com/toronto-bl",
-      "eligible": false,
-      "issues": [
-        "hidden-address",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
       "id": "premier-planx",
       "name": "PlanX Conference 2026",
       "url": "https://hashtagweb3.com/planx",
@@ -81,73 +67,6 @@
       "issues": [],
       "missingRecommended": [
         "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-J1RxlWqvklDjuuT",
-      "name": "Meet the Czech Solana Builders | 3 Teams, 3 Ideas",
-      "url": "https://hashtagweb3.com/meet-czech",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": [
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-qejDoKqLkEYSumg",
-      "name": "SWC Cup | Crypto Padel League Final",
-      "url": "https://hashtagweb3.com/swc-cup-cr",
-      "eligible": false,
-      "issues": [
-        "restricted-registration"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "discovery-evt-3BQ0bAwC0Zr5l8H",
-      "name": "Community Roundtable",
-      "url": "https://hashtagweb3.com/community-roundtable-2026-11-25",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": []
-    },
-    {
-      "id": "luma-crypto-6idNLEyyKZN6b0e",
-      "name": "Post BreakPoint Con La Familia",
-      "url": "https://hashtagweb3.com/post-break",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": [
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-B4mXnqlZiDjM0d5",
-      "name": "Same Fund, New Rails: Money Markets Meet Tokenisation, powered by CryptoMondays Ireland",
-      "url": "https://hashtagweb3.com/same-fund",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": []
-    },
-    {
-      "id": "luma-crypto-QnQRfvOIMRZqsvj",
-      "name": "BitDevs - Socratic Seminar #55",
-      "url": "https://hashtagweb3.com/bitdevs-so",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": []
-    },
-    {
-      "id": "luma-crypto-UAGWLqBe7al4eAl",
-      "name": "American Crypto Policy: What's Next - Workshop Wednesday - Phoenix - November 25",
-      "url": "https://hashtagweb3.com/american-c",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": [
         "organizer"
       ]
     },

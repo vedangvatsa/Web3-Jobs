@@ -348,12 +348,6 @@
     "slug": "bitcoin-indonesia-community-meetup-magelang-22-november",
     "aliases": []
   },
-  "discovery-evt-3BQ0bAwC0Zr5l8H": {
-    "slug": "communit4",
-    "aliases": [
-      "community-roundtable-2026-11-25"
-    ]
-  },
   "w3v-bitcoin-japan-26-11-27": {
     "slug": "bitcoinjapan",
     "aliases": [
@@ -730,14 +724,6 @@
     "slug": "redotsclub",
     "aliases": []
   },
-  "luma-crypto-13WH0lUCgcznSeW": {
-    "slug": "tbw",
-    "aliases": [
-      "luma-evt-13wh0lucgcznsew",
-      "toronto-bl",
-      "toronto-blockchain-week"
-    ]
-  },
   "luma-crypto-5MTBYxmL59aBJLv": {
     "slug": "beerfi-pra",
     "aliases": []
@@ -751,12 +737,6 @@
   "luma-crypto-0ZlrAFPfJpWredR": {
     "slug": "crypto-dri",
     "aliases": []
-  },
-  "luma-crypto-qejDoKqLkEYSumg": {
-    "slug": "swccup",
-    "aliases": [
-      "swc-cup-cr"
-    ]
   },
   "luma-crypto-itknVWsBr0gsyS9": {
     "slug": "hsgfintech",
@@ -1213,36 +1193,6 @@
     "aliases": [
       "web3-fomo-fest-after-party",
       "web3-fomo-fest-after-party-bangkok"
-    ]
-  },
-  "luma-crypto-J1RxlWqvklDjuuT": {
-    "slug": "czechsol",
-    "aliases": [
-      "meet-czech"
-    ]
-  },
-  "luma-crypto-6idNLEyyKZN6b0e": {
-    "slug": "postbreak",
-    "aliases": [
-      "post-break"
-    ]
-  },
-  "luma-crypto-B4mXnqlZiDjM0d5": {
-    "slug": "samefund",
-    "aliases": [
-      "same-fund"
-    ]
-  },
-  "luma-crypto-QnQRfvOIMRZqsvj": {
-    "slug": "bitdevs55",
-    "aliases": [
-      "bitdevs-so"
-    ]
-  },
-  "luma-crypto-UAGWLqBe7al4eAl": {
-    "slug": "uspolicy",
-    "aliases": [
-      "american-c"
     ]
   },
   "luma-crypto-gyyGBm4prZOaKYH": {
@@ -3542,7 +3492,9 @@
   },
   "luma-crypto-Ay0ASdx1S029VjA": {
     "slug": "bitdevs-so-london",
-    "aliases": []
+    "aliases": [
+      "bitdevs-so"
+    ]
   },
   "luma-crypto-UM52B8xgqcQmSkN": {
     "slug": "midnight-n",

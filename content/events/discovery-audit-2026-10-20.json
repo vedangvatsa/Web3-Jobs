@@ -1021,45 +1021,6 @@
       }
     },
     {
-      "id": "discovery-evt-3BQ0bAwC0Zr5l8H",
-      "name": "Community Roundtable",
-      "startDate": "2026-11-25T18:00:00.000Z",
-      "endDate": "2026-11-25T19:00:00.000Z",
-      "timezone": "America/Chicago",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "sourceEventId": "evt-3BQ0bAwC0Zr5l8H",
-      "url": "https://luma.com/otbfbzcd",
-      "lane": "americas",
-      "reason": "Explicit November 25 occurrence with distinct event ID and URL; no holiday assumption substituted for the published schedule.",
-      "evidence": [
-        {
-          "url": "https://luma.com/otbfbzcd",
-          "fetchedAt": "2026-10-20T08:08:32.667Z",
-          "excerpt": "evt-3BQ0bAwC0Zr5l8H; 2026-11-25T18:00:00.000Z to 19:00:00.000Z; America/Chicago; The DEC Network @ Fort Worth, 600 Bryan Ave #220, Fort Worth, TX 76104; public, open, approval false. Fort Worth DAO Community Roundtable; all welcomed; how the DAO works, Deep Tech questions, active event planning, programs and current events.",
-          "sha256": "c0d74087ea1bc3db2b08303b45abc1c113b0a62bdf73795c14b01dbec7457ae8",
-          "representation": "html; __NEXT_DATA__ and event description"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:26.322Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://images.lumacdn.com/uploads/03/43ab558b-8ad5-4017-8f73-e84fc62d9fa8.png",
-        "fetchedAt": "2026-10-20T09:49:32.121Z",
-        "status": 200,
-        "local": "/events/discovery-evt-umnvkyy1q3q7jge-321a8cbf.webp",
-        "sourceSha256": "1dc60450ccf4066e8873d758d511494f6ec91d7bef49ca4cb56308d32484d646",
-        "sha256": "908c53747ce56ef5cb862a6e9d9b29e70002d0840484960249253367393fb940",
-        "originalWidth": 1600,
-        "originalHeight": 1600,
-        "width": 1600,
-        "height": 1600,
-        "bytes": 238168
-      }
-    },
-    {
       "id": "w3v-adopting-bitcoin-arnhem-27-05-28",
       "name": "Adopting Bitcoin Arnhem 2027",
       "startDate": "2027-05-28",
@@ -1288,23 +1249,6 @@
           "excerpt": "Final URL https://events.messari.io/mainnet2024. HTTP 404. The page or event you are looking for was not found.",
           "sha256": "e9e2bf7c03f7155a44866233a9d68b39a84ecaf336ee275fe5f22217adddebdc",
           "representation": "HTTP response HTML and redirect observation"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/phjit31c",
-      "id": "w3v-deai-summit-26-11-25",
-      "name": "DeAI Summit Malta 2026",
-      "startDate": "2026-11-25",
-      "reason": "November 25-26, 2026 is confirmed, but current official program is AI governance and architecture without concrete blockchain/crypto sessions. Held for Web3 relevance rather than filling a generic blockchain description.",
-      "lane": "global",
-      "evidence": [
-        {
-          "url": "https://luma.com/phjit31c",
-          "fetchedAt": "2026-10-20T08:12:15.526Z",
-          "excerpt": "DeAI Summit 2026: Beyond Borders. 25–26 November 2026 | Valletta, Malta. The agenda covers: AI sovereignty; Security; Sustainability; Centralized versus decentralized AI architectures; The EU AI Act, governance and accountability in practice; Capital, investment and the next generation of AI infrastructure. Location: Grand Hotel Excelsior Malta, Floriana, Malta.",
-          "sha256": "556058495b0945b7794a9323cdf1e679a4075f5750b6133f46b5898740adfc0b",
-          "representation": "HTTP response HTML"
         }
       ]
     },
