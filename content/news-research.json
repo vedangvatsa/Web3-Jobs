@@ -325793,9 +325793,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "1a682654b56ca92beea3",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T11:30:00.000Z",
       "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "articleSlug": "xrplquantum",
@@ -325825,7 +325825,29 @@
         "updatedAt": "2026-12-26T03:08:41.876Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read primary xrpl.org Dec. 23 roadmap update and independent CryptoSlate and crypto.news reports; drafted article on the March 2027 quantum-safe validator vote target with verified details, three source sites, and self-hosted image. Quality and formatting audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://xrpl.org/blog/2026/accelerating-post-quantum-readiness-on-xrpl",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/xrp-ledger-post-quantum-upgrade-2027/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:10:37.506Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "6421e8cf34b559301744": {
       "source": "The Block",
@@ -637553,6 +637575,31 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:08:12.169Z"
+        },
+        "1a682654b56ca92beea3": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read primary xrpl.org Dec. 23 roadmap update and independent CryptoSlate and crypto.news reports; drafted article on the March 2027 quantum-safe validator vote target with verified details, three source sites, and self-hosted image. Quality and formatting audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://xrpl.org/blog/2026/accelerating-post-quantum-readiness-on-xrpl",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/xrp-ledger-post-quantum-upgrade-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:10:37.506Z",
+          "articleSlug": "xrplquantum"
         }
       },
       "baselineSlugs": [
