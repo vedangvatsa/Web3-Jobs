@@ -8,7 +8,7 @@
     "afternoon": "2026-12-06",
     "evening": "2026-10-31"
   },
-  "deployed": "2026-12-25",
+  "deployed": "2026-12-26",
   "ingested": "2026-12-25",
   "dailyDeployments": {
     "2026-10-23": [
@@ -2379,12 +2379,14 @@
           "stateharbor",
           "a7sanctions"
         ],
-        "phase": "rolling-out",
+        "phase": "succeeded",
         "startedAt": "2026-12-26T05:01:30.895Z",
         "buildId": "daily-20261226-51885376195-1",
         "rolloutId": "daily-20261226-51885376195-1",
         "buildState": "READY",
-        "observedAt": "2026-12-26T05:22:27.684Z"
+        "observedAt": "2026-12-26T05:23:02.178Z",
+        "rolloutState": "SUCCEEDED",
+        "confirmedAt": "2026-12-26T05:23:02.178Z"
       }
     ]
   }
