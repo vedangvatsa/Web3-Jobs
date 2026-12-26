@@ -320924,23 +320924,27 @@
       "id": "444c9b168cbaea95d2ff",
       "status": "deferred",
       "firstSeenAt": "2026-12-24T03:10:21.574Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-26T19:09:43.000Z",
       "lastSeenAt": "2026-12-24T03:10:21.574Z",
       "reason": "needs-corroboration",
-      "note": "Read the Chainwire release and located the project's own Dec 22 blog post, but all queue sources are Chainwire syndications of the same press release and no independent outlet reporting was found.",
+      "note": "Read the official Dec 22 XRPL Lending Network post and TokenPost's Dec 25 independent brief on Network Broker opening its Native XRP Yield (500,000 XRP) and Trade Finance (300,000 RLUSD) vaults. Other search results were Chainwire syndications, CryptoPotato's Chainwire press release, or derivatives of the same release or a tweet; still only one independent outlet found.",
       "sourceChecks": [
         {
-          "url": "https://chainwire.org/2026/12/23/network-broker-expands-xrp-and-rlusd-vault-capacity-on-xrpl-lending-network/",
+          "url": "https://xrpl-lending.network/blog/54",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/business/82220",
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-24T03:11:43.995Z",
+      "reviewedAt": "2026-12-26T03:52:03.879Z",
       "retrySearches": [
-        "Find independent news reporting on Network Broker opening XRP and RLUSD vault capacity on XRPL Lending Network"
+        "Find a second independent news outlet reporting on Network Broker opening its Native XRP Yield and Trade Finance vaults on XRPL Lending Network, beyond TokenPost"
       ],
-      "lastReviewedDay": "2026-12-24",
-      "nextReviewDate": "2026-12-25"
+      "lastReviewedDay": "2026-12-26",
+      "nextReviewDate": "2026-12-27"
     },
     "b81d5f8e683a07d4eb83": {
       "source": "Bankless",
@@ -638301,6 +638305,25 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:50:59.124Z"
+        },
+        "444c9b168cbaea95d2ff": {
+          "status": "deferred",
+          "reason": "needs-corroboration",
+          "note": "Read the official Dec 22 XRPL Lending Network post and TokenPost's Dec 25 independent brief on Network Broker opening its Native XRP Yield (500,000 XRP) and Trade Finance (300,000 RLUSD) vaults. Other search results were Chainwire syndications, CryptoPotato's Chainwire press release, or derivatives of the same release or a tweet; still only one independent outlet found.",
+          "sourceChecks": [
+            {
+              "url": "https://xrpl-lending.network/blog/54",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/business/82220",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:52:03.879Z",
+          "retrySearches": [
+            "Find a second independent news outlet reporting on Network Broker opening its Native XRP Yield and Trade Finance vaults on XRPL Lending Network, beyond TokenPost"
+          ]
         }
       },
       "baselineSlugs": [
