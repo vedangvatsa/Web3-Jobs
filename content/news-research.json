@@ -326381,11 +326381,25 @@
         "CryptoSlate"
       ],
       "id": "cef6586ed1ccac19e2c2",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-28T06:12:21.000Z",
-      "lastSeenAt": "2026-12-26T02:57:29.217Z"
+      "lastSeenAt": "2026-12-26T02:57:29.217Z",
+      "reason": "price-chatter",
+      "note": "Both candidates cover Bitcoin's Christmas Day price rebound above 0,000 and derivatives positioning, which is price movement/analysis rather than a qualifying concrete news event. CoinDesk URL returned HTTP 429; CryptoSlate analysis read.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-26T03:08:12.169Z",
+      "lastReviewedDay": "2026-12-26"
     },
     "ce6221df93a9d8a46eea": {
       "source": "BeInCrypto",
@@ -637495,6 +637509,22 @@
             }
           ],
           "reviewedAt": "2026-12-26T03:07:59.367Z"
+        },
+        "cef6586ed1ccac19e2c2": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Both candidates cover Bitcoin's Christmas Day price rebound above 0,000 and derivatives positioning, which is price movement/analysis rather than a qualifying concrete news event. CoinDesk URL returned HTTP 429; CryptoSlate analysis read.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-26T03:08:12.169Z"
         }
       },
       "baselineSlugs": [
