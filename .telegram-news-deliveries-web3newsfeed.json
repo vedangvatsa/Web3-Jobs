@@ -3261,7 +3261,7 @@
     "sentAt": "2026-12-26T23:00:59.568Z"
   },
   "8268db55-4dc4-4d64-a3fe-4ce4edb3975b": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-27T10:44:18.715Z",
     "stories": [
       {
@@ -3289,6 +3289,8 @@
         "originalTitle": "Developer Proposes Burning Ripple's 30.8 Billion Escrowed XRP"
       }
     ],
-    "slotKey": "2026-12-27:morning"
+    "slotKey": "2026-12-27:morning",
+    "messageId": 65926,
+    "sentAt": "2026-12-27T10:44:21.924Z"
   }
 }

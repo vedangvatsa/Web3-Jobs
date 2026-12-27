@@ -289,6 +289,9 @@
   "https://hashtagweb3.com/msquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/sharebridge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/nsapause?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cardvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/xrpi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/escrowburn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -866,6 +869,12 @@
   "SEC grants no-action relief for Bullish, Equiniti share conversion bridge",
   "NSA Requested OpenAI and Anthropic Limit Cryptography Research",
   "NSA asked OpenAI and Anthropic to pause cryptography research, report says",
+  "Cardano Votes on 15 Governance Parameters Ahead of Upgrade",
+  "Cardano Opens Vote on Constitution for 15 Dijkstra-Era Parameters",
+  "Volatility Shares Schedules Reverse Split for Four ETFs",
+  "Volatility Shares Sets 1-for-10 Reverse Split for XRP ETF and Three 2x Funds",
+  "Developer Proposes Destroying Ripple's 30.8 Billion Escrowed XRP",
+  "Developer Proposes Burning Ripple's 30.8 Billion Escrowed XRP",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1155,5 +1164,8 @@
   "fp:add|approval|aragon|combin|currently|ecdsa|exist|layer|multisig|post",
   "fp:accelerat|cryptography|deadlin|due|encryption|end|hybrid|microsoft|mov|of2027",
   "fp:action|approv|bridg|bullish|conversion|convert|digital|equiniti|grant|in2027",
-  "fp:agency|anthropic|ask|both|coordinat|cryptography|directly|limit|nsa|openai"
+  "fp:agency|anthropic|ask|both|coordinat|cryptography|directly|limit|nsa|openai",
+  "fp:ahead|approv|ask|cardano|committe|constitution|constitutional|delegat|dijkstra|era",
+  "fp:consolidat|december29|etf|firm|for10|four|fractional|leverag|out|pay",
+  "fp:308b|allow|burn|destroy|escrow|ledger|permanently|propos|proposal|rippl"
 ]
