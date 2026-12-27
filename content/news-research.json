@@ -327728,11 +327728,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "c1b17a52c1f810a9279d",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T16:30:55.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the full CryptoSlate piece. It is a DefiLlama data analysis of USDC's declining Solana stablecoin market share over 30 days, not a concrete news event such as a launch, filing, ruling or change. No event occurred.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:40:47.578Z",
+      "lastReviewedDay": "2026-12-27"
     },
     "a799b0bb7bd48ce22d58": {
       "source": "CryptoSlate",
@@ -641627,6 +641637,18 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:39:46.226Z"
+        },
+        "c1b17a52c1f810a9279d": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the full CryptoSlate piece. It is a DefiLlama data analysis of USDC's declining Solana stablecoin market share over 30 days, not a concrete news event such as a launch, filing, ruling or change. No event occurred.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:40:47.578Z"
         }
       },
       "baselineSlugs": [
