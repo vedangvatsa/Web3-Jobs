@@ -13758,5 +13758,121 @@
     "slotKey": "2026-12-27:morning",
     "messageId": 156923,
     "sentAt": "2026-12-27T10:41:56.634Z"
+  },
+  "8cd42781-d9d2-47c3-887f-73ee3b9f15bb": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T14:19:34.223Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8447253",
+          "title": "Services Consultant - Professional Services",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8447253",
+          "date": "2026-12-16T13:37:57-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Paris",
+          "department": "1135 Accelerate",
+          "active": true,
+          "dateVerified": true,
+          "slug": "scps"
+        },
+        "key": "8447253",
+        "slug": "scps",
+        "url": "https://hashtagweb3.com/scps?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Services Consultant"
+      },
+      {
+        "snapshot": {
+          "id": "75c15a62-23fa-45de-b844-08eca2995d10",
+          "title": "Director, Institutional Sales - Derivatives & Digital Asset Markets",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/75c15a62-23fa-45de-b844-08eca2995d10",
+          "date": "2026-12-02",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Melbourne, Australia)",
+          "workplaceType": "hybrid",
+          "department": "Business Development",
+          "active": true,
+          "slug": "sls390"
+        },
+        "key": "75c15a62-23fa-45de-b844-08eca2995d10",
+        "slug": "sls390",
+        "url": "https://hashtagweb3.com/sls390?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Director, Institutional Sales"
+      },
+      {
+        "snapshot": {
+          "id": "8968211002",
+          "title": "Legal Privacy and Technology Attorney - Assistant Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8968211002",
+          "date": "2026-12-11T10:49:20-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "Lisbon, Portugal",
+          "department": "Legal",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp347"
+        },
+        "key": "8968211002",
+        "slug": "cmp347",
+        "url": "https://hashtagweb3.com/cmp347?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Legal Privacy and Technology Attorney"
+      },
+      {
+        "snapshot": {
+          "id": "8038802003",
+          "title": "Head of Compliance, UK (SMF16)",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8038802003",
+          "date": "2026-12-15T08:43:54-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "London, England, United Kingdom",
+          "department": "Audit-Risk-Compliance Center",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp397"
+        },
+        "key": "8038802003",
+        "slug": "cmp397",
+        "url": "https://hashtagweb3.com/cmp397?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Head of Compliance"
+      },
+      {
+        "snapshot": {
+          "id": "ff7c6f4c-1dee-4e3c-b4c7-448203c6a526",
+          "title": "Partnerships Operations Associate",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/ff7c6f4c-1dee-4e3c-b4c7-448203c6a526",
+          "date": "2026-12-03T05:35:38.479+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Go-To-Market",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops222"
+        },
+        "key": "ff7c6f4c-1dee-4e3c-b4c7-448203c6a526",
+        "slug": "ops222",
+        "url": "https://hashtagweb3.com/ops222?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Partnerships Operations Associate"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/scps?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Services Consultant</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/sls390?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Institutional Sales</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/cmp347?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Legal Privacy and Technology Attorney</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/cmp397?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Compliance</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/ops222?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Partnerships Operations Associate</a>",
+    "slotKey": "2026-12-27:afternoon"
   }
 }
