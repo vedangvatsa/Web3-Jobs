@@ -327540,7 +327540,31 @@
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
       "attempts": 0,
       "expiresAt": "2026-12-29T19:09:56.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "articleSlug": "koreaaihack",
+      "draftProgress": {
+        "id": "1a9af413ebf3758e0c37",
+        "day": "2026-12-27",
+        "articleSlug": "koreaaihack",
+        "note": "Read The Block summary and TNW report on WSJ's FaceStealer investigation; WSJ original returned HTTP 401. Draft pending.",
+        "sourceChecks": [
+          {
+            "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+            "outcome": "read"
+          },
+          {
+            "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-27T02:31:20.317Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "8ffd6528fc5067ecff23": {
       "source": "CryptoSlate",
