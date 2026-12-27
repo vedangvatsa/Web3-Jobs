@@ -327759,11 +327759,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "a799b0bb7bd48ce22d58",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T15:06:44.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "reason": "price-chatter",
+      "note": "Read the full article. It is a year-end price-return roundup of ten token buyback programs based on Blockworks data, not a concrete event or new development. Price performance commentary and retrospective analysis are out of scope.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:41:01.147Z",
+      "lastReviewedDay": "2026-12-27"
     },
     "2ccb6c775cfe979e8581": {
       "source": "CryptoSlate",
@@ -641649,6 +641659,18 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:40:47.578Z"
+        },
+        "a799b0bb7bd48ce22d58": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the full article. It is a year-end price-return roundup of ten token buyback programs based on Blockworks data, not a concrete event or new development. Price performance commentary and retrospective analysis are out of scope.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:41:01.147Z"
         }
       },
       "baselineSlugs": [
