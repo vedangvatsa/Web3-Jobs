@@ -24997,5 +24997,124 @@
     "slotKey": "2026-12-27:afternoon",
     "messageId": 16789,
     "sentAt": "2026-12-27T14:19:26.228Z"
+  },
+  "8fad5878-0fa4-4419-9411-432efa8c967e": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T14:19:27.870Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "546bc467-66a5-466c-9e88-af5467305f70",
+          "title": "Senior Legal Counsel",
+          "company": "Coins.ph",
+          "link": "https://jobs.lever.co/coins/546bc467-66a5-466c-9e88-af5467305f70",
+          "date": "2026-12-11",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Coins.ph [coins]",
+          "location": "Hybrid (Taguig City, Metro Manila, Philippines)",
+          "workplaceType": "hybrid",
+          "department": "Legal",
+          "active": true,
+          "slug": "cmp343"
+        },
+        "key": "546bc467-66a5-466c-9e88-af5467305f70",
+        "slug": "cmp343",
+        "url": "https://hashtagweb3.com/cmp343?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Coins.ph",
+        "title": "Senior Legal Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "8512148",
+          "title": "Staff Security Engineer, Incident Response",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8512148?gh_jid=8512148",
+          "date": "2026-12-23T15:22:42-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "San Francisco, CA, United States",
+          "department": "Engineering",
+          "active": true,
+          "salary": "$220k – $285k/yr",
+          "dateVerified": true,
+          "slug": "sec357"
+        },
+        "key": "8512148",
+        "slug": "sec357",
+        "url": "https://hashtagweb3.com/sec357?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Staff Security Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "345a7035-fc23-4f10-80a0-32a168d69163",
+          "title": "Deployment Manager, Compute",
+          "company": "Hyperbolic",
+          "link": "https://jobs.ashbyhq.com/hyperbolic/345a7035-fc23-4f10-80a0-32a168d69163",
+          "date": "2026-12-02T23:53:02.873+00:00",
+          "source": "Ashby: Hyperbolic [hyperbolic]",
+          "location": "Hybrid (San Francisco, CA)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Supply",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr614"
+        },
+        "key": "345a7035-fc23-4f10-80a0-32a168d69163",
+        "slug": "mgr614",
+        "url": "https://hashtagweb3.com/mgr614?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hyperbolic",
+        "title": "Deployment Manager"
+      },
+      {
+        "snapshot": {
+          "id": "a5770058-be8c-41a2-81c8-bfc25c7a39e0",
+          "title": "Customer Success Associate",
+          "company": "HIFI",
+          "link": "https://jobs.ashbyhq.com/hifi/a5770058-be8c-41a2-81c8-bfc25c7a39e0",
+          "date": "2026-12-17T15:21:13.498+00:00",
+          "source": "Ashby: HIFI [hifi]",
+          "location": "New York City",
+          "department": "Customer Success",
+          "salary": "$100,000–$120,000 per year (USD)",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "applyUrl": "https://jobs.ashbyhq.com/hifi/a5770058-be8c-41a2-81c8-bfc25c7a39e0/application",
+          "slug": "aso586",
+          "active": true,
+          "dateVerified": true
+        },
+        "key": "a5770058-be8c-41a2-81c8-bfc25c7a39e0",
+        "slug": "aso586",
+        "url": "https://hashtagweb3.com/aso586?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "HIFI",
+        "title": "Customer Success Associate"
+      },
+      {
+        "snapshot": {
+          "id": "744000168309279",
+          "title": "Director, Customer Success",
+          "company": "Strategy",
+          "link": "https://jobs.smartrecruiters.com/MicroStrategy1/744000168309279-director-customer-success",
+          "date": "2026-12-21T20:32:03.285Z",
+          "source": "SmartRecruiters: Strategy [MicroStrategy1]",
+          "location": "Tysons Corner, VA",
+          "department": "Customer Success",
+          "active": true,
+          "dateVerified": true,
+          "slug": "dcs3"
+        },
+        "key": "744000168309279",
+        "slug": "dcs3",
+        "url": "https://hashtagweb3.com/dcs3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Strategy",
+        "title": "Director, Customer Success"
+      }
+    ],
+    "message": "- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/cmp343?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Legal Counsel</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/sec357?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Security Engineer, Incident Response</a>\n- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/mgr614?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Deployment Manager, Compute</a>\n- HIFI is hiring <a href=\"https://hashtagweb3.com/aso586?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Success Associate</a>\n- Strategy is hiring <a href=\"https://hashtagweb3.com/dcs3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Customer Success</a>",
+    "slotKey": "2026-12-27:afternoon"
   }
 }
