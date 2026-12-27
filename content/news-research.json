@@ -642229,7 +642229,10 @@
         ],
         "total": 24,
         "checkedAt": "2026-12-27T02:19:51.151Z"
-      }
+      },
+      "validationErrors": [
+        "Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+      ]
     }
   }
 }
