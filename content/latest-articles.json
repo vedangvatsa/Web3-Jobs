@@ -1,42 +1,42 @@
 [
   {
-    "slug": "a7sanctions",
-    "title": "TRM Labs reports record 73 crypto sanctions in 2026 as sanctioned inflows fall 32%",
-    "description": "US, UK and EU authorities issued 73 crypto-linked sanctions in 2026 while inflows to sanctioned entities fell about 32% to $59.9 billion, according to TRM Labs.",
+    "slug": "cardvote",
+    "title": "Cardano Opens Vote on Constitution for 15 Dijkstra-Era Parameters",
+    "description": "Intersect submitted CAP-12 version 11 on Dec. 22, asking DReps and the Constitutional Committee to approve guardrails for 15 parameters ahead of the Dijkstra upgrade.",
     "category": "News",
-    "publishedDate": "2026-12-26",
-    "image": "/images/news/a7sanctions.jpg"
+    "publishedDate": "2026-12-27",
+    "image": "/images/news/cardvote.jpg"
   },
   {
-    "slug": "driftsuit",
-    "title": "Judge keeps Drift hack lawsuit against Circle alive for state court review",
-    "description": "A federal judge denied Circle's motion to dismiss a lawsuit over USDC bridged after the Drift hack and asked Massachusetts' top court whether the stablecoin issuer owed victims a duty to freeze the funds.",
+    "slug": "koreaaihack",
+    "title": "North Korean Hackers Breached Binance Executives' Computers, WSJ Reports",
+    "description": "North Korean hackers compromised the computers of at least five Binance employees, including two executives, in a year-long FaceStealer campaign that used American AI chatbots, according to a Wall Street Journal investigation.",
     "category": "News",
-    "publishedDate": "2026-12-26",
-    "image": "/images/news/driftsuit.jpg"
+    "publishedDate": "2026-12-27",
+    "image": "/images/news/koreaaihack.jpg"
   },
   {
-    "slug": "escrowburn",
-    "title": "Developer Proposes Burning Ripple's 30.8 Billion Escrowed XRP",
-    "description": "An XRP Ledger proposal called EscrowBurn would let validators vote to destroy 30.8 billion XRP held in Ripple's escrows, using a draft implementation that no protocol engineer has reviewed.",
+    "slug": "nxprotocol",
+    "title": "Brale Launches Nx Post-Quantum Protocol for Stablecoin Clearing",
+    "description": "Brale says Nx is live in its API at no extra cost, signing stablecoin transfers with ML-DSA-87 and settling across 30 blockchains and U.S. bank accounts.",
     "category": "News",
-    "publishedDate": "2026-12-26",
-    "image": "/images/news/escrowburn.jpg"
+    "publishedDate": "2026-12-27",
+    "image": "/images/news/nxprotocol.jpg"
   },
   {
-    "slug": "launchnodes",
-    "title": "Lido begins exiting all Launchnodes validators after infrastructure compromise",
-    "description": "Launchnodes and Lido's Curated Module Committee started exiting every Launchnodes validator on the protocol after an infrastructure compromise, with most stake set to move to other operators.",
+    "slug": "occbackstop",
+    "title": "OCC Reviews 12-Month Backstop Rule for Payment Stablecoin Issuers",
+    "description": "The OCC says it is considering revisions to the GENIUS Act operational backstop and will weigh issuer requests to modify the 12-month expense requirement.",
     "category": "News",
-    "publishedDate": "2026-12-26",
-    "image": "/images/news/launchnodes.jpg"
+    "publishedDate": "2026-12-27",
+    "image": "/images/news/occbackstop.jpg"
   },
   {
-    "slug": "sberapp",
-    "title": "Sberbank opens bitcoin and ether trading inside its banking app",
-    "description": "Sberbank customers can buy and sell bitcoin and ether for rubles in Sberbank Online after more than 40,000 wallet applications during a phased rollout, with USDT and external transfers planned for early 2027.",
+    "slug": "xrpi",
+    "title": "Volatility Shares Sets 1-for-10 Reverse Split for XRP ETF and Three 2x Funds",
+    "description": "Volatility Shares will consolidate shares of XRPI and three leveraged ETFs on Dec. 29, cashing out fractional holdings.",
     "category": "News",
-    "publishedDate": "2026-12-26",
-    "image": "/images/news/sberapp.jpg"
+    "publishedDate": "2026-12-27",
+    "image": "/images/news/xrpi.jpg"
   }
 ]

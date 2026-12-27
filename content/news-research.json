@@ -323054,7 +323054,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "9f744919221a41f4765a",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 2,
       "expiresAt": "2026-12-27T19:00:37.000Z",
@@ -323126,7 +323126,8 @@
           "Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/"
         ],
         "isolatedAt": "2026-12-25T06:55:30.773Z"
-      }
+      },
+      "publishedAt": "2026-12-27T04:11:48.575Z"
     },
     "2a3253bc1bb37f0f467d": {
       "source": "Bitcoin Magazine",
@@ -323445,7 +323446,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "82b01ecf2fce055ac313",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
       "attempts": 2,
       "expiresAt": "2026-12-27T12:07:22.000Z",
@@ -323525,7 +323526,8 @@
           "Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/"
         ],
         "isolatedAt": "2026-12-25T06:55:30.774Z"
-      }
+      },
+      "publishedAt": "2026-12-27T04:11:48.575Z"
     },
     "81c706193eefe6651e1f": {
       "source": "The Defiant",
@@ -325716,7 +325718,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "1a682654b56ca92beea3",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 2,
       "expiresAt": "2026-12-28T11:30:00.000Z",
@@ -325800,7 +325802,8 @@
           "Source link HTTP 403: https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/"
         ],
         "isolatedAt": "2026-12-26T04:59:47.005Z"
-      }
+      },
+      "publishedAt": "2026-12-27T04:11:48.575Z"
     },
     "6421e8cf34b559301744": {
       "source": "The Block",
@@ -326095,7 +326098,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "1cef478e93f0c682c760",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 2,
       "expiresAt": "2026-12-28T12:30:46.000Z",
@@ -326164,7 +326167,8 @@
           "Source link HTTP 403: https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/"
         ],
         "isolatedAt": "2026-12-26T04:59:47.005Z"
-      }
+      },
+      "publishedAt": "2026-12-27T04:11:48.575Z"
     },
     "c4c3733815fd5ecb28de": {
       "source": "CoinDesk",
@@ -326181,7 +326185,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "c4c3733815fd5ecb28de",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
       "attempts": 2,
       "expiresAt": "2026-12-28T09:37:58.000Z",
@@ -326249,7 +326253,8 @@
           "cardvote.md: under 600 words"
         ],
         "isolatedAt": "2026-12-26T04:59:47.005Z"
-      }
+      },
+      "publishedAt": "2026-12-27T04:11:48.575Z"
     },
     "06cbe9d7dc87c0beb93a": {
       "source": "CoinDesk",
@@ -327381,7 +327386,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "521f245a6885fb30c3e2",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
       "attempts": 1,
       "expiresAt": "2026-12-29T18:12:39.000Z",
@@ -327414,8 +327419,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified the Dec. 25 Coinbase deposit-processing exploit across The Block, CryptoSlate and Finance Magnates; drafted 750-word report with self-hosted Wikimedia photo and passing formatting, quality and typecheck gates.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
@@ -327434,8 +327439,43 @@
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-27T02:30:59.860Z",
-      "lastReviewedDay": "2026-12-27"
+      "reviewedAt": "2026-12-27T04:11:23.591Z",
+      "lastReviewedDay": "2026-12-27",
+      "retrySearches": [
+        "Repair and revalidate the preserved coinbasechristmas draft against its original sources: Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+      ],
+      "nextReviewDate": "2026-12-28",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 25 Coinbase deposit-processing exploit across The Block, CryptoSlate and Finance Magnates; drafted 750-word report with self-hosted Wikimedia photo and passing formatting, quality and typecheck gates.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.financemagnates.com/cryptocurrency/exchange/coinbase-confirms-theft-of-corporate-funds-after-analysts-flag-80-million-in-withdrawals/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://x.com/JLunglhofer/status/2136448524996812950",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:30:59.860Z",
+          "articleSlug": "coinbasechristmas"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+        ],
+        "isolatedAt": "2026-12-27T04:11:23.591Z"
+      }
     },
     "7654f7273484e08257f3": {
       "source": "BeInCrypto",
@@ -327492,7 +327532,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "1a9af413ebf3758e0c37",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
       "attempts": 1,
       "expiresAt": "2026-12-29T19:09:56.000Z",
@@ -327534,7 +327574,8 @@
         }
       ],
       "reviewedAt": "2026-12-27T02:38:59.171Z",
-      "lastReviewedDay": "2026-12-27"
+      "lastReviewedDay": "2026-12-27",
+      "publishedAt": "2026-12-27T04:11:48.575Z"
     },
     "8ffd6528fc5067ecff23": {
       "source": "CryptoSlate",
@@ -640308,7 +640349,7 @@
     "2026-12-27": {
       "day": "2026-12-27",
       "startedAt": "2026-12-27T02:19:51.151Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "5e27dd84f2d822ae2080",
         "31fce5ac424232c35f18",
@@ -641601,9 +641642,9 @@
           "reviewedAt": "2026-12-27T02:21:15.501Z"
         },
         "521f245a6885fb30c3e2": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified the Dec. 25 Coinbase deposit-processing exploit across The Block, CryptoSlate and Finance Magnates; drafted 750-word report with self-hosted Wikimedia photo and passing formatting, quality and typecheck gates.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
@@ -641622,11 +641663,45 @@
               "outcome": "blocked"
             }
           ],
-          "reviewedAt": "2026-12-27T02:30:59.860Z",
-          "articleSlug": "coinbasechristmas"
+          "reviewedAt": "2026-12-27T04:11:23.591Z",
+          "articleSlug": "coinbasechristmas",
+          "retrySearches": [
+            "Repair and revalidate the preserved coinbasechristmas draft against its original sources: Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified the Dec. 25 Coinbase deposit-processing exploit across The Block, CryptoSlate and Finance Magnates; drafted 750-word report with self-hosted Wikimedia photo and passing formatting, quality and typecheck gates.",
+              "sourceChecks": [
+                {
+                  "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.financemagnates.com/cryptocurrency/exchange/coinbase-confirms-theft-of-corporate-funds-after-analysts-flag-80-million-in-withdrawals/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://x.com/JLunglhofer/status/2136448524996812950",
+                  "outcome": "blocked"
+                }
+              ],
+              "reviewedAt": "2026-12-27T02:30:59.860Z",
+              "articleSlug": "coinbasechristmas"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+            ],
+            "isolatedAt": "2026-12-27T04:11:23.591Z"
+          }
         },
         "1a9af413ebf3758e0c37": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified WSJ FaceStealer and Binance executive breach details from The Block and TNW, both read in full; WSJ original returned HTTP 401. Draft passes quality, formatting and source link checks.",
           "sourceChecks": [
@@ -641640,7 +641715,8 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:38:59.171Z",
-          "articleSlug": "koreaaihack"
+          "articleSlug": "koreaaihack",
+          "publishedAt": "2026-12-27T04:11:48.575Z"
         },
         "8ffd6528fc5067ecff23": {
           "status": "rejected",
@@ -641825,7 +641901,7 @@
           "reviewedAt": "2026-12-27T02:44:22.056Z"
         },
         "1a682654b56ca92beea3": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read the Dec. 23 xrpl.org roadmap and crypto.news report; drafted a 610-word article on the accelerated Q1 2027 validator vote target using the primary announcement and crypto.news only, omitting the Cryptoslate link that returned HTTP 403. Quality and formatting audits clean for xrplquantum; both cited links return HTTP 200; self-hosted hero image present.",
           "sourceChecks": [
@@ -641843,10 +641919,11 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:53:56.590Z",
-          "articleSlug": "xrplquantum"
+          "articleSlug": "xrplquantum",
+          "publishedAt": "2026-12-27T04:11:48.575Z"
         },
         "9f744919221a41f4765a": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Re-verified SEC 497 supplement dated Dec 22 and Volatility Shares release on the 1-for-10 reverse split effective Dec 29 for XRPI, AVAZ, CRDX and SUIL, plus Bitcoin.com report on XRPI's decline, fund size and fractional-share tax treatment. Draft linked only accessible sources and passed quality, formatting, typecheck and link audits.",
           "sourceChecks": [
@@ -641864,10 +641941,11 @@
             }
           ],
           "reviewedAt": "2026-12-27T03:00:36.834Z",
-          "articleSlug": "xrpi"
+          "articleSlug": "xrpi",
+          "publishedAt": "2026-12-27T04:11:48.575Z"
         },
         "1cef478e93f0c682c760": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read OCC Bulletin 2026-67 (Dec 22), Cointelegraph report and FinanceFeeds report. Draft covers the OCC review of the 12-month operational backstop, Form PS-02 comments, Jan 18 effective date and Treasury/Fed context without the previously blocked links; passed quality, formatting, typecheck and link audits.",
           "sourceChecks": [
@@ -641885,10 +641963,11 @@
             }
           ],
           "reviewedAt": "2026-12-27T03:03:12.024Z",
-          "articleSlug": "occbackstop"
+          "articleSlug": "occbackstop",
+          "publishedAt": "2026-12-27T04:11:48.575Z"
         },
         "82b01ecf2fce055ac313": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Brale's Dec 23 Introducing Nx blog, Dec 24 Chainwire release, TokenPost report and ITBusinessToday report. Draft covers ML-DSA-87 signing, clearing/settlement separation, 30 chains, no token or gas fees, validator plans and current API availability, dropping the blocked Observatorio link; passed quality, formatting, typecheck and link audits.",
           "sourceChecks": [
@@ -641910,10 +641989,11 @@
             }
           ],
           "reviewedAt": "2026-12-27T03:04:51.385Z",
-          "articleSlug": "nxprotocol"
+          "articleSlug": "nxprotocol",
+          "publishedAt": "2026-12-27T04:11:48.575Z"
         },
         "c4c3733815fd5ecb28de": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Dec 23 Cardano community digest, crypto.news report and Intersect weekly update #142. Rebuilt the draft to 654 words covering CAP-12 v11 submission, 15 parameters, 75% DRep and committee thresholds, Dec 20 Mesh vote, EMURGO/Yoroi DRep exits, Dijkstra and Peras timing; passed quality, formatting, typecheck and link audits.",
           "sourceChecks": [
@@ -641931,7 +642011,8 @@
             }
           ],
           "reviewedAt": "2026-12-27T03:06:14.177Z",
-          "articleSlug": "cardvote"
+          "articleSlug": "cardvote",
+          "publishedAt": "2026-12-27T04:11:48.575Z"
         }
       },
       "baselineSlugs": [
@@ -642632,9 +642713,82 @@
         "total": 24,
         "checkedAt": "2026-12-27T02:19:51.151Z"
       },
-      "validationErrors": [
-        "Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-27T04:11:48.575Z",
+        "publishedIds": [
+          "1a9af413ebf3758e0c37",
+          "9f744919221a41f4765a",
+          "82b01ecf2fce055ac313",
+          "1a682654b56ca92beea3",
+          "1cef478e93f0c682c760",
+          "c4c3733815fd5ecb28de"
+        ],
+        "articleSlugs": [
+          "koreaaihack",
+          "xrpi",
+          "nxprotocol",
+          "xrplquantum",
+          "occbackstop",
+          "cardvote"
+        ],
+        "pendingIds": [
+          "31fce5ac424232c35f18",
+          "521f245a6885fb30c3e2",
+          "7654f7273484e08257f3",
+          "6a5a6ed6a0769e296576",
+          "49cad8dc30210782c239",
+          "d192cd844f1afb12e6b4",
+          "8b072846681de279f32a",
+          "c1ca056d4d592461f3e8",
+          "9f9a80329a8fe595abe8",
+          "84472dbc066e017cc4b7",
+          "68c94e96026de96f3e90",
+          "81c706193eefe6651e1f",
+          "36a5e95948f53ede296d",
+          "62e38f90a650d563d2b7",
+          "d8d8c2ab36e553fc1426",
+          "e461f4561499aea7879d",
+          "cb40dc426636d8a7b47a",
+          "50f0fe6cd687161712ce",
+          "97bff9405ece9dcf3a58",
+          "fa0f85cafbe3d730907f",
+          "79e6cb1669701e150f42",
+          "c152fb979b4e483cc767",
+          "2218b02d6bc742531877",
+          "97143b59572057e497a9",
+          "9ca641436b4013936454",
+          "bf5025ab780b3cf6b051",
+          "9ddfc14663ce1bfa5146",
+          "0336cb072bb1f0c0f8e4",
+          "cf7e3e6cc891e62e4806",
+          "bb99e756c27f865a7d0d",
+          "60d2154d113872994ecb",
+          "0f9a8a2617fd39b53874",
+          "a6af807086141992b621",
+          "50103ee3a54ad2da5aeb",
+          "804afe329d7626f8cd0c",
+          "be3a00dee8dff772f701",
+          "630ac406bc51af26e081",
+          "042c5569424aebb667fb",
+          "ba6704bd192d4b0a2aa9",
+          "c64976c4223215c7d624",
+          "fc074f46eee7f0bb31c7",
+          "06cbe9d7dc87c0beb93a",
+          "51fe21a76c0f033ce288",
+          "70aaf40bd86e0fec7e97",
+          "6b01ddbe3217ea9e1cab",
+          "1b4e2463b3179455f100",
+          "ce6221df93a9d8a46eea",
+          "cc9be4e27b7c21926b69",
+          "515d1430a448b9c317b9",
+          "82f7d69854d0dc013eff",
+          "da46cacdfa5b68b00150",
+          "c76125c69e5ce78321d0",
+          "a9a17dd60c97bd1550a8"
+        ]
+      }
     }
   }
 }
