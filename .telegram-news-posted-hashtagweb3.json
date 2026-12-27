@@ -357,6 +357,9 @@
   "https://hashtagweb3.com/koreaaihack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/xrpi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/formation?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/zodia?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/spacextesla?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/tethermural?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1070,6 +1073,12 @@
   "Volatility Shares Sets 1-for-10 Reverse Split for XRP ETF and Three 2x Funds",
   "Formation Securities plans Solana platform for tokenized US stocks",
   "Formation Securities files notice for Solana tokenized stock venue",
+  "Standard Chartered Agrees to Acquire Zodia Custody",
+  "Standard Chartered signs definitive agreements to acquire Zodia Custody",
+  "Tesla and SpaceX explore merger to unite Bitcoin holdings",
+  "Tesla and SpaceX explore merger that would unite 30,221 bitcoin",
+  "Tether invests $15 million in fintech startup Mural",
+  "Tether leads $15 million Series A in AI payments startup Mural",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1427,5 +1436,8 @@
   "fp:act|agency|backstop|evaluat|expens|genius|issuer|month|occ|operational",
   "fp:american|attack|binanc|breach|chatbot|compromis|computer|employe|executiv|facestealer",
   "fp:announc|cash|consolidat|december29|etf|firm|for10|four|fractional|leverag",
-  "fp:exemption|fil|firm|formation|intent|list|notic|notifi|regulatory|sec"
+  "fp:exemption|fil|firm|formation|intent|list|notic|notifi|regulatory|sec",
+  "fp:acquir|agr|agre|agreement|bank|charter|custodian|custody|definitiv|entity",
+  "fp:221|are|combined30|committe|consolidat|entity|explor|merger|proposal|review",
+  "fp:15m|28m|account|capital|control|develop|fintech|invest|lead|mural"
 ]
