@@ -323445,9 +323445,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "82b01ecf2fce055ac313",
-      "status": "deferred",
+      "status": "ready",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-27T12:07:22.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
       "articleSlug": "nxprotocol",
@@ -323466,8 +323466,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "quality-gate",
-      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/. Draft and original source checks are retained for repair; this article was not published.",
+      "reason": "verified-event",
+      "note": "Read Brale's Dec 23 Introducing Nx blog, Dec 24 Chainwire release, TokenPost report and ITBusinessToday report. Draft covers ML-DSA-87 signing, clearing/settlement separation, 30 chains, no token or gas fees, validator plans and current API availability, dropping the blocked Observatorio link; passed quality, formatting, typecheck and link audits.",
       "sourceChecks": [
         {
           "url": "https://brale.xyz/blog/introducing-nx",
@@ -323484,18 +323484,13 @@
         {
           "url": "https://itbusinesstoday.com/fintech/blockchain/brale-connects-nx-protocol-to-stablecoin-clearing/",
           "outcome": "read"
-        },
-        {
-          "url": "https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/",
-          "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-25T06:55:30.774Z",
-      "lastReviewedDay": "2026-12-25",
+      "reviewedAt": "2026-12-27T03:04:51.385Z",
+      "lastReviewedDay": "2026-12-27",
       "retrySearches": [
         "Repair and revalidate the preserved nxprotocol draft against its original sources: Source link HTTP 403: https://observatorioblockchain.com/en/stablecoins/brale-nx-protocolo-poscuantico-stablecoins/"
       ],
-      "nextReviewDate": "2026-12-26",
       "qualityIsolation": {
         "previousReview": {
           "status": "ready",
@@ -641900,6 +641895,31 @@
           ],
           "reviewedAt": "2026-12-27T03:03:12.024Z",
           "articleSlug": "occbackstop"
+        },
+        "82b01ecf2fce055ac313": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Brale's Dec 23 Introducing Nx blog, Dec 24 Chainwire release, TokenPost report and ITBusinessToday report. Draft covers ML-DSA-87 signing, clearing/settlement separation, 30 chains, no token or gas fees, validator plans and current API availability, dropping the blocked Observatorio link; passed quality, formatting, typecheck and link audits.",
+          "sourceChecks": [
+            {
+              "url": "https://brale.xyz/blog/introducing-nx",
+              "outcome": "read"
+            },
+            {
+              "url": "https://chainwire.org/2026/12/24/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/technology/81632",
+              "outcome": "read"
+            },
+            {
+              "url": "https://itbusinesstoday.com/fintech/blockchain/brale-connects-nx-protocol-to-stablecoin-clearing/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T03:04:51.385Z",
+          "articleSlug": "nxprotocol"
         }
       },
       "baselineSlugs": [
