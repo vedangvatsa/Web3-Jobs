@@ -13760,7 +13760,7 @@
     "sentAt": "2026-12-27T10:41:56.634Z"
   },
   "8cd42781-d9d2-47c3-887f-73ee3b9f15bb": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-27T14:19:34.223Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -13873,6 +13873,8 @@
       }
     ],
     "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/scps?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Services Consultant</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/sls390?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Institutional Sales</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/cmp347?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Legal Privacy and Technology Attorney</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/cmp397?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Compliance</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/ops222?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Partnerships Operations Associate</a>",
-    "slotKey": "2026-12-27:afternoon"
+    "slotKey": "2026-12-27:afternoon",
+    "messageId": 156928,
+    "sentAt": "2026-12-27T14:19:36.589Z"
   }
 }
