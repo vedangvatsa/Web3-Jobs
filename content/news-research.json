@@ -323062,28 +323062,16 @@
       "articleSlug": "xrpi",
       "draftProgress": {
         "id": "9f744919221a41f4765a",
-        "day": "2026-12-25",
+        "day": "2026-12-27",
         "articleSlug": "xrpi",
-        "note": "Read SEC 497 supplement dated Dec 22, Volatility Shares press release, CryptoSlate and Bitcoin.com reports on the 1-for-10 reverse split effective Dec 29. Still need hero image and draft.",
+        "note": "Re-verifying Dec 22 SEC 497 supplement, issuer release and Bitcoin.com report; dropping CryptoSlate link that returned 403 in prior validation.",
         "sourceChecks": [
           {
             "url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026131773/ea0316240-01_497.htm",
             "outcome": "read"
-          },
-          {
-            "url": "https://www.einpresswire.com/article/964161820/volatility-shares-announces-etf-reverse-share-splits",
-            "outcome": "read"
-          },
-          {
-            "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
-            "outcome": "read"
-          },
-          {
-            "url": "https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29",
-            "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-25T05:07:31.074Z",
+        "updatedAt": "2026-12-27T02:55:20.620Z",
         "approved": false,
         "mustReview": true
       },
