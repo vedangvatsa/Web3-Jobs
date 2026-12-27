@@ -13639,5 +13639,122 @@
     "slotKey": "2026-12-26:evening",
     "messageId": 156912,
     "sentAt": "2026-12-26T22:57:50.700Z"
+  },
+  "d4ce0e5c-1d5b-4487-8a76-f1b532506836": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T10:41:53.969Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "7a7e2597-0457-4889-ac63-a645f9be44b4",
+          "title": "Security Engineer",
+          "company": "Wynd Labs",
+          "link": "https://jobs.ashbyhq.com/wynd-labs/7a7e2597-0457-4889-ac63-a645f9be44b4",
+          "date": "2026-12-03T22:34:31.840+00:00",
+          "source": "Ashby: Wynd Labs [wynd-labs]",
+          "location": "Remote",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec201"
+        },
+        "key": "7a7e2597-0457-4889-ac63-a645f9be44b4",
+        "slug": "sec201",
+        "url": "https://hashtagweb3.com/sec201?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Wynd Labs",
+        "title": "Security Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8464435",
+          "title": "Senior Counsel, Product",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8464435?t=gh_src=&gh_jid=8464435",
+          "date": "2026-12-10T20:12:50-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Menlo Park, CA; New York, NY; Washington, DC",
+          "department": "Legal",
+          "active": true,
+          "salary": "$187k – $220k/yr",
+          "dateVerified": true,
+          "slug": "pm733"
+        },
+        "key": "8464435",
+        "slug": "pm733",
+        "url": "https://hashtagweb3.com/pm733?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Senior Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "8239904003",
+          "title": "Fraud Risk Strategy Expert, Anti-Scam",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8239904003",
+          "date": "2026-12-21T03:31:09-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Hong Kong",
+          "department": "Product Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "frse2"
+        },
+        "key": "8239904003",
+        "slug": "frse2",
+        "url": "https://hashtagweb3.com/frse2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Fraud Risk Strategy Expert"
+      },
+      {
+        "snapshot": {
+          "id": "8485370",
+          "title": "Senior Financial Crime Investigator, EU (Spanish Speaking)",
+          "company": "Monzo",
+          "link": "https://job-boards.greenhouse.io/monzo/jobs/8485370",
+          "date": "2026-12-22T05:52:05-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Monzo [monzo]",
+          "location": "Remote (UK)",
+          "department": "Customer Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fcis2"
+        },
+        "key": "8485370",
+        "slug": "fcis2",
+        "url": "https://hashtagweb3.com/fcis2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Monzo",
+        "title": "Senior Financial Crime Investigator"
+      },
+      {
+        "snapshot": {
+          "id": "78bc495e-d13e-4c48-bebd-247b6ff8a90c",
+          "title": "Transaction Monitoring & Fraud Analyst",
+          "company": "Unlimit",
+          "link": "https://jobs.lever.co/unlimit/78bc495e-d13e-4c48-bebd-247b6ff8a90c",
+          "date": "2026-12-16",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Unlimit [unlimit]",
+          "location": "Belgrade",
+          "workplaceType": "onsite",
+          "department": "Card Schemes",
+          "active": true,
+          "slug": "an311"
+        },
+        "key": "78bc495e-d13e-4c48-bebd-247b6ff8a90c",
+        "slug": "an311",
+        "url": "https://hashtagweb3.com/an311?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Unlimit",
+        "title": "Transaction Monitoring & Fraud Analyst"
+      }
+    ],
+    "message": "- Wynd Labs is hiring <a href=\"https://hashtagweb3.com/sec201?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security Engineer</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm733?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Counsel, Product</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/frse2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Fraud Risk Strategy Expert</a>\n- Monzo is hiring <a href=\"https://hashtagweb3.com/fcis2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Financial Crime Investigator</a>\n- Unlimit is hiring <a href=\"https://hashtagweb3.com/an311?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Transaction Monitoring &amp; Fraud Analyst</a>",
+    "slotKey": "2026-12-27:morning"
   }
 }
