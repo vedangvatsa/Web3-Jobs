@@ -327394,11 +327394,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "b89fc8285866a78d3210",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T12:00:31.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "reason": "price-chatter",
+      "note": "The item is weekly ETF flow and short-interest market positioning data, not a discrete corporate or policy event; it also carries a single CryptoSlate source.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:21:15.501Z",
+      "lastReviewedDay": "2026-12-27"
     },
     "521f245a6885fb30c3e2": {
       "source": "The Block",
@@ -641409,6 +641419,18 @@
             "Find independent reporting confirming the event in: Two Market Experts Look Beyond AI Winners for 2027 Stock Picks",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "b89fc8285866a78d3210": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "The item is weekly ETF flow and short-interest market positioning data, not a discrete corporate or policy event; it also carries a single CryptoSlate source.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:21:15.501Z"
         }
       },
       "baselineSlugs": [
