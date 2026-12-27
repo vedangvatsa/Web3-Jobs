@@ -328169,11 +328169,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "ac944e3d2f3f44290863",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T12:00:00.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "reason": "not-a-concrete-event",
+      "note": "Cointelegraph Magazine feature aggregates register data-quality complaints from mid-November and a Dec. 15 ESMA reminder; it reports no new event, ruling, launch, or filing, and the underlying issues are months old.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:43:58.938Z",
+      "lastReviewedDay": "2026-12-27"
     }
   },
   "runs": {
@@ -641811,6 +641821,18 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:43:04.745Z"
+        },
+        "ac944e3d2f3f44290863": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Cointelegraph Magazine feature aggregates register data-quality complaints from mid-November and a Dec. 15 ESMA reminder; it reports no new event, ruling, launch, or filing, and the underlying issues are months old.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:43:58.938Z"
         }
       },
       "baselineSlugs": [
