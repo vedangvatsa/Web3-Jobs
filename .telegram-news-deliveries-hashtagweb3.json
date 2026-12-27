@@ -3885,5 +3885,36 @@
     "slotKey": "2026-12-26:evening",
     "messageId": 156914,
     "sentAt": "2026-12-26T23:01:10.269Z"
+  },
+  "3ab82341-fc8f-4e82-9e22-4a762a0eaf60": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T10:43:12.017Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Brale Launches Post-Quantum Protocol for Stablecoin Transfers",
+        "summary": "The free API update uses ML-DSA-87 cryptography to settle transfers across 30 blockchains and U.S. bank accounts.",
+        "link": "https://hashtagweb3.com/nxprotocol?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Brale Launches Nx Post-Quantum Protocol for Stablecoin Clearing"
+      },
+      {
+        "index": -1,
+        "headline": "Cardano Votes on 15 Parameters Ahead of Dijkstra Upgrade",
+        "summary": "Intersect submitted proposal CAP-12 for representatives and committee members to approve governance guardrails before the planned upgrade.",
+        "link": "https://hashtagweb3.com/cardvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Cardano Opens Vote on Constitution for 15 Dijkstra-Era Parameters"
+      },
+      {
+        "index": -1,
+        "headline": "OCC Reviews 12-Month Expense Rule for Stablecoin Issuers",
+        "summary": "The agency is evaluating requests from issuers to revise the GENIUS Act's operational backstop requirements.",
+        "link": "https://hashtagweb3.com/occbackstop?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "OCC Reviews 12-Month Backstop Rule for Payment Stablecoin Issuers"
+      }
+    ],
+    "slotKey": "2026-12-27:morning"
   }
 }
