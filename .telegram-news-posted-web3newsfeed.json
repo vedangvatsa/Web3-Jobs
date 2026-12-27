@@ -295,6 +295,8 @@
   "https://hashtagweb3.com/sberapp?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
   "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+  "https://hashtagweb3.com/binancefull?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/tradertraitor?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -884,6 +886,10 @@
   "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
   "Ondo Finance and Mizuho partner to tokenize Japanese ETFs",
   "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+  "Binance Replaces $6.34 Billion in Stolen Customer Funds",
+  "Binance Says It Has Finished Covering the $6.34 Billion Hack",
+  "Chainalysis Links $6.4 Billion Binance Theft to North Korea",
+  "Chainalysis Ties $6.4 Billion Binance Hack to North Korea",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1179,5 +1185,7 @@
   "fp:308b|allow|burn|destroy|escrow|ledger|permanently|propos|proposal|rippl",
   "fp:app|asset|bank|can|early2027|ether|external|insid|open|rubl",
   "fp:bank|becom|below|break|charter|credit|federal|major|national|obtain",
-  "fp:affiliat|aim|blockchain|collaboration|efficiency|etf|exchang|explor|financ|improv"
+  "fp:affiliat|aim|blockchain|collaboration|efficiency|etf|exchang|explor|financ|improv",
+  "fp:634b|binanc|breach|capital|cover|customer|exchang|finish|hack|october29",
+  "fp:64b|binanc|chainalysis|group|hack|hot|identifi|investigator|korea|link"
 ]

@@ -3329,7 +3329,7 @@
     "sentAt": "2026-12-27T14:24:54.280Z"
   },
   "8eec8aec-eb1a-4819-beb6-b19706ebab9b": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-27T19:40:00.498Z",
     "stories": [
       {
@@ -3349,6 +3349,8 @@
         "originalTitle": "Chainalysis Ties $6.4 Billion Binance Hack to North Korea"
       }
     ],
-    "slotKey": "2026-12-27:evening"
+    "slotKey": "2026-12-27:evening",
+    "messageId": 65928,
+    "sentAt": "2026-12-27T19:40:03.353Z"
   }
 }
