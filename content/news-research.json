@@ -326767,30 +326767,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "5e27dd84f2d822ae2080",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-28T07:59:17.000Z",
       "lastSeenAt": "2026-12-27T02:19:51.151Z",
-      "reason": "source-blocked",
-      "note": "Availability-only GET checks for \"Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next?\": https://beincrypto.com/bitcoin-price-santa-rally-50000/ -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "reason": "price-chatter",
+      "note": "Both items are price forecasts and onchain holder-profit analysis around Bitcoin's move toward $50,000, not a concrete event such as a launch, filing, ruling, or upgrade. BeInCrypto returned HTTP 403; CryptoSlate is explicitly labeled Analysis and discusses price targets and realized losses.",
       "sourceChecks": [
         {
+          "url": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/",
+          "outcome": "read"
+        },
+        {
           "url": "https://beincrypto.com/bitcoin-price-santa-rally-50000/",
-          "outcome": "blocked",
-          "status": 403,
-          "method": "GET",
-          "checkedAt": "2026-12-26T02:57:39.762Z"
+          "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-26T02:57:52.493Z",
+      "reviewedAt": "2026-12-27T02:44:22.056Z",
       "retrySearches": [
         "Find a readable primary announcement or filing for: Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next?",
         "Find independent reporting confirming the event in: Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next?",
         "Retry the attempted URLs after any Retry-After time, within the existing verification window."
       ],
-      "lastReviewedDay": "2026-12-26",
-      "nextReviewDate": "2026-12-27"
+      "lastReviewedDay": "2026-12-27"
     },
     "1b4e2463b3179455f100": {
       "source": "BeInCrypto",
@@ -641852,6 +641852,22 @@
           "reviewedAt": "2026-12-27T02:44:08.542Z",
           "duplicateOf": "coinbasechristmas",
           "mergedInto": "521f245a6885fb30c3e2"
+        },
+        "5e27dd84f2d822ae2080": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Both items are price forecasts and onchain holder-profit analysis around Bitcoin's move toward $50,000, not a concrete event such as a launch, filing, ruling, or upgrade. BeInCrypto returned HTTP 403; CryptoSlate is explicitly labeled Analysis and discusses price targets and realized losses.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/bitcoin-price-santa-rally-50000/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:44:22.056Z"
         }
       },
       "baselineSlugs": [
