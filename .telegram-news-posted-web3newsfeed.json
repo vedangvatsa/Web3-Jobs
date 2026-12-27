@@ -292,6 +292,9 @@
   "https://hashtagweb3.com/cardvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/xrpi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/escrowburn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/sberapp?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+  "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -875,6 +878,12 @@
   "Volatility Shares Sets 1-for-10 Reverse Split for XRP ETF and Three 2x Funds",
   "Developer Proposes Destroying Ripple's 30.8 Billion Escrowed XRP",
   "Developer Proposes Burning Ripple's 30.8 Billion Escrowed XRP",
+  "Sberbank launches bitcoin and ether trading in its banking app",
+  "Sberbank opens bitcoin and ether trading inside its banking app",
+  "Ripple obtains United States federal bank charter",
+  "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+  "Ondo Finance and Mizuho partner to tokenize Japanese ETFs",
+  "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1167,5 +1176,8 @@
   "fp:agency|anthropic|ask|both|coordinat|cryptography|directly|limit|nsa|openai",
   "fp:ahead|approv|ask|cardano|committe|constitution|constitutional|delegat|dijkstra|era",
   "fp:consolidat|december29|etf|firm|for10|four|fractional|leverag|out|pay",
-  "fp:308b|allow|burn|destroy|escrow|ledger|permanently|propos|proposal|rippl"
+  "fp:308b|allow|burn|destroy|escrow|ledger|permanently|propos|proposal|rippl",
+  "fp:app|asset|bank|can|early2027|ether|external|insid|open|rubl",
+  "fp:bank|becom|below|break|charter|credit|federal|major|national|obtain",
+  "fp:affiliat|aim|blockchain|collaboration|efficiency|etf|exchang|explor|financ|improv"
 ]

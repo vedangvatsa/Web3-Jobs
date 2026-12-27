@@ -3294,7 +3294,7 @@
     "sentAt": "2026-12-27T10:44:21.924Z"
   },
   "21a301a0-6b34-4940-836a-bbe68d8d69ed": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-27T14:24:51.371Z",
     "stories": [
       {
@@ -3324,6 +3324,8 @@
         "originalTitle": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs"
       }
     ],
-    "slotKey": "2026-12-27:afternoon"
+    "slotKey": "2026-12-27:afternoon",
+    "messageId": 65927,
+    "sentAt": "2026-12-27T14:24:54.280Z"
   }
 }
