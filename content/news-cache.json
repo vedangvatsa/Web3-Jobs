@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-27T17:28:45.889Z",
+  "generatedAt": "2026-12-27T19:36:23.141Z",
   "items": [
+    {
+      "title": "How to talk to journalists: State of Crypto ",
+      "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "pubDate": "Sun, 27 Dec 2026 19:30:00 +0000",
+      "creator": "Nikhilesh De",
+      "contentSnippet": "Happy holidays! Let's do some media training.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+      "pubDate": "Sun, 27 Dec 2026 18:59:19 +0000",
+      "creator": "Zack Abrams",
+      "contentSnippet": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
+      "source": "The Block"
+    },
+    {
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 27 Dec 2026 18:00:00 +0000",
+      "creator": "Isabelle Castro",
+      "contentSnippet": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "The West is building walls. Build your plan B first",
       "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -186,14 +210,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 25 Dec 2026 08:44:07 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday ...",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "China moves to ban building, selling and even storing bitcoin mining machines",
       "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
       "pubDate": "Fri, 25 Dec 2026 06:45:19 +0000",
@@ -303,14 +319,6 @@
       "pubDate": "Thu, 24 Dec 2026 07:41:12 +0000",
       "creator": "Omkar Godbole",
       "contentSnippet": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-      "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
-      "pubDate": "Thu, 24 Dec 2026 06:12:18 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining.",
       "source": "Coindesk"
     },
     {
@@ -474,27 +482,11 @@
       "source": "Decrypt"
     },
     {
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 23 Dec 2026 11:00:00 +0000",
-      "creator": "Yohan Yun",
-      "contentSnippet": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
       "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
       "pubDate": "Wed, 23 Dec 2026 07:31:47 +0000",
       "creator": "Timmy Shen",
       "contentSnippet": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
-      "source": "The Block"
-    },
-    {
-      "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-      "pubDate": "Tue, 22 Dec 2026 21:25:07 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Zcash rallied",
       "source": "The Block"
     },
     {
