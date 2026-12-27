@@ -8,7 +8,7 @@
     "afternoon": "2026-12-06",
     "evening": "2026-10-31"
   },
-  "deployed": "2026-12-26",
+  "deployed": "2026-12-27",
   "ingested": "2026-12-26",
   "dailyDeployments": {
     "2026-10-23": [
@@ -2404,12 +2404,14 @@
           "occbackstop",
           "cardvote"
         ],
-        "phase": "rolling-out",
+        "phase": "succeeded",
         "startedAt": "2026-12-27T04:13:11.782Z",
         "buildId": "daily-20261227-52041748681-1",
         "rolloutId": "daily-20261227-52041748681-1",
         "buildState": "READY",
-        "observedAt": "2026-12-27T04:33:35.948Z"
+        "observedAt": "2026-12-27T04:34:09.828Z",
+        "rolloutState": "SUCCEEDED",
+        "confirmedAt": "2026-12-27T04:34:09.828Z"
       }
     ]
   }
