@@ -3918,5 +3918,36 @@
     "slotKey": "2026-12-27:morning",
     "messageId": 156924,
     "sentAt": "2026-12-27T10:43:14.926Z"
+  },
+  "3cbcafe5-49dd-40f8-ae4a-bd9d57191765": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T14:21:55.351Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "North Korean Hackers Compromised Binance Employee Computers",
+        "summary": "The year-long FaceStealer attack used American AI chatbots to target staff, according to the Wall Street Journal.",
+        "link": "https://hashtagweb3.com/koreaaihack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "North Korean Hackers Breached Binance Executives' Computers, WSJ Reports"
+      },
+      {
+        "index": -1,
+        "headline": "Volatility Shares Announces Reverse Split for XRP and Leveraged ETFs",
+        "summary": "The firm will consolidate shares for four funds on December 29 and cash out fractional holdings.",
+        "link": "https://hashtagweb3.com/xrpi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Volatility Shares Sets 1-for-10 Reverse Split for XRP ETF and Three 2x Funds"
+      },
+      {
+        "index": -1,
+        "headline": "Formation Securities plans Solana platform for tokenized US stocks",
+        "summary": "The firm notified the SEC of its intent to trade US-listed shares on Solana using a regulatory exemption.",
+        "link": "https://hashtagweb3.com/formation?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Formation Securities files notice for Solana tokenized stock venue"
+      }
+    ],
+    "slotKey": "2026-12-27:afternoon"
   }
 }
