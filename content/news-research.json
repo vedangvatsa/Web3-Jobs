@@ -327626,11 +327626,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "f2b470528a5734f60558",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T17:30:27.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the CryptoSlate report. It is an analysis of a Dec. 26 XRPL.to pool ranking snapshot and a hypothetical constant-product model; the only underlying event mentioned is the already-covered Dec. 21-23 Evernode host attacks, and the article reports no new event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:39:31.146Z",
+      "lastReviewedDay": "2026-12-27"
     },
     "6a5a6ed6a0769e296576": {
       "source": "CoinDesk",
@@ -641583,6 +641593,18 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:39:14.096Z"
+        },
+        "f2b470528a5734f60558": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the CryptoSlate report. It is an analysis of a Dec. 26 XRPL.to pool ranking snapshot and a hypothetical constant-product model; the only underlying event mentioned is the already-covered Dec. 21-23 Evernode host attacks, and the article reports no new event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:39:31.146Z"
         }
       },
       "baselineSlugs": [
