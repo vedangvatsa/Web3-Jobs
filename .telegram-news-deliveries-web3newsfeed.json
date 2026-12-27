@@ -3259,5 +3259,36 @@
     "slotKey": "2026-12-26:evening",
     "messageId": 65925,
     "sentAt": "2026-12-26T23:00:59.568Z"
+  },
+  "8268db55-4dc4-4d64-a3fe-4ce4edb3975b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T10:44:18.715Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Cardano Votes on 15 Governance Parameters Ahead of Upgrade",
+        "summary": "Intersect submitted a proposal asking delegates and the Constitutional Committee to approve parameter rules before the Dijkstra upgrade.",
+        "link": "https://hashtagweb3.com/cardvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Cardano Opens Vote on Constitution for 15 Dijkstra-Era Parameters"
+      },
+      {
+        "index": -1,
+        "headline": "Volatility Shares Schedules Reverse Split for Four ETFs",
+        "summary": "On December 29, the firm will consolidate shares of XRPI and three leveraged funds, paying out fractional holdings.",
+        "link": "https://hashtagweb3.com/xrpi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Volatility Shares Sets 1-for-10 Reverse Split for XRP ETF and Three 2x Funds"
+      },
+      {
+        "index": -1,
+        "headline": "Developer Proposes Destroying Ripple's 30.8 Billion Escrowed XRP",
+        "summary": "The unreviewed proposal would allow XRP Ledger validators to vote on permanently destroying Ripple's escrowed tokens.",
+        "link": "https://hashtagweb3.com/escrowburn?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Developer Proposes Burning Ripple's 30.8 Billion Escrowed XRP"
+      }
+    ],
+    "slotKey": "2026-12-27:morning"
   }
 }
