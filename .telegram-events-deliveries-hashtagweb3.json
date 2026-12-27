@@ -4356,5 +4356,37 @@
     "slotKey": "2026-12-27:afternoon",
     "messageId": 156929,
     "sentAt": "2026-12-27T14:19:58.465Z"
+  },
+  "9ef208b0-554f-4037-99b5-4f6f41af2185": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T19:37:05.845Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-cyberx-bahrain",
+        "slug": "cyberx-bahrain-manama",
+        "name": "CyberX Bahrain 2027",
+        "startDate": "2027-11-10T08:00:00.000Z",
+        "keys": [
+          "premier-cyberx-bahrain",
+          "page:cyberx-bahrain-manama:2027-11-10",
+          "event:cyberxbahrain2027:2027-11-10:manama"
+        ]
+      },
+      {
+        "id": "premier-usa-fintech-conference",
+        "slug": "usa-fintech-conference-2027",
+        "name": "USA Fintech Conference 2027",
+        "startDate": "2027-12-02T08:00:00.000Z",
+        "keys": [
+          "premier-usa-fintech-conference",
+          "usa-fintech-conference-milan",
+          "page:usa-fintech-conference-2027:2027-12-02",
+          "event:usafintechconference2027:2027-12-02:virtual"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-27:evening"
   }
 }
