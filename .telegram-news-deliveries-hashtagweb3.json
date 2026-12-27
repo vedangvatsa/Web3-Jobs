@@ -3887,7 +3887,7 @@
     "sentAt": "2026-12-26T23:01:10.269Z"
   },
   "3ab82341-fc8f-4e82-9e22-4a762a0eaf60": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-27T10:43:12.017Z",
     "stories": [
       {
@@ -3915,6 +3915,8 @@
         "originalTitle": "OCC Reviews 12-Month Backstop Rule for Payment Stablecoin Issuers"
       }
     ],
-    "slotKey": "2026-12-27:morning"
+    "slotKey": "2026-12-27:morning",
+    "messageId": 156924,
+    "sentAt": "2026-12-27T10:43:14.926Z"
   }
 }

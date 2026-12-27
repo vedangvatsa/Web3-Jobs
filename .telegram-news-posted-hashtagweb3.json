@@ -351,6 +351,9 @@
   "https://hashtagweb3.com/ecdlogpaper?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/nsapause?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/emudhra?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/nxprotocol?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cardvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/occbackstop?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1052,6 +1055,12 @@
   "NSA asked OpenAI and Anthropic to pause cryptography research, report says",
   "Tech companies block eMudhra certificates over security flaws",
   "Tech giants block eMudhra certificates as CertiK warns crypto apps may stay exposed",
+  "Brale Launches Post-Quantum Protocol for Stablecoin Transfers",
+  "Brale Launches Nx Post-Quantum Protocol for Stablecoin Clearing",
+  "Cardano Votes on 15 Parameters Ahead of Dijkstra Upgrade",
+  "Cardano Opens Vote on Constitution for 15 Dijkstra-Era Parameters",
+  "OCC Reviews 12-Month Expense Rule for Stablecoin Issuers",
+  "OCC Reviews 12-Month Backstop Rule for Payment Stablecoin Issuers",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1403,5 +1412,8 @@
   "fp:agr|censorship|client|drop|dur|execution|focil|hegot|meet|post",
   "fp:against|algorithm|assist|attack|but|claim|cryptography|curv|elliptic|encryption",
   "fp:agency|anthropic|ask|coordinat|cryptography|directly|futur|limit|nsa|openai",
-  "fp:app|application|block|browser|certificat|certik|emudhra|expos|firm|flaw"
+  "fp:app|application|block|browser|certificat|certik|emudhra|expos|firm|flaw",
+  "fp:account|across30|api|bank|blockchain|bral|clear|cryptography|dsa87|fre",
+  "fp:ahead|approv|cap12|cardano|committe|constitution|dijkstra|era|for15|governanc",
+  "fp:act|agency|backstop|evaluat|expens|genius|issuer|month|occ|operational"
 ]
