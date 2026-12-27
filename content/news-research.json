@@ -325746,9 +325746,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "1a682654b56ca92beea3",
-      "status": "deferred",
+      "status": "ready",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-28T11:30:00.000Z",
       "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "articleSlug": "xrplquantum",
@@ -325779,15 +325779,11 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "quality-gate",
-      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/. Draft and original source checks are retained for repair; this article was not published.",
+      "reason": "verified-event",
+      "note": "Read the Dec. 23 xrpl.org roadmap and crypto.news report; drafted a 610-word article on the accelerated Q1 2027 validator vote target using the primary announcement and crypto.news only, omitting the Cryptoslate link that returned HTTP 403. Quality and formatting audits clean for xrplquantum; both cited links return HTTP 200; self-hosted hero image present.",
       "sourceChecks": [
         {
           "url": "https://xrpl.org/blog/2026/accelerating-post-quantum-readiness-on-xrpl",
-          "outcome": "read"
-        },
-        {
-          "url": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
           "outcome": "read"
         },
         {
@@ -325795,16 +325791,15 @@
           "outcome": "read"
         },
         {
-          "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+          "url": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-26T04:59:47.005Z",
-      "lastReviewedDay": "2026-12-26",
+      "reviewedAt": "2026-12-27T02:53:56.590Z",
+      "lastReviewedDay": "2026-12-27",
       "retrySearches": [
         "Repair and revalidate the preserved xrplquantum draft against its original sources: Source link HTTP 403: https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/"
       ],
-      "nextReviewDate": "2026-12-27",
       "qualityIsolation": {
         "previousReview": {
           "status": "ready",
@@ -641868,6 +641863,27 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:44:22.056Z"
+        },
+        "1a682654b56ca92beea3": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the Dec. 23 xrpl.org roadmap and crypto.news report; drafted a 610-word article on the accelerated Q1 2027 validator vote target using the primary announcement and crypto.news only, omitting the Cryptoslate link that returned HTTP 403. Quality and formatting audits clean for xrplquantum; both cited links return HTTP 200; self-hosted hero image present.",
+          "sourceChecks": [
+            {
+              "url": "https://xrpl.org/blog/2026/accelerating-post-quantum-readiness-on-xrpl",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/xrp-ledger-post-quantum-upgrade-2027/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:53:56.590Z",
+          "articleSlug": "xrplquantum"
         }
       },
       "baselineSlugs": [
