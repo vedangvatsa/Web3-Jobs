@@ -327967,11 +327967,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "2ef92aec77ca6581e850",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T23:00:08.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "reason": "out-of-scope",
+      "note": "Read the full article: it is a macro analysis of US productivity, wages and inflation (CryptoSlate Research/Analysis), not a concrete news event and contains no discrete crypto development.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:42:49.465Z",
+      "lastReviewedDay": "2026-12-27"
     },
     "8a96bfc338b918c384d0": {
       "source": "The Block",
@@ -641745,6 +641755,18 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:42:39.861Z"
+        },
+        "2ef92aec77ca6581e850": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the full article: it is a macro analysis of US productivity, wages and inflation (CryptoSlate Research/Analysis), not a concrete news event and contains no discrete crypto development.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:42:49.465Z"
         }
       },
       "baselineSlugs": [
