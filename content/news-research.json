@@ -326108,9 +326108,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "1cef478e93f0c682c760",
-      "status": "deferred",
+      "status": "ready",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-28T12:30:46.000Z",
       "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "articleSlug": "occbackstop",
@@ -326129,28 +326129,27 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "quality-gate",
-      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/; Source link HTTP 403: https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/. Draft and original source checks are retained for repair; this article was not published.",
+      "reason": "verified-event",
+      "note": "Read OCC Bulletin 2026-67 (Dec 22), Cointelegraph report and FinanceFeeds report. Draft covers the OCC review of the 12-month operational backstop, Form PS-02 comments, Jan 18 effective date and Treasury/Fed context without the previously blocked links; passed quality, formatting, typecheck and link audits.",
       "sourceChecks": [
         {
           "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
           "outcome": "read"
         },
         {
-          "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+          "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
           "outcome": "read"
         },
         {
-          "url": "https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
+          "url": "https://financefeeds.com/us-occ-considers-easing-financial-backstop-requirements-for-stablecoin-issuers/",
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-26T04:59:47.005Z",
-      "lastReviewedDay": "2026-12-26",
+      "reviewedAt": "2026-12-27T03:03:12.024Z",
+      "lastReviewedDay": "2026-12-27",
       "retrySearches": [
         "Repair and revalidate the preserved occbackstop draft against its original sources: Source link HTTP 403: https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/; Source link HTTP 403: https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/"
       ],
-      "nextReviewDate": "2026-12-27",
       "qualityIsolation": {
         "previousReview": {
           "status": "ready",
@@ -641888,6 +641887,27 @@
           ],
           "reviewedAt": "2026-12-27T03:00:36.834Z",
           "articleSlug": "xrpi"
+        },
+        "1cef478e93f0c682c760": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read OCC Bulletin 2026-67 (Dec 22), Cointelegraph report and FinanceFeeds report. Draft covers the OCC review of the 12-month operational backstop, Form PS-02 comments, Jan 18 effective date and Treasury/Fed context without the previously blocked links; passed quality, formatting, typecheck and link audits.",
+          "sourceChecks": [
+            {
+              "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
+              "outcome": "read"
+            },
+            {
+              "url": "https://financefeeds.com/us-occ-considers-easing-financial-backstop-requirements-for-stablecoin-issuers/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T03:03:12.024Z",
+          "articleSlug": "occbackstop"
         }
       },
       "baselineSlugs": [
