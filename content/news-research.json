@@ -326181,9 +326181,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "c4c3733815fd5ecb28de",
-      "status": "deferred",
+      "status": "ready",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-28T09:37:58.000Z",
       "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "articleSlug": "cardvote",
@@ -326202,8 +326202,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "quality-gate",
-      "note": "Actual article audits still failed after bounded repair attempts: cardvote.md: under 600 words. Draft and original source checks are retained for repair; this article was not published.",
+      "reason": "verified-event",
+      "note": "Read Dec 23 Cardano community digest, crypto.news report and Intersect weekly update #142. Rebuilt the draft to 654 words covering CAP-12 v11 submission, 15 parameters, 75% DRep and committee thresholds, Dec 20 Mesh vote, EMURGO/Yoroi DRep exits, Dijkstra and Peras timing; passed quality, formatting, typecheck and link audits.",
       "sourceChecks": [
         {
           "url": "https://cardano.org/news/2026-12-23-community-digest/",
@@ -326218,12 +326218,11 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-26T04:59:47.005Z",
-      "lastReviewedDay": "2026-12-26",
+      "reviewedAt": "2026-12-27T03:06:14.177Z",
+      "lastReviewedDay": "2026-12-27",
       "retrySearches": [
         "Repair and revalidate the preserved cardvote draft against its original sources: cardvote.md: under 600 words"
       ],
-      "nextReviewDate": "2026-12-27",
       "qualityIsolation": {
         "previousReview": {
           "status": "ready",
@@ -641912,6 +641911,27 @@
           ],
           "reviewedAt": "2026-12-27T03:04:51.385Z",
           "articleSlug": "nxprotocol"
+        },
+        "c4c3733815fd5ecb28de": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Dec 23 Cardano community digest, crypto.news report and Intersect weekly update #142. Rebuilt the draft to 654 words covering CAP-12 v11 submission, 15 parameters, 75% DRep and committee thresholds, Dec 20 Mesh vote, EMURGO/Yoroi DRep exits, Dijkstra and Peras timing; passed quality, formatting, typecheck and link audits.",
+          "sourceChecks": [
+            {
+              "url": "https://cardano.org/news/2026-12-23-community-digest/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/cardano-constitution-vote-dijkstra-upgrade/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://intersectmbo.org/weekly-update-142-dec-20-2026/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T03:06:14.177Z",
+          "articleSlug": "cardvote"
         }
       },
       "baselineSlugs": [
