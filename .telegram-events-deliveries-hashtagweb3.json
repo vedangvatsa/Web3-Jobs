@@ -4258,5 +4258,52 @@
     "slotKey": "2026-12-26:evening",
     "messageId": 156913,
     "sentAt": "2026-12-26T22:58:07.667Z"
+  },
+  "4d08c5a3-b565-4e5f-9c61-fc6494a2252e": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T10:41:46.925Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "premier-credit-collections-summit-asia",
+        "slug": "credit-collections-summit-asia-2027",
+        "name": "Credit and Collections Summit Asia 2027",
+        "startDate": "2027-07-21T09:00:00.000Z",
+        "keys": [
+          "premier-credit-collections-summit-asia",
+          "credit-collections-summit-asia-amsterdam",
+          "page:credit-collections-summit-asia-2027:2027-07-21",
+          "event:creditandcollectionssummitasia2027:2027-07-21:jakarta"
+        ]
+      },
+      {
+        "id": "premier-webx-2027",
+        "slug": "webxtokyo",
+        "name": "WebX 2027 Tokyo",
+        "startDate": "2027-08-25T09:00:00.000Z",
+        "keys": [
+          "premier-webx-2027",
+          "webx-2027",
+          "page:webxtokyo:2027-08-25",
+          "event:webx2027tokyo:2027-08-25:tokyo"
+        ]
+      },
+      {
+        "id": "premier-bitcoin-asia-2027",
+        "slug": "btcasia",
+        "name": "Bitcoin Asia 2027",
+        "startDate": "2027-08-26T09:00:00.000Z",
+        "keys": [
+          "premier-bitcoin-asia-2027",
+          "bitcoin-asia",
+          "bitcoin-asia-2027",
+          "page:btcasia:2027-08-26",
+          "url:b.tc/conference/asia:2027-08-26",
+          "event:bitcoinasia2027:2027-08-26:hong kong"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-27:morning"
   }
 }
