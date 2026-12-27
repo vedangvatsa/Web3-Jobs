@@ -328138,11 +328138,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "97a1d923ddc7936dd826",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T15:01:03.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "reason": "out-of-scope",
+      "note": "Read the full article: it is a promotional listicle recommending five AI tools for 2027, not a concrete news event.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:43:04.745Z",
+      "lastReviewedDay": "2026-12-27"
     },
     "ac944e3d2f3f44290863": {
       "source": "Cointelegraph",
@@ -641789,6 +641799,18 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:42:55.400Z"
+        },
+        "97a1d923ddc7936dd826": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the full article: it is a promotional listicle recommending five AI tools for 2027, not a concrete news event.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:43:04.745Z"
         }
       },
       "baselineSlugs": [
