@@ -327790,11 +327790,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "2ccb6c775cfe979e8581",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T14:06:51.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the full CryptoSlate piece. It applies CME's existing weekend clearing guidelines (from a May 2026 notice) and published holiday schedules to produce an operational explainer about a recurring prefunding deadline. No new CME rule, filing, ruling or event occurred within the lookback window.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:41:14.285Z",
+      "lastReviewedDay": "2026-12-27"
     },
     "49cad8dc30210782c239": {
       "source": "BeInCrypto",
@@ -641671,6 +641681,18 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:41:01.147Z"
+        },
+        "2ccb6c775cfe979e8581": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the full CryptoSlate piece. It applies CME's existing weekend clearing guidelines (from a May 2026 notice) and published holiday schedules to produce an operational explainer about a recurring prefunding deadline. No new CME rule, filing, ruling or event occurred within the lookback window.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:41:14.285Z"
         }
       },
       "baselineSlugs": [
