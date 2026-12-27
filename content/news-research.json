@@ -326016,9 +326016,9 @@
         "CryptoSlate"
       ],
       "id": "700616ca4445bc2565c6",
-      "status": "deferred",
+      "status": "rejected",
       "firstSeenAt": "2026-12-26T02:57:29.217Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-28T13:31:41.000Z",
       "lastSeenAt": "2026-12-26T02:57:29.217Z",
       "articleSlug": "deposit",
@@ -326041,8 +326041,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "quality-gate",
-      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/. Draft and original source checks are retained for repair; this article was not published.",
+      "reason": "duplicate",
+      "note": "Same Dec. 25 Coinbase deposit-processing exploit already covered in the ready article 'coinbasechristmas'; the earlier 'deposit' draft is superseded and its Cryptoslate link was the blocker.",
       "sourceChecks": [
         {
           "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
@@ -326053,12 +326053,11 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-26T04:59:47.005Z",
-      "lastReviewedDay": "2026-12-26",
+      "reviewedAt": "2026-12-27T02:44:08.542Z",
+      "lastReviewedDay": "2026-12-27",
       "retrySearches": [
         "Repair and revalidate the preserved deposit draft against its original sources: Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
       ],
-      "nextReviewDate": "2026-12-27",
       "qualityIsolation": {
         "previousReview": {
           "status": "ready",
@@ -326081,7 +326080,9 @@
           "Source link HTTP 403: https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
         ],
         "isolatedAt": "2026-12-26T04:59:47.005Z"
-      }
+      },
+      "duplicateOf": "coinbasechristmas",
+      "mergedInto": "521f245a6885fb30c3e2"
     },
     "d0d2ddd3cdadafbf664a": {
       "source": "CoinDesk",
@@ -641833,6 +641834,24 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:43:58.938Z"
+        },
+        "700616ca4445bc2565c6": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same Dec. 25 Coinbase deposit-processing exploit already covered in the ready article 'coinbasechristmas'; the earlier 'deposit' draft is superseded and its Cryptoslate link was the blocker.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:44:08.542Z",
+          "duplicateOf": "coinbasechristmas",
+          "mergedInto": "521f245a6885fb30c3e2"
         }
       },
       "baselineSlugs": [
