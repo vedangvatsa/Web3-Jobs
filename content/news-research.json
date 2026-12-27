@@ -327429,7 +327429,35 @@
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
       "attempts": 0,
       "expiresAt": "2026-12-29T18:12:39.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "articleSlug": "coinbasechristmas",
+      "draftProgress": {
+        "id": "521f245a6885fb30c3e2",
+        "day": "2026-12-27",
+        "articleSlug": "coinbasechristmas",
+        "note": "Read The Block, CryptoSlate and Finance Magnates reports on the Dec. 25 Coinbase deposit-bug exploit; primary X posts are JS-walled. Draft and audits remain.",
+        "sourceChecks": [
+          {
+            "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.financemagnates.com/cryptocurrency/exchange/coinbase-confirms-theft-of-corporate-funds-after-analysts-flag-80-million-in-withdrawals/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://x.com/JLunglhofer/status/2136448524996812950",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-27T02:21:20.917Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "7654f7273484e08257f3": {
       "source": "BeInCrypto",
