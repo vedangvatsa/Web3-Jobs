@@ -2388,6 +2388,27 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-26T05:23:02.178Z"
       }
+    ],
+    "2026-12-27": [
+      {
+        "date": "2026-12-27",
+        "id": "52041748681-1",
+        "sourceCommit": "d78287a747b307ef0e35841184cc6dc93006ed43",
+        "jobsCheckedAt": "2026-12-27T02:18:23.383Z",
+        "newsCompletedAt": "2026-12-27T04:11:48.575Z",
+        "articleSlugs": [
+          "koreaaihack",
+          "xrpi",
+          "nxprotocol",
+          "xrplquantum",
+          "occbackstop",
+          "cardvote"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-27T04:13:11.782Z",
+        "buildId": "daily-20261227-52041748681-1",
+        "rolloutId": "daily-20261227-52041748681-1"
+      }
     ]
   }
 }
