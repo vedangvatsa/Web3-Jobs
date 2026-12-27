@@ -323054,9 +323054,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "9f744919221a41f4765a",
-      "status": "deferred",
+      "status": "ready",
       "firstSeenAt": "2026-12-25T04:53:18.788Z",
-      "attempts": 1,
+      "attempts": 2,
       "expiresAt": "2026-12-27T19:00:37.000Z",
       "lastSeenAt": "2026-12-25T04:53:18.788Z",
       "articleSlug": "xrpi",
@@ -323075,8 +323075,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "quality-gate",
-      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/. Draft and original source checks are retained for repair; this article was not published.",
+      "reason": "verified-event",
+      "note": "Re-verified SEC 497 supplement dated Dec 22 and Volatility Shares release on the 1-for-10 reverse split effective Dec 29 for XRPI, AVAZ, CRDX and SUIL, plus Bitcoin.com report on XRPI's decline, fund size and fractional-share tax treatment. Draft linked only accessible sources and passed quality, formatting, typecheck and link audits.",
       "sourceChecks": [
         {
           "url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026131773/ea0316240-01_497.htm",
@@ -323087,20 +323087,15 @@
           "outcome": "read"
         },
         {
-          "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
-          "outcome": "read"
-        },
-        {
           "url": "https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29",
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-25T06:55:30.773Z",
-      "lastReviewedDay": "2026-12-25",
+      "reviewedAt": "2026-12-27T03:00:36.834Z",
+      "lastReviewedDay": "2026-12-27",
       "retrySearches": [
         "Repair and revalidate the preserved xrpi draft against its original sources: Source link HTTP 403: https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/"
       ],
-      "nextReviewDate": "2026-12-26",
       "qualityIsolation": {
         "previousReview": {
           "status": "ready",
@@ -641872,6 +641867,27 @@
           ],
           "reviewedAt": "2026-12-27T02:53:56.590Z",
           "articleSlug": "xrplquantum"
+        },
+        "9f744919221a41f4765a": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Re-verified SEC 497 supplement dated Dec 22 and Volatility Shares release on the 1-for-10 reverse split effective Dec 29 for XRPI, AVAZ, CRDX and SUIL, plus Bitcoin.com report on XRPI's decline, fund size and fractional-share tax treatment. Draft linked only accessible sources and passed quality, formatting, typecheck and link audits.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026131773/ea0316240-01_497.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.einpresswire.com/article/964161820/volatility-shares-announces-etf-reverse-share-splits",
+              "outcome": "read"
+            },
+            {
+              "url": "https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T03:00:36.834Z",
+          "articleSlug": "xrpi"
         }
       },
       "baselineSlugs": [
