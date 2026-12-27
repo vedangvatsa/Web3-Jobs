@@ -327536,9 +327536,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "1a9af413ebf3758e0c37",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T19:09:56.000Z",
       "lastSeenAt": "2026-12-27T02:19:51.151Z",
       "articleSlug": "koreaaihack",
@@ -327564,7 +327564,21 @@
         "updatedAt": "2026-12-27T02:31:20.317Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified WSJ FaceStealer and Binance executive breach details from The Block and TNW, both read in full; WSJ original returned HTTP 401. Draft passes quality, formatting and source link checks.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:38:59.171Z",
+      "lastReviewedDay": "2026-12-27"
     },
     "8ffd6528fc5067ecff23": {
       "source": "CryptoSlate",
@@ -641530,6 +641544,23 @@
           ],
           "reviewedAt": "2026-12-27T02:30:59.860Z",
           "articleSlug": "coinbasechristmas"
+        },
+        "1a9af413ebf3758e0c37": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified WSJ FaceStealer and Binance executive breach details from The Block and TNW, both read in full; WSJ original returned HTTP 401. Draft passes quality, formatting and source link checks.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:38:59.171Z",
+          "articleSlug": "koreaaihack"
         }
       },
       "baselineSlugs": [
