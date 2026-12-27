@@ -13876,5 +13876,124 @@
     "slotKey": "2026-12-27:afternoon",
     "messageId": 156928,
     "sentAt": "2026-12-27T14:19:36.589Z"
+  },
+  "ec7c8c82-b154-4cbb-be2b-6c47497a4c3e": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T19:37:04.084Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5515376008",
+          "title": "Senior Software Engineer, Platform Hardening",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5515376008?gh_jid=5515376008",
+          "date": "2026-12-22T15:48:41-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Bay Area, CA, United States of America",
+          "department": "10402 Engineering  - Product Platform Engineering",
+          "active": true,
+          "salary": "$217.8k – $326.8k/yr",
+          "dateVerified": true,
+          "slug": "eng1641"
+        },
+        "key": "5515376008",
+        "slug": "eng1641",
+        "url": "https://hashtagweb3.com/eng1641?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Senior Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "2f52db68-b892-47ea-bfdc-e46a4c55a3de",
+          "title": "Web3 Ecosystem Partnerships Lead",
+          "company": "Xsolla",
+          "link": "https://jobs.lever.co/xsolla/2f52db68-b892-47ea-bfdc-e46a4c55a3de",
+          "date": "2026-12-22",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Xsolla [xsolla]",
+          "location": "Remote (Taiwan, China)",
+          "workplaceType": "remote",
+          "department": "Web3 Business Development & Partnerships",
+          "salary": "USD 100,000 - USD 130,000 per year",
+          "active": true,
+          "slug": "wep"
+        },
+        "key": "2f52db68-b892-47ea-bfdc-e46a4c55a3de",
+        "slug": "wep",
+        "url": "https://hashtagweb3.com/wep?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Xsolla",
+        "title": "Web3 Ecosystem Partnerships Lead"
+      },
+      {
+        "snapshot": {
+          "id": "8ffbbd61-048b-4064-a7a2-fc9d59c09f27",
+          "title": "Senior Product Manager - Social Trading",
+          "company": "Trust Wallet",
+          "link": "https://jobs.ashbyhq.com/trust-wallet/8ffbbd61-048b-4064-a7a2-fc9d59c09f27",
+          "date": "2026-12-09T16:29:41.874+00:00",
+          "source": "Ashby: Trust Wallet [trust-wallet]",
+          "location": "Remote - Global",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm539"
+        },
+        "key": "8ffbbd61-048b-4064-a7a2-fc9d59c09f27",
+        "slug": "pm539",
+        "url": "https://hashtagweb3.com/pm539?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Trust Wallet",
+        "title": "Senior Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5080497101",
+          "title": "Internal Controls Lead",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5080497101",
+          "date": "2026-12-17T10:28:33-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Singapore; United Arab Emirates",
+          "department": "Internal Controls",
+          "active": true,
+          "dateVerified": true,
+          "slug": "int119"
+        },
+        "key": "5080497101",
+        "slug": "int119",
+        "url": "https://hashtagweb3.com/int119?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Internal Controls Lead"
+      },
+      {
+        "snapshot": {
+          "id": "22ba52c8-d504-4e58-b1e7-1c32f7053eb3",
+          "title": "Head of VIP",
+          "company": "Phantom",
+          "link": "https://jobs.ashbyhq.com/phantom/22ba52c8-d504-4e58-b1e7-1c32f7053eb3",
+          "date": "2026-12-18T18:10:24.687+00:00",
+          "source": "Ashby: Phantom [Phantom]",
+          "location": "Remote-US",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Operations & Strategy",
+          "active": true,
+          "dateVerified": true,
+          "slug": "vip3"
+        },
+        "key": "22ba52c8-d504-4e58-b1e7-1c32f7053eb3",
+        "slug": "vip3",
+        "url": "https://hashtagweb3.com/vip3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Phantom",
+        "title": "Head of VIP"
+      }
+    ],
+    "message": "- Block is hiring <a href=\"https://hashtagweb3.com/eng1641?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer, Platform Hardening</a>\n- Xsolla is hiring <a href=\"https://hashtagweb3.com/wep?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Web3 Ecosystem Partnerships Lead</a>\n- Trust Wallet is hiring <a href=\"https://hashtagweb3.com/pm539?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/int119?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Internal Controls Lead</a>\n- Phantom is hiring <a href=\"https://hashtagweb3.com/vip3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of VIP</a>",
+    "slotKey": "2026-12-27:evening"
   }
 }
