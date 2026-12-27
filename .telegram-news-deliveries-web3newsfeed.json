@@ -3292,5 +3292,38 @@
     "slotKey": "2026-12-27:morning",
     "messageId": 65926,
     "sentAt": "2026-12-27T10:44:21.924Z"
+  },
+  "21a301a0-6b34-4940-836a-bbe68d8d69ed": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T14:24:51.371Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Sberbank launches bitcoin and ether trading in its banking app",
+        "summary": "Users can trade these assets for rubles, with USDT and external transfers scheduled for early 2027.",
+        "link": "https://hashtagweb3.com/sberapp?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Sberbank opens bitcoin and ether trading inside its banking app"
+      },
+      {
+        "index": 5,
+        "headline": "Ripple obtains United States federal bank charter",
+        "summary": "The company secured a national banking charter and credit rating while expanding its services to major retail platforms.",
+        "event_rationale": "This covers Ripple's transition into a federally regulated bank, a major milestone for institutional crypto integration not previously reported.",
+        "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+        "source": "Decrypt",
+        "originalTitle": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1"
+      },
+      {
+        "index": 22,
+        "headline": "Ondo Finance and Mizuho partner to tokenize Japanese ETFs",
+        "summary": "The collaboration aims to bring exchange-traded funds onto blockchain networks to improve settlement efficiency in Japanese markets.",
+        "event_rationale": "This covers a new institutional tokenization initiative between a DeFi protocol and a major Japanese financial institution.",
+        "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+        "source": "The Block",
+        "originalTitle": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs"
+      }
+    ],
+    "slotKey": "2026-12-27:afternoon"
   }
 }
