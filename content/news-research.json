@@ -328067,11 +328067,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "327c0dea2752294f5fdf",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T18:00:00.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "reason": "out-of-scope",
+      "note": "Read the full magazine piece: it is a 2026 year-in-review and 2027 outlook on US crypto regulation, an analysis roundup rather than a concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:42:55.400Z",
+      "lastReviewedDay": "2026-12-27"
     },
     "c1ca056d4d592461f3e8": {
       "source": "BeInCrypto",
@@ -641767,6 +641777,18 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:42:49.465Z"
+        },
+        "327c0dea2752294f5fdf": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the full magazine piece: it is a 2026 year-in-review and 2027 outlook on US crypto regulation, an analysis roundup rather than a concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:42:55.400Z"
         }
       },
       "baselineSlugs": [
