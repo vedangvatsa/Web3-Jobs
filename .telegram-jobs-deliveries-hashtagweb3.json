@@ -13878,7 +13878,7 @@
     "sentAt": "2026-12-27T14:19:36.589Z"
   },
   "ec7c8c82-b154-4cbb-be2b-6c47497a4c3e": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-27T19:37:04.084Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -13994,6 +13994,8 @@
       }
     ],
     "message": "- Block is hiring <a href=\"https://hashtagweb3.com/eng1641?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer, Platform Hardening</a>\n- Xsolla is hiring <a href=\"https://hashtagweb3.com/wep?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Web3 Ecosystem Partnerships Lead</a>\n- Trust Wallet is hiring <a href=\"https://hashtagweb3.com/pm539?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Product Manager</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/int119?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Internal Controls Lead</a>\n- Phantom is hiring <a href=\"https://hashtagweb3.com/vip3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of VIP</a>",
-    "slotKey": "2026-12-27:evening"
+    "slotKey": "2026-12-27:evening",
+    "messageId": 156933,
+    "sentAt": "2026-12-27T19:37:06.852Z"
   }
 }
