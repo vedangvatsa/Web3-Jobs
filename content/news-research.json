@@ -327697,11 +327697,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "ec88e0eda74a67cd4bcd",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T17:01:03.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the Decrypt piece. It is a year-end retrospective on Ripple's 2026 bank charter, RLUSD adoption and XRP's 79% drawdown, revisiting previously reported events and price performance without a new concrete development.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:39:46.226Z",
+      "lastReviewedDay": "2026-12-27"
     },
     "c1b17a52c1f810a9279d": {
       "source": "CryptoSlate",
@@ -641605,6 +641615,18 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:39:31.146Z"
+        },
+        "ec88e0eda74a67cd4bcd": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the Decrypt piece. It is a year-end retrospective on Ripple's 2026 bank charter, RLUSD adoption and XRP's 79% drawdown, revisiting previously reported events and price performance without a new concrete development.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:39:46.226Z"
         }
       },
       "baselineSlugs": [
