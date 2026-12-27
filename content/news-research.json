@@ -326189,24 +326189,16 @@
       "articleSlug": "cardvote",
       "draftProgress": {
         "id": "c4c3733815fd5ecb28de",
-        "day": "2026-12-26",
+        "day": "2026-12-27",
         "articleSlug": "cardvote",
-        "note": "Re-read Cardano digest, crypto.news and Intersect weekly update; drafting CAP-12 article.",
+        "note": "Re-reading Cardano community digest, crypto.news report and Intersect weekly update to rebuild a 600+ word draft.",
         "sourceChecks": [
           {
             "url": "https://cardano.org/news/2026-12-23-community-digest/",
             "outcome": "read"
-          },
-          {
-            "url": "https://crypto.news/cardano-constitution-vote-dijkstra-upgrade/",
-            "outcome": "read"
-          },
-          {
-            "url": "https://intersectmbo.org/weekly-update-142-dec-20-2026/",
-            "outcome": "read"
           }
         ],
-        "updatedAt": "2026-12-26T03:23:53.187Z",
+        "updatedAt": "2026-12-27T03:05:01.858Z",
         "approved": false,
         "mustReview": true
       },
