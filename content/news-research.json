@@ -327896,11 +327896,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "d7861f757c1981a217e9",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T10:45:38.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "reason": "out-of-scope",
+      "note": "Read the full article: it is CryptoSlate's own analysis of estimated overnight ETF trading volumes from Alpaca SIP bars, not a concrete news event. All follow-on posts on other sites repeat the same CryptoSlate estimates.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:42:39.861Z",
+      "lastReviewedDay": "2026-12-27"
     },
     "d192cd844f1afb12e6b4": {
       "source": "BeInCrypto",
@@ -641723,6 +641733,18 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:41:43.860Z"
+        },
+        "d7861f757c1981a217e9": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the full article: it is CryptoSlate's own analysis of estimated overnight ETF trading volumes from Alpaca SIP bars, not a concrete news event. All follow-on posts on other sites repeat the same CryptoSlate estimates.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:42:39.861Z"
         }
       },
       "baselineSlugs": [
