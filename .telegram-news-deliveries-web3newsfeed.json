@@ -3327,5 +3327,28 @@
     "slotKey": "2026-12-27:afternoon",
     "messageId": 65927,
     "sentAt": "2026-12-27T14:24:54.280Z"
+  },
+  "8eec8aec-eb1a-4819-beb6-b19706ebab9b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T19:40:00.498Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Binance Replaces $6.34 Billion in Stolen Customer Funds",
+        "summary": "The exchange used company capital to reimburse users after the October 29 security breach.",
+        "link": "https://hashtagweb3.com/binancefull?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance Says It Has Finished Covering the $6.34 Billion Hack"
+      },
+      {
+        "index": -1,
+        "headline": "Chainalysis Links $6.4 Billion Binance Theft to North Korea",
+        "summary": "Investigators identified the TraderTraitor group as responsible for the unauthorized withdrawal of funds from Binance hot wallets.",
+        "link": "https://hashtagweb3.com/tradertraitor?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Chainalysis Ties $6.4 Billion Binance Hack to North Korea"
+      }
+    ],
+    "slotKey": "2026-12-27:evening"
   }
 }
