@@ -24646,7 +24646,7 @@
     "sentAt": "2026-12-26T22:57:41.900Z"
   },
   "62a143a0-5a26-4dac-acdb-0657cd4b2104": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-27T10:41:43.593Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -24757,6 +24757,8 @@
       }
     ],
     "message": "- Alpaca is hiring <a href=\"https://hashtagweb3.com/eng906?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/eng1340?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer Web, Crypto Transfers</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/drs2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Disputes Resolution Specialist</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/cmp473?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">MLRO</a>\n- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/sls842?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Manager, Client Business</a>",
-    "slotKey": "2026-12-27:morning"
+    "slotKey": "2026-12-27:morning",
+    "messageId": 16787,
+    "sentAt": "2026-12-27T10:41:46.000Z"
   }
 }
