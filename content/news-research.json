@@ -327861,11 +327861,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "af09da527c3736d3dd84",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-27T02:19:51.151Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-29T12:30:00.000Z",
-      "lastSeenAt": "2026-12-27T02:19:51.151Z"
+      "lastSeenAt": "2026-12-27T02:19:51.151Z",
+      "reason": "stale",
+      "note": "Read the arXiv preprint (2611.04000v1) submitted Nov 2, 2026. The CoinDesk report (HTTP 429 on direct fetch) and syndicated copies are December coverage of that November benchmark-critique paper, not a fresh concrete event within the lookback window.",
+      "sourceChecks": [
+        {
+          "url": "https://arxiv.org/abs/2611.04000",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-27T02:41:43.860Z",
+      "lastReviewedDay": "2026-12-27"
     },
     "d7861f757c1981a217e9": {
       "source": "CryptoSlate",
@@ -641693,6 +641707,22 @@
             }
           ],
           "reviewedAt": "2026-12-27T02:41:14.285Z"
+        },
+        "af09da527c3736d3dd84": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Read the arXiv preprint (2611.04000v1) submitted Nov 2, 2026. The CoinDesk report (HTTP 429 on direct fetch) and syndicated copies are December coverage of that November benchmark-critique paper, not a fresh concrete event within the lookback window.",
+          "sourceChecks": [
+            {
+              "url": "https://arxiv.org/abs/2611.04000",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-27T02:41:43.860Z"
         }
       },
       "baselineSlugs": [
