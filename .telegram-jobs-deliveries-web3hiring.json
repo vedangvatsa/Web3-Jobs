@@ -24999,7 +24999,7 @@
     "sentAt": "2026-12-27T14:19:26.228Z"
   },
   "8fad5878-0fa4-4419-9411-432efa8c967e": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-27T14:19:27.870Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -25115,6 +25115,8 @@
       }
     ],
     "message": "- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/cmp343?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Legal Counsel</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/sec357?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Security Engineer, Incident Response</a>\n- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/mgr614?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Deployment Manager, Compute</a>\n- HIFI is hiring <a href=\"https://hashtagweb3.com/aso586?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Success Associate</a>\n- Strategy is hiring <a href=\"https://hashtagweb3.com/dcs3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Customer Success</a>",
-    "slotKey": "2026-12-27:afternoon"
+    "slotKey": "2026-12-27:afternoon",
+    "messageId": 295,
+    "sentAt": "2026-12-27T14:19:29.961Z"
   }
 }
