@@ -5,12 +5,6 @@
   "flagged": 0,
   "rows": [
     {
-      "slug": "planx",
-      "name": "PlanX Conference 2026",
-      "words": 150,
-      "flags": []
-    },
-    {
       "slug": "bpc",
       "name": "BlockCon Punta Cana 2026",
       "words": 151,
@@ -23,111 +17,15 @@
       "flags": []
     },
     {
-      "slug": "pfgc",
-      "name": "PlanX 2026 - The Founder Growth Conference",
-      "words": 262,
-      "flags": []
-    },
-    {
-      "slug": "wtc",
-      "name": "World Token Congress 2026",
-      "words": 174,
-      "flags": []
-    },
-    {
-      "slug": "atfxdrinks",
-      "name": "Integral x ATFX Connect | Crypto Conversations: Networking Drinks",
-      "words": 392,
-      "flags": []
-    },
-    {
       "slug": "kol",
       "name": "KOL Table by Lendary",
       "words": 126,
       "flags": []
     },
     {
-      "slug": "hsgfintech",
-      "name": "HSG Fintech Summit 2026",
-      "words": 278,
-      "flags": []
-    },
-    {
-      "slug": "bnb",
-      "name": "Whitepaper Reading Club: Native Privacy on BNB Chain",
-      "words": 473,
-      "flags": []
-    },
-    {
-      "slug": "ottersec",
-      "name": "OtterSec in Seoul 🇰🇷",
-      "words": 624,
-      "flags": []
-    },
-    {
-      "slug": "spindine",
-      "name": "Spin & Dine",
-      "words": 130,
-      "flags": []
-    },
-    {
-      "slug": "moonvoyage",
-      "name": "Moon Voyage",
-      "words": 127,
-      "flags": []
-    },
-    {
-      "slug": "arp",
-      "name": "Institutional Digital Capital: an evening with ARP Digital & Cypher Capital",
-      "words": 129,
-      "flags": []
-    },
-    {
-      "slug": "team1conn",
-      "name": "Team1 Connect",
-      "words": 311,
-      "flags": []
-    },
-    {
       "slug": "getdownreal",
       "name": "Get Down For Real",
       "words": 272,
-      "flags": []
-    },
-    {
-      "slug": "arcstudio",
-      "name": "Arc Studio Live: From Idea to Onchain App in One Evening",
-      "words": 139,
-      "flags": []
-    },
-    {
-      "slug": "tangembuild",
-      "name": "Build on Tangem: MCP Workshop & Build Night",
-      "words": 364,
-      "flags": []
-    },
-    {
-      "slug": "merovsummit",
-      "name": "Merov Summit - Édition Paris",
-      "words": 149,
-      "flags": []
-    },
-    {
-      "slug": "offledger",
-      "name": "Off the Ledger: An Evening of Finance & Connections",
-      "words": 109,
-      "flags": []
-    },
-    {
-      "slug": "okxparis",
-      "name": "OKX in Paris",
-      "words": 181,
-      "flags": []
-    },
-    {
-      "slug": "team1brasil",
-      "name": "Team1 Brasil & Vault Capital: Office Hours",
-      "words": 255,
       "flags": []
     },
     {

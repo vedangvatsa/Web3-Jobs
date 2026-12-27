@@ -260,39 +260,6 @@
     }
   },
   {
-    "id": "premier-planx",
-    "slug": "planx",
-    "name": "PlanX Conference 2026",
-    "description": "PlanX takes place at Grand Hyatt Dubai on November 25 and 26, 2026, for founders, operators, business owners and investors. The program covers customer growth, AI and operational systems, fundraising relationships and emerging business models. Announced sessions include founder stories, a discussion of scaling beyond product-market fit and practical approaches to delegation. Growth Access covers both conference days, workshops, the exhibition and the event app. Executive passes add benefits such as lunch, recordings and VIP spaces; investor access is by application and subject to approval. Prices exclude VAT. Check the organizer's current pass comparison for inclusions and workshop conditions\n\nEvent details\n\nDate: Nov 25 - 26, 2026, 00:00\nVenue: Grand Hyatt Dubai Conference & Exhibition Centre\nEvent page: \n\nThis listing reflects the organizer's published information for PlanX Conference 2026 on Nov 25 - 26, 2026 in Dubai, United Arab Emirates. Register and confirm ticket inclusions on the official event page.",
-    "startDate": "2026-11-25T07:00:00+00:00",
-    "endDate": "2026-11-26T20:00:00+00:00",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "location": "Grand Hyatt Dubai Conference &amp; Exhibition Centre, Riyadh Street, Sheikh Rashid Road, Dubai Healthcare City, Dubai, AE, United Arab Emirates",
-    "url": "https://planxconf.com",
-    "website": "https://planxconf.com",
-    "coverImage": "/events/buildathon.webp",
-    "twitter": null,
-    "source": "curated-premier",
-    "venueName": "Grand Hyatt Dubai Conference &amp; Exhibition Centre",
-    "streetAddress": "Riyadh Street, Sheikh Rashid Road, Dubai Healthcare City",
-    "addressLocality": "Dubai",
-    "addressRegion": "AE",
-    "addressCountry": "United Arab Emirates",
-    "descriptionSource": {
-      "url": "https://planxconf.com/",
-      "fetchedAt": "2026-11-23T13:11:00.625Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "PlanX Conference 2026",
-      "sha256": "ae6cc295f2817702ed4874f9e21ff5eed3b6ba1742ac79674d7a44c054ca8fed"
-    },
-    "sourceVerification": {
-      "url": "https://www.planxconf.com",
-      "fetchedAt": "2026-09-22T08:21:52.138Z",
-      "method": "reviewed-primary-sources"
-    }
-  },
-  {
     "id": "premier-africapredict",
     "slug": "africa2",
     "name": "Africa Prediction Markets Summit 2026",
@@ -428,39 +395,6 @@
     "source": "curated-premier",
     "slug": "solana3",
     "coverImage": "/events/side-denver-solana-coworking-hub-2bd34efe.webp"
-  },
-  {
-    "twitter": null,
-    "source": "curated-premier",
-    "coverImage": "/events/premier-world-token-congress-2026-7d8074c1.webp",
-    "id": "premier-world-token-congress-2026",
-    "slug": "world-token-congress",
-    "name": "World Token Congress 2026",
-    "description": "The global tokenization and blockchain congress, taking place 25-26 November 2026 in Barcelona - the premier global gathering for blockchain innovators, investors, and thought leaders shaping the future of digital assets and tokenization. (Rendered in English from the organizer's official Spanish copy.\n\nProgram\n\nSessions run across both days, November 25 (from 9:00) to November 26, with the agenda published on the organizer's program page. The congress is organized by the World Token Congress team (contact through worldtokencongress.com) and publishes in both Spanish and English.\n\nDay one opens November 25 at 9:00, with programming continuing through November 26.\n\nOrganizer contact runs through worldtokencongress.com.",
-    "startDate": "2026-11-25T09:00:00+01:00",
-    "endDate": "2026-11-26T18:00:00+01:00",
-    "city": "Barcelona",
-    "country": "ES",
-    "location": "Barcelona, Cataluña, ES",
-    "url": "https://worldtokencongress.com/",
-    "website": "https://worldtokencongress.com/",
-    "registrationUrl": "https://worldtokencongress.com/",
-    "venueName": "Barcelona",
-    "addressLocality": "Barcelona",
-    "addressRegion": "Cataluña",
-    "addressCountry": "ES",
-    "descriptionSource": {
-      "url": "https://worldtokencongress.com/",
-      "fetchedAt": "2026-09-22T12:14:29.000Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "World Token Congress 2026",
-      "sha256": "ead80f2a6ab2d36daa9da436eaf3af526f9f7864c0b38560c517dcf96f8d7264"
-    },
-    "sourceVerification": {
-      "url": "https://worldtokencongress.com/",
-      "fetchedAt": "2026-09-22T08:21:52.141Z",
-      "method": "reviewed-primary-sources"
-    }
   },
   {
     "twitter": null,
@@ -904,34 +838,6 @@
     }
   },
   {
-    "id": "curated-moon-voyage-bangkok-2026",
-    "slug": "moonvoyage",
-    "name": "Moon Voyage",
-    "description": "## About the event\nMoon Voyage is an exclusive private yacht cruise along the Chao Phraya River in Bangkok during Binance Blockchain Week 2026. Hosted by Phill Club Collective in partnership with DTC Group, Pandora, and Papineu, the gathering unites thirty select Web3 founders, crypto investors, and key opinion leaders for an evening of luxury networking on the water.\n\n## Agenda & Experience\n- 18:30 - 19:00: Boarding, welcome drinks, and initial introductions\n- 19:00 - 21:00: Chao Phraya River dinner cruise with curated cuisine and executive discussions\n- 21:00 - 22:00: Networking reception and cocktails on deck\n\n## Access & Participation\nAttendance is strictly by invitation only, limited to 30 executive participants. Inquiries and partner participation are coordinated directly through the Phill Club Collective curation team.",
-    "startDate": "2026-11-26T11:30:00.000Z",
-    "endDate": "2026-11-26T15:00:00.000Z",
-    "city": "Bangkok",
-    "country": "Thailand",
-    "location": "Chao Phraya River, Bangkok, Thailand",
-    "venueName": "Chao Phraya River Yacht Cruise",
-    "url": "https://docsend.com/view/qvk97ef8pcmk8esc",
-    "website": "https://docsend.com/view/qvk97ef8pcmk8esc",
-    "coverImage": "/events/curated-moon-voyage-bangkok-2026-4e51cd4a.webp",
-    "source": "curated",
-    "timezone": "Asia/Bangkok",
-    "price": "Invite Only",
-    "approvalRequired": true,
-    "visibility": "public",
-    "attendanceMode": "offline",
-    "descriptionSource": {
-      "url": "https://docsend.com/view/qvk97ef8pcmk8esc",
-      "fetchedAt": "2026-11-15T10:00:00.000Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "Moon Voyage — Phill Club Collective",
-      "sha256": "291898707de0328ba48b421a3f906373ab02548819d42711d464a1594df899c6"
-    }
-  },
-  {
     "id": "curated-the-future-is-tokenized-private-lunch",
     "slug": "the-future-is-tokenized-private-lunch",
     "name": "The Future Is Tokenized — Private Lunch",
@@ -1072,63 +978,6 @@
       "method": "reviewed-primary-sources",
       "pageTitle": "Web3 FOMO Fest Bangkok — DTC Group",
       "sha256": "db76ea63ed21072a069512b9e8ae01d7f0f62f3d88de3ce1c85ff3eb69a18bc1"
-    }
-  },
-  {
-    "id": "luma-6nkwpp8h",
-    "slug": "kol-table-by-lendary-bangkok",
-    "name": "KOL Table by Lendary",
-    "description": "## About the event\nKOL Table by Lendary brings together media representatives, Web3 KOLs, content creators, and industry voices for an engaging evening of networking and candid conversations during Binance Blockchain Week in Bangkok. Attendees get an inside look at what Lendary is building, explore upcoming roadmap milestones, and participate in lively discussions about market dynamics and the evolution of Web3 narratives.\n\n## Agenda\n- 15:00 - 15:30: Welcome & Registration\n- 15:30 - 16:15: Inside Lendary: Product Vision & Ecosystem Update\n- 16:15 - 17:00: Fireside Chat: Content, Narratives, and Crypto Community Growth\n- 17:00 - 19:00: Canapés, Refreshments, and Curated Networking\n\n## Venue & Registration\nHosted at BrewDog Bangkok. Admission is complimentary for approved content creators, press members, and industry partners upon RSVP approval.",
-    "startDate": "2026-11-26T08:00:00.000Z",
-    "endDate": "2026-11-26T12:00:00.000Z",
-    "city": "Bangkok",
-    "country": "Thailand",
-    "location": "BrewDog Bangkok, Bangkok, Thailand",
-    "venueName": "BrewDog Bangkok",
-    "url": "https://luma.com/6nkwpp8h",
-    "website": "https://luma.com/6nkwpp8h",
-    "coverImage": null,
-    "source": "curated",
-    "timezone": "Asia/Bangkok",
-    "price": "Free",
-    "approvalRequired": true,
-    "visibility": "public",
-    "attendanceMode": "offline",
-    "descriptionSource": {
-      "url": "https://luma.com/6nkwpp8h",
-      "fetchedAt": "2026-11-15T10:00:00.000Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "KOL Table by Lendary · Luma",
-      "sha256": "1ec60720a182e44f7d3adf87d8634b311cc1a47417ed0038693b73f570c56933"
-    }
-  },
-  {
-    "id": "curated-spin-and-dine-bangkok-2026",
-    "slug": "spindine",
-    "name": "Spin & Dine",
-    "description": "## About the event\nSpin & Dine is a distinctive fitness and dining experience organized by team1 Thailand and hardware wallet leader Tangem during Binance Blockchain Week. Designed for 35 active builders, founders, and community contributors, the event pairs a high-energy indoor cycling workout with a relaxed four-course dinner.\n\n## Schedule & Format\n- 17:00: Participant check-in, locker room access, and cycling shoe fitting\n- 17:30 - 18:30: High-energy rhythm spin class led by top instructors\n- 18:30 - 19:00: Cool-down, showers, and transition\n- 19:00 - 21:30: Four-course seated communal dinner with Tangem and team1 Thailand\n\n## Location\nHosted at Native Cycle @ The Fig Lobby, 55 Rim Tang Rodfai Sai Pak Nam Road, Khlong Toei, Bangkok 10110. Space is strictly capped at 35 riders to guarantee bike availability.",
-    "startDate": "2026-11-26T10:00:00.000Z",
-    "endDate": "2026-11-26T14:30:00.000Z",
-    "city": "Bangkok",
-    "country": "Thailand",
-    "location": "Native Cycle @ The Fig Lobby, 55 Rim Tang Rodfai Sai Pak Nam Road, Khlong Toei, Bangkok 10110",
-    "venueName": "Native Cycle @ The Fig Lobby",
-    "streetAddress": "55 Rim Tang Rodfai Sai Pak Nam Road, Khlong Toei",
-    "url": "https://www.shamwise.com/bbw",
-    "website": "https://www.shamwise.com/bbw",
-    "coverImage": "/events/curated-spin-and-dine-bangkok-2026-e9807bda.webp",
-    "source": "curated",
-    "timezone": "Asia/Bangkok",
-    "price": "Free",
-    "approvalRequired": true,
-    "visibility": "public",
-    "attendanceMode": "offline",
-    "descriptionSource": {
-      "url": "https://www.shamwise.com/bbw",
-      "fetchedAt": "2026-11-15T10:00:00.000Z",
-      "method": "reviewed-primary-sources",
-      "pageTitle": "team1 Thailand at Binance Blockchain Week — Spin & Dine",
-      "sha256": "601b69a108a1a75a83d9593b2d85588ef4712eb90a7d065bc78e49a8c8243d74"
     }
   },
   {

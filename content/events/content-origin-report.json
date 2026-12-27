@@ -21,35 +21,6 @@
       ]
     },
     {
-      "id": "premier-planx",
-      "slug": "planx",
-      "name": "PlanX Conference 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://www.planxconf.com",
-        "fetchedAt": "2026-09-22T08:21:52.138Z"
-      },
-      "sections": [
-        "About the event",
-        "Program",
-        "Who attends"
-      ]
-    },
-    {
-      "id": "premier-world-token-congress-2026",
-      "slug": "world-token-congress",
-      "name": "World Token Congress 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://worldtokencongress.com/",
-        "fetchedAt": "2026-09-22T08:21:52.141Z"
-      },
-      "sections": [
-        "About the event",
-        "Program"
-      ]
-    },
-    {
       "id": "premier-africapredict",
       "slug": "africa2",
       "name": "Africa Prediction Markets Summit 2026",

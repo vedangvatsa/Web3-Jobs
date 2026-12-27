@@ -79,16 +79,6 @@
       "blockcon-punta-cana"
     ]
   },
-  "premier-planx": {
-    "slug": "planx",
-    "aliases": []
-  },
-  "premier-world-token-congress-2026": {
-    "slug": "wtc",
-    "aliases": [
-      "world-token-congress"
-    ]
-  },
   "premier-africapredict": {
     "slug": "africa2",
     "aliases": [
@@ -738,43 +728,6 @@
     "slug": "crypto-dri",
     "aliases": []
   },
-  "luma-crypto-itknVWsBr0gsyS9": {
-    "slug": "hsgfintech",
-    "aliases": [
-      "hsg-fintec"
-    ]
-  },
-  "luma-crypto-YsAjkQibqxI7Bcu": {
-    "slug": "arp",
-    "aliases": [
-      "institutiodem",
-      "institutional-digital-capital-evening-arp-digital-cypher-capital"
-    ]
-  },
-  "luma-crypto-DMlmLknoli5pFXo": {
-    "slug": "arcstudio",
-    "aliases": [
-      "arc-studio"
-    ]
-  },
-  "luma-crypto-NVy8WyomAa91IaF": {
-    "slug": "tangembuild",
-    "aliases": [
-      "build-tang"
-    ]
-  },
-  "luma-crypto-tQAdHliaFReBgqx": {
-    "slug": "offledger",
-    "aliases": [
-      "off-ledger"
-    ]
-  },
-  "luma-crypto-WmgpBVi24UC9HHW": {
-    "slug": "okxparis",
-    "aliases": [
-      "okx-paris"
-    ]
-  },
   "luma-crypto-iedVETJ209wSIuD": {
     "slug": "ultraconn",
     "aliases": [
@@ -1014,26 +967,6 @@
     "slug": "sff-founder",
     "aliases": []
   },
-  "luma-6nkwpp8h": {
-    "slug": "kol",
-    "aliases": [
-      "kol-table-by-lendary-bangkok"
-    ]
-  },
-  "curated-spin-and-dine-bangkok-2026": {
-    "slug": "spindine",
-    "aliases": [
-      "spin-and-dine-bangkok-2026",
-      "spin-dine"
-    ]
-  },
-  "curated-moon-voyage-bangkok-2026": {
-    "slug": "moonvoyage",
-    "aliases": [
-      "moon-voyage",
-      "moon-voyage-bangkok-2026"
-    ]
-  },
   "curated-the-future-is-tokenized-private-lunch": {
     "slug": "ftpl",
     "aliases": [
@@ -1193,42 +1126,6 @@
     "aliases": [
       "web3-fomo-fest-after-party",
       "web3-fomo-fest-after-party-bangkok"
-    ]
-  },
-  "luma-crypto-gyyGBm4prZOaKYH": {
-    "slug": "atfxdrinks",
-    "aliases": [
-      "integral-x"
-    ]
-  },
-  "luma-crypto-UBy8TpgwCahoaN7": {
-    "slug": "bnb",
-    "aliases": [
-      "whitepaper-bangkok"
-    ]
-  },
-  "luma-crypto-zF2vSgJO5SC2sdl": {
-    "slug": "ottersec",
-    "aliases": [
-      "ottersec-s"
-    ]
-  },
-  "luma-crypto-OecGG8Mn3DCdX27": {
-    "slug": "team1conn",
-    "aliases": [
-      "team1-conn"
-    ]
-  },
-  "luma-crypto-LgIA6PEOtIcCFZz": {
-    "slug": "merovsummit",
-    "aliases": [
-      "merov-summ"
-    ]
-  },
-  "luma-crypto-FncGLKmjPuSRYiN": {
-    "slug": "team1brasil",
-    "aliases": [
-      "team1-bras"
     ]
   },
   "luma-crypto-hWNMVlRdatbTJjJ": {
@@ -1814,12 +1711,6 @@
     "slug": "padel",
     "aliases": [
       "padel-social-adfw"
-    ]
-  },
-  "luma-crypto-JwKsEEmRhiBD6lT": {
-    "slug": "pfgc",
-    "aliases": [
-      "planx-founder-growth"
     ]
   },
   "luma-crypto-vnBJJsLTmLgGNAF": {

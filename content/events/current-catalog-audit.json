@@ -30,47 +30,6 @@
       }
     },
     {
-      "id": "premier-planx",
-      "oldSlug": "planx",
-      "slug": "planx",
-      "candidate": false,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 933,
-      "characters": 704,
-      "factChanges": {
-        "startDate": "2026-11-25",
-        "endDate": "2026-11-26",
-        "sourceReview": {
-          "url": "https://planxconf.com/",
-          "checkedAt": "2026-10-12T11:25:29.648Z",
-          "reason": "Primary page body checked against catalog-fact-revisions.json."
-        }
-      },
-      "source": {
-        "url": "https://planxconf.com/",
-        "fetchedAt": "2026-10-12T11:25:29.648Z",
-        "status": 200,
-        "sha256": "b2e5befee19a73a631bfe4c8ced4bcb85a8017779fd640e4106c1b2dc54e56a0"
-      }
-    },
-    {
-      "id": "premier-world-token-congress-2026",
-      "oldSlug": "world-token-congress",
-      "slug": "world-token-congress",
-      "candidate": false,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 731,
-      "characters": 623,
-      "source": {
-        "url": "https://worldtokencongress.com/",
-        "fetchedAt": "2026-10-12T12:02:34.018Z",
-        "status": 200,
-        "sha256": "793c8929589f93bf2ef8f9121adb3f143a943ee9ee161f843b851f2500886005"
-      }
-    },
-    {
       "id": "premier-africapredict",
       "oldSlug": "africa2",
       "slug": "africa-prediction-markets-summit",

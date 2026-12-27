@@ -1,28 +1,4 @@
 {
-  "premier-world-token-congress-2026": {
-    "expectedStartDate": "2026-11-25T09:00:00+01:00",
-    "checkedAt": "2026-10-19T19:55:29.262Z",
-    "patch": {
-      "venueName": "Foment del Treball",
-      "streetAddress": "Via Laietana 32",
-      "addressLocality": "Barcelona",
-      "addressRegion": "Cataluña",
-      "postalCode": "08003",
-      "addressCountry": "ES",
-      "location": "Foment del Treball, Via Laietana 32, 08003 Barcelona, Spain",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T19:55:29.262Z",
-        "urls": [
-          "https://worldtokencongress.com/"
-        ],
-        "venueName": "Foment del Treball",
-        "streetAddress": "Via Laietana 32",
-        "addressLocality": "Barcelona",
-        "addressCountry": "ES",
-        "location": "Foment del Treball, Via Laietana 32, 08003 Barcelona, Spain"
-      }
-    }
-  },
   "premier-signal-week-2027": {
     "expectedStartDate": "2027-07-06T09:00:00+02:00",
     "checkedAt": "2026-10-19T19:54:07.512Z",
@@ -45,29 +21,6 @@
         "addressLocality": "Paris",
         "addressCountry": "France",
         "location": "Palais des Congrès de Paris, 2 Place de la Porte Maillot, 75017 Paris"
-      }
-    }
-  },
-  "premier-planx": {
-    "expectedStartDate": "2026-11-25",
-    "checkedAt": "2026-10-19T20:06:13.002Z",
-    "patch": {
-      "venueName": "Grand Hyatt Dubai Conference & Exhibition Centre",
-      "streetAddress": "Riyadh Street, Sheikh Rashid Road",
-      "addressLocality": "Dubai",
-      "addressCountry": "AE",
-      "location": "Grand Hyatt Dubai Conference & Exhibition Centre, Riyadh Street, Sheikh Rashid Road, Dubai, United Arab Emirates",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T20:06:13.002Z",
-        "urls": [
-          "https://planxconf.com/",
-          "https://www.hyatt.com/grand-hyatt/en-US/dxbgh-grand-hyatt-dubai/parking-and-transportation"
-        ],
-        "venueName": "Grand Hyatt Dubai Conference & Exhibition Centre",
-        "streetAddress": "Riyadh Street, Sheikh Rashid Road",
-        "addressLocality": "Dubai",
-        "addressCountry": "AE",
-        "location": "Grand Hyatt Dubai Conference & Exhibition Centre, Riyadh Street, Sheikh Rashid Road, Dubai, United Arab Emirates"
       }
     }
   },

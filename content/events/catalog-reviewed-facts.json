@@ -364,15 +364,6 @@
       "method": "luma-page"
     }
   },
-  "premier-planx": {
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-26",
-    "sourceReview": {
-      "url": "https://planxconf.com/",
-      "checkedAt": "2026-10-12T11:25:29.648Z",
-      "reason": "Primary page body checked against catalog-fact-revisions.json."
-    }
-  },
   "premier-africapredict": {
     "name": "Africa Prediction Markets Summit 2027",
     "city": "Cape Town",

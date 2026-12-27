@@ -150,36 +150,6 @@
     }
   },
   {
-    "id": "luma-batch-evtzJSbBU29gOHYb",
-    "slug": "5xp9r8xd",
-    "name": "Kundenschutz und Kryptowährungen",
-    "description": "Die Funktion von Kryptowährungen hat sich in den letzten Jahren gewandelt. Ursprünglich als Zahlungsmittel konzipiert, werden sie heute vorwiegend zu Anlagezwecken eingesetzt. Investitionen in Kryptowährungen sind mit vielfältigen Risiken verbunden: Neben der hohen Volatilität können Sicherheitsvorfälle oder Konkurse von Dienstleistern sowie Formen des Marktmissbrauchs zu erheblichen Verlusten führen. Angesichts dieser Risiken stellt sich die Frage, wie bei Dienstleistungen mit Kryptowährungen ein angemessener Schutz von Investoren, insbesondere von Retail-Anlegern, gewährleistet werden kann.\n\nDie beiden Referenten zeigen anhand ausgewählter Aspekte auf, wie der Kundenschutz nach geltendem Recht ausgestaltet ist und welche Weiterentwicklungen im Rahmen der geplanten Änderung des Finanzinstitutsgesetzes vorgesehen sind.\n\n12.15 Einführung Ass.-Prof. Dr. Claude Humbel, ZIBR\n\n12.20 Kundenschutz de lege lata Dr. Stefan Härtner, Finma\n\n12.35 Kundenschutz de lege ferenda Dr. Fabrice Eckert, Homburger AG\n\n12.50 Diskussion / Q&A Moderation: Ass.-Prof. Dr. Claude Humbel, ZIBR",
-    "startDate": "2026-11-26T11:00:00.000Z",
-    "endDate": "2026-11-26T12:00:00.000Z",
-    "city": "Zug",
-    "country": "Switzerland",
-    "location": "Zug Institute for Blockchain Research (ZIBR), Zug Institute for Blockchain Research (ZIBR), Dammstrasse 16/Fl 3, 6300 Zug, Switzerland",
-    "url": "https://luma.com/5xp9r8xd",
-    "registrationUrl": "https://luma.com/5xp9r8xd",
-    "coverImage": "/events/luma-batch-evtzJSbBU29gOHYb-8737730f.webp",
-    "source": "luma-batch",
-    "hosts": [
-      "Personal"
-    ],
-    "price": "Free",
-    "timezone": "Europe/Zurich",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "eventType": "other",
-    "sourceVerification": {
-      "url": "https://luma.com/5xp9r8xd",
-      "eventId": "evt-zJSbBU29gOHYbkM",
-      "fetchedAt": "2026-09-23T10:57:48.000Z",
-      "method": "luma-page",
-      "apifyRunId": "sbhxusCJ6JIsbZQtg"
-    }
-  },
-  {
     "id": "luma-batch-evtCc88L6Ro1CT4H",
     "slug": "runblr",
     "name": "Ready for the Run @ Bengaluru",

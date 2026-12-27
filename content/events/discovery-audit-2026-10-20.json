@@ -11,14 +11,6 @@
   },
   "previousCatalog": [
     {
-      "id": "premier-planx",
-      "slug": "planx",
-      "aliases": [],
-      "startDate": "2026-11-25",
-      "endDate": "2026-11-26",
-      "descriptionSha256": "332af00e57d841722e78795792ccb5ff3f1beb8d4595b543f3cbff122989db37"
-    },
-    {
       "id": "ma-blockcon-punta-cana-2026",
       "slug": "blockcon-punta-cana",
       "aliases": [
@@ -27,14 +19,6 @@
       "startDate": "2026-11-25",
       "endDate": "2026-11-28",
       "descriptionSha256": "8ea4879ceea4ac02846522f32bcffbadaee00c9a8731e648b1859f67d1878025"
-    },
-    {
-      "id": "premier-world-token-congress-2026",
-      "slug": "world-token-congress",
-      "aliases": [],
-      "startDate": "2026-11-25T09:00:00+01:00",
-      "endDate": "2026-11-26T18:00:00+01:00",
-      "descriptionSha256": "77014860889c3d9e72b99e44382e3e6234edf5d1c7c43fc45a733016bfec8a04"
     },
     {
       "id": "premier-auscryptocon-2026",
@@ -2169,12 +2153,6 @@
       "url": "https://auscryptocon.com/",
       "result": "duplicate",
       "note": "CryptoCon Sydney November 28-29, 2026, ICC Sydney. Already active.",
-      "lane": "global"
-    },
-    {
-      "url": "https://deaisummit.org/",
-      "result": "scope-review",
-      "note": "November 25-26, 2026 confirmed, but current focus is AI governance and decentralized architecture; blockchain program not established.",
       "lane": "global"
     },
     {

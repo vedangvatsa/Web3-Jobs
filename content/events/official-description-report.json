@@ -88,33 +88,6 @@
       "preview": "TOKEN2049 Dubai brings together the global Web3 industry, uniting entrepreneurs, investors, developers, industry insiders and global media, and creates unparalleled networking opportunities."
     },
     {
-      "id": "premier-planx",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://planxconf.com/",
-        "fetchedAt": "2026-09-20T00:45:36.084Z",
-        "method": "event-jsonld",
-        "pageTitle": "PlanX Dubai 2026 | Founder-Growth Conference",
-        "sha256": "96c7675a7f9634cc2bafe848991e91841bed17c983d96dacfc0f60876b7a5fd6"
-      },
-      "eventFacts": {
-        "startDate": "2026-11-25T07:00:00+00:00",
-        "endDate": "2026-11-26T20:00:00+00:00",
-        "venueName": "Grand Hyatt Dubai Conference &amp; Exhibition Centre",
-        "streetAddress": "Riyadh Street, Sheikh Rashid Road, Dubai Healthcare City",
-        "addressLocality": "Dubai",
-        "addressRegion": "AE",
-        "addressCountry": "United Arab Emirates",
-        "city": "Dubai",
-        "country": "United Arab Emirates",
-        "location": "Grand Hyatt Dubai Conference &amp; Exhibition Centre, Riyadh Street, Sheikh Rashid Road, Dubai Healthcare City, Dubai, AE, United Arab Emirates"
-      },
-      "previousStartDate": "2026-11-25T09:00:00.000Z",
-      "characters": 97,
-      "preview": "A founder-growth conference and exhibition in Dubai for founders scaling to 7 figures and beyond."
-    },
-    {
       "id": "premier-africapredict",
       "file": "curated-events.json",
       "status": "source-backed",
@@ -183,32 +156,6 @@
       "previousStartDate": "2026-09-28T08:00:00-04:00",
       "characters": 155,
       "preview": "A closed-door conference on corporate bitcoin treasury strategy — allocators, executives, and strategists in one room. September 28, 2026 in New York City."
-    },
-    {
-      "id": "premier-world-token-congress-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://worldtokencongress.com/",
-        "fetchedAt": "2026-09-20T00:20:46.611Z",
-        "method": "event-jsonld",
-        "pageTitle": "World Token Congress 2026 — Barcelona",
-        "sha256": "ca1e7877f52d6b578e5bc57984210cdcf99d471627571fcc273060137baa875a"
-      },
-      "eventFacts": {
-        "startDate": "2026-11-25T09:00:00+01:00",
-        "endDate": "2026-11-26T18:00:00+01:00",
-        "venueName": "Barcelona",
-        "addressLocality": "Barcelona",
-        "addressRegion": "Cataluña",
-        "addressCountry": "ES",
-        "city": "Barcelona",
-        "country": "ES",
-        "location": "Barcelona, Cataluña, ES"
-      },
-      "previousStartDate": "2026-11-25T09:00:00+01:00",
-      "characters": 141,
-      "preview": "The premier global gathering for blockchain innovators, investors, and thought leaders shaping the future of digital assets and tokenization."
     },
     {
       "id": "premier-auscryptocon-2026",
