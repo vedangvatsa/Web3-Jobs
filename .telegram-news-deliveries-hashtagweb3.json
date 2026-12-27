@@ -3951,5 +3951,36 @@
     "slotKey": "2026-12-27:afternoon",
     "messageId": 156930,
     "sentAt": "2026-12-27T14:21:58.424Z"
+  },
+  "98217ed7-45b4-40c9-8c8a-f1f7d318c14b": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T19:43:47.282Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Standard Chartered Agrees to Acquire Zodia Custody",
+        "summary": "On October 21, the bank agreed to fully purchase the crypto custodian's UK and Singapore entities.",
+        "link": "https://hashtagweb3.com/zodia?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Standard Chartered signs definitive agreements to acquire Zodia Custody"
+      },
+      {
+        "index": -1,
+        "headline": "Tesla and SpaceX explore merger to unite Bitcoin holdings",
+        "summary": "Special committees are reviewing a proposal to consolidate the companies' combined 30,221 Bitcoin into a single entity.",
+        "link": "https://hashtagweb3.com/spacextesla?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Tesla and SpaceX explore merger that would unite 30,221 bitcoin"
+      },
+      {
+        "index": -1,
+        "headline": "Tether invests $15 million in fintech startup Mural",
+        "summary": "The funding round brings Mural's total capital to $28 million for developing payment account and control tools.",
+        "link": "https://hashtagweb3.com/tethermural?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Tether leads $15 million Series A in AI payments startup Mural"
+      }
+    ],
+    "slotKey": "2026-12-27:evening"
   }
 }
