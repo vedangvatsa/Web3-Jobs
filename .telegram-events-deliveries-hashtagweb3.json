@@ -4307,5 +4307,52 @@
     "slotKey": "2026-12-27:morning",
     "messageId": 156922,
     "sentAt": "2026-12-27T10:41:54.786Z"
+  },
+  "4e4077a6-9b63-4911-9b64-4997dee0c500": {
+    "status": "reserved",
+    "reservedAt": "2026-12-27T14:19:55.542Z",
+    "chatId": "@hashtagweb3",
+    "threadId": 1454,
+    "events": [
+      {
+        "id": "luma-crypto-7SkJQFspr9hB090",
+        "slug": "solanabresol",
+        "name": "Solana Breakpoint 2027",
+        "startDate": "2027-09-08T23:00:00.000Z",
+        "keys": [
+          "luma-crypto-7skjqfspr9hb090",
+          "solana-bresol",
+          "page:solanabresol:2027-09-08",
+          "luma:evt-7skjqfspr9hb090",
+          "luma-url:/solana-breakpoint-2027",
+          "event:solanabreakpoint2027:2027-09-08:san francisco"
+        ]
+      },
+      {
+        "id": "premier-ebc-barcelona-2027",
+        "slug": "european-blockchain-convention-2027",
+        "name": "European Blockchain Convention 2027",
+        "startDate": "2027-09-23T09:00:00.000Z",
+        "keys": [
+          "premier-ebc-barcelona-2027",
+          "page:european-blockchain-convention-2027:2027-09-23",
+          "event:europeanblockchainconvention2027:2027-09-23:barcelona"
+        ]
+      },
+      {
+        "id": "curated-blockchain-tech-summit-4th-annual-2027-09-28",
+        "slug": "bts4a",
+        "name": "Blockchain Tech Summit (4th Annual)",
+        "startDate": "2027-09-28T11:00:00-04:00",
+        "keys": [
+          "curated-blockchain-tech-summit-4th-annual-2027-09-28",
+          "blockchain-tech-summit-4th-annual",
+          "page:bts4a:2027-09-28",
+          "url:eventbrite.com/e/blockchain-tech-summit-4th-annual-tickets-1990305841349:2027-09-28",
+          "event:blockchaintechsummit4thannual:2027-09-28:new york"
+        ]
+      }
+    ],
+    "slotKey": "2026-12-27:afternoon"
   }
 }
