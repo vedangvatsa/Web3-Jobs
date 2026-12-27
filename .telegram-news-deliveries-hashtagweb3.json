@@ -3920,7 +3920,7 @@
     "sentAt": "2026-12-27T10:43:14.926Z"
   },
   "3cbcafe5-49dd-40f8-ae4a-bd9d57191765": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-27T14:21:55.351Z",
     "stories": [
       {
@@ -3948,6 +3948,8 @@
         "originalTitle": "Formation Securities files notice for Solana tokenized stock venue"
       }
     ],
-    "slotKey": "2026-12-27:afternoon"
+    "slotKey": "2026-12-27:afternoon",
+    "messageId": 156930,
+    "sentAt": "2026-12-27T14:21:58.424Z"
   }
 }

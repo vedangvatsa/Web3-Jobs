@@ -354,6 +354,9 @@
   "https://hashtagweb3.com/nxprotocol?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cardvote?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/occbackstop?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/koreaaihack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/xrpi?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/formation?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1061,6 +1064,12 @@
   "Cardano Opens Vote on Constitution for 15 Dijkstra-Era Parameters",
   "OCC Reviews 12-Month Expense Rule for Stablecoin Issuers",
   "OCC Reviews 12-Month Backstop Rule for Payment Stablecoin Issuers",
+  "North Korean Hackers Compromised Binance Employee Computers",
+  "North Korean Hackers Breached Binance Executives' Computers, WSJ Reports",
+  "Volatility Shares Announces Reverse Split for XRP and Leveraged ETFs",
+  "Volatility Shares Sets 1-for-10 Reverse Split for XRP ETF and Three 2x Funds",
+  "Formation Securities plans Solana platform for tokenized US stocks",
+  "Formation Securities files notice for Solana tokenized stock venue",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1415,5 +1424,8 @@
   "fp:app|application|block|browser|certificat|certik|emudhra|expos|firm|flaw",
   "fp:account|across30|api|bank|blockchain|bral|clear|cryptography|dsa87|fre",
   "fp:ahead|approv|cap12|cardano|committe|constitution|dijkstra|era|for15|governanc",
-  "fp:act|agency|backstop|evaluat|expens|genius|issuer|month|occ|operational"
+  "fp:act|agency|backstop|evaluat|expens|genius|issuer|month|occ|operational",
+  "fp:american|attack|binanc|breach|chatbot|compromis|computer|employe|executiv|facestealer",
+  "fp:announc|cash|consolidat|december29|etf|firm|for10|four|fractional|leverag",
+  "fp:exemption|fil|firm|formation|intent|list|notic|notifi|regulatory|sec"
 ]
