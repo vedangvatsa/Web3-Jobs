@@ -329287,11 +329287,29 @@
         "BeInCrypto"
       ],
       "id": "7ee08189e01c8f2fa203",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T07:07:51.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "opinion",
+      "note": "Underlying item is a Trump Truth Social post about Fed interest rates (read via CNBC). The crypto-framed source piece is commentary linking it to early bitcoiners, not a concrete Web3 event; CoinDesk and BeInCrypto returned 429/403.",
+      "sourceChecks": [
+        {
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://beincrypto.com/trump-named-america-dangerous-enemy/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:26:34.013Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "7ccdbfe3e990bb8600af": {
       "source": "Cointelegraph",
@@ -645605,6 +645623,26 @@
           ],
           "reviewedAt": "2026-12-28T11:26:20.562Z",
           "articleSlug": "mineyear"
+        },
+        "7ee08189e01c8f2fa203": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Underlying item is a Trump Truth Social post about Fed interest rates (read via CNBC). The crypto-framed source piece is commentary linking it to early bitcoiners, not a concrete Web3 event; CoinDesk and BeInCrypto returned 429/403.",
+          "sourceChecks": [
+            {
+              "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://beincrypto.com/trump-named-america-dangerous-enemy/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:26:34.013Z"
         }
       },
       "baselineSlugs": [
