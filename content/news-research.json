@@ -329325,7 +329325,35 @@
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T09:45:58.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "articleSlug": "lasersale",
+      "draftProgress": {
+        "id": "c981fb1b4c8d775bf10e",
+        "day": "2026-12-28",
+        "articleSlug": "lasersale",
+        "note": "Read The Block, Japan Times/Bloomberg and TokenPost on Nomura's sale of Laser Digital to Marex; Nomura primary page returned 403. Draft and image pending.",
+        "sourceChecks": [
+          {
+            "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/nomura-agreement-cryptocurrency-unit/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.tokenpost.com/news/business/82920",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.nomuraholdings.com/en/news/nr/nhi20261228.html",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2026-12-28T11:40:05.270Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "a54fc5ece211e4821dfa": {
       "source": "Cointelegraph",
