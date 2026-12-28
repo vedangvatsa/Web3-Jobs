@@ -328265,11 +328265,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "c626905d11f76269019d",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-30T15:04:45.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "price-chatter",
+      "note": "Single-source CryptoSlate analysis of a Binance price gap between XAUT and PAXG over the Christmas holiday; no concrete launch, filing, ruling or other event, and the report itself cautions one week cannot establish a holiday effect.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:26:43.426Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "faad5e52083607743513": {
       "source": "CryptoSlate",
@@ -645643,6 +645653,18 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:26:34.013Z"
+        },
+        "c626905d11f76269019d": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Single-source CryptoSlate analysis of a Binance price gap between XAUT and PAXG over the Christmas holiday; no concrete launch, filing, ruling or other event, and the report itself cautions one week cannot establish a holiday effect.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:26:43.426Z"
         }
       },
       "baselineSlugs": [
