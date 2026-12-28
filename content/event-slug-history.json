@@ -718,55 +718,9 @@
     "slug": "beerfi-pra",
     "aliases": []
   },
-  "luma-crypto-kfINRdzZsASUd8Z": {
-    "slug": "bnbbkk",
-    "aliases": [
-      "bnb-bangko"
-    ]
-  },
   "luma-crypto-0ZlrAFPfJpWredR": {
     "slug": "crypto-dri",
     "aliases": []
-  },
-  "luma-crypto-iedVETJ209wSIuD": {
-    "slug": "ultraconn",
-    "aliases": [
-      "ultra-conn"
-    ]
-  },
-  "luma-crypto-sQecTrgJFjCHn87": {
-    "slug": "tradingai",
-    "aliases": [
-      "trading-ai"
-    ]
-  },
-  "luma-crypto-rAVYDPeFxq28xS0": {
-    "slug": "cooldown",
-    "aliases": [
-      "cool-down"
-    ]
-  },
-  "luma-crypto-oFdGICwjCTWsC5b": {
-    "slug": "ukmoney",
-    "aliases": [
-      "sterling-s"
-    ]
-  },
-  "luma-crypto-CYgsI1Ot8BGIzc1": {
-    "slug": "kriptocumafs",
-    "aliases": [
-      "kriptocumafsi"
-    ]
-  },
-  "luma-crypto-PXLu27dFR5x9lhd": {
-    "slug": "money",
-    "aliases": []
-  },
-  "luma-crypto-yZA4vsOnv1vQ7aQ": {
-    "slug": "trustyfy",
-    "aliases": [
-      "trustyfy-r"
-    ]
   },
   "luma-crypto-HahQeJg37w2MkyA": {
     "slug": "touchgrassbkk",
@@ -967,64 +921,11 @@
     "slug": "sff-founder",
     "aliases": []
   },
-  "curated-the-future-is-tokenized-private-lunch": {
-    "slug": "ftpl",
-    "aliases": [
-      "the-future-is-tokenized-private-lunch"
-    ]
-  },
-  "luma-bohhfhxu": {
-    "slug": "cmclunch",
-    "aliases": [
-      "ltlc",
-      "the-long-table-lunch-with-coinmarketcap-bangkok"
-    ]
-  },
-  "luma-wu3srly4": {
-    "slug": "021lab",
-    "aliases": [
-      "021lab-uprising-network-bangkok-coffee-meetup",
-      "0uncm"
-    ]
-  },
-  "curated-gemdefi-rwa-connect-beyond-the-token": {
-    "slug": "gemdefi",
-    "aliases": [
-      "gemdefi-rwa-connect-beyond-the-token",
-      "rwa2"
-    ]
-  },
-  "luma-5topfryz": {
-    "slug": "bnbdemo",
-    "aliases": [
-      "bnb-demo-night-bangkok-2026",
-      "bnb2"
-    ]
-  },
-  "luma-3uxp30qw": {
-    "slug": "bkkbanquet",
-    "aliases": [
-      "bed",
-      "the-bangkok-banquet-exclusive-dinner"
-    ]
-  },
   "luma-n5i9uvfs": {
     "slug": "wcbbw",
     "aliases": [
       "bbw2",
       "walletconnect-pop-up-bbw-bangkok"
-    ]
-  },
-  "luma-hnip3uc9": {
-    "slug": "bornup",
-    "aliases": [
-      "born-up-binance-blockchain-week-bangkok-meetup"
-    ]
-  },
-  "luma-paxmntmc": {
-    "slug": "pcmd",
-    "aliases": [
-      "protocol-camp-mid-demo-bangkok"
     ]
   },
   "luma-wr25zqb6": {
@@ -1126,78 +1027,6 @@
     "aliases": [
       "web3-fomo-fest-after-party",
       "web3-fomo-fest-after-party-bangkok"
-    ]
-  },
-  "luma-crypto-hWNMVlRdatbTJjJ": {
-    "slug": "hardwallets",
-    "aliases": [
-      "hardwate-w"
-    ]
-  },
-  "luma-crypto-a3yligVWJB8E4Rf": {
-    "slug": "solananz",
-    "aliases": [
-      "solana-nz"
-    ]
-  },
-  "luma-crypto-YIurwMnOEObVDCM": {
-    "slug": "nextunicorn",
-    "aliases": [
-      "next-unico"
-    ]
-  },
-  "luma-crypto-UbES7ipbJiGHspw": {
-    "slug": "agenticfi",
-    "aliases": [
-      "agentic-fi"
-    ]
-  },
-  "luma-crypto-S85peLd1TLeNc05": {
-    "slug": "solanaboot",
-    "aliases": [
-      "solana-stu"
-    ]
-  },
-  "luma-crypto-6VkvOuDjMAF41fG": {
-    "slug": "wfb",
-    "aliases": [
-      "co-workingtm2"
-    ]
-  },
-  "luma-crypto-0j4gD8wq4tKbHH0": {
-    "slug": "bkkfounders",
-    "aliases": [
-      "bangkok-fo"
-    ]
-  },
-  "luma-crypto-98jx9SXCTZBcKqY": {
-    "slug": "beldexprivacy",
-    "aliases": [
-      "bbw-side-e"
-    ]
-  },
-  "luma-crypto-TPjqwUMl3IAG32r": {
-    "slug": "dashafter",
-    "aliases": [
-      "dash-after"
-    ]
-  },
-  "luma-crypto-vEnX52fEZxXJZYZ": {
-    "slug": "web3builders",
-    "aliases": [
-      "web3-build"
-    ]
-  },
-  "luma-crypto-Dh0d7ymtc8TktHQ": {
-    "slug": "mulheres",
-    "aliases": [
-      "mulheres-n"
-    ]
-  },
-  "luma-crypto-BVDMkxvBuxDsAxI": {
-    "slug": "catfooding1",
-    "aliases": [
-      "day-1-catf"
     ]
   },
   "luma-crypto-PGulrKNPIidFuvu": {
@@ -1713,18 +1542,6 @@
       "padel-social-adfw"
     ]
   },
-  "luma-crypto-vnBJJsLTmLgGNAF": {
-    "slug": "dmcc",
-    "aliases": [
-      "portugal-dmcc-elite"
-    ]
-  },
-  "luma-crypto-rn3Fw1AdFOnuKEh": {
-    "slug": "mecacfouae",
-    "aliases": [
-      "meca-cfo-summit-uae"
-    ]
-  },
   "luma-crypto-jkeJHkim9eeT4yG": {
     "slug": "cbcpc",
     "aliases": [
@@ -2114,24 +1931,6 @@
       "dubai-venture-capital"
     ]
   },
-  "luma-crypto-FCswact5HUPBfye": {
-    "slug": "uxuy",
-    "aliases": [
-      "uxuy-rooftop-blockchain-week-pre-party-bangkok"
-    ]
-  },
-  "luma-crypto-W7bnUIK8lOx0fXq": {
-    "slug": "bkk",
-    "aliases": [
-      "sunrise-run-bangkok-edition"
-    ]
-  },
-  "luma-crypto-xMmEd1jXDHJ5kPg": {
-    "slug": "nounshouse",
-    "aliases": [
-      "nouns-house-bangkok"
-    ]
-  },
   "luma-crypto-2Lh3kyk1n2UD6iV": {
     "slug": "unitedst",
     "aliases": [
@@ -2155,34 +1954,6 @@
     "aliases": [
       "dabao-open-hardware-hackathon"
     ]
-  },
-  "luma-fashp75d": {
-    "slug": "finnexsummit",
-    "aliases": []
-  },
-  "luma-s7ubheq0": {
-    "slug": "fintaxbkk",
-    "aliases": []
-  },
-  "luma-kbz0zy6x": {
-    "slug": "risexoi",
-    "aliases": []
-  },
-  "luma-tiv9zsrw": {
-    "slug": "wingitbkk",
-    "aliases": []
-  },
-  "luma-oyyb9m4j": {
-    "slug": "afterxbkk",
-    "aliases": []
-  },
-  "luma-mcy6vi30": {
-    "slug": "gmgnvelio",
-    "aliases": []
-  },
-  "luma-jrlsp5ke": {
-    "slug": "seafoodvperp",
-    "aliases": []
   },
   "luma-ba856ek2": {
     "slug": "coinfestasiatuk",
@@ -2228,14 +1999,6 @@
   },
   "luma-superteam-s8zl": {
     "slug": "watchfunbkk",
-    "aliases": []
-  },
-  "curated-bkkconvergence2": {
-    "slug": "bkkconvergence2",
-    "aliases": []
-  },
-  "luma-ifqbyexx": {
-    "slug": "buildersbrunch",
     "aliases": []
   },
   "coinpedia-ai-igaming-summit": {
@@ -2718,18 +2481,6 @@
     "slug": "ai-igaming-summit-vienna",
     "aliases": []
   },
-  "premier-gitex-ai-vietnam": {
-    "slug": "gitex-ai-vietnam-marrakech",
-    "aliases": []
-  },
-  "premier-fma-fintech-day": {
-    "slug": "fma-fintech-day-vienna",
-    "aliases": []
-  },
-  "premier-ai-revolution-summit-philippines": {
-    "slug": "ai-revolution-summit-philippines-manila",
-    "aliases": []
-  },
   "premier-dev3pack-global-hackathon": {
     "slug": "dev3pack-global-hackathon-2026",
     "aliases": []
@@ -2742,16 +2493,8 @@
     "slug": "aibt2026-2026",
     "aliases": []
   },
-  "premier-australian-digital-economy-awards": {
-    "slug": "australian-digital-economy-awards-sydney",
-    "aliases": []
-  },
   "premier-hack-days-georgia": {
     "slug": "hack-days-georgia-tbilisi",
-    "aliases": []
-  },
-  "premier-blockies": {
-    "slug": "blockies-melbourne",
     "aliases": []
   },
   "premier-mymoney-expo": {

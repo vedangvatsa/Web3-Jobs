@@ -143,23 +143,7 @@
     "url": "https://www.africapredictionmarketssummit.com",
     "emails": [
       "jude@gaic.co.za"
-    ],
-    "event": {
-      "id": "premier-africapredict",
-      "slug": "africa2",
-      "name": "Africa Prediction Markets Summit 2026",
-      "description": "Accra hosts Africa's first dedicated prediction-markets summit, covering information markets, regulation, and on-chain forecasting.",
-      "startDate": "2026-11-26T09:00:00.000Z",
-      "endDate": "2026-11-27T18:00:00.000Z",
-      "city": "Accra",
-      "country": "Ghana",
-      "location": "Accra, Ghana",
-      "url": "https://www.africapredictionmarketssummit.com",
-      "website": "https://www.africapredictionmarketssummit.com",
-      "coverImage": "/events/africa2.png",
-      "twitter": null,
-      "source": "curated-premier"
-    }
+    ]
   },
   {
     "name": "Africa Bitcoin Conference 2026",
@@ -194,23 +178,7 @@
       "speaker@globalblockchainshow.com",
       "sponsorship@globalblockchainshow.com",
       "media@globalblockchainshow.com"
-    ],
-    "event": {
-      "id": "premier-gbshow",
-      "slug": "global",
-      "name": "Global Blockchain Show Abu Dhabi 2026",
-      "description": "The Global Blockchain Show returns to Abu Dhabi with two days of keynotes, investor meetups, and ecosystem exhibitions.",
-      "startDate": "2026-11-26T09:00:00.000Z",
-      "endDate": "2026-11-27T18:00:00.000Z",
-      "city": "Abu Dhabi",
-      "country": "United Arab Emirates",
-      "location": "Abu Dhabi, UAE",
-      "url": "https://www.globalblockchainshow.com/abu-dhabi/",
-      "website": "https://www.globalblockchainshow.com/abu-dhabi/",
-      "coverImage": "/events/global.png",
-      "twitter": null,
-      "source": "curated-premier"
-    }
+    ]
   },
   {
     "name": "TOKEN2049 Official Opening VIP Gala & Rooftop Mixer",

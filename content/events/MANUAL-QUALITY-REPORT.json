@@ -11,12 +11,6 @@
       "flags": []
     },
     {
-      "slug": "bnbbkk",
-      "name": "BNB Bangkok",
-      "words": 170,
-      "flags": []
-    },
-    {
       "slug": "kol",
       "name": "KOL Table by Lendary",
       "words": 126,
@@ -29,153 +23,9 @@
       "flags": []
     },
     {
-      "slug": "hardwallets",
-      "name": "hardwate wallets: todo lo que debes saber antes de comprar una.",
-      "words": 154,
-      "flags": []
-    },
-    {
       "slug": "bitcoinjapan",
       "name": "Bitcoin Japan 2026",
       "words": 219,
-      "flags": []
-    },
-    {
-      "slug": "solananz",
-      "name": "Solana NZ Meetup (NOV Edition)",
-      "words": 82,
-      "flags": []
-    },
-    {
-      "slug": "ftpl",
-      "name": "The Future Is Tokenized - Private Lunch",
-      "words": 140,
-      "flags": []
-    },
-    {
-      "slug": "cmclunch",
-      "name": "The Long Table: Lunch with CoinMarketCap, Bangkok",
-      "words": 202,
-      "flags": []
-    },
-    {
-      "slug": "dmcc",
-      "name": "Portugal - DMCC Elite eGaming Capital Circle",
-      "words": 169,
-      "flags": []
-    },
-    {
-      "slug": "021lab",
-      "name": "021Lab × UPrising Network | Bangkok Coffee Meetup",
-      "words": 137,
-      "flags": []
-    },
-    {
-      "slug": "gemdefi",
-      "name": "GemDeFi RWA Connect - Beyond the Token",
-      "words": 140,
-      "flags": []
-    },
-    {
-      "slug": "nextunicorn",
-      "name": "NEXT UNICORN AI Bangkok: Where AI, RWA, Web3 & Founders Meet",
-      "words": 256,
-      "flags": []
-    },
-    {
-      "slug": "agenticfi",
-      "name": "Agentic Finance x AI Security - Bangkok Side Event",
-      "words": 702,
-      "flags": []
-    },
-    {
-      "slug": "ultraconn",
-      "name": "Ultra Connect Bangkok",
-      "words": 158,
-      "flags": []
-    },
-    {
-      "slug": "bnbdemo",
-      "name": "BNB Demo Night: Bangkok",
-      "words": 132,
-      "flags": []
-    },
-    {
-      "slug": "solanaboot",
-      "name": "Solana Student Bootcamp｜AIで始める、ブロックチェーン開発",
-      "words": 75,
-      "flags": []
-    },
-    {
-      "slug": "tradingai",
-      "name": "Trading the AI Era - A Horizon Series Event @ Bangkok",
-      "words": 197,
-      "flags": []
-    },
-    {
-      "slug": "wfb",
-      "name": "Co-Working Fridays Berlin",
-      "words": 187,
-      "flags": []
-    },
-    {
-      "slug": "cooldown",
-      "name": "COOL-DOWN, Elephants x BitGo",
-      "words": 280,
-      "flags": []
-    },
-    {
-      "slug": "ukmoney",
-      "name": "Sterling, Stablecoins & Beyond,Where is Digital Money Heading in the UK",
-      "words": 108,
-      "flags": []
-    },
-    {
-      "slug": "bkkfounders",
-      "name": "Bangkok Founders' Table - Welcome Dinner",
-      "words": 236,
-      "flags": []
-    },
-    {
-      "slug": "beldexprivacy",
-      "name": "BBW side event-Privacy Nights powered by Beldex",
-      "words": 188,
-      "flags": []
-    },
-    {
-      "slug": "bkkbanquet",
-      "name": "The Bangkok Banquet - Exclusive Dinner",
-      "words": 564,
-      "flags": []
-    },
-    {
-      "slug": "dashafter",
-      "name": "Dash After Hours Bangkok",
-      "words": 194,
-      "flags": []
-    },
-    {
-      "slug": "uxuy",
-      "name": "UXUY Rooftop Blockchain Week Pre-Party | Bangkok",
-      "words": 116,
-      "flags": []
-    },
-    {
-      "slug": "kriptocumafs",
-      "name": "#KriptoCuma - #CryptoFriday",
-      "words": 142,
-      "flags": []
-    },
-    {
-      "slug": "web3builders",
-      "name": "WEB3 BUILDERS GATHERING",
-      "words": 228,
-      "flags": []
-    },
-    {
-      "slug": "mulheres",
-      "name": "Mulheres na inovação | Blockchain, IA, Direito e Novos Negócios",
-      "words": 396,
       "flags": []
     },
     {
@@ -185,21 +35,9 @@
       "flags": []
     },
     {
-      "slug": "bkk",
-      "name": "Sunrise Run: BKK Edition",
-      "words": 195,
-      "flags": []
-    },
-    {
       "slug": "bcb",
       "name": "Blockchain Conference Brasil",
       "words": 343,
-      "flags": []
-    },
-    {
-      "slug": "money",
-      "name": "Money in 2027",
-      "words": 185,
       "flags": []
     },
     {
@@ -209,45 +47,9 @@
       "flags": []
     },
     {
-      "slug": "bornup",
-      "name": "BORN UP - Binance Blockchain Week Bangkok Community Networking Meetup",
-      "words": 218,
-      "flags": []
-    },
-    {
-      "slug": "mecacfouae",
-      "name": "MECA CFO Summit 2026 (UAE) | Finance beyond Finance",
-      "words": 278,
-      "flags": []
-    },
-    {
-      "slug": "catfooding1",
-      "name": "Day 1 \\\\ Catfooding Picnic in the Park \\\\ Binance Blockchain Week",
-      "words": 175,
-      "flags": []
-    },
-    {
-      "slug": "pcmd",
-      "name": "Protocol Camp Mid Demo",
-      "words": 763,
-      "flags": []
-    },
-    {
-      "slug": "trustyfy",
-      "name": "Trustyfy: Redefining the Future of Finance",
-      "words": 306,
-      "flags": []
-    },
-    {
       "slug": "hackathon",
       "name": "HACKATHON: Build AI on KASPA",
       "words": 195,
-      "flags": []
-    },
-    {
-      "slug": "nounshouse",
-      "name": "Nouns House in Bangkok",
-      "words": 166,
       "flags": []
     },
     {

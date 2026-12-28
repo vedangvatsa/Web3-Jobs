@@ -128,16 +128,6 @@
         "pageTitle": "Global Blockchain Show Abu Dhabi - Premier Crypto Event",
         "sha256": "acc9f3d367a22ff23c711f37d3a3abd5cee5e5e1c99cc3253c267e11367d6df4"
       },
-      "eventFacts": {
-        "startDate": "2026-11-26T09:00:00+00:00",
-        "endDate": "2026-11-27T18:00:00+00:00",
-        "venueName": "Abu Dhabi",
-        "addressLocality": "Abu Dhabi",
-        "addressCountry": "UAE",
-        "city": "Abu Dhabi",
-        "country": "UAE",
-        "location": "Abu Dhabi, UAE"
-      },
       "previousStartDate": "2026-11-26T09:00:00.000Z",
       "characters": 138,
       "preview": "Join the Global Blockchain Show Abu Dhabi 2026 - the premier crypto event uniting top Web3 leaders, innovators & investors across the UAE."
@@ -328,16 +318,6 @@
         "method": "event-jsonld",
         "pageTitle": "Global Blockchain Show Abu Dhabi - Premier Crypto Event",
         "sha256": "acc9f3d367a22ff23c711f37d3a3abd5cee5e5e1c99cc3253c267e11367d6df4"
-      },
-      "eventFacts": {
-        "startDate": "2026-11-26T09:00:00+00:00",
-        "endDate": "2026-11-27T18:00:00+00:00",
-        "venueName": "Abu Dhabi",
-        "addressLocality": "Abu Dhabi",
-        "addressCountry": "UAE",
-        "city": "Abu Dhabi",
-        "country": "UAE",
-        "location": "Abu Dhabi, UAE"
       },
       "previousStartDate": "2026-12-10T08:00:00.000Z",
       "characters": 138,
