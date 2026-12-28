@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-28T11:01:06.766Z",
+  "generatedAt": "2026-12-28T12:15:59.096Z",
   "items": [
+    {
+      "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+      "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+      "pubDate": "Mon, 28 Dec 2026 12:01:03 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Can crypto self-custody survive the next decade?",
+      "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 28 Dec 2026 12:00:00 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phr...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+      "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 28 Dec 2026 11:39:47 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bybit Reinforces Support for VIP Clients With Extended Tier Protection",
+      "link": "https://dailyhodl.com/2026/12/28/bybit-reinforces-support-for-vip-clients-with-extended-tier-protection/",
+      "pubDate": "Mon, 28 Dec 2026 11:14:32 +0000",
+      "creator": "Chainwire",
+      "contentSnippet": "Dubai, United Arab Emirates, 28th December 2026, Chainwire\nThe post Bybit Reinforces Support for VIP Clients With Extended Tier Protection appeared fi...",
+      "source": "Daily Hodl"
+    },
     {
       "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
       "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -31,14 +63,6 @@
       "pubDate": "Mon, 28 Dec 2026 09:51:23 +0000",
       "creator": "Timmy Shen",
       "contentSnippet": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
-      "source": "The Block"
-    },
-    {
-      "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
-      "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
-      "pubDate": "Mon, 28 Dec 2026 09:45:58 +0000",
-      "creator": "Danny Park",
-      "contentSnippet": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
       "source": "The Block"
     },
     {
@@ -418,14 +442,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-      "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 24 Dec 2026 01:28:26 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
       "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
       "pubDate": "Wed, 23 Dec 2026 23:31:02 +0000",
@@ -456,14 +472,6 @@
       "creator": "Ryan Gladwin",
       "contentSnippet": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 23 Dec 2026 19:00:13 +0000",
-      "creator": "Isabelle Castro",
-      "contentSnippet": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
-      "source": "Cointelegraph"
     },
     {
       "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
@@ -618,14 +626,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-      "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-      "pubDate": "Fri, 18 Dec 2026 19:36:02 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
-      "source": "Decrypt"
-    },
-    {
       "title": "Crypto Fear and Greed Index Registers Extreme Low of 6, Signaling Deep Market Anxiety",
       "link": "https://dailyhodl.com/2026/12/16/crypto-fear-and-greed-index-registers-extreme-low-of-6-signaling-deep-market-anxiety/",
       "pubDate": "Wed, 16 Dec 2026 17:07:40 +0000",
@@ -639,14 +639,6 @@
       "pubDate": "Tue, 15 Dec 2026 12:06:16 +0000",
       "creator": "Chainwire",
       "contentSnippet": "Tallinn, Estonia, 15th December 2026, Chainwire\nThe post NOWPayments Adds Merchant-Defined Crypto Payment Security Rules for Payouts appeared first on...",
-      "source": "Daily Hodl"
-    },
-    {
-      "title": "US Bank Regulator Opens Stablecoin Application Window as GENIUS Act Deadline Looms",
-      "link": "https://dailyhodl.com/2026/12/15/us-bank-regulator-opens-stablecoin-application-window-as-genius-act-deadline-looms/",
-      "pubDate": "Tue, 15 Dec 2026 08:42:27 +0000",
-      "creator": "Agent",
-      "contentSnippet": "The OCC has begun accepting applications and waiver requests from stablecoin issuers under the GENIUS Act, giving existing operators a narrow window b...",
       "source": "Daily Hodl"
     }
   ]
