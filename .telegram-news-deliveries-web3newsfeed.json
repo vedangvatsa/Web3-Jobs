@@ -3352,5 +3352,37 @@
     "slotKey": "2026-12-27:evening",
     "messageId": 65928,
     "sentAt": "2026-12-27T19:40:03.353Z"
+  },
+  "c00d40e5-9f22-438d-b034-2c19ade8df05": {
+    "status": "reserved",
+    "reservedAt": "2026-12-28T12:26:36.421Z",
+    "stories": [
+      {
+        "index": 3,
+        "headline": "Nomura sells digital asset subsidiary Laser Digital to Marex",
+        "summary": "The Japanese investment bank divested its crypto unit following trading losses, though it plans to continue other blockchain initiatives.",
+        "event_rationale": "This covers a major institutional acquisition where a top-tier Japanese bank sold its primary digital asset trading subsidiary.",
+        "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "originalTitle": "UK clarifies when 0.5% transfer tax applies to tokenized funds"
+      },
+      {
+        "index": 2,
+        "headline": "Security improvements needed for long-term cryptocurrency self-custody",
+        "summary": "Experts recommend stronger hardware security and alternatives to recovery phrases for personal digital asset storage.",
+        "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "originalTitle": "Can crypto self-custody survive the next decade?"
+      },
+      {
+        "index": 5,
+        "headline": "Bitcoin price drops amid US-Cuba conflict and Mt. Gox transfers",
+        "summary": "Traders reacted to US military strikes in Cuba and the movement of $1.66 billion from Mt. Gox wallets.",
+        "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "originalTitle": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week"
+      }
+    ],
+    "slotKey": "2026-12-28:afternoon"
   }
 }
