@@ -25475,5 +25475,122 @@
     "slotKey": "2026-12-28:afternoon",
     "messageId": 16793,
     "sentAt": "2026-12-28T12:16:38.708Z"
+  },
+  "a764fc8d-601b-4c13-9c24-b5315a7fd2ed": {
+    "status": "reserved",
+    "reservedAt": "2026-12-28T12:16:40.543Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+          "title": "Field and Events Marketing Manager, Canada",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+          "date": "2026-12-19T07:04:30.756+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (Toronto, ON)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt342"
+        },
+        "key": "3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+        "slug": "mkt342",
+        "url": "https://hashtagweb3.com/mkt342?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Field and Events Marketing Manager"
+      },
+      {
+        "snapshot": {
+          "id": "e9b7f265-ea29-40f9-91df-f38950d64526",
+          "title": "Brand Designer",
+          "company": "Phantom",
+          "link": "https://jobs.ashbyhq.com/phantom/e9b7f265-ea29-40f9-91df-f38950d64526",
+          "date": "2026-12-01T22:16:30.141+00:00",
+          "source": "Ashby: Phantom [Phantom]",
+          "location": "Remote-US",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Brand Creative",
+          "active": true,
+          "dateVerified": true,
+          "slug": "des25"
+        },
+        "key": "e9b7f265-ea29-40f9-91df-f38950d64526",
+        "slug": "des25",
+        "url": "https://hashtagweb3.com/des25?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Phantom",
+        "title": "Brand Designer"
+      },
+      {
+        "snapshot": {
+          "id": "6295605004",
+          "title": "Product Manager, Global Stocks Product Manager, Global Stocks (APAC)",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6295605004",
+          "date": "2026-12-24T04:00:09-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - APAC",
+          "department": "Product",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm965"
+        },
+        "key": "6295605004",
+        "slug": "pm965",
+        "url": "https://hashtagweb3.com/pm965?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Product Manager"
+      },
+      {
+        "snapshot": {
+          "id": "995ad6af-71b2-43e3-959a-a8c79760f204",
+          "title": "Senior Software Engineer | Security Platform",
+          "company": "ARQ",
+          "link": "https://jobs.ashbyhq.com/ARQ/995ad6af-71b2-43e3-959a-a8c79760f204",
+          "date": "2026-12-16T10:01:36.537+00:00",
+          "source": "Ashby: ARQ [ARQ]",
+          "location": "Hybrid (London)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec301"
+        },
+        "key": "995ad6af-71b2-43e3-959a-a8c79760f204",
+        "slug": "sec301",
+        "url": "https://hashtagweb3.com/sec301?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "ARQ",
+        "title": "Senior Software Engineer | Security Platform"
+      },
+      {
+        "snapshot": {
+          "id": "fae0d8aa-15b5-4b50-a766-30596c79e9cd",
+          "title": "Founding Product Manager",
+          "company": "Open Standard",
+          "link": "https://jobs.ashbyhq.com/openstandard/fae0d8aa-15b5-4b50-a766-30596c79e9cd",
+          "date": "2026-12-11T22:29:56.909+00:00",
+          "source": "Ashby: Open Standard [openstandard]",
+          "location": "San Francisco or New York",
+          "department": "Product",
+          "applyUrl": "https://jobs.ashbyhq.com/openstandard/fae0d8aa-15b5-4b50-a766-30596c79e9cd/application",
+          "slug": "pm671",
+          "active": true,
+          "dateVerified": true
+        },
+        "key": "fae0d8aa-15b5-4b50-a766-30596c79e9cd",
+        "slug": "pm671",
+        "url": "https://hashtagweb3.com/pm671?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Open Standard",
+        "title": "Founding Product Manager"
+      }
+    ],
+    "message": "- Ramp is hiring <a href=\"https://hashtagweb3.com/mkt342?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Field and Events Marketing Manager, Canada</a>\n- Phantom is hiring <a href=\"https://hashtagweb3.com/des25?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Brand Designer</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/pm965?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Manager, Global Stocks Product Manager, Global Stocks</a>\n- ARQ is hiring <a href=\"https://hashtagweb3.com/sec301?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer</a>\n- Open Standard is hiring <a href=\"https://hashtagweb3.com/pm671?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Founding Product Manager</a>",
+    "slotKey": "2026-12-28:afternoon"
   }
 }
