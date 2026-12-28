@@ -3984,5 +3984,36 @@
     "slotKey": "2026-12-27:evening",
     "messageId": 156935,
     "sentAt": "2026-12-27T19:43:50.143Z"
+  },
+  "35f643bf-b6be-4411-a68d-dd901be38d52": {
+    "status": "reserved",
+    "reservedAt": "2026-12-28T12:24:45.281Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Trump addresses international crypto investment scams at White House",
+        "summary": "The October 21 event covers the seizure of fraudulent investment websites and enforcement actions against foreign cybercriminals.",
+        "link": "https://hashtagweb3.com/whcyber?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Trump to spotlight overseas crypto scams at White House cybercrime event"
+      },
+      {
+        "index": -1,
+        "headline": "Zcash sets November activation block height for NU7 upgrade",
+        "summary": "Developers released Zebra 7.0.0, scheduling mainnet activation at block 3,543,405 on approximately November 5.",
+        "link": "https://hashtagweb3.com/zcashnu7?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Zcash developers lock Nov. activation height for NU7 upgrade"
+      },
+      {
+        "index": -1,
+        "headline": "Drift exploit wallets move $61 million ETH to Tornado Cash",
+        "summary": "These addresses still hold about $198 million after transferring 25,700 ether from the April breach.",
+        "link": "https://hashtagweb3.com/driftrancho?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Drift exploit wallets push $61 million in ETH to Tornado Cash"
+      }
+    ],
+    "slotKey": "2026-12-28:afternoon"
   }
 }
