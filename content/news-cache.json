@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-27T23:08:53.642Z",
+  "generatedAt": "2026-12-28T02:30:29.088Z",
   "items": [
+    {
+      "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+      "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+      "pubDate": "Mon, 28 Dec 2026 02:09:09 +0000",
+      "creator": "Zack Abrams",
+      "contentSnippet": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
+      "source": "The Block"
+    },
+    {
+      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 28 Dec 2026 01:41:23 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereu...",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
@@ -168,14 +184,6 @@
       "creator": "Sheldon Reback",
       "contentSnippet": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
       "source": "Coindesk"
-    },
-    {
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 25 Dec 2026 13:31:41 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accoun...",
-      "source": "Cointelegraph"
     },
     {
       "title": "The SEC is breaking down the barriers between Wall Street and crypto",
@@ -474,28 +482,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 23 Dec 2026 11:46:08 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauth...",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
       "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
       "pubDate": "Wed, 23 Dec 2026 11:38:12 +0000",
       "creator": "Agent",
       "contentSnippet": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
       "source": "Decrypt"
-    },
-    {
-      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-      "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-      "pubDate": "Wed, 23 Dec 2026 07:31:47 +0000",
-      "creator": "Timmy Shen",
-      "contentSnippet": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
-      "source": "The Block"
     },
     {
       "title": "Five of the Best-Performing Crypto Stocks of 2026",
