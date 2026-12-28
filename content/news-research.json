@@ -329392,9 +329392,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "a54fc5ece211e4821dfa",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T08:33:45.000Z",
       "lastSeenAt": "2026-12-28T11:01:02.191Z",
       "articleSlug": "aimalware",
@@ -329420,7 +329420,25 @@
         "updatedAt": "2026-12-28T11:53:41.895Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the Dec. 28 CVERC warning, Cointelegraph and crypto.news reports; drafted the malware warning article, self-hosted a verified Wikimedia CC0 photo, and passed quality and formatting audits for aimalware.md.",
+      "sourceChecks": [
+        {
+          "url": "https://www.cverc.org.cn/head/zhaiyao/news20261228-fhxmmbd.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/crypto-mining-malware-targets-ai-developers-to-mine-over-30-coins/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T12:07:32.002Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "afd5ac4246654ede0dde": {
       "source": "CryptoSlate",
@@ -646036,6 +646054,27 @@
           ],
           "reviewedAt": "2026-12-28T11:53:24.113Z",
           "articleSlug": "lasersale"
+        },
+        "a54fc5ece211e4821dfa": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the Dec. 28 CVERC warning, Cointelegraph and crypto.news reports; drafted the malware warning article, self-hosted a verified Wikimedia CC0 photo, and passed quality and formatting audits for aimalware.md.",
+          "sourceChecks": [
+            {
+              "url": "https://www.cverc.org.cn/head/zhaiyao/news20261228-fhxmmbd.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/crypto-mining-malware-targets-ai-developers-to-mine-over-30-coins/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T12:07:32.002Z",
+          "articleSlug": "aimalware"
         }
       },
       "baselineSlugs": [
