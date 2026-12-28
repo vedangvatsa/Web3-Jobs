@@ -329643,9 +329643,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "b6fcf415979e1911ea5e",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T02:09:09.000Z",
       "lastSeenAt": "2026-12-28T11:01:02.191Z",
       "articleSlug": "polymarketindict",
@@ -329671,7 +329671,25 @@
         "updatedAt": "2026-12-28T12:10:24.234Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the indictment against the IAF reserve major and the 2,690 payout figures across The Block, Jerusalem Post and Ynetnews; drafted 745-word report with self-hosted Wikimedia IAF image.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919507",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.ynetnews.com/article/bkf96crwqe",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T12:15:46.093Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "671bc17b3b0afaf1ec94": {
       "source": "BeInCrypto",
@@ -646143,6 +646161,27 @@
             }
           ],
           "reviewedAt": "2026-12-28T12:08:24.057Z"
+        },
+        "b6fcf415979e1911ea5e": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the indictment against the IAF reserve major and the 2,690 payout figures across The Block, Jerusalem Post and Ynetnews; drafted 745-word report with self-hosted Wikimedia IAF image.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919507",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.ynetnews.com/article/bkf96crwqe",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T12:15:46.093Z",
+          "articleSlug": "polymarketindict"
         }
       },
       "baselineSlugs": [
