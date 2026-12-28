@@ -328036,9 +328036,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "aec5ce9a358be96e1c92",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T05:08:50.000Z",
       "lastSeenAt": "2026-12-28T11:01:02.191Z",
       "articleSlug": "mineyear",
@@ -328060,7 +328060,21 @@
         "updatedAt": "2026-12-28T11:23:34.873Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read The Block and CryptoWisser reports; audited with 0 quality/formatting issues and local Wikimedia hero image.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.cryptowisser.com/news/bitcoin-mining-difficulty-set-for-first-ever-annual-decline/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:26:20.562Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "47a4d53606afece06d9e": {
       "source": "The Defiant",
@@ -645574,6 +645588,23 @@
           ],
           "reviewedAt": "2026-12-28T11:23:26.041Z",
           "articleSlug": "koreapqc"
+        },
+        "aec5ce9a358be96e1c92": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read The Block and CryptoWisser reports; audited with 0 quality/formatting issues and local Wikimedia hero image.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cryptowisser.com/news/bitcoin-mining-difficulty-set-for-first-ever-annual-decline/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:26:20.562Z",
+          "articleSlug": "mineyear"
         }
       },
       "baselineSlugs": [
