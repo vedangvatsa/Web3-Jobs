@@ -329572,11 +329572,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "7ccdbfe3e990bb8600af",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T04:50:19.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "not-a-concrete-event",
+      "note": "This is a holiday roundup stitching together 13 separate Dec. 24-26 incidents rather than a single event, and its record-high framing rests on Cointelegraph's own tally of the DefiLlama database. Two included incidents are already covered by butter.md and coinbasebug.md.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T12:08:24.057Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "7db652e3e916cebf20a9": {
       "source": "The Defiant",
@@ -646097,6 +646107,18 @@
             }
           ],
           "reviewedAt": "2026-12-28T12:07:49.774Z"
+        },
+        "7ccdbfe3e990bb8600af": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "This is a holiday roundup stitching together 13 separate Dec. 24-26 incidents rather than a single event, and its record-high framing rests on Cointelegraph's own tally of the DefiLlama database. Two included incidents are already covered by butter.md and coinbasebug.md.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T12:08:24.057Z"
         }
       },
       "baselineSlugs": [
