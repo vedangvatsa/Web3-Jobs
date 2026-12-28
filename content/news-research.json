@@ -329455,11 +329455,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "afd5ac4246654ede0dde",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T08:20:28.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "not-a-concrete-event",
+      "note": "The CryptoSlate piece is a hypothetical cash-runway model built on Strategy's Dec. 26 dashboard update and Dec. 21 filing, with assumptions about full investor exercise of holder puts; no new filing, vote, ruling or transaction occurred on Dec. 28.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/strategy-could-burn-through-94-of-its-flexible-cash-in-a-single-debt-repayment/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T12:07:49.774Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "f086f516f41b1e65bec9": {
       "source": "The Defiant",
@@ -646075,6 +646085,18 @@
           ],
           "reviewedAt": "2026-12-28T12:07:32.002Z",
           "articleSlug": "aimalware"
+        },
+        "afd5ac4246654ede0dde": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "The CryptoSlate piece is a hypothetical cash-runway model built on Strategy's Dec. 26 dashboard update and Dec. 21 filing, with assumptions about full investor exercise of holder puts; no new filing, vote, ruling or transaction occurred on Dec. 28.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/strategy-could-burn-through-94-of-its-flexible-cash-in-a-single-debt-repayment/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T12:07:49.774Z"
         }
       },
       "baselineSlugs": [
