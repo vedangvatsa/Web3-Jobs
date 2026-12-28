@@ -1,6 +1,70 @@
 {
-  "generatedAt": "2026-12-28T17:36:22.810Z",
+  "generatedAt": "2026-12-28T21:38:09.430Z",
   "items": [
+    {
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 28 Dec 2026 21:14:45 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto tra...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 28 Dec 2026 20:56:12 +0000",
+      "creator": "Isabelle Castro",
+      "contentSnippet": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "pubDate": "Mon, 28 Dec 2026 20:34:24 +0000",
+      "creator": "Krisztian Sandor",
+      "contentSnippet": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 28 Dec 2026 19:40:06 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to appl...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 28 Dec 2026 19:17:10 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+      "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+      "pubDate": "Mon, 28 Dec 2026 18:45:16 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin Nears $50K Over Christmas Amid ETF Pause and Futures Activity",
+      "link": "https://blockchain.news/news/bitcoin-nears-50k-christmas-etf-futures",
+      "pubDate": "Mon, 28 Dec 2026 18:00:23 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Bitcoin reached $50K on Christmas before retreating to $49K. Spot and futures buyers led the rebound, while network activity hit a series low. (Read M...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+      "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+      "pubDate": "Mon, 28 Dec 2026 17:50:47 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to du...",
+      "source": "Decrypt"
+    },
     {
       "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
       "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
@@ -40,14 +104,6 @@
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "In 2026, quantum computers got more reliable and estimates for cracking modern cryptography fell sharply, pushing crypto to prepare.",
       "source": "Decrypt"
-    },
-    {
-      "title": "Vietnam grants first crypto exchange license to SCEX",
-      "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 28 Dec 2026 13:48:41 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
-      "source": "Cointelegraph"
     },
     {
       "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
@@ -362,35 +418,11 @@
       "source": "Coindesk"
     },
     {
-      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
-      "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
-      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
-      "creator": "Krisztian Sandor",
-      "contentSnippet": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based ma...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Fri, 25 Dec 2026 09:42:25 +0000",
       "creator": "William Suberg",
       "contentSnippet": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "6 of the biggest crypto security questions this year",
-      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Fri, 25 Dec 2026 01:49:00 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 24 Dec 2026 17:31:54 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
       "source": "Cointelegraph"
     },
     {
@@ -408,14 +440,6 @@
       "creator": "Ian Devendorf",
       "contentSnippet": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free t...",
       "source": "The Block"
-    },
-    {
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 24 Dec 2026 16:26:00 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
@@ -448,14 +472,6 @@
       "creator": "Chainwire",
       "contentSnippet": "Des Moines, Iowa, 24th December 2026, Chainwire\nThe post Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement appeared fi...",
       "source": "Daily Hodl"
-    },
-    {
-      "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
-      "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
-      "pubDate": "Wed, 23 Dec 2026 23:31:02 +0000",
-      "creator": "Jason Shubnell",
-      "contentSnippet": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews f...",
-      "source": "The Block"
     },
     {
       "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -584,22 +600,6 @@
       "creator": "Chainwire",
       "contentSnippet": "Panama City, Panama, 21st December 2026, Chainwire\nThe post Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypte...",
       "source": "Daily Hodl"
-    },
-    {
-      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-      "pubDate": "Mon, 21 Dec 2026 12:48:18 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-      "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
-      "pubDate": "Mon, 21 Dec 2026 10:37:09 +0000",
-      "creator": "Agent",
-      "contentSnippet": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
-      "source": "Decrypt"
     },
     {
       "title": "Crypto Fear and Greed Index Registers Extreme Low of 6, Signaling Deep Market Anxiety",
