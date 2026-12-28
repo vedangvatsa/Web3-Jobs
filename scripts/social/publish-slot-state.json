@@ -2429,10 +2429,12 @@
           "aimalware",
           "polymarketindict"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-28T13:06:08.293Z",
         "buildId": "daily-20261228-52292622305-1",
-        "rolloutId": "daily-20261228-52292622305-1"
+        "rolloutId": "daily-20261228-52292622305-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-28T13:26:00.805Z"
       }
     ]
   }
