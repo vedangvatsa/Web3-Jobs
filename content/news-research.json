@@ -329199,11 +329199,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "e47c05c53bc3b31a62cb",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T10:27:29.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "promotional",
+      "note": "Chainwire press release promoting KuCoin's 'My KuCoin Journey 2026' annual user report and company year-in-review. Promotional anniversary content with no fresh concrete event; single press-release source.",
+      "sourceChecks": [
+        {
+          "url": "https://chainwire.org/2026/12/28/a-year-with-kucoin-celebrating-a-year-of-trading-and-nine-years-of-shared-growth/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:39:43.474Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "85bec4857f91bb92734a": {
       "source": "Cointelegraph",
@@ -645915,6 +645925,18 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:39:33.367Z"
+        },
+        "e47c05c53bc3b31a62cb": {
+          "status": "rejected",
+          "reason": "promotional",
+          "note": "Chainwire press release promoting KuCoin's 'My KuCoin Journey 2026' annual user report and company year-in-review. Promotional anniversary content with no fresh concrete event; single press-release source.",
+          "sourceChecks": [
+            {
+              "url": "https://chainwire.org/2026/12/28/a-year-with-kucoin-celebrating-a-year-of-trading-and-nine-years-of-shared-growth/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:39:43.474Z"
         }
       },
       "baselineSlugs": [
