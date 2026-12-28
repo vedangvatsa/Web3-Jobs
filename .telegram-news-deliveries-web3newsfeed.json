@@ -3386,5 +3386,36 @@
     "slotKey": "2026-12-28:afternoon",
     "messageId": 65929,
     "sentAt": "2026-12-28T12:26:39.270Z"
+  },
+  "8ae9a067-c404-4cdb-846d-07e1f506a00c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-28T21:39:36.543Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bitcoin mining difficulty drops, heading for first annual decline",
+        "summary": "The network is now 14.6% below January levels, with the next adjustment expected around January 10.",
+        "link": "https://hashtagweb3.com/mineyear?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitcoin mining difficulty set for first annual decline after 5.94% drop"
+      },
+      {
+        "index": -1,
+        "headline": "China warns of crypto-mining Trojan targeting AI developers",
+        "summary": "The malware steals credentials from AI tools and browsers while mining over thirty different cryptocurrencies on Windows systems.",
+        "link": "https://hashtagweb3.com/aimalware?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "China virus center warns of mining Trojan targeting AI developers"
+      },
+      {
+        "index": -1,
+        "headline": "Israeli major indicted for using classified data for Polymarket bets",
+        "summary": "A reserve officer allegedly used secret briefings to win $52,000 betting on future military strikes against Iran.",
+        "link": "https://hashtagweb3.com/polymarketindict?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Israeli Air Force major indicted over Polymarket bets on Iran strikes"
+      }
+    ],
+    "slotKey": "2026-12-28:evening"
   }
 }
