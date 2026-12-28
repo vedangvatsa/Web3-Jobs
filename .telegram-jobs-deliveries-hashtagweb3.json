@@ -14115,5 +14115,121 @@
     "slotKey": "2026-12-28:afternoon",
     "messageId": 156945,
     "sentAt": "2026-12-28T12:16:47.664Z"
+  },
+  "af5af3a9-25f5-4fb6-aa43-e53a34150a72": {
+    "status": "reserved",
+    "reservedAt": "2026-12-28T21:38:43.349Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8406644",
+          "title": "Product Design Intern (Summer 2027)",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
+          "date": "2026-12-01T03:00:35-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "New York, NY",
+          "department": "Growth Design Division",
+          "active": true,
+          "salary": "$25 – $29/hr",
+          "dateVerified": true,
+          "slug": "pm362"
+        },
+        "key": "8406644",
+        "slug": "pm362",
+        "url": "https://hashtagweb3.com/pm362?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Product Design Intern"
+      },
+      {
+        "snapshot": {
+          "id": "5076301101",
+          "title": "Global Head of Brand Marketing",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5076301101",
+          "date": "2026-12-14T03:48:46-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Malaysia; Taiwan; United Arab Emirates; United Kingdom",
+          "department": "Central Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt303"
+        },
+        "key": "5076301101",
+        "slug": "mkt303",
+        "url": "https://hashtagweb3.com/mkt303?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Global Head of Brand Marketing"
+      },
+      {
+        "snapshot": {
+          "id": "8467496",
+          "title": "Specialist Solutions Architect, Money Management",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8467496",
+          "date": "2026-12-15T10:18:45-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "NYC, SF, Chi, Remote",
+          "department": "1154 Specialized Solutions Architecture",
+          "active": true,
+          "dateVerified": true,
+          "slug": "arc48"
+        },
+        "key": "8467496",
+        "slug": "arc48",
+        "url": "https://hashtagweb3.com/arc48?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Specialist Solutions Architect"
+      },
+      {
+        "snapshot": {
+          "id": "5499406008",
+          "title": "Staff Data Scientist, Risk and Support",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5499406008?gh_jid=5499406008",
+          "date": "2026-12-02T14:35:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Bay Area, CA, United States of America",
+          "department": "10109 Risk - Risk ML & DS",
+          "active": true,
+          "salary": "$239.6k – $359.4k/yr",
+          "dateVerified": true,
+          "slug": "dsrs"
+        },
+        "key": "5499406008",
+        "slug": "dsrs",
+        "url": "https://hashtagweb3.com/dsrs?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Staff Data Scientist"
+      },
+      {
+        "snapshot": {
+          "id": "8228205003",
+          "title": "Assistant VIP Relationship Manager - Western Europe",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8228205003",
+          "date": "2026-12-08T05:15:00-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Netherlands (Remote)",
+          "department": "Global Commercial Center",
+          "active": true,
+          "dateVerified": true,
+          "slug": "aso137"
+        },
+        "key": "8228205003",
+        "slug": "aso137",
+        "url": "https://hashtagweb3.com/aso137?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Assistant VIP Relationship Manager"
+      }
+    ],
+    "message": "- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm362?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Design Intern</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/mkt303?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Global Head of Brand Marketing</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/arc48?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Specialist Solutions Architect, Money Management</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/dsrs?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Data Scientist</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/aso137?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Assistant VIP Relationship Manager</a>",
+    "slotKey": "2026-12-28:evening"
   }
 }
