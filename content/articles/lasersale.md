@@ -1,0 +1,28 @@
+---
+title: Nomura to sell crypto subsidiary Laser Digital to Marex
+ogTitle: "NOMURA TO SELL CRYPTO SUBSIDIARY LASER DIGITAL TO MAREX"
+description: Nomura Holdings agreed to transfer its entire stake in Switzerland-based Laser Digital to Marex, with the deal expected to close in the first half of 2027 pending regulatory approval.
+image: /images/news/lasersale.jpg
+imageCaption: "The Shinjuku Nomura Building in Tokyo. Photo: 鋸香具師 via Wikimedia Commons (CC0)."
+imageCreditUrl: https://commons.wikimedia.org/wiki/File:Nomura_bldg_shinjuku_west.jpg
+category: News
+data-ai-hint: Nomura building in Tokyo
+publishedDate: '2026-12-28'
+lastUpdated: '2026-12-28'
+---
+
+Nomura Holdings agreed to sell its Switzerland-based crypto subsidiary Laser Digital Holdings to Marex Group, transferring its entire 100% equity interest in a transaction expected to close in the first half of 2027, [TokenPost reported](https://www.tokenpost.com/news/business/82920). No purchase price was disclosed. The deal is expected to have limited impact on Nomura's earnings and remains subject to approval from relevant authorities, according to [the Japan Times](https://www.japantimes.co.jp/business/2026/12/28/companies/nomura-agreement-cryptocurrency-unit/). The transaction would end Nomura's direct ownership of a business it launched four years ago.
+
+Marex, a UK commodities and futures trading firm, will acquire the crypto subsidiary Nomura established in September 2022. [The Block reported](https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905) that Nomura plans to continue its cryptocurrency business through collaboration with Marex after the sale. The buyer is a London-based financial services firm and will take 100% of Nomura's stake in the Swiss entity. Nikkei reported earlier on Monday that Nomura had decided to sell the unit.
+
+"Digital assets remain one of our core businesses as we pursue opportunities arising from digital innovation in financial services," Nomura President and Group CEO Kentaro Okuda said in the statement, [the Japan Times reported](https://www.japantimes.co.jp/business/2026/12/28/companies/nomura-agreement-cryptocurrency-unit/). Okuda also said advances in AI-enabled financial transactions will further drive the development of on-chain finance using digital assets. He had earlier described Laser Digital as part of Nomura's effort to stay "at the forefront of digital innovation," the report noted. The brokerage is Japan's largest securities house, and the sale comes roughly a year after losses at the unit pushed its European business into the red. The report described the sale as the end of a saga at the unit.
+
+Laser Digital received two regulatory approvals earlier this year. Its Japanese subsidiary completed registration as a crypto asset exchange service provider in August, after the unit obtained conditional preliminary approval in May from the US Office of the Comptroller of the Currency to establish a trust bank, [TokenPost reported](https://www.tokenpost.com/news/business/82920). The Japanese registration allowed the unit to operate as a crypto asset exchange, while the OCC decision cleared a conditional path toward a US trust bank. Laser Digital obtained both approvals before the sale was announced.
+
+The sale follows a period of losses and reduced trading at the unit. Nomura halted much of Laser Digital's trading after it lost millions of dollars on wrong-way bets in the fourth quarter of last year, [the Japan Times reported](https://www.japantimes.co.jp/business/2026/12/28/companies/nomura-agreement-cryptocurrency-unit/). The extended trading restrictions coincided with the departures of derivatives traders John Kim and Celine Choi and former head of asset management Sebastien Guglietta, according to [The Block](https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905), which also published accounts of Dubai office employees playing padel during working hours while trading was all but suspended. The departures and the trading halt came before the sale agreement was announced.
+
+Citing Nikkei, The Block reported that Nomura concluded financial regulations required it to set aside so much capital against crypto assets that operating the business had become difficult to keep profitable, and that sharp swings in crypto markets added to losses. Multiple reports indicated the unit posted steep losses in the fourth quarter of 2025. CoinPost estimated Laser Digital's fourth-quarter 2025 loss at roughly 10 billion yen ($61.4 million), according to the same report. Official disclosures show Nomura's European division logged 43.5 billion yen ($267.2 million) in losses across four consecutive quarters, though the firm has not publicly disclosed Laser Digital's cumulative total losses.
+
+Bloomberg first reported that Nomura was exploring a sale of the unit in November and named Marex as a possible buyer, [before the sale was announced](https://www.japantimes.co.jp/business/2026/12/28/companies/nomura-agreement-cryptocurrency-unit/). By then, trading at Laser Digital had already been largely halted, according to the reports.
+
+Nomura said it remains committed to pursuing digital asset opportunities and will establish a framework to drive related business development. The Tokyo-based group said it will maintain its working relationship with Laser Digital after closing and "actively explore new opportunities to collaborate with Marex," the report said. The transaction is expected to complete by the end of June, subject to regulatory approval.

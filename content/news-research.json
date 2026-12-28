@@ -328036,7 +328036,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "aec5ce9a358be96e1c92",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T05:08:50.000Z",
@@ -328074,7 +328074,8 @@
         }
       ],
       "reviewedAt": "2026-12-28T11:26:20.562Z",
-      "lastReviewedDay": "2026-12-28"
+      "lastReviewedDay": "2026-12-28",
+      "publishedAt": "2026-12-28T13:03:11.230Z"
     },
     "47a4d53606afece06d9e": {
       "source": "The Defiant",
@@ -328518,7 +328519,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "e95b9122f5de3bac05c7",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T09:30:02.000Z",
@@ -328556,7 +328557,8 @@
         }
       ],
       "reviewedAt": "2026-12-28T11:37:19.964Z",
-      "lastReviewedDay": "2026-12-28"
+      "lastReviewedDay": "2026-12-28",
+      "publishedAt": "2026-12-28T13:03:11.230Z"
     },
     "39f247309f798a260e5b": {
       "source": "BeInCrypto",
@@ -328634,7 +328636,7 @@
         "The Block"
       ],
       "id": "0cde6a859d39a14c9a65",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T08:35:30.000Z",
@@ -328667,8 +328669,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified two transactions (24,051.758 BTC at 04:27 UTC and 10,306.347 BTC at 04:36 UTC) via mempool.space, matched amounts and forwarding addresses across The Block, crypto.news, 99Bitcoins and Cointelegraph, and attributed wallet labels to Arkham. Article 638 words excluding links, quality and formatting audits clean for this file, links 200, tsc clean; local hero mtgoxmove.jpg 259KB.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://arkm.com/explorer/entity/mt-gox; Source link HTTP 403: https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
@@ -328695,8 +328697,52 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-28T11:13:36.347Z",
-      "lastReviewedDay": "2026-12-28"
+      "reviewedAt": "2026-12-28T13:02:52.167Z",
+      "lastReviewedDay": "2026-12-28",
+      "retrySearches": [
+        "Repair and revalidate the preserved mtgoxmove draft against its original sources: Source link HTTP 403: https://arkm.com/explorer/entity/mt-gox; Source link HTTP 403: https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors"
+      ],
+      "nextReviewDate": "2026-12-29",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified two transactions (24,051.758 BTC at 04:27 UTC and 10,306.347 BTC at 04:36 UTC) via mempool.space, matched amounts and forwarding addresses across The Block, crypto.news, 99Bitcoins and Cointelegraph, and attributed wallet labels to Arkham. Article 638 words excluding links, quality and formatting audits clean for this file, links 200, tsc clean; local hero mtgoxmove.jpg 259KB.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/mt-gox-bitcoin-transfers-move-1-66b-after-nearly-7-months-of-inactivity",
+              "outcome": "read"
+            },
+            {
+              "url": "https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "outcome": "read"
+            },
+            {
+              "url": "https://mempool.space/api/tx/17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c",
+              "outcome": "read"
+            },
+            {
+              "url": "https://mempool.space/api/tx/b4d41714ae5dfb2b05f226f7f6bec1f36ed7d1609e0d0120cb1b832d69e5b654",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:13:36.347Z",
+          "articleSlug": "mtgoxmove"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://arkm.com/explorer/entity/mt-gox",
+          "Source link HTTP 403: https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors"
+        ],
+        "isolatedAt": "2026-12-28T13:02:52.168Z"
+      }
     },
     "14eee0afb0e809416b1d": {
       "source": "BeInCrypto",
@@ -329266,7 +329312,7 @@
         "The Defiant"
       ],
       "id": "ecba5364769b31dc3422",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T09:51:23.000Z",
@@ -329304,7 +329350,8 @@
         }
       ],
       "reviewedAt": "2026-12-28T11:23:26.041Z",
-      "lastReviewedDay": "2026-12-28"
+      "lastReviewedDay": "2026-12-28",
+      "publishedAt": "2026-12-28T13:03:11.230Z"
     },
     "c981fb1b4c8d775bf10e": {
       "source": "The Block",
@@ -329321,7 +329368,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "c981fb1b4c8d775bf10e",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T09:45:58.000Z",
@@ -329375,7 +329422,8 @@
         }
       ],
       "reviewedAt": "2026-12-28T11:53:24.113Z",
-      "lastReviewedDay": "2026-12-28"
+      "lastReviewedDay": "2026-12-28",
+      "publishedAt": "2026-12-28T13:03:11.230Z"
     },
     "a54fc5ece211e4821dfa": {
       "source": "Cointelegraph",
@@ -329392,7 +329440,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "a54fc5ece211e4821dfa",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T08:33:45.000Z",
@@ -329438,7 +329486,8 @@
         }
       ],
       "reviewedAt": "2026-12-28T12:07:32.002Z",
-      "lastReviewedDay": "2026-12-28"
+      "lastReviewedDay": "2026-12-28",
+      "publishedAt": "2026-12-28T13:03:11.230Z"
     },
     "afd5ac4246654ede0dde": {
       "source": "CryptoSlate",
@@ -329643,7 +329692,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "b6fcf415979e1911ea5e",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T02:09:09.000Z",
@@ -329689,7 +329738,8 @@
         }
       ],
       "reviewedAt": "2026-12-28T12:15:46.093Z",
-      "lastReviewedDay": "2026-12-28"
+      "lastReviewedDay": "2026-12-28",
+      "publishedAt": "2026-12-28T13:03:11.230Z"
     },
     "671bc17b3b0afaf1ec94": {
       "source": "BeInCrypto",
@@ -644740,7 +644790,7 @@
     "2026-12-28": {
       "day": "2026-12-28",
       "startedAt": "2026-12-28T11:01:02.191Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "232698bac702c0738f46",
         "0451e68ee0fb97cf38e3",
@@ -645872,9 +645922,9 @@
           "reviewedAt": "2026-12-28T11:02:36.955Z"
         },
         "0cde6a859d39a14c9a65": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified two transactions (24,051.758 BTC at 04:27 UTC and 10,306.347 BTC at 04:36 UTC) via mempool.space, matched amounts and forwarding addresses across The Block, crypto.news, 99Bitcoins and Cointelegraph, and attributed wallet labels to Arkham. Article 638 words excluding links, quality and formatting audits clean for this file, links 200, tsc clean; local hero mtgoxmove.jpg 259KB.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://arkm.com/explorer/entity/mt-gox; Source link HTTP 403: https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
@@ -645901,11 +645951,54 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-28T11:13:36.347Z",
-          "articleSlug": "mtgoxmove"
+          "reviewedAt": "2026-12-28T13:02:52.167Z",
+          "articleSlug": "mtgoxmove",
+          "retrySearches": [
+            "Repair and revalidate the preserved mtgoxmove draft against its original sources: Source link HTTP 403: https://arkm.com/explorer/entity/mt-gox; Source link HTTP 403: https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified two transactions (24,051.758 BTC at 04:27 UTC and 10,306.347 BTC at 04:36 UTC) via mempool.space, matched amounts and forwarding addresses across The Block, crypto.news, 99Bitcoins and Cointelegraph, and attributed wallet labels to Arkham. Article 638 words excluding links, quality and formatting audits clean for this file, links 200, tsc clean; local hero mtgoxmove.jpg 259KB.",
+              "sourceChecks": [
+                {
+                  "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://crypto.news/mt-gox-bitcoin-transfers-move-1-66b-after-nearly-7-months-of-inactivity",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://mempool.space/api/tx/17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://mempool.space/api/tx/b4d41714ae5dfb2b05f226f7f6bec1f36ed7d1609e0d0120cb1b832d69e5b654",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-28T11:13:36.347Z",
+              "articleSlug": "mtgoxmove"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://arkm.com/explorer/entity/mt-gox",
+              "Source link HTTP 403: https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors"
+            ],
+            "isolatedAt": "2026-12-28T13:02:52.168Z"
+          }
         },
         "ecba5364769b31dc3422": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read The Block, The Korea Herald and the FSC Korean press release. Article audited with 0 quality/formatting issues and local hero image.",
           "sourceChecks": [
@@ -645923,10 +646016,11 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:23:26.041Z",
-          "articleSlug": "koreapqc"
+          "articleSlug": "koreapqc",
+          "publishedAt": "2026-12-28T13:03:11.230Z"
         },
         "aec5ce9a358be96e1c92": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read The Block and CryptoWisser reports; audited with 0 quality/formatting issues and local Wikimedia hero image.",
           "sourceChecks": [
@@ -645940,7 +646034,8 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:26:20.562Z",
-          "articleSlug": "mineyear"
+          "articleSlug": "mineyear",
+          "publishedAt": "2026-12-28T13:03:11.230Z"
         },
         "7ee08189e01c8f2fa203": {
           "status": "rejected",
@@ -645999,7 +646094,7 @@
           "reviewedAt": "2026-12-28T11:27:28.865Z"
         },
         "e95b9122f5de3bac05c7": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Wrote 630-word report on Coinbase's Dec. 25 deposit-processing bug and corporate cash theft. Verified Coinbase's statements, tracker estimates and onchain details across Unchained, The Block and Cointelegraph; local Wikimedia hero image compressed to 178KB; formatting clean, quality audit clean for this file, all links HTTP 200.",
           "sourceChecks": [
@@ -646017,7 +646112,8 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:37:19.964Z",
-          "articleSlug": "coinbasebug"
+          "articleSlug": "coinbasebug",
+          "publishedAt": "2026-12-28T13:03:11.230Z"
         },
         "b1ded79db40553283ed4": {
           "status": "deferred",
@@ -646113,7 +646209,7 @@
           "reviewedAt": "2026-12-28T11:39:43.474Z"
         },
         "c981fb1b4c8d775bf10e": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Nomura's agreement to sell 100% of Laser Digital Holdings to Marex across The Block, Japan Times/Bloomberg and TokenPost. Draft, 632-word body, local hero image and all audits pass. Nomura primary release returned HTTP 403.",
           "sourceChecks": [
@@ -646135,10 +646231,11 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:53:24.113Z",
-          "articleSlug": "lasersale"
+          "articleSlug": "lasersale",
+          "publishedAt": "2026-12-28T13:03:11.230Z"
         },
         "a54fc5ece211e4821dfa": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read the Dec. 28 CVERC warning, Cointelegraph and crypto.news reports; drafted the malware warning article, self-hosted a verified Wikimedia CC0 photo, and passed quality and formatting audits for aimalware.md.",
           "sourceChecks": [
@@ -646156,7 +646253,8 @@
             }
           ],
           "reviewedAt": "2026-12-28T12:07:32.002Z",
-          "articleSlug": "aimalware"
+          "articleSlug": "aimalware",
+          "publishedAt": "2026-12-28T13:03:11.230Z"
         },
         "afd5ac4246654ede0dde": {
           "status": "rejected",
@@ -646183,7 +646281,7 @@
           "reviewedAt": "2026-12-28T12:08:24.057Z"
         },
         "b6fcf415979e1911ea5e": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the indictment against the IAF reserve major and the 2,690 payout figures across The Block, Jerusalem Post and Ynetnews; drafted 745-word report with self-hosted Wikimedia IAF image.",
           "sourceChecks": [
@@ -646201,7 +646299,8 @@
             }
           ],
           "reviewedAt": "2026-12-28T12:15:46.093Z",
-          "articleSlug": "polymarketindict"
+          "articleSlug": "polymarketindict",
+          "publishedAt": "2026-12-28T13:03:11.230Z"
         },
         "0104e64d46ca49a50e47": {
           "status": "rejected",
@@ -646932,10 +647031,75 @@
         "total": 62,
         "checkedAt": "2026-12-28T11:01:02.191Z"
       },
-      "validationErrors": [
-        "Source link HTTP 403: https://arkm.com/explorer/entity/mt-gox",
-        "Source link HTTP 403: https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-28T13:03:11.230Z",
+        "publishedIds": [
+          "aec5ce9a358be96e1c92",
+          "e95b9122f5de3bac05c7",
+          "ecba5364769b31dc3422",
+          "c981fb1b4c8d775bf10e",
+          "a54fc5ece211e4821dfa",
+          "b6fcf415979e1911ea5e"
+        ],
+        "articleSlugs": [
+          "mineyear",
+          "coinbasebug",
+          "koreapqc",
+          "lasersale",
+          "aimalware",
+          "polymarketindict"
+        ],
+        "pendingIds": [
+          "232698bac702c0738f46",
+          "0451e68ee0fb97cf38e3",
+          "47a4d53606afece06d9e",
+          "b7e0f778847754986533",
+          "b90abb48a87fa2fb7fce",
+          "624c02349d22cce5c16b",
+          "a936db171c2d5b3790aa",
+          "6103434233723bf83c3c",
+          "34393222f344d1436e88",
+          "9a940ac1e35c63ee78c9",
+          "39f247309f798a260e5b",
+          "0cde6a859d39a14c9a65",
+          "14eee0afb0e809416b1d",
+          "b1ded79db40553283ed4",
+          "01b00ddc9e5f79cae466",
+          "a306da240767a36292e0",
+          "f086f516f41b1e65bec9",
+          "7db652e3e916cebf20a9",
+          "671bc17b3b0afaf1ec94",
+          "ccf8ec9cdf6e18a92ffc",
+          "f8d28022d590673e356b",
+          "11c21d7f85ed96cbc472",
+          "e235708a657a66750675",
+          "b4f333d9dc896df2d7f0",
+          "9bcc33f817adce545bba",
+          "1f89993b8bf822c98b59",
+          "8ef131bd44d6d3297d31",
+          "87685891a84c8aaffad6",
+          "52c3ee78daf09d5d0cf9",
+          "20fb34cb532785346c13",
+          "700616ca4445bc2565c6",
+          "06cbe9d7dc87c0beb93a",
+          "51fe21a76c0f033ce288",
+          "70aaf40bd86e0fec7e97",
+          "6b01ddbe3217ea9e1cab",
+          "ce6221df93a9d8a46eea",
+          "cc9be4e27b7c21926b69",
+          "515d1430a448b9c317b9",
+          "31fce5ac424232c35f18",
+          "521f245a6885fb30c3e2",
+          "7654f7273484e08257f3",
+          "6a5a6ed6a0769e296576",
+          "49cad8dc30210782c239",
+          "d192cd844f1afb12e6b4",
+          "8b072846681de279f32a",
+          "c1ca056d4d592461f3e8"
+        ]
+      }
     }
   }
 }

@@ -1,42 +1,42 @@
 [
   {
-    "slug": "cardvote",
-    "title": "Cardano Opens Vote on Constitution for 15 Dijkstra-Era Parameters",
-    "description": "Intersect submitted CAP-12 version 11 on Dec. 22, asking DReps and the Constitutional Committee to approve guardrails for 15 parameters ahead of the Dijkstra upgrade.",
+    "slug": "aimalware",
+    "title": "China virus center warns of mining Trojan targeting AI developers",
+    "description": "China's National Computer Virus Emergency Response Center says a Windows Trojan is mining more than 30 cryptocurrencies and stealing credentials from AI coding tools and browsers.",
     "category": "News",
-    "publishedDate": "2026-12-27",
-    "image": "/images/news/cardvote.jpg"
+    "publishedDate": "2026-12-28",
+    "image": "/images/news/aimalware.jpg"
   },
   {
-    "slug": "koreaaihack",
-    "title": "North Korean Hackers Breached Binance Executives' Computers, WSJ Reports",
-    "description": "North Korean hackers compromised the computers of at least five Binance employees, including two executives, in a year-long FaceStealer campaign that used American AI chatbots, according to a Wall Street Journal investigation.",
+    "slug": "coinbasebug",
+    "title": "Coinbase Patches Deposit Bug After Christmas Day Corporate Cash Theft",
+    "description": "Coinbase fixed a deposit processing bug used to take corporate cash on Dec. 25, while outside blockchain trackers estimated the loss at $80 million to $87.5 million.",
     "category": "News",
-    "publishedDate": "2026-12-27",
-    "image": "/images/news/koreaaihack.jpg"
+    "publishedDate": "2026-12-28",
+    "image": "/images/news/coinbasebug.jpg"
   },
   {
-    "slug": "nxprotocol",
-    "title": "Brale Launches Nx Post-Quantum Protocol for Stablecoin Clearing",
-    "description": "Brale says Nx is live in its API at no extra cost, signing stablecoin transfers with ML-DSA-87 and settling across 30 blockchains and U.S. bank accounts.",
+    "slug": "koreapqc",
+    "title": "South Korea sets Q4 2027 startup date for crypto firms to move to post-quantum cryptography",
+    "description": "The Financial Services Commission outlined a staged transition to post-quantum cryptography for banks and virtual asset service providers, with crypto systems protecting user assets to convert from the fourth quarter of 2027.",
     "category": "News",
-    "publishedDate": "2026-12-27",
-    "image": "/images/news/nxprotocol.jpg"
+    "publishedDate": "2026-12-28",
+    "image": "/images/news/koreapqc.jpg"
   },
   {
-    "slug": "occbackstop",
-    "title": "OCC Reviews 12-Month Backstop Rule for Payment Stablecoin Issuers",
-    "description": "The OCC says it is considering revisions to the GENIUS Act operational backstop and will weigh issuer requests to modify the 12-month expense requirement.",
+    "slug": "lasersale",
+    "title": "Nomura to sell crypto subsidiary Laser Digital to Marex",
+    "description": "Nomura Holdings agreed to transfer its entire stake in Switzerland-based Laser Digital to Marex, with the deal expected to close in the first half of 2027 pending regulatory approval.",
     "category": "News",
-    "publishedDate": "2026-12-27",
-    "image": "/images/news/occbackstop.jpg"
+    "publishedDate": "2026-12-28",
+    "image": "/images/news/lasersale.jpg"
   },
   {
-    "slug": "xrpi",
-    "title": "Volatility Shares Sets 1-for-10 Reverse Split for XRP ETF and Three 2x Funds",
-    "description": "Volatility Shares will consolidate shares of XRPI and three leveraged ETFs on Dec. 29, cashing out fractional holdings.",
+    "slug": "mineyear",
+    "title": "Bitcoin mining difficulty set for first annual decline after 5.94% drop",
+    "description": "Difficulty fell at block 981,792 to leave the network 14.6% below its January level, with the next adjustment not expected until around Jan. 10.",
     "category": "News",
-    "publishedDate": "2026-12-27",
-    "image": "/images/news/xrpi.jpg"
+    "publishedDate": "2026-12-28",
+    "image": "/images/news/mineyear.jpg"
   }
 ]
