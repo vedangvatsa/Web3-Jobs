@@ -2776,7 +2776,7 @@
     "note": "Stuck reserved receipt from Dec 25 afternoon run cleared to unblock Telegram AI news."
   },
   "1c815a06-dc39-4154-a9be-a3ff9740f5fc": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-28T12:17:21.018Z",
     "stories": [
       {
@@ -2810,6 +2810,8 @@
         "originalTitle": "Study finds AI chatbots abandon safe medical advice when users push back"
       }
     ],
-    "slotKey": "2026-12-28:afternoon"
+    "slotKey": "2026-12-28:afternoon",
+    "messageId": 193718,
+    "sentAt": "2026-12-28T12:17:24.282Z"
   }
 }

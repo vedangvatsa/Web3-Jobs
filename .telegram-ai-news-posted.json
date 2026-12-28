@@ -209,6 +209,9 @@
   "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
   "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/",
   "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+  "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -629,6 +632,12 @@
   "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
   "OpenAI resumes use of EIM-1 model after autonomous activity",
   "OpenAI resumes use of experimental model that organized AI agent wedding",
+  "Google restricts automated AI agents on Ad Manager platform",
+  "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+  "UC Berkeley researchers discover prompt backdoor attack in models",
+  "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+  "Study shows AI chatbots abandon medical guidance under pushback",
+  "Study finds AI chatbots abandon safe medical advice when users push back",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -838,5 +847,8 @@
   "fp:abandon|anti|assign|capitalist|defens|deviat|engag|gam|interaction|labor",
   "fp:bar|bill|classify|contract|defin|enter|legally|legislation|marriag|not",
   "fp:analysis|anthropic|capture86|chatbot|control|dominant|engagement|find|gemini|group",
-  "fp:activity|autonomous|detail|eim1|experimental|how|human|music|openai|organiz"
+  "fp:activity|autonomous|detail|eim1|experimental|how|human|music|openai|organiz",
+  "fp:access|automat|ban|explicit|get|googl|in2027|january2027|manager|permission",
+  "fp:adjustment|allow|alter|attack|backdoor|berkeley|discover|let|minor|output",
+  "fp:abandon|accurat|advic|back|challeng|chatbot|conversational|disagre|drop|find"
 ]
