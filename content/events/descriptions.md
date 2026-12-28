@@ -28898,6 +28898,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-e7d813b47e4bde93"></a>
+
+## Let's discuss Bitcoin and the Crypto Sector
+
+- Record: `mu-317769739`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-29T19:00:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/austin-bitcoin-meetup/events/317769739/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-78d226ca7537d4f1"></a>
 
 ## Urban Sketching - Singapore Shophouse w. Watercolour Painting 城市速写(Wed.周三)
@@ -29003,6 +29015,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-30T18:30:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/1c71d2x0>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-dbc37bd7d898e931"></a>
+
+## Open Bitcoin Q&A Chat!
+
+- Record: `mu-316047332`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30T19:00:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/satoshi-service-center/events/316047332/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -30578,6 +30602,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-9bbef5b5f4def394"></a>
+
+## Houston Crypto Market Pulse
+
+- Record: `mu-317609617`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-13T20:00:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/houston-crypto-group/events/317609617/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-9b3924a9728fd9e9"></a>
 
 ## Jersey City Bitcoin Meetup
@@ -31370,6 +31406,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-94a2b59c9466cfeb"></a>
+
+## Blockchain Privacy for Institutions
+
+- Record: `mu-317704551`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20T10:00:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-austin/events/317704551/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-c7a0de89358d668b"></a>
 
 ## Blockchain Privacy for Institutions
@@ -31841,6 +31889,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-26T09:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://www.gdf.io/events/tok27-tokenisation-stablecoins-and-the-future-of-global-markets/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-830a6aa18afefefa"></a>
+
+## Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano
+
+- Record: `mu-317415658`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-26T10:00:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-austin/events/317415658/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

@@ -15167,7 +15167,10 @@
     "url": "https://www.meetup.com/innovate-qa-seattle-meetup-group/events/317045834/",
     "coverImage": "/events/mu-317045834-f62fd867.webp",
     "source": "meetup",
-    "month": "January 2027"
+    "month": "January 2027",
+    "speakers": [
+      "Taran Agrawal"
+    ]
   },
   {
     "id": "mu-317704568",
@@ -19178,7 +19181,7 @@
     "country": "AD",
     "location": "Andorra la Vella, AD",
     "url": "https://luma.com/hayzgxfj",
-    "coverImage": "/events/w3v-cryptomondays-andorra-from-2027-01-11-87ac4eda.webp",
+    "coverImage": null,
     "month": "January 2027"
   },
   {
@@ -19217,7 +19220,7 @@
     "country": "HK",
     "location": "Hong Kong, HK",
     "url": "https://luma.com/3mr4208k",
-    "coverImage": "/events/w3v-programmable-finance-from-2027-02-02-d56668ad.webp",
+    "coverImage": null,
     "month": "February 2027"
   },
   {
@@ -19232,5 +19235,75 @@
     "url": "https://aibitcoinweek.com/",
     "coverImage": "/events/w3v-ai-bitcoin-investor-week-13cf96a5.webp",
     "month": "February 2027"
+  },
+  {
+    "id": "mu-317769739",
+    "name": "Let's discuss Bitcoin and the Crypto Sector",
+    "description": "Join us at Austin Bitcoin Meetup for an insightful discussion on Bitcoin, the market, crypto projects and protocols... as well as other topics that may or may not impact crypto. Take your chance to be",
+    "startDate": "2026-12-29T19:00:00-06:00",
+    "endDate": "2026-12-29T19:00:00-06:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/austin-bitcoin-meetup/events/317769739/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "December 2026"
+  },
+  {
+    "id": "mu-316047332",
+    "name": "Open Bitcoin Q&A Chat!",
+    "description": "Open Bitcoin Q&A Chat!\n\nAll are Welcome! This week is \"Intro to Bitcoin with Q&A discussion\". Bring your questions!\n*Link below*\n\nResources:\n\n* \n* \n* https",
+    "startDate": "2026-12-30T19:00:00-06:00",
+    "endDate": "2026-12-30T19:00:00-06:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/satoshi-service-center/events/316047332/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "December 2026"
+  },
+  {
+    "id": "mu-317609617",
+    "name": "Houston Crypto Market Pulse",
+    "description": "Join Houston Crypto for our one-hour Crypto Market Pulse on X Spaces, where Houston’s Web3 community comes together to discuss the latest on Bitcoin, blockchain and cryptocurrency. We’ll cover current",
+    "startDate": "2027-01-13T20:00:00-06:00",
+    "endDate": "2027-01-13T20:00:00-06:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/houston-crypto-group/events/317609617/",
+    "coverImage": "/events/mu-317609617-f31bb89b.webp",
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317704551",
+    "name": "Blockchain Privacy for Institutions",
+    "description": "When two banks share a blockchain for settlement, which applications can submit a payment, and who can see the transaction details? We’ll use that example to introduce Tegaris, an LF Decentralized Tru",
+    "startDate": "2027-01-20T10:00:00-06:00",
+    "endDate": "2027-01-20T10:00:00-06:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/lfdt-austin/events/317704551/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317415658",
+    "name": "Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano",
+    "description": "When people talk about decentralisation in blockchains, they usually mean who mines or validates blocks. A less-asked question is who decides how the rules change. In Bitcoin, Ethereum and Cardano, pr",
+    "startDate": "2027-01-26T10:00:00-06:00",
+    "endDate": "2027-01-26T10:00:00-06:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/lfdt-austin/events/317415658/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
   }
 ]
