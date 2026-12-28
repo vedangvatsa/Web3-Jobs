@@ -329108,11 +329108,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "0fa9b58bbbeaa66853a5",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-30T17:51:14.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "price-chatter",
+      "note": "CryptoSlate's report analyzes a Blockmetric liquidation heatmap for Bitcoin short and long exposure around 0,625 and 7,875, plus a preview of the Fed minutes. It is derivatives positioning and price commentary with no launch, filing, ruling, hack, raise or upgrade.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:38:59.211Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "1ed1a70b34892e9e102c": {
       "source": "Cointelegraph",
@@ -645871,6 +645881,18 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:38:48.506Z"
+        },
+        "0fa9b58bbbeaa66853a5": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "CryptoSlate's report analyzes a Blockmetric liquidation heatmap for Bitcoin short and long exposure around 0,625 and 7,875, plus a preview of the Fed minutes. It is derivatives positioning and price commentary with no launch, filing, ruling, hack, raise or upgrade.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:38:59.211Z"
         }
       },
       "baselineSlugs": [
