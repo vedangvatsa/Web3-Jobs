@@ -45049,7 +45049,7 @@
     "dateVerified": true
   },
   "https://chainstack.bamboohr.com/careers/148": {
-    "date": "2026-11-13T11:56:32.000Z",
+    "date": "2026-11-13",
     "dateVerified": true
   },
   "https://jobs.solana.com/companies/coinflow-labs/jobs/99764296-strategy-manager": {
@@ -46395,7 +46395,7 @@
     "dateVerified": true
   },
   "https://crossmint.na.teamtailor.com/jobs/739589-financial-crimes-systems-controls-specialist-nyc-mia": {
-    "date": "2026-11-17T12:44:00.000Z",
+    "date": "2026-11-17T11:32:35.000Z",
     "dateVerified": true
   },
   "https://crossmint.na.teamtailor.com/jobs/739591-engineering-manager-agents-nyc-mia": {
@@ -54400,7 +54400,7 @@
     "dateVerified": true
   },
   "https://mercuryo.bamboohr.com/careers/460": {
-    "date": "2026-11-25",
+    "date": "2026-11-05",
     "dateVerified": true
   },
   "ashby:e484dfab-2bec-43a2-8883-56fbf0da7d14": {
@@ -54747,7 +54747,7 @@
     "dateVerified": true
   },
   "https://mercuryo.bamboohr.com/careers/462": {
-    "date": "2026-11-26",
+    "date": "2026-11-25",
     "dateVerified": true
   },
   "https://bitso.bamboohr.com/careers/1012": {
@@ -57584,7 +57584,7 @@
     "dateSource": "Comeet.positions.datePosted"
   },
   "https://mercuryo.bamboohr.com/careers/465": {
-    "date": "2026-12-04",
+    "date": "2026-12-03",
     "dateVerified": true
   },
   "https://jobs.ripio.com/jobs/8833731-compliance-analyst-senior-brasil": {
@@ -58110,7 +58110,7 @@
     "dateVerified": true
   },
   "https://chainstack.bamboohr.com/careers/149": {
-    "date": "2026-12-07T08:05:38.000Z",
+    "date": "2026-12-07",
     "dateVerified": true
   },
   "greenhouse:8431967": {
@@ -72888,7 +72888,7 @@
     "dateVerified": true
   },
   "https://chainstack.bamboohr.com/careers/128": {
-    "date": "2025-06-27T11:53:38.000Z",
+    "date": "2025-06-27",
     "dateVerified": true
   },
   "https://utorg.teamtailor.com/jobs/8774285-mobile-sdet-ai-first-crypto-fintech": {
@@ -72898,5 +72898,389 @@
   "https://jobs.smartrecruiters.com/MicroStrategy1/744000169011069-account-executive": {
     "date": "2026-12-26T23:03:24.039Z",
     "dateVerified": true
+  },
+  "https://jobs.solana.com/companies/nous-research/jobs/104109372-senior-counsel": {
+    "date": "2026-12-27T12:06:29.000Z",
+    "dateVerified": true
+  },
+  "https://jobs.solana.com/companies/nous-research/jobs/104109371-software-engineer-hermes-cloud": {
+    "date": "2026-12-27T12:06:29.000Z",
+    "dateVerified": true
+  },
+  "https://jobs.solana.com/companies/soon-2/jobs/104108858-web3-korea-marketing-offline-events-local-campaigns": {
+    "date": "2026-12-27T12:06:29.000Z",
+    "dateVerified": true
+  },
+  "https://wellfound.com/company/pods-finance/jobs/5431318-market-manager-ii-transportation-warehouse": {
+    "date": "2026-12-27T11:41:57.000Z",
+    "dateVerified": true
+  },
+  "https://wellfound.com/company/pods-finance/jobs/5414168-assistant-market-manager-transportation-and-warehouse": {
+    "date": "2026-12-27T11:41:57.000Z",
+    "dateVerified": true
+  },
+  "greenhouse:5089212101": {
+    "date": "2026-12-28T01:51:45-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5085246101": {
+    "date": "2026-12-28T04:44:21-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8243595003": {
+    "date": "2026-12-27T22:38:23-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8243597003": {
+    "date": "2026-12-28T02:00:55-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5088778101": {
+    "date": "2026-12-27T20:57:07-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5082177101": {
+    "date": "2026-12-28T03:18:58-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5082173101": {
+    "date": "2026-12-28T03:19:08-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5079203101": {
+    "date": "2026-12-28T01:58:12-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5088015101": {
+    "date": "2026-12-28T06:47:14-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5089017101": {
+    "date": "2026-12-28T03:32:40-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5088011101": {
+    "date": "2026-12-28T06:45:58-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "lever:7509ad25-77a7-4141-b991-cca5e1171448": {
+    "date": "2026-12-28",
+    "dateVerified": true,
+    "dateSource": "Lever.JobPosting.datePosted"
+  },
+  "lever:77ed511d-73b1-4aad-b806-f364a5cdd28e": {
+    "date": "2026-11-19T07:45:20.538Z",
+    "dateVerified": true
+  },
+  "ashby:e0ced930-15a1-4171-99e8-2ad783d0c2e5": {
+    "date": "2026-12-27T10:54:27.471+00:00",
+    "dateVerified": true
+  },
+  "ashby:c802d8f6-0ea0-438a-b73c-f537bfe170b5": {
+    "date": "2026-12-28T10:59:16.115+00:00",
+    "dateVerified": true
+  },
+  "https://jobs.smartrecruiters.com/MicroStrategy1/744000169087159-senior-information-security-engineer": {
+    "date": "2026-12-28T08:25:59.643Z",
+    "dateVerified": true
+  },
+  "https://jobs.smartrecruiters.com/MicroStrategy1/744000169048389-account-executive": {
+    "date": "2026-12-27T23:03:27.950Z",
+    "dateVerified": true
+  },
+  "https://uphold.bamboohr.com/careers/883": {
+    "date": "2026-12-09",
+    "dateVerified": true
+  },
+  "https://uphold.bamboohr.com/careers/885": {
+    "date": "2026-12-14",
+    "dateVerified": true
+  },
+  "https://uphold.bamboohr.com/careers/884": {
+    "date": "2026-12-10",
+    "dateVerified": true
+  },
+  "https://uphold.bamboohr.com/careers/886": {
+    "date": "2026-12-16",
+    "dateVerified": true
+  },
+  "https://uphold.bamboohr.com/careers/887": {
+    "date": "2026-12-18",
+    "dateVerified": true
+  },
+  "https://uphold.bamboohr.com/careers/882": {
+    "date": "2026-10-29",
+    "dateVerified": true
+  },
+  "https://lido.bamboohr.com/careers/32": {
+    "date": "2026-12-15",
+    "dateVerified": true
+  },
+  "https://cexio.bamboohr.com/careers/370": {
+    "date": "2026-07-16",
+    "dateVerified": true
+  },
+  "https://cexio.bamboohr.com/careers/383": {
+    "date": "2026-12-16",
+    "dateVerified": true
+  },
+  "https://cexio.bamboohr.com/careers/362": {
+    "date": "2026-05-14",
+    "dateVerified": true
+  },
+  "https://cexio.bamboohr.com/careers/379": {
+    "date": "2026-10-09",
+    "dateVerified": true
+  },
+  "https://cexio.bamboohr.com/careers/382": {
+    "date": "2026-11-24",
+    "dateVerified": true
+  },
+  "https://cexio.bamboohr.com/careers/366": {
+    "date": "2026-06-15",
+    "dateVerified": true
+  },
+  "https://cexio.bamboohr.com/careers/381": {
+    "date": "2026-11-23",
+    "dateVerified": true
+  },
+  "https://cexio.bamboohr.com/careers/371": {
+    "date": "2026-07-16",
+    "dateVerified": true
+  },
+  "https://cexio.bamboohr.com/careers/385": {
+    "date": "2026-12-16",
+    "dateVerified": true
+  },
+  "https://cexio.bamboohr.com/careers/384": {
+    "date": "2026-12-16",
+    "dateVerified": true
+  },
+  "https://wirex.bamboohr.com/careers/187": {
+    "date": "2026-09-21",
+    "dateVerified": true
+  },
+  "https://wirex.bamboohr.com/careers/199": {
+    "date": "2026-12-03",
+    "dateVerified": true
+  },
+  "https://wirex.bamboohr.com/careers/198": {
+    "date": "2026-12-01",
+    "dateVerified": true
+  },
+  "https://wirex.bamboohr.com/careers/196": {
+    "date": "2026-11-17",
+    "dateVerified": true
+  },
+  "https://wirex.bamboohr.com/careers/188": {
+    "date": "2026-09-21",
+    "dateVerified": true
+  },
+  "https://wirex.bamboohr.com/careers/189": {
+    "date": "2026-09-28",
+    "dateVerified": true
+  },
+  "https://crystalintelligence.teamtailor.com/jobs/8833358-vp-us-public-sector-strategic-partnerships-remote": {
+    "date": "2026-12-02T17:18:10.000Z",
+    "dateVerified": true
+  },
+  "https://crystalintelligence.teamtailor.com/jobs/8833356-vp-us-public-sector-strategic-partnerships-remote": {
+    "date": "2026-12-02T17:17:34.000Z",
+    "dateVerified": true
+  },
+  "https://crystalintelligence.teamtailor.com/jobs/8833354-vp-us-public-sector-strategic-partnerships-remote": {
+    "date": "2026-12-02T17:17:07.000Z",
+    "dateVerified": true
+  },
+  "https://crystalintelligence.teamtailor.com/jobs/8833352-vp-us-public-sector-strategic-partnerships-remote": {
+    "date": "2026-12-02T17:16:33.000Z",
+    "dateVerified": true
+  },
+  "https://crystalintelligence.teamtailor.com/jobs/8833348-vp-us-public-sector-strategic-partnerships-remote": {
+    "date": "2026-12-02T17:15:25.000Z",
+    "dateVerified": true
+  },
+  "https://crystalintelligence.teamtailor.com/jobs/8833316-vp-us-public-sector-strategic-partnerships-remote": {
+    "date": "2026-12-02T17:12:05.000Z",
+    "dateVerified": true
+  },
+  "https://crystalintelligence.teamtailor.com/jobs/8822034-vp-us-public-sector-strategic-partnerships-remote": {
+    "date": "2026-12-01T16:16:27.000Z",
+    "dateVerified": true
+  },
+  "https://crystalintelligence.teamtailor.com/jobs/8762491-senior-engineering-manager": {
+    "date": "2026-11-18T14:12:45.000Z",
+    "dateVerified": true
+  },
+  "https://crystalintelligence.teamtailor.com/jobs/8747475-solutions-architect": {
+    "date": "2026-11-16T11:25:12.000Z",
+    "dateVerified": true
+  },
+  "https://crystalintelligence.teamtailor.com/jobs/8712545-devops-engineer": {
+    "date": "2026-11-12T15:01:14.000Z",
+    "dateVerified": true
+  },
+  "https://careers.coinshares.com/jobs/8242852-data-engineer": {
+    "date": "2026-08-19T14:11:33.000Z",
+    "dateVerified": true
+  },
+  "https://coinpoker.teamtailor.com/jobs/8880960-junior-poker-room-specialist": {
+    "date": "2026-12-14T10:44:56.000Z",
+    "dateVerified": true
+  },
+  "https://coinpoker.teamtailor.com/jobs/8879760-midweight-creative-designer": {
+    "date": "2026-12-14T09:25:25.000Z",
+    "dateVerified": true
+  },
+  "https://coinpoker.teamtailor.com/jobs/8861868-crm-manager": {
+    "date": "2026-12-09T13:18:39.000Z",
+    "dateVerified": true
+  },
+  "https://coinpoker.teamtailor.com/jobs/8691107-regional-head-of-marketing-cis": {
+    "date": "2026-11-09T13:42:33.000Z",
+    "dateVerified": true
+  },
+  "https://coinpoker.teamtailor.com/jobs/8684964-head-of-agents": {
+    "date": "2026-11-07T11:16:15.000Z",
+    "dateVerified": true
+  },
+  "https://coinpoker.teamtailor.com/jobs/8471240-senior-user-acquisition-manager": {
+    "date": "2026-09-29T09:32:05.000Z",
+    "dateVerified": true
+  },
+  "https://coinpoker.teamtailor.com/jobs/8212495-head-of-video": {
+    "date": "2026-08-12T13:50:47.000Z",
+    "dateVerified": true
+  },
+  "https://coinpoker.teamtailor.com/jobs/8172491-partnership-manager": {
+    "date": "2026-08-05T08:07:31.000Z",
+    "dateVerified": true
+  },
+  "https://coinpoker.teamtailor.com/jobs/7827719-video-content-manager": {
+    "date": "2026-06-01T10:43:58.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/8905437-compliance-manager-intermediated-distribution": {
+    "date": "2026-12-17T13:51:55.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/8832476-events-manager-france": {
+    "date": "2026-12-02T15:49:39.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/8393627-lead-legal-counsel-embedded": {
+    "date": "2026-09-17T08:34:00.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/8372561-head-of-security": {
+    "date": "2026-09-14T09:13:18.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/8212340-head-of-engineering": {
+    "date": "2026-08-12T13:27:35.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/8105059-country-manager-netherlands": {
+    "date": "2026-07-21T17:15:48.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/8055469-account-executive-french-market": {
+    "date": "2026-07-10T16:20:03.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/7652252-account-executive-cgp-family-office": {
+    "date": "2026-04-28T14:56:08.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/7564271-onboarding-and-kyc-specialist": {
+    "date": "2026-04-14T10:27:13.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/7564183-customer-care-specialist": {
+    "date": "2026-04-14T10:20:54.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/7207865-account-executive-italian-market": {
+    "date": "2026-02-10T19:51:01.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/7140034-account-executive-dutch-market": {
+    "date": "2026-01-29T16:11:02.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/7139993-licensing-regulatory-manager": {
+    "date": "2026-01-29T16:08:02.000Z",
+    "dateVerified": true
+  },
+  "https://spiko.teamtailor.com/jobs/7139919-product-engineer": {
+    "date": "2026-01-29T15:58:48.000Z",
+    "dateVerified": true
+  },
+  "https://careers.gravityteam.co/jobs/8824977-senior-accountant": {
+    "date": "2026-12-02T10:08:49.000Z",
+    "dateVerified": true
+  },
+  "https://careers.gravityteam.co/jobs/5676670-business-development-manager": {
+    "date": "2025-03-13T10:17:30.000Z",
+    "dateVerified": true
+  },
+  "https://careers.gravityteam.co/jobs/2622803-senior-software-engineer": {
+    "date": "2023-03-31T15:04:24.000Z",
+    "dateVerified": true
+  },
+  "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4NjUsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D": {
+    "date": "2026-12-24T11:24:52.680Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn"
+  },
+  "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4NjMsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D": {
+    "date": "2026-12-24T11:18:50.567Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn"
+  },
+  "https://coindcx.com/opportunities/jd?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOjE4NjQsInJlcXVlc3RlciI6eyJpZCI6IiIsImNvZGUiOiIiLCJuYW1lIjoiIn0sInBhZ2UiOiJjYXJlZXJzIiwiYnVmaWx0ZXIiOi0xfQ%3D%3D": {
+    "date": "2026-12-24T11:18:56.044Z",
+    "dateVerified": true,
+    "dateSource": "MyNextHire.approvedOn"
+  },
+  "https://hrmos.co/pages/bitbank/jobs/0000327": {
+    "date": "2026-12-28T01:00:22.000Z",
+    "dateVerified": true
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191957": {
+    "date": "2026-12-28T05:44:03+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/180433": {
+    "date": "2026-12-27T09:10:56+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819913": {
+    "date": "2026-12-24T18:10:57+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817824": {
+    "date": "2026-12-21T12:13:29+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
+  },
+  "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819073": {
+    "date": "2026-12-21T18:54:13+00:00",
+    "dateVerified": true,
+    "dateSource": "Oracle Recruiting"
   }
 }
