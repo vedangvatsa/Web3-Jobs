@@ -329396,7 +329396,31 @@
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T08:33:45.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "articleSlug": "aimalware",
+      "draftProgress": {
+        "id": "a54fc5ece211e4821dfa",
+        "day": "2026-12-28",
+        "articleSlug": "aimalware",
+        "note": "Read official CVERC warning, Cointelegraph and crypto.news; drafting malware warning story and selecting photo.",
+        "sourceChecks": [
+          {
+            "url": "https://www.cverc.org.cn/head/zhaiyao/news20261228-fhxmmbd.htm",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies",
+            "outcome": "read"
+          },
+          {
+            "url": "https://crypto.news/crypto-mining-malware-targets-ai-developers-to-mine-over-30-coins/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-28T11:53:41.895Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "afd5ac4246654ede0dde": {
       "source": "CryptoSlate",
