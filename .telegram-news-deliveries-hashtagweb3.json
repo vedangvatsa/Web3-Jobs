@@ -4019,7 +4019,7 @@
     "sentAt": "2026-12-28T12:24:48.398Z"
   },
   "5c997ea7-832e-430b-a515-772c45990dd1": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-28T21:39:09.850Z",
     "stories": [
       {
@@ -4047,6 +4047,8 @@
         "originalTitle": "Coinbase Patches Deposit Bug After Christmas Day Corporate Cash Theft"
       }
     ],
-    "slotKey": "2026-12-28:evening"
+    "slotKey": "2026-12-28:evening",
+    "messageId": 156952,
+    "sentAt": "2026-12-28T21:39:12.936Z"
   }
 }

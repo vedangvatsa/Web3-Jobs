@@ -363,6 +363,9 @@
   "https://hashtagweb3.com/whcyber?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/zcashnu7?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/driftrancho?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/mineyear?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/aimalware?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/coinbasebug?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1088,6 +1091,12 @@
   "Zcash developers lock Nov. activation height for NU7 upgrade",
   "Drift exploit wallets move $61 million ETH to Tornado Cash",
   "Drift exploit wallets push $61 million in ETH to Tornado Cash",
+  "Bitcoin mining difficulty drops 5.94%, heading for annual decline",
+  "Bitcoin mining difficulty set for first annual decline after 5.94% drop",
+  "China warns of Windows Trojan targeting AI developers",
+  "China virus center warns of mining Trojan targeting AI developers",
+  "Coinbase fixes deposit bug after estimated $80 million theft",
+  "Coinbase Patches Deposit Bug After Christmas Day Corporate Cash Theft",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1451,5 +1460,8 @@
   "fp:15m|28m|account|capital|control|develop|fintech|invest|lead|mural",
   "fp:action|address|against|cover|cybercrim|cybercriminal|enforcement|event|foreign|fraudulent",
   "fp:405|543|activation|approximately|block|block3|height|lock|mainnet|nov",
-  "fp:198m|61m|700|address|april|breach|cash|drift|eth|ether"
+  "fp:198m|61m|700|address|april|breach|cash|drift|eth|ether",
+  "fp:792|adjustment|after594|annual|another|below|block981|declin|difficulty|drop",
+  "fp:browser|center|china|credential|cryptocurrency|malwar|min|over30|steal|target",
+  "fp:80m|875m|between|bug|cash|christma|coinbas|corporat|day|december25"
 ]
