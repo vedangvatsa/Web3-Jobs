@@ -328536,9 +328536,9 @@
         "The Block"
       ],
       "id": "0cde6a859d39a14c9a65",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T08:35:30.000Z",
       "lastSeenAt": "2026-12-28T11:01:02.191Z",
       "articleSlug": "mtgoxmove",
@@ -328568,7 +328568,37 @@
         "updatedAt": "2026-12-28T11:06:02.085Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified two transactions (24,051.758 BTC at 04:27 UTC and 10,306.347 BTC at 04:36 UTC) via mempool.space, matched amounts and forwarding addresses across The Block, crypto.news, 99Bitcoins and Cointelegraph, and attributed wallet labels to Arkham. Article 638 words excluding links, quality and formatting audits clean for this file, links 200, tsc clean; local hero mtgoxmove.jpg 259KB.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/mt-gox-bitcoin-transfers-move-1-66b-after-nearly-7-months-of-inactivity",
+          "outcome": "read"
+        },
+        {
+          "url": "https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "outcome": "read"
+        },
+        {
+          "url": "https://mempool.space/api/tx/17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c",
+          "outcome": "read"
+        },
+        {
+          "url": "https://mempool.space/api/tx/b4d41714ae5dfb2b05f226f7f6bec1f36ed7d1609e0d0120cb1b832d69e5b654",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:13:36.347Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "14eee0afb0e809416b1d": {
       "source": "BeInCrypto",
@@ -645436,6 +645466,39 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:02:36.955Z"
+        },
+        "0cde6a859d39a14c9a65": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified two transactions (24,051.758 BTC at 04:27 UTC and 10,306.347 BTC at 04:36 UTC) via mempool.space, matched amounts and forwarding addresses across The Block, crypto.news, 99Bitcoins and Cointelegraph, and attributed wallet labels to Arkham. Article 638 words excluding links, quality and formatting audits clean for this file, links 200, tsc clean; local hero mtgoxmove.jpg 259KB.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/mt-gox-bitcoin-transfers-move-1-66b-after-nearly-7-months-of-inactivity",
+              "outcome": "read"
+            },
+            {
+              "url": "https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "outcome": "read"
+            },
+            {
+              "url": "https://mempool.space/api/tx/17c5fdeca3b59fe578ba623ec808c9e231df11137475fe4a0b6fe2c26969e74c",
+              "outcome": "read"
+            },
+            {
+              "url": "https://mempool.space/api/tx/b4d41714ae5dfb2b05f226f7f6bec1f36ed7d1609e0d0120cb1b832d69e5b654",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:13:36.347Z",
+          "articleSlug": "mtgoxmove"
         }
       },
       "baselineSlugs": [
