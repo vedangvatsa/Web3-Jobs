@@ -328522,7 +328522,23 @@
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T09:30:02.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "articleSlug": "coinbasedeposit",
+      "draftProgress": {
+        "id": "e95b9122f5de3bac05c7",
+        "day": "2026-12-28",
+        "articleSlug": "coinbasedeposit",
+        "note": "Read Unchained report on Coinbase deposit processing bug and Dec. 25 theft; need an independent outlet and primary Coinbase/X posts before drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://unchainedcrypto.com/coinbase-patches-deposit-bug-after-theft-estimated-at-about-1-of-its-corporate-cash/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-28T11:27:37.761Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "39f247309f798a260e5b": {
       "source": "BeInCrypto",
