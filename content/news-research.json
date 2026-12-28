@@ -329092,7 +329092,23 @@
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T09:51:23.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "articleSlug": "koreapqc",
+      "draftProgress": {
+        "id": "ecba5364769b31dc3422",
+        "day": "2026-12-28",
+        "articleSlug": "koreapqc",
+        "note": "Read The Block article and FSC Korean press release via search. Need to open independent English outlet for second citation and draft.",
+        "sourceChecks": [
+          {
+            "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-28T11:14:30.058Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "c981fb1b4c8d775bf10e": {
       "source": "The Block",
@@ -646204,7 +646220,11 @@
         ],
         "total": 62,
         "checkedAt": "2026-12-28T11:01:02.191Z"
-      }
+      },
+      "validationErrors": [
+        "Source link HTTP 403: https://arkm.com/explorer/entity/mt-gox",
+        "Source link HTTP 403: https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors"
+      ]
     }
   }
 }
