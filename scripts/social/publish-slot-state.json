@@ -2413,6 +2413,27 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-27T04:34:09.828Z"
       }
+    ],
+    "2026-12-28": [
+      {
+        "date": "2026-12-28",
+        "id": "52292622305-1",
+        "sourceCommit": "86d5ee60cb37c8bb38f0a7ddae32d083c452e0bd",
+        "jobsCheckedAt": "2026-12-28T12:29:08.260Z",
+        "newsCompletedAt": "2026-12-28T13:03:11.230Z",
+        "articleSlugs": [
+          "mineyear",
+          "coinbasebug",
+          "koreapqc",
+          "lasersale",
+          "aimalware",
+          "polymarketindict"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-28T13:06:08.293Z",
+        "buildId": "daily-20261228-52292622305-1",
+        "rolloutId": "daily-20261228-52292622305-1"
+      }
     ]
   }
 }
