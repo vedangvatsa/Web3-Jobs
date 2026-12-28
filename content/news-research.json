@@ -329647,7 +329647,31 @@
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T02:09:09.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "articleSlug": "polymarketindict",
+      "draftProgress": {
+        "id": "b6fcf415979e1911ea5e",
+        "day": "2026-12-28",
+        "articleSlug": "polymarketindict",
+        "note": "Read The Block, Jerusalem Post and Ynetnews on the IAF major indictment; drafting article and sourcing image.",
+        "sourceChecks": [
+          {
+            "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919507",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.ynetnews.com/article/bkf96crwqe",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-28T12:10:24.234Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "671bc17b3b0afaf1ec94": {
       "source": "BeInCrypto",
