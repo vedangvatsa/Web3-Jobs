@@ -328487,11 +328487,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "1b017b174f1523291479",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T09:40:44.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate's Dec. 28 report is a DefiLlama data analysis of 30-day RLUSD supply changes across chains. It describes gradual distribution shifts, not a launch, filing, ruling, hack or other concrete event, and the article itself says the data cannot establish user demand or migration.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:27:28.865Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "e95b9122f5de3bac05c7": {
       "source": "Unchained",
@@ -645687,6 +645697,18 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:27:20.607Z"
+        },
+        "1b017b174f1523291479": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate's Dec. 28 report is a DefiLlama data analysis of 30-day RLUSD supply changes across chains. It describes gradual distribution shifts, not a launch, filing, ruling, hack or other concrete event, and the article itself says the data cannot establish user demand or migration.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:27:28.865Z"
         }
       },
       "baselineSlugs": [
