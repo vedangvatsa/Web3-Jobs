@@ -13999,7 +13999,7 @@
     "sentAt": "2026-12-27T19:37:06.852Z"
   },
   "757078d5-ced6-40e5-8d63-fc6aa211019a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-28T12:16:44.722Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -14112,6 +14112,8 @@
       }
     ],
     "message": "- Binance is hiring <a href=\"https://hashtagweb3.com/ops305?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Wallet Ops Risk Specialist</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls526?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Fraud &amp; Risk</a>\n- Chainalysis is hiring <a href=\"https://hashtagweb3.com/sls577?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Enterprise Account Executive</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/porb?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Regional &amp; Business Unit Governance</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm788?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Product Design</a>",
-    "slotKey": "2026-12-28:afternoon"
+    "slotKey": "2026-12-28:afternoon",
+    "messageId": 156945,
+    "sentAt": "2026-12-28T12:16:47.664Z"
   }
 }
