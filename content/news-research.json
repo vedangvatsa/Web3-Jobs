@@ -329321,9 +329321,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "c981fb1b4c8d775bf10e",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T09:45:58.000Z",
       "lastSeenAt": "2026-12-28T11:01:02.191Z",
       "articleSlug": "lasersale",
@@ -329353,7 +329353,29 @@
         "updatedAt": "2026-12-28T11:40:05.270Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Nomura's agreement to sell 100% of Laser Digital Holdings to Marex across The Block, Japan Times/Bloomberg and TokenPost. Draft, 632-word body, local hero image and all audits pass. Nomura primary release returned HTTP 403.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/nomura-agreement-cryptocurrency-unit/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/business/82920",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.nomuraholdings.com/en/news/nr/nhi20261228.html",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:53:24.113Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "a54fc5ece211e4821dfa": {
       "source": "Cointelegraph",
@@ -645965,6 +645987,31 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:39:43.474Z"
+        },
+        "c981fb1b4c8d775bf10e": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Nomura's agreement to sell 100% of Laser Digital Holdings to Marex across The Block, Japan Times/Bloomberg and TokenPost. Draft, 632-word body, local hero image and all audits pass. Nomura primary release returned HTTP 403.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/nomura-agreement-cryptocurrency-unit/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/business/82920",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.nomuraholdings.com/en/news/nr/nhi20261228.html",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:53:24.113Z",
+          "articleSlug": "lasersale"
         }
       },
       "baselineSlugs": [
