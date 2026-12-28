@@ -329139,11 +329139,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "1ed1a70b34892e9e102c",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-30T12:00:00.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "not-a-concrete-event",
+      "note": "Cointelegraph Magazine year-in-review analysis of 2026 sovereign Bitcoin holdings and market risk, not a fresh concrete event. The piece is a retrospective feature published Dec 27 with commentary; no single new announcement, filing, or launch.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:39:33.367Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "32ea916f766676459d25": {
       "source": "Unchained",
@@ -645893,6 +645903,18 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:38:59.211Z"
+        },
+        "1ed1a70b34892e9e102c": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Cointelegraph Magazine year-in-review analysis of 2026 sovereign Bitcoin holdings and market risk, not a fresh concrete event. The piece is a retrospective feature published Dec 27 with commentary; no single new announcement, filing, or launch.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:39:33.367Z"
         }
       },
       "baselineSlugs": [
