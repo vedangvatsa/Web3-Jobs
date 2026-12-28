@@ -328040,7 +328040,27 @@
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T05:08:50.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "articleSlug": "mineyear",
+      "draftProgress": {
+        "id": "aec5ce9a358be96e1c92",
+        "day": "2026-12-28",
+        "articleSlug": "mineyear",
+        "note": "Read The Block and CryptoWisser reports on the 5.94% difficulty drop. Need image and draft.",
+        "sourceChecks": [
+          {
+            "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.cryptowisser.com/news/bitcoin-mining-difficulty-set-for-first-ever-annual-decline/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-28T11:23:34.873Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "47a4d53606afece06d9e": {
       "source": "The Defiant",
