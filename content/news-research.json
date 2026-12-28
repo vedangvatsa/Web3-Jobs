@@ -328296,11 +328296,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "faad5e52083607743513",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-30T14:04:42.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate's Dec. 27 story analyzes hypothetical pool fees under a Dec. 17 Cardano Forum consultation post by a community contributor. The 7% margin is not an adopted change, and the article is fee-scenario analysis rather than a new concrete event; the open governance vote cited covers separate constitutional changes.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:27:20.607Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "a936db171c2d5b3790aa": {
       "source": "The Defiant",
@@ -645665,6 +645675,18 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:26:43.426Z"
+        },
+        "faad5e52083607743513": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate's Dec. 27 story analyzes hypothetical pool fees under a Dec. 17 Cardano Forum consultation post by a community contributor. The 7% margin is not an adopted change, and the article is fee-scenario analysis rather than a new concrete event; the open governance vote cited covers separate constitutional changes.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:27:20.607Z"
         }
       },
       "baselineSlugs": [
