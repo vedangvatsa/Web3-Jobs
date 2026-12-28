@@ -328610,11 +328610,25 @@
         "BeInCrypto"
       ],
       "id": "05bbc3f4ea21290c8c1a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T07:54:30.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "price-chatter",
+      "note": "The crypto angle is only bitcoin and gold price reaction to a US military strike on Cuba. Cointelegraph's piece is a weekly price outlook with the strike as a macro catalyst; it is not a crypto-native concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:02:03.122Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "b1ded79db40553283ed4": {
       "source": "CoinDesk",
@@ -645310,6 +645324,22 @@
             "Find independent reporting confirming the event in: Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "05bbc3f4ea21290c8c1a": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "The crypto angle is only bitcoin and gold price reaction to a US military strike on Cuba. Cointelegraph's piece is a weekly price outlook with the strike as a macro catalyst; it is not a crypto-native concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:02:03.122Z"
         }
       },
       "baselineSlugs": [
