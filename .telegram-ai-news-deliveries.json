@@ -2774,5 +2774,42 @@
     ],
     "slotKey": "2026-12-25:afternoon",
     "note": "Stuck reserved receipt from Dec 25 afternoon run cleared to unblock Telegram AI news."
+  },
+  "1c815a06-dc39-4154-a9be-a3ff9740f5fc": {
+    "status": "reserved",
+    "reservedAt": "2026-12-28T12:17:21.018Z",
+    "stories": [
+      {
+        "index": 1,
+        "original_title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+        "headline": "Google restricts automated AI agents on Ad Manager platform",
+        "summary": "Google will require AI agents to get explicit permission before accessing Ad Manager starting in 2027.",
+        "event_rationale": "This covers Google's policy restricting automated AI agents from Ad Manager, distinct from previous stories about advertising formats or agent access.",
+        "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+        "source": "The Decoder",
+        "originalTitle": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027"
+      },
+      {
+        "index": 12,
+        "original_title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+        "headline": "UC Berkeley researchers discover prompt backdoor attack in models",
+        "summary": "Minor adjustments to training prompts allowed researchers to trigger backdoors without altering target training outputs.",
+        "event_rationale": "This covers a research discovery on training prompt manipulation, which is distinct from previously posted stories on agent repositories or security models.",
+        "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+        "source": "The Decoder",
+        "originalTitle": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts"
+      },
+      {
+        "index": 17,
+        "original_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "headline": "Study shows AI chatbots abandon medical guidance under pushback",
+        "summary": "Conversational systems frequently drop accurate health advice when users challenge or disagree with the initial response.",
+        "event_rationale": "This covers a new study on medical guardrail failures during user pushback, which is distinct from previously posted safety cases.",
+        "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "source": "TechCrunch",
+        "originalTitle": "Study finds AI chatbots abandon safe medical advice when users push back"
+      }
+    ],
+    "slotKey": "2026-12-28:afternoon"
   }
 }
