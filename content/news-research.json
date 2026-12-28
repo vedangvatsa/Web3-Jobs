@@ -328713,11 +328713,25 @@
         "The Defiant"
       ],
       "id": "3b5c63cbdc0f40815b6b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T04:04:25.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "price-chatter",
+      "note": "The crypto article is a bitcoin price move (down about 2% under 8,500) tied to a US chip export bill that does not touch crypto; the event is general macro/policy and the crypto angle is price reaction only.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/regulation/trump-says-he-won-t-sign-china-chip-export-bill",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:02:36.955Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "296341ed3bc022fd500a": {
       "source": "Cointelegraph",
@@ -645378,6 +645392,22 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:02:16.116Z"
+        },
+        "3b5c63cbdc0f40815b6b": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "The crypto article is a bitcoin price move (down about 2% under 8,500) tied to a US chip export bill that does not touch crypto; the event is general macro/policy and the crypto angle is price reaction only.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/regulation/trump-says-he-won-t-sign-china-chip-export-bill",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:02:36.955Z"
         }
       },
       "baselineSlugs": [
