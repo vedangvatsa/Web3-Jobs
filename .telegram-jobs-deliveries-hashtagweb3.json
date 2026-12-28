@@ -13997,5 +13997,121 @@
     "slotKey": "2026-12-27:evening",
     "messageId": 156933,
     "sentAt": "2026-12-27T19:37:06.852Z"
+  },
+  "757078d5-ced6-40e5-8d63-fc6aa211019a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-28T12:16:44.722Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5072993101",
+          "title": "Wallet Ops Risk Specialist",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5072993101",
+          "date": "2026-12-10T09:34:48-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Malaysia; Singapore; Taiwan",
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops305"
+        },
+        "key": "5072993101",
+        "slug": "ops305",
+        "url": "https://hashtagweb3.com/ops305?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Wallet Ops Risk Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "8446427",
+          "title": "Account Executive, Fraud & Risk",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8446427",
+          "date": "2026-12-08T10:03:24-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Dublin",
+          "department": "1640 Product Sales - Payments",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls526"
+        },
+        "key": "8446427",
+        "slug": "sls526",
+        "url": "https://hashtagweb3.com/sls526?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "2248dd3f-63a7-4bb8-815b-72d9095c628e",
+          "title": "Enterprise Account Executive | Fintech",
+          "company": "Chainalysis",
+          "link": "https://jobs.ashbyhq.com/chainalysis-careers/2248dd3f-63a7-4bb8-815b-72d9095c628e",
+          "date": "2026-11-30T18:36:44.665+00:00",
+          "source": "Ashby: Chainalysis [chainalysis-careers]",
+          "location": "Remote - USA",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls577"
+        },
+        "key": "2248dd3f-63a7-4bb8-815b-72d9095c628e",
+        "slug": "sls577",
+        "url": "https://hashtagweb3.com/sls577?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainalysis",
+        "title": "Enterprise Account Executive | Fintech"
+      },
+      {
+        "snapshot": {
+          "id": "5042946101",
+          "title": "Process Owner - Regional & Business Unit Governance",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5042946101",
+          "date": "2026-12-04T06:59:59-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Abu Dhabi, UAE",
+          "department": "Centralised Operations Team",
+          "active": true,
+          "dateVerified": true,
+          "slug": "porb"
+        },
+        "key": "5042946101",
+        "slug": "porb",
+        "url": "https://hashtagweb3.com/porb?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Process Owner"
+      },
+      {
+        "snapshot": {
+          "id": "8469693",
+          "title": "Associate Product Design",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8469693?t=gh_src=&gh_jid=8469693",
+          "date": "2026-12-09T13:12:04-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "New York, NY",
+          "department": "[INACTIVE] Talent Acquisition",
+          "active": true,
+          "salary": "$77.5k – $89.1k/yr",
+          "dateVerified": true,
+          "slug": "pm788"
+        },
+        "key": "8469693",
+        "slug": "pm788",
+        "url": "https://hashtagweb3.com/pm788?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Associate Product Design"
+      }
+    ],
+    "message": "- Binance is hiring <a href=\"https://hashtagweb3.com/ops305?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Wallet Ops Risk Specialist</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls526?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Fraud &amp; Risk</a>\n- Chainalysis is hiring <a href=\"https://hashtagweb3.com/sls577?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Enterprise Account Executive</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/porb?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Regional &amp; Business Unit Governance</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm788?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate Product Design</a>",
+    "slotKey": "2026-12-28:afternoon"
   }
 }
