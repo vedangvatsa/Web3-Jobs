@@ -81,9 +81,15 @@ function buildSocialShareUrl(slug: string, suffix: string): string {
 
 async function loadJobs(): Promise<Job[]> {
   const raw: Job[] = await loadPublishedJobs();
+  let removedSlugs = new Set<string>();
+  try {
+    const removed = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../content/removed-job-paths.json'), 'utf8'));
+    if (Array.isArray(removed)) removedSlugs = new Set(removed.map(String));
+  } catch { /* Optional tombstone list */ }
   return raw.filter((j) => {
     if (!isJobAgeEligible(j)) return false;
     if (!j.slug || !j.title || !j.company || !j.link) return false;
+    if (removedSlugs.has(j.slug)) return false;
     const titleLower = j.title.toLowerCase();
     if (
       titleLower.includes('general application') ||
