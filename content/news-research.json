@@ -328540,7 +328540,35 @@
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T08:35:30.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "articleSlug": "mtgoxmove",
+      "draftProgress": {
+        "id": "0cde6a859d39a14c9a65",
+        "day": "2026-12-28",
+        "articleSlug": "mtgoxmove",
+        "note": "Read The Block, Cointelegraph, crypto.news and 99bitcoins; verified both on-chain transactions via mempool.space API and Arkham attribution. Still need slug/image and draft.",
+        "sourceChecks": [
+          {
+            "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+            "outcome": "read"
+          },
+          {
+            "url": "https://crypto.news/mt-gox-bitcoin-transfers-move-1-66b-after-nearly-7-months-of-inactivity",
+            "outcome": "read"
+          },
+          {
+            "url": "https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-28T11:06:02.085Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "14eee0afb0e809416b1d": {
       "source": "BeInCrypto",
