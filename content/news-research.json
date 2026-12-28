@@ -328518,12 +328518,12 @@
       ],
       "alsoCoveredBy": [],
       "id": "e95b9122f5de3bac05c7",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T09:30:02.000Z",
       "lastSeenAt": "2026-12-28T11:01:02.191Z",
-      "articleSlug": "coinbasedeposit",
+      "articleSlug": "coinbasebug",
       "draftProgress": {
         "id": "e95b9122f5de3bac05c7",
         "day": "2026-12-28",
@@ -328538,7 +328538,25 @@
         "updatedAt": "2026-12-28T11:27:37.761Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Wrote 630-word report on Coinbase's Dec. 25 deposit-processing bug and corporate cash theft. Verified Coinbase's statements, tracker estimates and onchain details across Unchained, The Block and Cointelegraph; local Wikimedia hero image compressed to 178KB; formatting clean, quality audit clean for this file, all links HTTP 200.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/coinbase-patches-deposit-bug-after-theft-estimated-at-about-1-of-its-corporate-cash/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:37:19.964Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "39f247309f798a260e5b": {
       "source": "BeInCrypto",
@@ -645725,6 +645743,27 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:27:28.865Z"
+        },
+        "e95b9122f5de3bac05c7": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Wrote 630-word report on Coinbase's Dec. 25 deposit-processing bug and corporate cash theft. Verified Coinbase's statements, tracker estimates and onchain details across Unchained, The Block and Cointelegraph; local Wikimedia hero image compressed to 178KB; formatting clean, quality audit clean for this file, all links HTTP 200.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/coinbase-patches-deposit-bug-after-theft-estimated-at-about-1-of-its-corporate-cash/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:37:19.964Z",
+          "articleSlug": "coinbasebug"
         }
       },
       "baselineSlugs": [
