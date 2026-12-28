@@ -25358,7 +25358,7 @@
     "sentAt": "2026-12-27T19:36:58.345Z"
   },
   "fe8996c8-1bdf-449a-9991-1e7c41a5bbb4": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-28T12:16:35.873Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -25472,6 +25472,8 @@
       }
     ],
     "message": "- Ramp is hiring <a href=\"https://hashtagweb3.com/mkt342?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Field and Events Marketing Manager, Canada</a>\n- Phantom is hiring <a href=\"https://hashtagweb3.com/des25?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Brand Designer</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/pm965?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Manager, Global Stocks Product Manager, Global Stocks</a>\n- ARQ is hiring <a href=\"https://hashtagweb3.com/sec301?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer</a>\n- Open Standard is hiring <a href=\"https://hashtagweb3.com/pm671?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Founding Product Manager</a>",
-    "slotKey": "2026-12-28:afternoon"
+    "slotKey": "2026-12-28:afternoon",
+    "messageId": 16793,
+    "sentAt": "2026-12-28T12:16:38.708Z"
   }
 }
