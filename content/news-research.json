@@ -328801,11 +328801,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "b1ded79db40553283ed4",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T05:31:28.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "source-blocked",
+      "note": "WebFetch for the CoinDesk URL returned HTTP 429. The headline frames the item as market commentary about XRP bulls, so the full text is needed to confirm scope before rejecting or drafting.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:37:30.548Z",
+      "retrySearches": [
+        "Find readable CoinDesk reporting or an independent outlet copy of the Dec. 28 XRP market analysis, and determine whether it covers a concrete new event or only commentary"
+      ],
+      "lastReviewedDay": "2026-12-28",
+      "nextReviewDate": "2026-12-29"
     },
     "01b00ddc9e5f79cae466": {
       "source": "BeInCrypto",
@@ -645764,6 +645778,21 @@
           ],
           "reviewedAt": "2026-12-28T11:37:19.964Z",
           "articleSlug": "coinbasebug"
+        },
+        "b1ded79db40553283ed4": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "WebFetch for the CoinDesk URL returned HTTP 429. The headline frames the item as market commentary about XRP bulls, so the full text is needed to confirm scope before rejecting or drafting.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:37:30.548Z",
+          "retrySearches": [
+            "Find readable CoinDesk reporting or an independent outlet copy of the Dec. 28 XRP market analysis, and determine whether it covers a concrete new event or only commentary"
+          ]
         }
       },
       "baselineSlugs": [
