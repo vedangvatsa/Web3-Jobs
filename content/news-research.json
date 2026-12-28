@@ -329786,11 +329786,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "0104e64d46ca49a50e47",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-30T23:00:18.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "out-of-scope",
+      "note": "This is a data explainer analyzing Coinbase's Dec. 22, 2027 outlook figures and a BIS working paper on how stablecoin transfer volume is counted, not a fresh concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T12:15:58.458Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "f8d28022d590673e356b": {
       "source": "BeInCrypto",
@@ -646182,6 +646192,18 @@
           ],
           "reviewedAt": "2026-12-28T12:15:46.093Z",
           "articleSlug": "polymarketindict"
+        },
+        "0104e64d46ca49a50e47": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "This is a data explainer analyzing Coinbase's Dec. 22, 2027 outlook figures and a BIS working paper on how stablecoin transfer volume is counted, not a fresh concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T12:15:58.458Z"
         }
       },
       "baselineSlugs": [
