@@ -360,6 +360,9 @@
   "https://hashtagweb3.com/zodia?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/spacextesla?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/tethermural?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/whcyber?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/zcashnu7?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/driftrancho?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1079,6 +1082,12 @@
   "Tesla and SpaceX explore merger that would unite 30,221 bitcoin",
   "Tether invests $15 million in fintech startup Mural",
   "Tether leads $15 million Series A in AI payments startup Mural",
+  "Trump addresses international crypto investment scams at White House",
+  "Trump to spotlight overseas crypto scams at White House cybercrime event",
+  "Zcash sets November activation block height for NU7 upgrade",
+  "Zcash developers lock Nov. activation height for NU7 upgrade",
+  "Drift exploit wallets move $61 million ETH to Tornado Cash",
+  "Drift exploit wallets push $61 million in ETH to Tornado Cash",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1439,5 +1448,8 @@
   "fp:exemption|fil|firm|formation|intent|list|notic|notifi|regulatory|sec",
   "fp:acquir|agr|agre|agreement|bank|charter|custodian|custody|definitiv|entity",
   "fp:221|are|combined30|committe|consolidat|entity|explor|merger|proposal|review",
-  "fp:15m|28m|account|capital|control|develop|fintech|invest|lead|mural"
+  "fp:15m|28m|account|capital|control|develop|fintech|invest|lead|mural",
+  "fp:action|address|against|cover|cybercrim|cybercriminal|enforcement|event|foreign|fraudulent",
+  "fp:405|543|activation|approximately|block|block3|height|lock|mainnet|nov",
+  "fp:198m|61m|700|address|april|breach|cash|drift|eth|ether"
 ]

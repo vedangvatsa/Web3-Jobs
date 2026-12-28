@@ -3986,7 +3986,7 @@
     "sentAt": "2026-12-27T19:43:50.143Z"
   },
   "35f643bf-b6be-4411-a68d-dd901be38d52": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-28T12:24:45.281Z",
     "stories": [
       {
@@ -4014,6 +4014,8 @@
         "originalTitle": "Drift exploit wallets push $61 million in ETH to Tornado Cash"
       }
     ],
-    "slotKey": "2026-12-28:afternoon"
+    "slotKey": "2026-12-28:afternoon",
+    "messageId": 156946,
+    "sentAt": "2026-12-28T12:24:48.398Z"
   }
 }
