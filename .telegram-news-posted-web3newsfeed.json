@@ -297,6 +297,9 @@
   "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
   "https://hashtagweb3.com/binancefull?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/tradertraitor?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -890,6 +893,12 @@
   "Binance Says It Has Finished Covering the $6.34 Billion Hack",
   "Chainalysis Links $6.4 Billion Binance Theft to North Korea",
   "Chainalysis Ties $6.4 Billion Binance Hack to North Korea",
+  "Nomura sells digital asset subsidiary Laser Digital to Marex",
+  "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+  "Security improvements needed for long-term cryptocurrency self-custody",
+  "Can crypto self-custody survive the next decade?",
+  "Bitcoin price drops amid US-Cuba conflict and Mt. Gox transfers",
+  "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1187,5 +1196,8 @@
   "fp:bank|becom|below|break|charter|credit|federal|major|national|obtain",
   "fp:affiliat|aim|blockchain|collaboration|efficiency|etf|exchang|explor|financ|improv",
   "fp:634b|binanc|breach|capital|cover|customer|exchang|finish|hack|october29",
-  "fp:64b|binanc|chainalysis|group|hack|hot|identifi|investigator|korea|link"
+  "fp:64b|binanc|chainalysis|group|hack|hot|identifi|investigator|korea|link",
+  "fp:apply|asset|bank|blockchain|clarify|continu|digital|divest|follow|initiativ",
+  "fp:alternativ|asset|can|cryptocurrency|custody|decad|digital|expert|hardwar|improvement",
+  "fp:166b|50k|btc|cloud|conflict|cuba|drop|gox|know|military"
 ]

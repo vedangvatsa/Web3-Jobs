@@ -3354,7 +3354,7 @@
     "sentAt": "2026-12-27T19:40:03.353Z"
   },
   "c00d40e5-9f22-438d-b034-2c19ade8df05": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-28T12:26:36.421Z",
     "stories": [
       {
@@ -3383,6 +3383,8 @@
         "originalTitle": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week"
       }
     ],
-    "slotKey": "2026-12-28:afternoon"
+    "slotKey": "2026-12-28:afternoon",
+    "messageId": 65929,
+    "sentAt": "2026-12-28T12:26:39.270Z"
   }
 }
