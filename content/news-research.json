@@ -329046,11 +329046,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "4e80259872770f2c8da3",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-30T20:04:16.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "price-chatter",
+      "note": "CryptoSlate's weekly-return analysis compares Christmas-week percentage moves across the 10 largest altcoins using CoinMarketCap price data; it reports no launch, filing, ruling, hack, raise or upgrade and explicitly says the price changes do not measure fund flows.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:38:33.370Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "a15a60d5cf29c6646482": {
       "source": "The Block",
@@ -645827,6 +645837,18 @@
           "reviewedAt": "2026-12-28T11:38:22.439Z",
           "duplicateOf": "mineyear",
           "mergedInto": "aec5ce9a358be96e1c92"
+        },
+        "4e80259872770f2c8da3": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "CryptoSlate's weekly-return analysis compares Christmas-week percentage moves across the 10 largest altcoins using CoinMarketCap price data; it reports no launch, filing, ruling, hack, raise or upgrade and explicitly says the price changes do not measure fund flows.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:38:33.370Z"
         }
       },
       "baselineSlugs": [
