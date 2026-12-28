@@ -329077,11 +329077,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "a15a60d5cf29c6646482",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-30T18:59:19.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "not-a-concrete-event",
+      "note": "The Block's report is a weekly ETF flow recap built on SoSoValue data, comparing holiday-shortened inflow totals and year-to-date flows. It describes no launch, filing, ruling, hack, raise, upgrade or other concrete action, only market flow and price statistics.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:38:48.506Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "0fa9b58bbbeaa66853a5": {
       "source": "CryptoSlate",
@@ -645849,6 +645859,18 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:38:33.370Z"
+        },
+        "a15a60d5cf29c6646482": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "The Block's report is a weekly ETF flow recap built on SoSoValue data, comparing holiday-shortened inflow totals and year-to-date flows. It describes no launch, filing, ruling, hack, raise, upgrade or other concrete action, only market flow and price statistics.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:38:48.506Z"
         }
       },
       "baselineSlugs": [
