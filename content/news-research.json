@@ -328746,11 +328746,29 @@
         "The Defiant"
       ],
       "id": "296341ed3bc022fd500a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T03:28:24.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "price-chatter",
+      "note": "Both Cointelegraph pieces are bitcoin price updates and weekly digest material about a holiday retreat from 0,000 to 8.5K; no concrete launch, ruling, filing, hack or upgrade is the subject of this candidate.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/markets/bitcoin-slides-back-below-48-000-after-holiday-rally",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:02:16.116Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "3ce54fbbebcf2cbb6b10": {
       "source": "The Block",
@@ -645340,6 +645358,26 @@
             }
           ],
           "reviewedAt": "2026-12-28T11:02:03.122Z"
+        },
+        "296341ed3bc022fd500a": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Both Cointelegraph pieces are bitcoin price updates and weekly digest material about a holiday retreat from 0,000 to 8.5K; no concrete launch, ruling, filing, hack or upgrade is the subject of this candidate.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/markets/bitcoin-slides-back-below-48-000-after-holiday-rally",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:02:16.116Z"
         }
       },
       "baselineSlugs": [
