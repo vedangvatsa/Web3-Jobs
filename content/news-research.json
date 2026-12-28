@@ -328969,11 +328969,27 @@
       ],
       "alsoCoveredBy": [],
       "id": "3ce54fbbebcf2cbb6b10",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-30T21:20:35.000Z",
-      "lastSeenAt": "2026-12-28T11:01:02.191Z"
+      "lastSeenAt": "2026-12-28T11:01:02.191Z",
+      "reason": "duplicate",
+      "note": "The Dec. 27 Bitcoin difficulty adjustment and first annual decline are already covered by the ready article /mineyear, recorded from the pending round for the same event.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:38:22.439Z",
+      "duplicateOf": "mineyear",
+      "mergedInto": "aec5ce9a358be96e1c92",
+      "lastReviewedDay": "2026-12-28"
     },
     "a306da240767a36292e0": {
       "source": "The Defiant",
@@ -645793,6 +645809,24 @@
           "retrySearches": [
             "Find readable CoinDesk reporting or an independent outlet copy of the Dec. 28 XRP market analysis, and determine whether it covers a concrete new event or only commentary"
           ]
+        },
+        "3ce54fbbebcf2cbb6b10": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "The Dec. 27 Bitcoin difficulty adjustment and first annual decline are already covered by the ready article /mineyear, recorded from the pending round for the same event.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:38:22.439Z",
+          "duplicateOf": "mineyear",
+          "mergedInto": "aec5ce9a358be96e1c92"
         }
       },
       "baselineSlugs": [
