@@ -4017,5 +4017,36 @@
     "slotKey": "2026-12-28:afternoon",
     "messageId": 156946,
     "sentAt": "2026-12-28T12:24:48.398Z"
+  },
+  "5c997ea7-832e-430b-a515-772c45990dd1": {
+    "status": "reserved",
+    "reservedAt": "2026-12-28T21:39:09.850Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bitcoin mining difficulty drops 5.94%, heading for annual decline",
+        "summary": "The network sits 14.6% below its January level following a block 981,792 adjustment, with another expected Jan. 10.",
+        "link": "https://hashtagweb3.com/mineyear?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitcoin mining difficulty set for first annual decline after 5.94% drop"
+      },
+      {
+        "index": -1,
+        "headline": "China warns of Windows Trojan targeting AI developers",
+        "summary": "The malware mines over 30 cryptocurrencies while stealing credentials from AI tools and web browsers.",
+        "link": "https://hashtagweb3.com/aimalware?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "China virus center warns of mining Trojan targeting AI developers"
+      },
+      {
+        "index": -1,
+        "headline": "Coinbase fixes deposit bug after estimated $80 million theft",
+        "summary": "Third-party trackers estimate losses between $80 million and $87.5 million following a December 25 processing error.",
+        "link": "https://hashtagweb3.com/coinbasebug?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase Patches Deposit Bug After Christmas Day Corporate Cash Theft"
+      }
+    ],
+    "slotKey": "2026-12-28:evening"
   }
 }
