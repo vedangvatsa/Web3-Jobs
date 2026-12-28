@@ -2813,5 +2813,40 @@
     "slotKey": "2026-12-28:afternoon",
     "messageId": 193718,
     "sentAt": "2026-12-28T12:17:24.282Z"
+  },
+  "5ae7fafc-a018-4575-8671-cfb77bb87c14": {
+    "status": "reserved",
+    "reservedAt": "2026-12-28T21:39:43.309Z",
+    "stories": [
+      {
+        "index": 5,
+        "original_title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+        "headline": "Open standard MCP connects AI applications to external data",
+        "summary": "The Model Context Protocol allows AI systems to interface with diverse tools and data sources through a unified standard.",
+        "event_rationale": "This covers the industry-wide adoption of a new open standard for AI interoperability, which is distinct from model releases or regulatory news.",
+        "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+        "source": "MarkTechPost",
+        "originalTitle": "What Is MCP? How It Works, What It Costs and Where It Fails"
+      },
+      {
+        "index": 6,
+        "original_title": "Anthropic faces criticism over hidden data collection in Claude apps",
+        "headline": "Anthropic disables hidden data collection module in Claude Desktop",
+        "summary": "The company removed a background process that monitored user input and system queries following reports of privacy concerns.",
+        "event_rationale": "This reports on a specific incident of unauthorized data collection and subsequent software removal by a major AI provider.",
+        "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+        "source": "The Decoder",
+        "originalTitle": "Anthropic faces criticism over hidden data collection in Claude apps"
+      },
+      {
+        "index": 1,
+        "headline": "Using perplexity to measure AI model performance",
+        "summary": "This statistical method evaluates how accurately an AI system predicts text but has practical limitations.",
+        "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch",
+        "originalTitle": "Can a word-guessing game keep AI under control?"
+      }
+    ],
+    "slotKey": "2026-12-28:evening"
   }
 }
