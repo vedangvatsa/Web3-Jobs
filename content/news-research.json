@@ -329088,9 +329088,9 @@
         "The Defiant"
       ],
       "id": "ecba5364769b31dc3422",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-28T11:01:02.191Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T09:51:23.000Z",
       "lastSeenAt": "2026-12-28T11:01:02.191Z",
       "articleSlug": "koreapqc",
@@ -329108,7 +329108,25 @@
         "updatedAt": "2026-12-28T11:14:30.058Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read The Block, The Korea Herald and the FSC Korean press release. Article audited with 0 quality/formatting issues and local hero image.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10981826",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.fsc.go.kr/no010101/88474",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-28T11:23:26.041Z",
+      "lastReviewedDay": "2026-12-28"
     },
     "c981fb1b4c8d775bf10e": {
       "source": "The Block",
@@ -645515,6 +645533,27 @@
           ],
           "reviewedAt": "2026-12-28T11:13:36.347Z",
           "articleSlug": "mtgoxmove"
+        },
+        "ecba5364769b31dc3422": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read The Block, The Korea Herald and the FSC Korean press release. Article audited with 0 quality/formatting issues and local hero image.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.koreaherald.com/article/10981826",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.fsc.go.kr/no010101/88474",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-28T11:23:26.041Z",
+          "articleSlug": "koreapqc"
         }
       },
       "baselineSlugs": [
