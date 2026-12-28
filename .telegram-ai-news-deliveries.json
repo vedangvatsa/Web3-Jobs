@@ -2738,7 +2738,7 @@
     "sentAt": "2026-12-25T04:44:28.918Z"
   },
   "0f878188-4975-4ba2-a57e-7ad2a87dac83": {
-    "status": "reserved",
+    "status": "rejected",
     "reservedAt": "2026-12-25T14:37:41.080Z",
     "stories": [
       {
@@ -2772,6 +2772,7 @@
         "originalTitle": "Are we in the middle of the next crypto war?"
       }
     ],
-    "slotKey": "2026-12-25:afternoon"
+    "slotKey": "2026-12-25:afternoon",
+    "note": "Stuck reserved receipt from Dec 25 afternoon run cleared to unblock Telegram AI news."
   }
 }

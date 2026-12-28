@@ -106,7 +106,7 @@ export const COMPANY_WEBSITE_OVERRIDES: Record<string, string> = {
  'loco': 'https://loco.gg',
  'merkle-trade': 'https://merkle.trade',
  'oneplanet': 'https://oneplanetnft.io',
- 'subzero-labs': 'https://subzerolabs.org',
+ 'subzero-labs': 'https://www.subzero.xyz',
  'taiko-labs': 'https://taiko.xyz',
  'taiko': 'https://taiko.xyz',
  'aptos-labs': 'https://aptoslabs.com',

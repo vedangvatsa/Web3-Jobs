@@ -16,15 +16,24 @@ function assertJobRecord(job) {
   }
 }
 
-export async function loadPublishedJobs(request = fetch) {
-  const response = await request(PUBLISHED_JOBS_URL, {
-    method: 'GET', cache: 'no-store', redirect: 'error',
-    headers: { 'Cache-Control': 'no-cache' }, signal: AbortSignal.timeout(15000),
-  });
-  if (!response.ok) throw new Error(`Published job catalog unverified: HTTP ${response.status}`);
-  const jobs = await response.json();
-  if (!Array.isArray(jobs)) throw new Error('Published job catalog is not an array');
-  return jobs.filter(job => isJobAgeEligible(job));
+export async function loadPublishedJobs(request = fetch, attempts = 3) {
+  let lastError;
+  for (let attempt = 0; attempt < attempts; attempt++) {
+    try {
+      const response = await request(PUBLISHED_JOBS_URL, {
+        method: 'GET', cache: 'no-store', redirect: 'error',
+        headers: { 'Cache-Control': 'no-cache' }, signal: AbortSignal.timeout(30000),
+      });
+      if (!response.ok) throw new Error(`Published job catalog unverified: HTTP ${response.status}`);
+      const jobs = await response.json();
+      if (!Array.isArray(jobs)) throw new Error('Published job catalog is not an array');
+      return jobs.filter(job => isJobAgeEligible(job));
+    } catch (error) {
+      lastError = error;
+      if (attempt + 1 < attempts) await new Promise(resolve => setTimeout(resolve, 2000 * (attempt + 1)));
+    }
+  }
+  throw lastError;
 }
 
 function employerUrl(value, allowHttpUpgrade = false) {

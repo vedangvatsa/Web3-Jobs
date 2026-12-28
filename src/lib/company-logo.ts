@@ -199,7 +199,7 @@ const COMPANY_FAVICON_DOMAINS: Record<string, string> = {
   'mercuryo': 'mercuryo.io',
   'open-standard': 'joinopenstandard.com',
   'mysten-labs': 'mystenlabs.com',
-  'subzero-labs': 'subzerolabs.org',
+  'subzero-labs': 'subzero.xyz',
   'transak': 'transak.com',
   'telcoin': 'www.telco.in',
   'aspora': 'aspora.com',

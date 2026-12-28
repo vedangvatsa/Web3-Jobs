@@ -51,7 +51,7 @@ const DOMAIN_OVERRIDES: Record<string, string> = {
   utila: 'utila.io',
   agora: 'agora.finance',
   'mysten-labs': 'mystenlabs.com',
-  'subzero-labs': 'subzerolabs.org',
+  'subzero-labs': 'subzero.xyz',
   transak: 'transak.com',
   aspora: 'aspora.com',
   augustus: 'augustus.com',

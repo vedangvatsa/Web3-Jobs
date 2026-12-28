@@ -23,7 +23,7 @@ import {
   readJobDescriptionStore,
   writeJobDescriptionStore,
 } from './lib/job-description-store';
-import { resolveJobLocation } from '../src/lib/job-location';
+import { resolveJobLocation, cleanJobLocation } from '../src/lib/job-location';
 import { extractSalaryLabelFromContent } from '../src/lib/job-salary';
 import { enrichMultiOfficeLocations } from './lib/enrich-multi-office-locations';
 import { assertAtsSourceAllowed, getJobSourceIssue } from '../src/lib/job-source-policy';
@@ -2989,7 +2989,11 @@ async function refreshJobsCache() {
   console.log(`📅 Date range: ${allJobs[allJobs.length - 1]?.date || 'N/A'} to ${allJobs[0]?.date || 'N/A'}`);
 }
 
-refreshJobsCache().catch((err) => {
-  console.error('❌ Fatal error:', err);
-  process.exit(1);
-});
+refreshJobsCache()
+  .then(() => {
+    process.exit(0);
+  })
+  .catch((err) => {
+    console.error('❌ Fatal error:', err);
+    process.exit(1);
+  });
