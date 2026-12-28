@@ -2815,7 +2815,7 @@
     "sentAt": "2026-12-28T12:17:24.282Z"
   },
   "5ae7fafc-a018-4575-8671-cfb77bb87c14": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-28T21:39:43.309Z",
     "stories": [
       {
@@ -2847,6 +2847,8 @@
         "originalTitle": "Can a word-guessing game keep AI under control?"
       }
     ],
-    "slotKey": "2026-12-28:evening"
+    "slotKey": "2026-12-28:evening",
+    "messageId": 193720,
+    "sentAt": "2026-12-28T21:39:46.032Z"
   }
 }
