@@ -330416,9 +330416,9 @@
         "The Block"
       ],
       "id": "dab8ed40d93dd3e6060b",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T13:48:41.000Z",
       "lastSeenAt": "2026-12-29T00:26:33.148Z",
       "articleSlug": "scex",
@@ -330440,7 +330440,33 @@
         "updatedAt": "2026-12-29T00:34:37.928Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph, The Block, Vietnam Financial Times and National Assembly newspaper; verified license 01/GP-BTC dated Dec 24, four permitted services, VND 10T charter capital, ownership and pilot penalty rules. Draft 637 words, quality/formatting/link checks clean.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thoibaotaichinhvietnam.vn/viet-nam-chinh-thuc-co-san-giao-dich-tai-san-ma-hoa-duoc-cap-phep-209193.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://daibieunhandan.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-10449469.html",
+          "outcome": "read"
+        },
+        {
+          "url": "https://x.com/scexofficial/status/2137480153903276040",
+          "outcome": "unavailable"
+        }
+      ],
+      "reviewedAt": "2026-12-29T00:35:57.824Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "8ba30a04d9f4cda32637": {
       "source": "BeInCrypto",
@@ -650182,6 +650208,35 @@
           ],
           "reviewedAt": "2026-12-29T00:34:24.821Z",
           "articleSlug": "claudescan"
+        },
+        "dab8ed40d93dd3e6060b": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph, The Block, Vietnam Financial Times and National Assembly newspaper; verified license 01/GP-BTC dated Dec 24, four permitted services, VND 10T charter capital, ownership and pilot penalty rules. Draft 637 words, quality/formatting/link checks clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thoibaotaichinhvietnam.vn/viet-nam-chinh-thuc-co-san-giao-dich-tai-san-ma-hoa-duoc-cap-phep-209193.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://daibieunhandan.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-10449469.html",
+              "outcome": "read"
+            },
+            {
+              "url": "https://x.com/scexofficial/status/2137480153903276040",
+              "outcome": "unavailable"
+            }
+          ],
+          "reviewedAt": "2026-12-29T00:35:57.824Z",
+          "articleSlug": "scex"
         }
       },
       "baselineSlugs": [
