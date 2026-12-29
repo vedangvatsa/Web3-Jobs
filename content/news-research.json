@@ -332297,7 +332297,27 @@
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T13:37:34.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "articleSlug": "usat",
+      "draftProgress": {
+        "id": "e33ec7f2352928a6c389",
+        "day": "2026-12-29",
+        "articleSlug": "usat",
+        "note": "Read Unchained and Ethena Risk Committee forum review; Defiant returns 403. Need second independent outlet and Ethena primary post.",
+        "sourceChecks": [
+          {
+            "url": "https://unchainedcrypto.com/ethena-adds-tethers-usat-to-the-assets-backing-its-5-billion-stablecoin/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://gov.ethenafoundation.com/t/proposal-usa-usat-as-a-usde-backing-asset/956",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-29T00:48:36.871Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "56ca16bd35ef6ecf663b": {
       "source": "BeInCrypto",
@@ -651303,7 +651323,8 @@
         "checkedAt": "2026-12-29T00:26:33.148Z"
       },
       "validationErrors": [
-        "Source link HTTP 403: https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours"
+        "Source link HTTP 403: https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours",
+        "Source link HTTP 403: https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
       ]
     }
   }
