@@ -332155,7 +332155,23 @@
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T21:05:00.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "articleSlug": "veloexploit",
+      "draftProgress": {
+        "id": "602ca08d0da9626bef56",
+        "day": "2026-12-29",
+        "articleSlug": "veloexploit",
+        "note": "Read Unchained report on 220M VELO unauthorized transfers via approvals; need Velo primary statement and second independent outlet.",
+        "sourceChecks": [
+          {
+            "url": "https://unchainedcrypto.com/crypto-payments-project-velo-says-220-million-of-its-tokens-were-taken-from-users-wallets/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-29T01:21:22.508Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "9ed0db8120ebe12fe80a": {
       "source": "BeInCrypto",
