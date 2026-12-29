@@ -878,4 +878,46 @@ export const COMPANY_RICH_ABOUT: Record<string, string> = {
 
   "checkout": `Checkout.com is a global cloud-based payment service provider that helps enterprise businesses boost acceptance rates, cut processing costs, prevent fraud, and deliver seamless payment experiences across digital economies. Operating globally with major hubs including London, San Francisco, and Dubai, Checkout.com processes payments for leading fintechs, crypto platforms, and digital-native merchants, supporting card acquiring, payouts, and stablecoin settlement rails.`,
 
+  "ebanx": `EBANX is a cross-border payments platform connecting global digital merchants with consumers across Latin America, Africa, and Asia. Its infrastructure supports local payment methods, instant payouts, and high-volume settlement across emerging markets.`,
+
+  "lithic": `Lithic provides modern card issuing and payment infrastructure APIs for fintechs, enterprises, and software platforms. Teams use Lithic to launch virtual and physical card programs with programmable controls, real-time authorization webhooks, and ledgering.`,
+
+  "brex": `Brex is an enterprise spend management and corporate card platform offering business accounts, bill pay, travel, and automated expense controls for startups and global companies.`,
+
+  "form3": `Form3 builds cloud-native, account-to-account payment processing infrastructure for banks, fintechs, and regulated financial institutions across the UK, Europe, and the US, connecting directly to Faster Payments, SEPA, and FedNow.`,
+
+  "thunes": `Thunes operates a global B2B cross-border payment network connecting banks, fintechs, and payment platforms to real-time payouts across bank accounts, mobile wallets, and cash pickup locations worldwide.`,
+
+  "jeeves": `Jeeves provides a global corporate card, cross-border payments, and multi-currency spend management platform designed for international startups and enterprises operating across North America, Latin America, and Europe.`,
+
+  "nium": `Nium builds global real-time cross-border payment infrastructure enabling businesses and financial institutions to pay in, hold, convert, and disburse funds across more than 100 currencies.`,
+
+  "airwallex": `Airwallex is a global financial infrastructure platform providing multi-currency business accounts, global treasury, FX, issuing, and online payment acceptance for international businesses.`,
+
+  "binance-us": `Binance.US is a US-based digital asset marketplace operated by BAM Trading Services, providing spot trading, staking, and institutional liquidity access for US retail and institutional customers.`,
+
+  "flex": `Flex builds business finance, credit, and banking tools tailored for business owners, combining working capital, corporate cards, and integrated treasury workflows.`,
+
+  "formance": `Formance develops open-source programmable financial ledger and money-movement infrastructure for fintechs, marketplaces, and Web3 payment platforms to track complex multi-rail flows.`,
+
+  "karta": `Karta builds virtual corporate cards and automated expense management tools for remote-first and global teams, supporting crypto and fiat funding workflows.`,
+
+  "latitude": `Latitude provides bare-metal cloud infrastructure and global compute servers engineered for low-latency workloads, AI inference, and high-throughput decentralized applications.`,
+
+  "lemfi": `LemFi is a cross-border payments and multi-currency banking platform built for immigrant communities, enabling low-cost international transfers between North America, Europe, Africa, and Asia.`,
+
+  "openrouter": `OpenRouter operates a unified API and routing layer for large language models, giving developers one integration to access, benchmark, and route requests across frontier and open-weights AI models.`,
+
+  "paymentology": `Paymentology is a global issuer processor providing cloud-native card issuing, real-time transaction processing, and multi-currency ledgering for digital banks and fintechs.`,
+
+  "persona": `Persona builds identity verification and KYC/AML orchestration infrastructure used by fintechs, crypto exchanges, and marketplaces to verify users and prevent fraud worldwide.`,
+
+  "slash": `Slash is a business banking and spend platform offering virtual cards, ACH/wire rails, crypto-native treasury workflows, and automated financial tooling for modern internet companies.`,
+
+  "sokin": `Sokin is a global payments provider offering multi-currency business accounts, international transfers, and FX solutions for enterprises, fintechs, and sports organizations.`,
+
+  "solidgate": `Solidgate builds global payment orchestration, acquiring, and subscription billing infrastructure helping online businesses process cards and alternative payment methods across borders.`,
+
+  "whop": `Whop is an internet commerce marketplace and infrastructure platform where software builders, creators, and communities sell digital products, SaaS access, and memberships globally.`,
+
 };
