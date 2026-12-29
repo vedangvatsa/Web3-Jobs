@@ -330675,7 +330675,23 @@
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T12:16:09.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "articleSlug": "ecash",
+      "draftProgress": {
+        "id": "d7ab2a7cabe6180143ad",
+        "day": "2026-12-29",
+        "articleSlug": "ecash",
+        "note": "Read Cointelegraph report on Cashtab deployment breach; checking independent coverage and primary eCash advisory before drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-29T00:36:12.780Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "720d198b062d9a45be5a": {
       "source": "Cointelegraph",
