@@ -2271,10 +2271,7 @@
     "url": "https://www.eventbrite.co.uk/e/entradas-valencia-tech-job-fair-spring-2027-feria-de-empleo-de-tecnologia-de-valencia-primavera-2027-1988984962565",
     "coverImage": "/events/eb-1988984962565-d027d027.webp",
     "source": "eventbrite",
-    "month": "May 2027",
-    "speakers": [
-      "Orador Público"
-    ]
+    "month": "May 2027"
   },
   {
     "id": "eb-1989760530309",
@@ -18622,7 +18619,7 @@
     "country": "HK",
     "location": "Hong Kong, HK",
     "url": "https://luma.com/3mr4208k",
-    "coverImage": "/events/w3v-programmable-finance-from-2027-02-02-d56668ad.webp",
+    "coverImage": null,
     "month": "February 2027"
   },
   {
@@ -18819,5 +18816,75 @@
     "coverImage": "/events/luma-evt-bvcku3lsz9ssnsb-42d86abe.webp",
     "source": "luma",
     "month": "February 2027"
+  },
+  {
+    "id": "mu-316412921",
+    "name": "The CMake Iceberg - Chris Thrasher",
+    "description": "You know what icebergs are. 90 minutes of information you didn't want.\n\nCome out and join us for this exciting talk by Chris , and networking during the meetup and at the Burns pub afterward.\n\nFood wi",
+    "startDate": "2027-01-07T18:00:00-07:00",
+    "endDate": "2027-01-07T18:00:00-07:00",
+    "city": "Westminster",
+    "country": "us",
+    "location": "Westminster, us",
+    "url": "https://www.meetup.com/north-denver-metro-c-meetup/events/316412921/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "luma-evt-DAwP1ZUkofGHaF7",
+    "name": "Aircall’s Olivier Pailhès on building a unicorn, then rebuilding it for AI - Storytime by Hexa",
+    "description": "",
+    "startDate": "2027-01-13T18:00:00.000Z",
+    "endDate": "2027-01-13T20:00:00.000Z",
+    "city": "Paris",
+    "country": "France",
+    "location": "Paris, France",
+    "url": "https://lu.ma/hexa-skph",
+    "coverImage": "/events/luma-evt-dawp1zukofghaf7-91ed7946.webp",
+    "source": "luma",
+    "month": "January 2027"
+  },
+  {
+    "id": "luma-host-evt-evt-fkeDzCmxC1NmfDX",
+    "name": "Light DAO Town Hall",
+    "description": "",
+    "startDate": "2027-01-13T18:00:00.000Z",
+    "endDate": "2027-01-13T19:00:00.000Z",
+    "city": "",
+    "country": "",
+    "location": "TBA",
+    "url": "https://luma.com/8rydo9i3",
+    "coverImage": "/events/luma-host-evt-evt-fkedzcmxc1nmfdx-8a91e56e.webp",
+    "source": "luma-trusted",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317704508",
+    "name": "Blockchain Privacy for Institutions",
+    "description": "When two banks share a blockchain for settlement, which applications can submit a payment, and who can see the transaction details? We’ll use that example to introduce Tegaris, an LF Decentralized Tru",
+    "startDate": "2027-01-20T09:00:00-07:00",
+    "endDate": "2027-01-20T09:00:00-07:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/lfdt-denver/events/317704508/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317415575",
+    "name": "Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano",
+    "description": "When people talk about decentralisation in blockchains, they usually mean who mines or validates blocks. A less-asked question is who decides how the rules change. In Bitcoin, Ethereum and Cardano, pr",
+    "startDate": "2027-01-26T09:00:00-07:00",
+    "endDate": "2027-01-26T09:00:00-07:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/lfdt-denver/events/317415575/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
   }
 ]

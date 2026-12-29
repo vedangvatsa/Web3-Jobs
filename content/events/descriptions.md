@@ -28800,6 +28800,18 @@ Got questions? Bring 'em on! Want to get more involved? This is your chance!
 
 Can't wait to see you there!
 
+<a id="event-ce3242800d9c1b99"></a>
+
+## The CMake Iceberg - Chris Thrasher
+
+- Record: `mu-316412921`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-07T18:00:00-07:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/north-denver-metro-c-meetup/events/316412921/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-f8fbab12e66cc3c3"></a>
 
 ## Público Geral - 08/01/2027 - 19h30
@@ -29517,6 +29529,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-13T18:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/ey8rd97w>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-d198530ce249c3b6"></a>
+
+## Aircall’s Olivier Pailhès on building a unicorn, then rebuilding it for AI - Storytime by Hexa
+
+- Record: `luma-evt-DAwP1ZUkofGHaF7`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-13T18:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/hexa-skph>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-9a8f22a309b19bb0"></a>
+
+## Light DAO Town Hall
+
+- Record: `luma-host-evt-evt-fkeDzCmxC1NmfDX`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-13T18:00:00.000Z
+- Description: Missing
+- Original page: <https://luma.com/8rydo9i3>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -30312,6 +30348,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-7a13fe620c5041cc"></a>
+
+## Blockchain Privacy for Institutions
+
+- Record: `mu-317704508`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20T09:00:00-07:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-denver/events/317704508/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-9bf25d90e48adf3f"></a>
 
 ## Blockchain Privacy for Institutions
@@ -30807,6 +30855,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-26T08:00:00-08:00
 - Description: Unverified stored copy
 - Original page: <https://www.meetup.com/lfdt-silicon-valley/events/317415641/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-b69edc02e915dd0f"></a>
+
+## Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano
+
+- Record: `mu-317415575`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-26T09:00:00-07:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-denver/events/317415575/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
