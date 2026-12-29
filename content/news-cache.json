@@ -1,6 +1,70 @@
 {
-  "generatedAt": "2026-12-29T11:32:11.259Z",
+  "generatedAt": "2026-12-29T15:41:51.570Z",
   "items": [
+    {
+      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+      "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+      "pubDate": "Tue, 29 Dec 2026 15:36:05 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private...",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "creator": "Yohan Yun",
+      "contentSnippet": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 29 Dec 2026 13:46:45 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Ethereum to Pause Automatic Attester Slashings on January 7, 2027",
+      "link": "https://blockchain.news/news/ethereum-pause-attester-slashings-january-2027",
+      "pubDate": "Tue, 29 Dec 2026 13:41:43 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Ethereum will temporarily disable automatic attester slashings starting January 7, 2027, as a precaution during its transition to post-quantum signatu...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+      "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+      "pubDate": "Tue, 29 Dec 2026 12:58:52 +0000",
+      "creator": "Shaurya Malwa",
+      "contentSnippet": "The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+      "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 29 Dec 2026 12:51:46 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+      "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+      "pubDate": "Tue, 29 Dec 2026 12:01:46 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+      "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+      "pubDate": "Tue, 29 Dec 2026 12:01:04 +0000",
+      "creator": "Agent",
+      "contentSnippet": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.",
+      "source": "Decrypt"
+    },
     {
       "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
       "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
@@ -234,14 +298,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-      "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
-      "pubDate": "Mon, 28 Dec 2026 12:01:03 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
-      "source": "Decrypt"
-    },
-    {
       "title": "Can crypto self-custody survive the next decade?",
       "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Mon, 28 Dec 2026 12:00:00 +0000",
@@ -370,44 +426,12 @@
       "source": "The Block"
     },
     {
-      "title": "How to talk to journalists: State of Crypto ",
-      "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
-      "pubDate": "Sun, 27 Dec 2026 19:30:00 +0000",
-      "creator": "Nikhilesh De",
-      "contentSnippet": "Happy holidays! Let's do some media training.",
-      "source": "Coindesk"
-    },
-    {
       "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
       "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
       "pubDate": "Sun, 27 Dec 2026 18:59:19 +0000",
       "creator": "Zack Abrams",
       "contentSnippet": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
       "source": "The Block"
-    },
-    {
-      "title": "The $10B question: Where is crypto safe after 2026?",
-      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Sun, 27 Dec 2026 18:00:00 +0000",
-      "creator": "Isabelle Castro",
-      "contentSnippet": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "The West is building walls. Build your plan B first",
-      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Sun, 27 Dec 2026 14:00:00 +0000",
-      "creator": "Efrat Fenigson",
-      "contentSnippet": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "creator": "Yohan Yun",
-      "contentSnippet": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage...",
-      "source": "Cointelegraph"
     },
     {
       "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
@@ -424,22 +448,6 @@
       "creator": "Zack Abrams",
       "contentSnippet": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
       "source": "The Block"
-    },
-    {
-      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Sat, 26 Dec 2026 18:00:00 +0000",
-      "creator": "Jona Jaupi",
-      "contentSnippet": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader refo...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-      "pubDate": "Sat, 26 Dec 2026 17:30:00 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavie...",
-      "source": "Coindesk"
     },
     {
       "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
@@ -600,14 +608,6 @@
       "creator": "Agent",
       "contentSnippet": "Coinbase has terminated its relationship with third-party identity verification provider Au10tix following a security incident limited to the vendor's...",
       "source": "Daily Hodl"
-    },
-    {
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-      "pubDate": "Mon, 21 Dec 2026 13:35:36 +0000",
-      "creator": "Tyler Warner",
-      "contentSnippet": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-      "source": "Decrypt"
     },
     {
       "title": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging",
