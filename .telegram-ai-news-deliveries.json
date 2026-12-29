@@ -2926,5 +2926,42 @@
     "slotKey": "2026-12-29:afternoon",
     "messageId": 193724,
     "sentAt": "2026-12-29T11:33:21.350Z"
+  },
+  "0dc1b8e0-6880-458f-88cc-5358a7e64a0d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-29T21:50:24.031Z",
+    "stories": [
+      {
+        "index": 3,
+        "original_title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+        "headline": "AI-assisted proof addresses part of Langlands program mathematics theory",
+        "summary": "An anonymous researcher published an 18-million-line proof on GitHub using AI to solve complex mathematical equations.",
+        "event_rationale": "This covers a significant research breakthrough where AI was used to solve a complex theoretical mathematics problem.",
+        "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+        "source": "The Decoder",
+        "originalTitle": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI"
+      },
+      {
+        "index": 14,
+        "original_title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+        "headline": "OpenAI releases Codex Cloud for browser-based mobile app development",
+        "summary": "The platform allows developers to build and preview iOS applications directly in a browser using ChatGPT models.",
+        "event_rationale": "This is a major infrastructure release that integrates AI directly into the mobile software development lifecycle.",
+        "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+        "source": "The Decoder",
+        "originalTitle": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser"
+      },
+      {
+        "index": 28,
+        "original_title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "headline": "North Korean hackers use AI to attack cryptocurrency exchanges",
+        "summary": "State-sponsored groups are utilizing artificial intelligence to automate social engineering attacks against employees at major financial platforms.",
+        "event_rationale": "This event describes a large-scale deployment of AI for state-sponsored cyber warfare and financial theft.",
+        "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "source": "TechCrunch",
+        "originalTitle": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+      }
+    ],
+    "slotKey": "2026-12-29:evening"
   }
 }
