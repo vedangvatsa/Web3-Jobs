@@ -14470,5 +14470,120 @@
     "slotKey": "2026-12-29:afternoon",
     "messageId": 156959,
     "sentAt": "2026-12-29T11:32:18.627Z"
+  },
+  "a1e864b2-c30f-401c-8e19-f149c60831be": {
+    "status": "reserved",
+    "reservedAt": "2026-12-29T21:48:58.940Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8240576",
+          "title": "Social Media Lead",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8240576",
+          "date": "2026-12-11T23:55:26-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "SF",
+          "department": "2413 Communications",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sm7"
+        },
+        "key": "8240576",
+        "slug": "sm7",
+        "url": "https://hashtagweb3.com/sm7?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Social Media Lead"
+      },
+      {
+        "snapshot": {
+          "id": "5041039101",
+          "title": "Platform Engineer (CI/CD & Developer Productivity) - Fully Remote",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5041039101",
+          "date": "2026-12-01T03:23:20-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Remote (Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan)",
+          "department": "Infra Service",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm584"
+        },
+        "key": "5041039101",
+        "slug": "pm584",
+        "url": "https://hashtagweb3.com/pm584?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Platform Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5032969101",
+          "title": "Product Operations Internship",
+          "company": "StraitsX",
+          "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5032969101",
+          "date": "2026-12-07T01:54:50-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: StraitsX [straitsx]",
+          "location": "Jakarta, Indonesia; Singapore",
+          "department": "STX - Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm508"
+        },
+        "key": "5032969101",
+        "slug": "pm508",
+        "url": "https://hashtagweb3.com/pm508?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "StraitsX",
+        "title": "Product Operations Internship"
+      },
+      {
+        "snapshot": {
+          "id": "8239935003",
+          "title": "Senior Manager, Software and Digital Assets Technology Audit",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8239935003",
+          "date": "2026-12-21T04:31:10-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Singapore",
+          "department": "Internal Audit ",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec347"
+        },
+        "key": "8239935003",
+        "slug": "sec347",
+        "url": "https://hashtagweb3.com/sec347?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8374634",
+          "title": "Customer Experience Manager, Brokerage Services",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8374634?t=gh_src=&gh_jid=8374634",
+          "date": "2026-12-09T11:29:43-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Denver, CO",
+          "department": "Customer Care",
+          "active": true,
+          "salary": "$110.5k – $130k/yr",
+          "dateVerified": true,
+          "slug": "mgr352"
+        },
+        "key": "8374634",
+        "slug": "mgr352",
+        "url": "https://hashtagweb3.com/mgr352?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Customer Experience Manager"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/sm7?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Social Media Lead</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/pm584?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Platform Engineer</a>\n- StraitsX is hiring <a href=\"https://hashtagweb3.com/pm508?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Operations Internship</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/sec347?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Software and Digital Assets Technology Audit</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mgr352?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Experience Manager, Brokerage Services</a>",
+    "slotKey": "2026-12-29:evening"
   }
 }
