@@ -4083,5 +4083,36 @@
     "slotKey": "2026-12-29:morning",
     "messageId": 156954,
     "sentAt": "2026-12-29T04:31:59.833Z"
+  },
+  "08ae4ff3-c38d-4de5-8171-380e3a834e25": {
+    "status": "reserved",
+    "reservedAt": "2026-12-29T11:36:14.442Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "House Party Protocol Retires Mainnet to Join Base",
+        "summary": "Bridge deposits will close on February 1 ahead of a complete network shutdown on February 28, 2027.",
+        "link": "https://hashtagweb3.com/hppbase?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "HPP to Shut Down Ethereum L2 Mainnet and Move Stack to Base"
+      },
+      {
+        "index": -1,
+        "headline": "Vietnam approves SCEX as first pilot crypto trading platform",
+        "summary": "Sacom Crypto Asset Exchange received Ministry of Finance approval to organize trading under the country's new pilot framework.",
+        "link": "https://hashtagweb3.com/scex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Vietnam licenses SCEX as its first crypto exchange under pilot program"
+      },
+      {
+        "index": -1,
+        "headline": "Israeli major indicted for betting on Iran strikes via Polymarket",
+        "summary": "The reserve officer allegedly used classified intelligence to win $52,000 betting on future military strikes against Iran.",
+        "link": "https://hashtagweb3.com/polymarketindict?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Israeli Air Force major indicted over Polymarket bets on Iran strikes"
+      }
+    ],
+    "slotKey": "2026-12-29:afternoon"
   }
 }
