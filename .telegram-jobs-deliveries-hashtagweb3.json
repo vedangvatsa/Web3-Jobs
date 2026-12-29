@@ -14353,7 +14353,7 @@
     "sentAt": "2026-12-29T04:30:42.381Z"
   },
   "7f66eb5d-4a7f-4585-b459-b9c52f7977c4": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-29T11:32:15.669Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -14467,6 +14467,8 @@
       }
     ],
     "message": "- Lightspark is hiring <a href=\"https://hashtagweb3.com/mgr626?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior AML Manager</a>\n- DFNS is hiring <a href=\"https://hashtagweb3.com/infra124?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Principal Infrastructure Engineer</a>\n- Strategy is hiring <a href=\"https://hashtagweb3.com/dcs3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Customer Success</a>\n- Kraken is hiring <a href=\"https://hashtagweb3.com/mkt367?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Performance Marketing Manager</a>\n- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/pm775?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Accounting Manager</a>",
-    "slotKey": "2026-12-29:afternoon"
+    "slotKey": "2026-12-29:afternoon",
+    "messageId": 156959,
+    "sentAt": "2026-12-29T11:32:18.627Z"
   }
 }
