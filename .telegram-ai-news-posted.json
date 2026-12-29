@@ -218,6 +218,9 @@
   "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
   "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
   "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+  "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -656,6 +659,12 @@
   "Meet Orion: A New Superhuman Optimization Software",
   "Google DeepMind restricts Gemini from breaking standard cryptography",
   "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+  "OpenAI shifts focus to revenue ahead of 2027 IPO",
+  "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+  "Trump opposes proposed legislation on semiconductor export controls",
+  "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "Rabbit updates R1 hardware with OS3 software overhaul",
+  "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -874,5 +883,8 @@
   "fp:accurately|but|can|control|evaluat|gam|guess|how|keep|limitation",
   "fp:14m|adoption|analysis|are|assist|by16|fold|increas|method|peer",
   "fp:achiev|architectur|autokernel|gain|larg|linear|mathematical|meet|optimization|orion",
-  "fp:academic|add|attempt|block|break|carbon|crack|cryptanalysis|cryptography|encryption"
+  "fp:academic|add|attempt|block|break|carbon|crack|cryptanalysis|cryptography|encryption",
+  "fp:ahead|comput|efficiency|focus|growth|instruct|ipo|list|management|of2027",
+  "fp:attack|bill|chip|control|escalat|export|inevitabl|international|lawmaker|legislation",
+  "fp:automat|capability|desktop|devic|follow|get|handheld|hardwar|os3|overhaul"
 ]
