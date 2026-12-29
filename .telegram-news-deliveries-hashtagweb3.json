@@ -4118,7 +4118,7 @@
     "sentAt": "2026-12-29T11:36:17.354Z"
   },
   "f03f54fc-4571-424a-9b74-946e2c6eb87e": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-29T21:51:02.715Z",
     "stories": [
       {
@@ -4146,6 +4146,8 @@
         "originalTitle": "Zcash activates Network Upgrade 8 with post-quantum transparent payments"
       }
     ],
-    "slotKey": "2026-12-29:evening"
+    "slotKey": "2026-12-29:evening",
+    "messageId": 156963,
+    "sentAt": "2026-12-29T21:51:05.604Z"
   }
 }

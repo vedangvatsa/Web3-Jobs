@@ -372,6 +372,9 @@
   "https://hashtagweb3.com/hppbase?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/scex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/polymarketindict?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/lasersale?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/koreapqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/zcashnu8?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1115,6 +1118,11 @@
   "Vietnam licenses SCEX as its first crypto exchange under pilot program",
   "Israeli major indicted for betting on Iran strikes via Polymarket",
   "Israeli Air Force major indicted over Polymarket bets on Iran strikes",
+  "Nomura to sell crypto subsidiary Laser Digital to Marex",
+  "South Korea mandates post-quantum cryptography for crypto firms by 2027",
+  "South Korea sets Q4 2027 startup date for crypto firms to move to post-quantum cryptography",
+  "Zcash completes Network Upgrade 8",
+  "Zcash activates Network Upgrade 8 with post-quantum transparent payments",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1487,5 +1495,8 @@
   "fp:are|clarifies05|duty|exempt|guidanc|hmrc|relief|rul|specify|stamp",
   "fp:2027|ahead|bas|bridg|complet|deposit|down|february1|february28|hous",
   "fp:approv|approval|asset|country|exchang|financ|framework|licens|ministry|organiz",
-  "fp:000|against|air|allegedly|bet|bett|classifi|forc|futur|indict"
+  "fp:000|against|air|allegedly|bet|bett|classifi|forc|futur|indict",
+  "fp:approval|bas|completion|digital|expect|firm|laser|marex|mid2027|nomura",
+  "fp:2027|asset|beginn|by2027|cryptography|dat|financial|firm|implement|korea",
+  "fp:000|685|activat|block3|bonsai|complet|introduc|network|payment|post"
 ]
