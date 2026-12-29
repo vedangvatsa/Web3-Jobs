@@ -2928,7 +2928,7 @@
     "sentAt": "2026-12-29T11:33:21.350Z"
   },
   "0dc1b8e0-6880-458f-88cc-5358a7e64a0d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-29T21:50:24.031Z",
     "stories": [
       {
@@ -2962,6 +2962,8 @@
         "originalTitle": "North Korean crypto hacks are reportedly powered by AI and social engineering"
       }
     ],
-    "slotKey": "2026-12-29:evening"
+    "slotKey": "2026-12-29:evening",
+    "messageId": 193726,
+    "sentAt": "2026-12-29T21:50:26.380Z"
   }
 }
