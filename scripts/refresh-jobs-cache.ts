@@ -667,6 +667,12 @@ async function refreshJobsCache() {
     { board: 'adyen', company: 'Adyen', web3TitlesOnly: true },
     { board: 'ebury', company: 'Ebury', web3TitlesOnly: true },
     { board: 'moniepoint', company: 'Moniepoint', web3TitlesOnly: true },
+    // --- StableTable directory discovery (2026-12-29) ---
+    { board: 'ebanx', company: 'EBANX', web3TitlesOnly: true },
+    { board: 'lithic', company: 'Lithic', web3TitlesOnly: true },
+    { board: 'brex', company: 'Brex', web3TitlesOnly: true },
+    { board: 'form3', company: 'Form3', web3TitlesOnly: true },
+    { board: 'thunes', company: 'Thunes', web3TitlesOnly: true },
   ];
 
   for (const gh of GREENHOUSE_BOARDS) {
@@ -818,6 +824,9 @@ async function refreshJobsCache() {
     { board: 'milocredit', company: 'Milo' }, // crunchbase csv 2026-12-08
     { board: 'cleanspark', company: 'CleanSpark' },
     { board: 'daos-hub', company: 'DAOS Hub' },
+    // --- StableTable directory discovery (2026-12-29) ---
+    { board: 'tryjeeves', company: 'Jeeves', web3TitlesOnly: true },
+    { board: 'nium', company: 'Nium', web3TitlesOnly: true },
   ];
 
   for (const lv of LEVER_BOARDS) {
@@ -1124,6 +1133,22 @@ async function refreshJobsCache() {
     { board: 'footprint', company: 'Footprint', web3TitlesOnly: true },
     { board: 'rainforest-pay', company: 'Rainforest', web3TitlesOnly: true },
     { board: 'astra', company: 'Astra', web3TitlesOnly: true },
+    // --- StableTable directory discovery (2026-12-29) ---
+    { board: 'airwallex', company: 'Airwallex', web3TitlesOnly: true },
+    { board: 'binance.us', company: 'Binance.US' },
+    { board: 'flex', company: 'Flex', web3TitlesOnly: true },
+    { board: 'formance', company: 'Formance' },
+    { board: 'karta', company: 'Karta' },
+    { board: 'latitude-global', company: 'Latitude' },
+    { board: 'lemfi', company: 'LemFi', web3TitlesOnly: true },
+    { board: 'meow', company: 'Meow' },
+    { board: 'openrouter', company: 'OpenRouter', web3TitlesOnly: true },
+    { board: 'paymentology', company: 'Paymentology', web3TitlesOnly: true },
+    { board: 'persona', company: 'Persona', web3TitlesOnly: true },
+    { board: 'slash-financial', company: 'Slash' },
+    { board: 'sokin', company: 'Sokin', web3TitlesOnly: true },
+    { board: 'solidgate', company: 'Solidgate', web3TitlesOnly: true },
+    { board: 'whop', company: 'Whop' },
   ];
 
   for (const ab of ASHBY_BOARDS) {
