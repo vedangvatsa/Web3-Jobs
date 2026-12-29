@@ -2887,5 +2887,42 @@
     "slotKey": "2026-12-29:morning",
     "messageId": 193722,
     "sentAt": "2026-12-29T04:31:28.510Z"
+  },
+  "b8aef941-00d6-48a4-a16b-b342a15cd514": {
+    "status": "reserved",
+    "reservedAt": "2026-12-29T11:33:18.667Z",
+    "stories": [
+      {
+        "index": 2,
+        "original_title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+        "headline": "OpenAI shifts focus to revenue ahead of 2027 IPO",
+        "summary": "Company management instructed staff to prioritize profitability and compute efficiency over rapid user growth ahead of a public listing.",
+        "event_rationale": "Covers OpenAI's corporate strategy shift toward a 2027 public listing, distinct from model access programs and safety policy updates.",
+        "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+        "source": "The Decoder",
+        "originalTitle": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO"
+      },
+      {
+        "index": 20,
+        "original_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "headline": "Trump opposes proposed legislation on semiconductor export controls",
+        "summary": "A message to lawmakers warned that stricter semiconductor trade restrictions could escalate international tensions.",
+        "event_rationale": "Covers federal policy debates surrounding AI semiconductor exports, distinct from model safety regulation proposals.",
+        "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "source": "TechCrunch",
+        "originalTitle": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
+      },
+      {
+        "index": 30,
+        "original_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "headline": "Rabbit updates R1 hardware with OS3 software overhaul",
+        "summary": "The software release brings automated agent capabilities to the handheld device following prior desktop rollouts.",
+        "event_rationale": "Covers Rabbit's hardware software update, distinct from open-source agentic OS releases like Earendil's Pi Roam.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "source": "The Verge",
+        "originalTitle": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+      }
+    ],
+    "slotKey": "2026-12-29:afternoon"
   }
 }
