@@ -330396,9 +330396,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "b3f7e996197a1f7577db",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T19:40:06.000Z",
       "lastSeenAt": "2026-12-29T00:26:33.148Z",
       "articleSlug": "hppbase",
@@ -330416,7 +330416,25 @@
         "updatedAt": "2026-12-29T01:06:24.598Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified HPP mainnet sunset and Base migration against the official HPP blog, Crypto.news and Cointelegraph: Feb 28 2027 shutdown, Feb 1 bridge deposit halt, Feb 19 withdrawal guidance, token supply and staking changes. Draft 855 words, audits clean, self-hosted Wikimedia photo.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base",
+          "outcome": "read"
+        },
+        {
+          "url": "https://blog.hpp.io/moving-hpp-stack-to-base",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/hpp-mainnet-shutdown-base-february-2027/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:07:39.968Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "1b5c116e20eea2b99ebb": {
       "source": "The Defiant",
@@ -650935,6 +650953,27 @@
             }
           ],
           "reviewedAt": "2026-12-29T01:06:14.685Z"
+        },
+        "b3f7e996197a1f7577db": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified HPP mainnet sunset and Base migration against the official HPP blog, Crypto.news and Cointelegraph: Feb 28 2027 shutdown, Feb 1 bridge deposit halt, Feb 19 withdrawal guidance, token supply and staking changes. Draft 855 words, audits clean, self-hosted Wikimedia photo.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base",
+              "outcome": "read"
+            },
+            {
+              "url": "https://blog.hpp.io/moving-hpp-stack-to-base",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/hpp-mainnet-shutdown-base-february-2027/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:07:39.968Z",
+          "articleSlug": "hppbase"
         }
       },
       "baselineSlugs": [
