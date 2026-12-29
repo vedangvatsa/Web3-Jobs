@@ -2852,7 +2852,7 @@
     "sentAt": "2026-12-28T21:39:46.032Z"
   },
   "be57fd06-6ac7-48fc-a77d-b7ecdff227ad": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-29T04:31:26.101Z",
     "stories": [
       {
@@ -2884,6 +2884,8 @@
         "originalTitle": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon"
       }
     ],
-    "slotKey": "2026-12-29:morning"
+    "slotKey": "2026-12-29:morning",
+    "messageId": 193722,
+    "sentAt": "2026-12-29T04:31:28.510Z"
   }
 }

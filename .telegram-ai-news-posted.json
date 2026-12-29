@@ -215,6 +215,9 @@
   "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
   "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
   "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+  "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+  "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -647,6 +650,12 @@
   "Anthropic faces criticism over hidden data collection in Claude apps",
   "Using perplexity to measure AI model performance",
   "Can a word-guessing game keep AI under control?",
+  "AI agents are standardizing scientific research and peer review",
+  "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+  "SLAI and AutoKernel release Orion optimization software",
+  "Meet Orion: A New Superhuman Optimization Software",
+  "Google DeepMind restricts Gemini from breaking standard cryptography",
+  "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -862,5 +871,8 @@
   "fp:abandon|accurat|advic|back|challeng|chatbot|conversational|disagre|drop|find",
   "fp:allow|application|connect|context|cost|divers|external|fail|how|interfac",
   "fp:anthropic|app|background|collection|concern|criticism|desktop|disabl|fac|follow",
-  "fp:accurately|but|can|control|evaluat|gam|guess|how|keep|limitation"
+  "fp:accurately|but|can|control|evaluat|gam|guess|how|keep|limitation",
+  "fp:14m|adoption|analysis|are|assist|by16|fold|increas|method|peer",
+  "fp:achiev|architectur|autokernel|gain|larg|linear|mathematical|meet|optimization|orion",
+  "fp:academic|add|attempt|block|break|carbon|crack|cryptanalysis|cryptography|encryption"
 ]
