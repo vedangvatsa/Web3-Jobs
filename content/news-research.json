@@ -331661,9 +331661,9 @@
         "Unchained"
       ],
       "id": "dbd3e4bc8f8f7dd20591",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T18:56:30.000Z",
       "lastSeenAt": "2026-12-29T00:26:33.148Z",
       "articleSlug": "claudescan",
@@ -331681,7 +331681,45 @@
         "updatedAt": "2026-12-29T00:27:33.433Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Umber Finch teardown across Decrypt, BleepingComputer, Tom's Hardware, and LiteLoaderCC primary reports; confirmed 153 queries/136 fields offline, Dec 27 Osmani statement, and removal in 20.3155.2. Draft 740 words, quality/formatting/link checks clean.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/ai/anthropic-says-it-turned-off-claude-desktop-device-check",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://unchainedcrypto.com/cryptographer-calls-out-anthropic-over-a-claude-study-backed-by-1600-lines-of-nothing/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-29T00:34:24.821Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "8ec92babb129442ffef6": {
       "source": "The Defiant",
@@ -650083,6 +650121,47 @@
             "Find independent reporting confirming the event in: S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "dbd3e4bc8f8f7dd20591": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Umber Finch teardown across Decrypt, BleepingComputer, Tom's Hardware, and LiteLoaderCC primary reports; confirmed 153 queries/136 fields offline, Dec 27 Osmani statement, and removal in 20.3155.2. Draft 740 words, quality/formatting/link checks clean.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/ai/anthropic-says-it-turned-off-claude-desktop-device-check",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://unchainedcrypto.com/cryptographer-calls-out-anthropic-over-a-claude-study-backed-by-1600-lines-of-nothing/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-29T00:34:24.821Z",
+          "articleSlug": "claudescan"
         }
       },
       "baselineSlugs": [
