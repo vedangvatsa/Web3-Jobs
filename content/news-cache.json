@@ -1,13 +1,53 @@
 {
-  "generatedAt": "2026-12-29T18:59:09.054Z",
+  "generatedAt": "2026-12-29T21:48:38.182Z",
   "items": [
     {
-      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
-      "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-      "pubDate": "Tue, 29 Dec 2026 18:54:26 +0000",
-      "creator": "Sarah Wynn",
-      "contentSnippet": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
-      "source": "The Block"
+      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+      "pubDate": "Tue, 29 Dec 2026 21:36:03 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+      "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 29 Dec 2026 21:25:13 +0000",
+      "creator": "Isabelle Castro",
+      "contentSnippet": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 29 Dec 2026 20:35:54 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+      "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+      "pubDate": "Tue, 29 Dec 2026 20:08:10 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products a...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+      "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+      "pubDate": "Tue, 29 Dec 2026 19:16:03 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepen...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 29 Dec 2026 19:07:10 +0000",
+      "creator": "Isabelle Castro",
+      "contentSnippet": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
+      "source": "Cointelegraph"
     },
     {
       "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
@@ -72,14 +112,6 @@
       "creator": "Zoltan Vardai",
       "contentSnippet": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Ethereum to Pause Automatic Attester Slashings on January 7, 2027",
-      "link": "https://blockchain.news/news/ethereum-pause-attester-slashings-january-2027",
-      "pubDate": "Tue, 29 Dec 2026 13:41:43 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Ethereum will temporarily disable automatic attester slashings starting January 7, 2027, as a precaution during its transition to post-quantum signatu...",
-      "source": "Blockchain.News"
     },
     {
       "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
@@ -208,14 +240,6 @@
       "creator": "Shaurya Malwa",
       "contentSnippet": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin ro...",
       "source": "Coindesk"
-    },
-    {
-      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-      "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 29 Dec 2026 04:57:30 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
@@ -386,22 +410,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-      "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 28 Dec 2026 10:02:14 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "China warns of crypto mining malware targeting AI developers",
-      "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 28 Dec 2026 08:33:45 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
       "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
       "pubDate": "Mon, 28 Dec 2026 07:54:30 +0000",
@@ -423,22 +431,6 @@
       "pubDate": "Mon, 28 Dec 2026 05:08:50 +0000",
       "creator": "Shaurya Malwa",
       "contentSnippet": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual inc...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-      "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 28 Dec 2026 04:50:19 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-      "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-      "pubDate": "Mon, 28 Dec 2026 04:04:25 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become ...",
       "source": "Coindesk"
     },
     {
@@ -583,38 +575,6 @@
       "pubDate": "Tue, 22 Dec 2026 16:01:02 +0000",
       "creator": "Agent",
       "contentSnippet": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-      "pubDate": "Tue, 22 Dec 2026 15:18:13 +0000",
-      "creator": "Agent",
-      "contentSnippet": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
-      "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
-      "pubDate": "Tue, 22 Dec 2026 13:06:49 +0000",
-      "creator": "Tyler Warner",
-      "contentSnippet": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-      "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-      "pubDate": "Tue, 22 Dec 2026 12:56:57 +0000",
-      "creator": "Agent",
-      "contentSnippet": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-      "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-      "pubDate": "Tue, 22 Dec 2026 10:05:07 +0000",
-      "creator": "Agent",
-      "contentSnippet": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
       "source": "Decrypt"
     },
     {
