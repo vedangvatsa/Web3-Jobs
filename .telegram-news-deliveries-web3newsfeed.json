@@ -3485,5 +3485,36 @@
     "slotKey": "2026-12-29:afternoon",
     "messageId": 65932,
     "sentAt": "2026-12-29T11:39:04.142Z"
+  },
+  "b460d494-9dce-41e4-b61c-600483af2dcc": {
+    "status": "reserved",
+    "reservedAt": "2026-12-29T21:52:26.701Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Unauthorized Transfers Affect 733 Velo Finance Wallets",
+        "summary": "Old contract approvals enabled the unauthorized movement of 220 million tokens on December 26.",
+        "link": "https://hashtagweb3.com/velo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Velo Says Unauthorized Transfers Hit 733 Wallets"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC sues California officials over Kalshi prediction market case",
+        "summary": "The federal regulator filed a lawsuit to prevent state authorities from challenging Kalshi's election betting platform.",
+        "link": "https://hashtagweb3.com/kalshicali?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC sues California to block its Kalshi gambling case"
+      },
+      {
+        "index": -1,
+        "headline": "Casa reports data breach affecting customer emails and plans",
+        "summary": "An unauthorized party accessed subscription records on December 13, but user wallet keys and balances remain secure.",
+        "link": "https://hashtagweb3.com/casabreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Casa says breach exposed customer emails and subscription data"
+      }
+    ],
+    "slotKey": "2026-12-29:evening"
   }
 }
