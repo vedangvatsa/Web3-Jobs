@@ -243,47 +243,6 @@
       "preview": "Connect with 5000+ traders, elite speakers, and industry leaders at the Global Trading Show. Explore the future of trading. Register now!"
     },
     {
-      "id": "ma-blockcon-punta-cana-2026",
-      "file": "events-cache.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://www.blockcon.co/",
-        "fetchedAt": "2026-09-20T00:20:57.161Z",
-        "method": "event-jsonld",
-        "pageTitle": "BlockCon Punta Cana | Web3 & iGaming Business Retreat | November 25th-28th, 2026",
-        "sha256": "c813c64dd2ab134b933e45fced310f3f77efdd09b7195be49aa8b2af52d944a9"
-      },
-      "eventFacts": {
-        "startDate": "2026-11-25T09:00:00-04:00",
-        "endDate": "2026-11-28T18:00:00-04:00",
-        "venueName": "Barcelo Bavaro Beach",
-        "addressLocality": "Punta Cana",
-        "addressRegion": "La Altagracia",
-        "addressCountry": "DO",
-        "city": "Punta Cana",
-        "country": "DO",
-        "location": "Barcelo Bavaro Beach, Punta Cana, La Altagracia, DO"
-      },
-      "previousStartDate": "2026-11-25T00:00:00.000Z",
-      "characters": 107,
-      "preview": "The high-end all-inclusive Web3 & iGaming Business Retreat bridging Finance, iGaming & the Digital Economy."
-    },
-    {
-      "id": "ma-blockchain-conference-brasil",
-      "file": "events-cache.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://www.blockchainconferencebrasil.com/",
-        "fetchedAt": "2026-09-20T00:20:57.239Z",
-        "method": "official-section",
-        "pageTitle": "Blockchain Conference Brasil",
-        "sha256": "d600cad29d2f5295f3c3c92224d249cb7c2d42c12df22633c44ce95cdd88aaf1"
-      },
-      "previousStartDate": "2026-11-28T00:00:00.000Z",
-      "characters": 2910,
-      "preview": "## O MAIOR EVENTO SOBRE BITCOIN, CRIPTO E BLOCKCHAIN DO BRASIL.\n\nConectando as principais lideranças, empresas e investidores do ecossistema blockchain.\n\n## 150\n\n## +10.000\n\n## 50\n\n## PALESTRANTES\n\n## PARTICIPANTES\n\n## EXPOSITORES\n\n## 30 WORKSHOPS\n\n## 2 DIAS\n\n## 2 PALCOS\n\n## MÃO NA MASSA\n\n## DE EVENTO\n\n## SIMULTÂNEOS\n\n## BCB25\n\n## O BCB É DE VERDADE\n\n## MAIS DO QUE UM EVENTO. UMENCONTRO REAL DO ECOSSISTEMA.\n\nO BCB nasceu dentro da própria comunidade cripto. Mais do que um evento, é um ponto de encontro para quem constrói, investe e lidera o setor no Brasil.\n\n## NETWORKING ESTRATÉGICOE NEGÓCIOS DE VERDADE\n\n## CONTEÚDODE ALTO NIVEL\n\nUm ambiente que conecta empresas, investidores, desenvolvedores e empreendedores em busca de parcerias, investimentos e novos negócios.\n\nPainéis, debates e apres"
-    },
-    {
       "id": "w3v-proof-of-talk-abu-dhabi",
       "file": "events-cache.json",
       "status": "source-backed",

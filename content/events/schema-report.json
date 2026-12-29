@@ -10,19 +10,6 @@
   },
   "events": [
     {
-      "id": "ma-blockcon-punta-cana-2026",
-      "name": "BlockCon Punta Cana 2026",
-      "url": "https://hashtagweb3.com/blockcon-punta-cana",
-      "eligible": false,
-      "issues": [
-        "restricted-registration"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
       "id": "token2049-evt-Jaa6PcGwwk21efW",
       "name": "Get Down For Real",
       "url": "https://hashtagweb3.com/get-down-real5",
@@ -36,36 +23,12 @@
       ]
     },
     {
-      "id": "w3v-bitcoin-japan-26-11-27",
-      "name": "Bitcoin Japan 2026",
-      "url": "https://hashtagweb3.com/bitcoin-japan",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": [
-        "offers"
-      ]
-    },
-    {
       "id": "premier-auscryptocon-2026",
       "name": "CryptoCon Sydney 2026",
       "url": "https://hashtagweb3.com/auscryptocon",
       "eligible": true,
       "issues": [],
       "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "ma-blockchain-conference-brasil",
-      "name": "Blockchain Conference Brasil",
-      "url": "https://hashtagweb3.com/blockchain-conference-brasil",
-      "eligible": false,
-      "issues": [
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "image",
         "offers",
         "organizer"
       ]
@@ -82,36 +45,6 @@
       ]
     },
     {
-      "id": "luma-crypto-PGulrKNPIidFuvu",
-      "name": "HACKATHON: Build AI on KASPA",
-      "url": "https://hashtagweb3.com/hackathon",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "hidden-address",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-HahQeJg37w2MkyA",
-      "name": "Touch Grass: Web3 Creators × Founders",
-      "url": "https://hashtagweb3.com/touch-gras",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "hidden-address",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
       "id": "premier-binancebw-2026",
       "name": "Binance Blockchain Week 2026",
       "url": "https://hashtagweb3.com/binance-blockchain-week",
@@ -121,147 +54,6 @@
         "offers",
         "organizer"
       ]
-    },
-    {
-      "id": "luma-crypto-Az6et278GZSUI8O",
-      "name": "AI Meets RWA: The Real-World Shift",
-      "url": "https://hashtagweb3.com/ai-meets-rwa-real-world-shift",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-wr25zqb6",
-      "name": "Next Builders: Bangkok Afterparty",
-      "url": "https://hashtagweb3.com/next-builders-bangkok-afterparty",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "image",
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-eJvJYOXzkHMmGKR",
-      "name": "4M UNLEASHED - Bangkok Rooftop Takeover",
-      "url": "https://hashtagweb3.com/4m-unleashed-bangkok-rooftop-takeover",
-      "eligible": false,
-      "issues": [
-        "restricted-registration"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-d93uiPxQlMmlphP",
-      "name": "SuiHub Lagos: The Stable Side of Sui with Zynta",
-      "url": "https://hashtagweb3.com/suihub-lag",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": []
-    },
-    {
-      "id": "luma-ynrd2ww2",
-      "name": "Satoshi Dinner Club Bangkok",
-      "url": "https://hashtagweb3.com/satoshi-dinner-club-bangkok",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "image",
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-ohxe4zfs",
-      "name": "Milady Rave Binance Week",
-      "url": "https://hashtagweb3.com/milady-rave-binance-week-bangkok",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "image",
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-nXuW7kPo3PcU1Rh",
-      "name": "Predict Night",
-      "url": "https://hashtagweb3.com/predict-ni",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "hidden-address",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-zx1PJXC9gEeNSgA",
-      "name": "USHKEE × WHOA'S KITCHEN - EAT & EARN POP-UP!",
-      "url": "https://hashtagweb3.com/ushkee-who",
-      "eligible": false,
-      "issues": [
-        "restricted-registration"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-zOs6ZbIi9fE8qss",
-      "name": "BitDevs Lagos - Nov 2026",
-      "url": "https://hashtagweb3.com/bitdevs-la",
-      "eligible": false,
-      "issues": [
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-Hp3PAWlEOx3okVI",
-      "name": "西格玛男人-狗哥的BBW曼谷夜宵局",
-      "url": "https://hashtagweb3.com/bbwon8",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "hidden-address",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-CZFvyMlvwoTrp2S",
-      "name": "Coffee & Bitcoin - Falls Church",
-      "url": "https://hashtagweb3.com/coffee-bit",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": []
     },
     {
       "id": "luma-crypto-UTPHjGo6CEUAFhg",

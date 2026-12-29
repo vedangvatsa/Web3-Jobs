@@ -73,12 +73,6 @@
       "ready-for-the-run-bhopal"
     ]
   },
-  "ma-blockcon-punta-cana-2026": {
-    "slug": "bpc",
-    "aliases": [
-      "blockcon-punta-cana"
-    ]
-  },
   "premier-africapredict": {
     "slug": "africa2",
     "aliases": [
@@ -97,12 +91,6 @@
   "premier-auscryptocon-2026": {
     "slug": "auscryptocon",
     "aliases": []
-  },
-  "ma-blockchain-conference-brasil": {
-    "slug": "bcb",
-    "aliases": [
-      "blockchain-conference-brasil"
-    ]
   },
   "premier-binancebw-2026": {
     "slug": "bbw",
@@ -337,12 +325,6 @@
   "discovery-evt-xodkzqBmzveUbjB": {
     "slug": "bitcoin-indonesia-community-meetup-magelang-22-november",
     "aliases": []
-  },
-  "w3v-bitcoin-japan-26-11-27": {
-    "slug": "bitcoinjapan",
-    "aliases": [
-      "bitcoin-japan"
-    ]
   },
   "discovery-evt-3OzyUMXsLNiVr57": {
     "slug": "montreal-vibestation-2026-11-27",
@@ -580,13 +562,6 @@
     "slug": "money-laye",
     "aliases": []
   },
-  "luma-crypto-Az6et278GZSUI8O": {
-    "slug": "airwa",
-    "aliases": [
-      "0x7ox8tl",
-      "ai-meets-rwa-real-world-shift"
-    ]
-  },
   "luma-crypto-qLu7rrrTEWVAUBR": {
     "slug": "ecoxdubai",
     "aliases": [
@@ -721,19 +696,6 @@
   "luma-crypto-0ZlrAFPfJpWredR": {
     "slug": "crypto-dri",
     "aliases": []
-  },
-  "luma-crypto-HahQeJg37w2MkyA": {
-    "slug": "touchgrassbkk",
-    "aliases": [
-      "touch-gras"
-    ]
-  },
-  "luma-crypto-eJvJYOXzkHMmGKR": {
-    "slug": "4munleashed",
-    "aliases": [
-      "4m-unleash",
-      "4m-unleashed-bangkok-rooftop-takeover"
-    ]
   },
   "luma-crypto-wfBZ2uBmgRlbIab": {
     "slug": "cyberswara",
@@ -928,26 +890,6 @@
       "walletconnect-pop-up-bbw-bangkok"
     ]
   },
-  "luma-wr25zqb6": {
-    "slug": "nextbuilders",
-    "aliases": [
-      "nba2",
-      "next-builders-bangkok-afterparty"
-    ]
-  },
-  "luma-ynrd2ww2": {
-    "slug": "satoshidinner",
-    "aliases": [
-      "satoshi-dinner-club-bangkok",
-      "sdc"
-    ]
-  },
-  "luma-ohxe4zfs": {
-    "slug": "mrb",
-    "aliases": [
-      "milady-rave-binance-week-bangkok"
-    ]
-  },
   "curated-picnic-in-the-park-bangkok-2026": {
     "slug": "picnicpark",
     "aliases": [
@@ -1027,44 +969,6 @@
     "aliases": [
       "web3-fomo-fest-after-party",
       "web3-fomo-fest-after-party-bangkok"
-    ]
-  },
-  "luma-crypto-PGulrKNPIidFuvu": {
-    "slug": "hackathon",
-    "aliases": []
-  },
-  "luma-crypto-d93uiPxQlMmlphP": {
-    "slug": "suihublagos",
-    "aliases": [
-      "suihub-lag"
-    ]
-  },
-  "luma-crypto-nXuW7kPo3PcU1Rh": {
-    "slug": "predictnight",
-    "aliases": [
-      "predict-ni"
-    ]
-  },
-  "luma-crypto-zx1PJXC9gEeNSgA": {
-    "slug": "ushkee",
-    "aliases": [
-      "ushkee-who"
-    ]
-  },
-  "luma-crypto-zOs6ZbIi9fE8qss": {
-    "slug": "bitdevslagos",
-    "aliases": [
-      "bitdevs-la"
-    ]
-  },
-  "luma-crypto-Hp3PAWlEOx3okVI": {
-    "slug": "bbwon8",
-    "aliases": []
-  },
-  "luma-crypto-CZFvyMlvwoTrp2S": {
-    "slug": "coffeebit",
-    "aliases": [
-      "coffee-bit"
     ]
   },
   "luma-crypto-UTPHjGo6CEUAFhg": {
@@ -1931,12 +1835,6 @@
       "dubai-venture-capital"
     ]
   },
-  "luma-crypto-2Lh3kyk1n2UD6iV": {
-    "slug": "unitedst",
-    "aliases": [
-      "united-stablecoin-night-bangkok"
-    ]
-  },
   "luma-crypto-0YBDk1Rx7rWv5oY": {
     "slug": "tbe",
     "aliases": [
@@ -1958,24 +1856,6 @@
   "luma-ba856ek2": {
     "slug": "coinfestasiatuk",
     "aliases": []
-  },
-  "luma-kraken-pro-bangkok": {
-    "slug": "krakenprobkk",
-    "aliases": []
-  },
-  "luma-vk3p3rly": {
-    "slug": "plearnmeetup",
-    "aliases": []
-  },
-  "luma-aup93ou4": {
-    "slug": "sifitable",
-    "aliases": []
-  },
-  "luma-j08g4dc0": {
-    "slug": "founders-running-club-bangkok",
-    "aliases": [
-      "frcbkk"
-    ]
   },
   "luma-ufucjl00": {
     "slug": "cryptoquant",
@@ -2483,10 +2363,6 @@
   },
   "premier-dev3pack-global-hackathon": {
     "slug": "dev3pack-global-hackathon-2026",
-    "aliases": []
-  },
-  "premier-dakar-bitcoin-days-iv": {
-    "slug": "dakar-bitcoin-days-iv-2026",
     "aliases": []
   },
   "premier-aibt2026": {

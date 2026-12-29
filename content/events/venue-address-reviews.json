@@ -24,30 +24,6 @@
       }
     }
   },
-  "ma-blockcon-punta-cana-2026": {
-    "expectedStartDate": "2026-11-25T00:00:00.000Z",
-    "checkedAt": "2026-10-19T20:02:47Z",
-    "patch": {
-      "venueName": "Barceló Bávaro Beach",
-      "streetAddress": "Playa Bavaro km 1",
-      "addressLocality": "Punta Cana Higuey",
-      "postalCode": "03177",
-      "addressCountry": "DO",
-      "location": "Barceló Bávaro Beach, Playa Bavaro km 1, 03177 Punta Cana Higuey, Dominican Republic",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T20:02:47Z",
-        "urls": [
-          "https://www.blockcon.co/",
-          "https://www.barcelo.com/en-ie/barcelo-bavaro-beach/"
-        ],
-        "venueName": "Barceló Bávaro Beach",
-        "streetAddress": "Playa Bavaro km 1",
-        "addressLocality": "Punta Cana Higuey",
-        "addressCountry": "DO",
-        "location": "Barceló Bávaro Beach, Playa Bavaro km 1, 03177 Punta Cana Higuey, Dominican Republic"
-      }
-    }
-  },
   "premier-auscryptocon-2026": {
     "expectedStartDate": "2026-11-28T09:00:00+11:00",
     "checkedAt": "2026-10-19T19:55:24.013Z",

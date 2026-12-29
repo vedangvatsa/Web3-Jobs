@@ -14,22 +14,6 @@
   },
   "records": [
     {
-      "id": "ma-blockcon-punta-cana-2026",
-      "oldSlug": "bpc",
-      "slug": "blockcon-punta-cana",
-      "candidate": false,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 754,
-      "characters": 716,
-      "source": {
-        "url": "https://www.blockcon.co/",
-        "fetchedAt": "2026-10-12T11:25:29.503Z",
-        "status": 200,
-        "sha256": "884a885d553a6b7725dfaf8520196b1711e6164fb69c9fb066eaedd959551431"
-      }
-    },
-    {
       "id": "premier-africapredict",
       "oldSlug": "africa2",
       "slug": "africa-prediction-markets-summit",
@@ -95,22 +79,6 @@
         "fetchedAt": "2026-10-12T11:25:31.642Z",
         "status": 200,
         "sha256": "22ebfacfc4070a8697b73cb3983576c979539c5d1635a75fd1b921bd04aff6bf"
-      }
-    },
-    {
-      "id": "ma-blockchain-conference-brasil",
-      "oldSlug": "bcb",
-      "slug": "blockchain-conference-brasil",
-      "candidate": true,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 2910,
-      "characters": 555,
-      "source": {
-        "url": "https://www.blockchainconferencebrasil.com/",
-        "fetchedAt": "2026-10-12T11:25:31.778Z",
-        "status": 200,
-        "sha256": "0e3259eb126ec4a31cc99903ba9c0934c52db7bdd78e4b8c505ae9f1284e622b"
       }
     },
     {

@@ -83,47 +83,6 @@
       "applied": true
     },
     {
-      "id": "ma-blockcon-punta-cana-2026",
-      "status": "verified",
-      "patch": {
-        "venueName": "Barceló Bávaro Beach",
-        "streetAddress": "Playa Bavaro km 1",
-        "addressLocality": "Punta Cana Higuey",
-        "postalCode": "03177",
-        "addressCountry": "DO",
-        "location": "Barceló Bávaro Beach, Playa Bavaro km 1, 03177 Punta Cana Higuey, Dominican Republic",
-        "venueAddressSource": {
-          "checkedAt": "2026-10-19T20:02:47Z",
-          "urls": [
-            "https://www.blockcon.co/",
-            "https://www.barcelo.com/en-ie/barcelo-bavaro-beach/"
-          ],
-          "venueName": "Barceló Bávaro Beach",
-          "streetAddress": "Playa Bavaro km 1",
-          "addressLocality": "Punta Cana Higuey",
-          "addressCountry": "DO",
-          "location": "Barceló Bávaro Beach, Playa Bavaro km 1, 03177 Punta Cana Higuey, Dominican Republic"
-        }
-      },
-      "evidence": [
-        {
-          "url": "https://www.blockcon.co/",
-          "fetchedAt": "2026-10-19T20:01:29.615Z",
-          "claim": "The organizer's current edition names Barceló Bávaro Beach and links directly to the hotel's official page.",
-          "excerpt": "Punta Cana, Dominican Republic | November 25th- 28th, 2026 ... Venue ... Barceló Bávaro Beach ... Punta Cana, Dominican Republic ... OFFICIAL VENUE SITE"
-        },
-        {
-          "url": "https://www.barcelo.com/en-ie/barcelo-bavaro-beach/",
-          "fetchedAt": "2026-10-19T20:02:47Z",
-          "claim": "The organizer-linked official hotel page publishes this precise public address and postcode; captured with the successful web fetch.",
-          "excerpt": "Playa Bavaro km 1, ., 03177, Punta Cana Higuey, Dominican Republic"
-        }
-      ],
-      "note": "The hotel's published locality spelling and postcode 03177 are retained rather than replaced with a generic Punta Cana postcode. No province inferred; the isolated punctuation placeholder in the hotel's address is omitted from the patch. The input's restricted-registration issue is not cleared: invitation-only retreat activities retain their pass conditions. The organizer says November 25–28 while the input ends November 25; dates need separate review. Direct browser requests to Barceló were denied, but its public page was readable through the web-fetch tool.",
-      "name": "BlockCon Punta Cana 2026",
-      "applied": true
-    },
-    {
       "id": "premier-auscryptocon-2026",
       "status": "verified",
       "patch": {
@@ -164,27 +123,6 @@
       "note": "Verified main conference venue. The organizer separately describes offsite yacht and industry-networking activities; this patch identifies the conference venue.",
       "name": "CryptoCon Sydney 2026",
       "applied": true
-    },
-    {
-      "id": "ma-blockchain-conference-brasil",
-      "status": "not-announced",
-      "evidence": [
-        {
-          "url": "https://www.blockchainconferencebrasil.com/",
-          "fetchedAt": "2026-10-19T19:55:54.864Z",
-          "claim": "The dated material on the main organizer page is explicitly a retrospective of BCB25.",
-          "excerpt": "BCB25 — NOS DIAS 28 E 29 DE NOVEMBRO DE 2025, FOI REALIZADO NA CIDADE DE SÃO PAULO, A 5ª E HISTÓRICA EDIÇÃO"
-        },
-        {
-          "url": "https://www.blockchainconferencebrasil.com/es",
-          "fetchedAt": "2026-10-19T19:55:54.870Z",
-          "claim": "The organizer mentions preparations for BCB26, but publishes no current venue or street address on this page.",
-          "excerpt": "PONTE EN CONTACTO CON EL EQUIPO DE BCB Y SOLICITA EL MEDIA KIT DE BCB26 ... BCB26 ... ESTAMOS PREPARANDO LA MAYOR EDICIÓN DE BCB HASTA AHORA"
-        }
-      ],
-      "note": "Checked the Portuguese, English and Spanish organizer pages, including the rendered main page. No venue/address for the assigned 2026 edition was announced there. The catalog's November 28–29, 2026 dates also lack confirmation in the reviewed current pages; the matching November dates in the retrospective are explicitly 2025.",
-      "name": "Blockchain Conference Brasil",
-      "applied": false
     },
     {
       "id": "premier-binancebw-2026",

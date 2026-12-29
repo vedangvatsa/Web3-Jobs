@@ -5,12 +5,6 @@
   "flagged": 0,
   "rows": [
     {
-      "slug": "bpc",
-      "name": "BlockCon Punta Cana 2026",
-      "words": 151,
-      "flags": []
-    },
-    {
       "slug": "kol",
       "name": "KOL Table by Lendary",
       "words": 126,
@@ -23,21 +17,9 @@
       "flags": []
     },
     {
-      "slug": "bitcoinjapan",
-      "name": "Bitcoin Japan 2026",
-      "words": 219,
-      "flags": []
-    },
-    {
       "slug": "auscryptocon",
       "name": "CryptoCon Sydney 2026",
       "words": 650,
-      "flags": []
-    },
-    {
-      "slug": "bcb",
-      "name": "Blockchain Conference Brasil",
-      "words": 343,
       "flags": []
     },
     {
@@ -47,93 +29,9 @@
       "flags": []
     },
     {
-      "slug": "hackathon",
-      "name": "HACKATHON: Build AI on KASPA",
-      "words": 195,
-      "flags": []
-    },
-    {
-      "slug": "touchgrassbkk",
-      "name": "Touch Grass: Web3 Creators × Founders",
-      "words": 114,
-      "flags": []
-    },
-    {
       "slug": "bbw",
       "name": "Binance Blockchain Week 2026",
       "words": 301,
-      "flags": []
-    },
-    {
-      "slug": "airwa",
-      "name": "AI Meets RWA: The Real-World Shift",
-      "words": 336,
-      "flags": []
-    },
-    {
-      "slug": "nextbuilders",
-      "name": "Next Builders: Bangkok Afterparty",
-      "words": 715,
-      "flags": []
-    },
-    {
-      "slug": "4munleashed",
-      "name": "4M UNLEASHED - Bangkok Rooftop Takeover",
-      "words": 182,
-      "flags": []
-    },
-    {
-      "slug": "suihublagos",
-      "name": "SuiHub Lagos: The Stable Side of Sui with Zynta",
-      "words": 410,
-      "flags": []
-    },
-    {
-      "slug": "unitedst",
-      "name": "United Stablecoin Night",
-      "words": 107,
-      "flags": []
-    },
-    {
-      "slug": "satoshidinner",
-      "name": "Satoshi Dinner Club Bangkok",
-      "words": 139,
-      "flags": []
-    },
-    {
-      "slug": "mrb",
-      "name": "Milady Rave Binance Week",
-      "words": 132,
-      "flags": []
-    },
-    {
-      "slug": "predictnight",
-      "name": "Predict Night",
-      "words": 185,
-      "flags": []
-    },
-    {
-      "slug": "ushkee",
-      "name": "USHKEE × WHOA'S KITCHEN - EAT & EARN POP-UP!",
-      "words": 87,
-      "flags": []
-    },
-    {
-      "slug": "bitdevslagos",
-      "name": "BitDevs Lagos - Nov 2026",
-      "words": 82,
-      "flags": []
-    },
-    {
-      "slug": "bbwon8",
-      "name": "西格玛男人-狗哥的BBW曼谷夜宵局",
-      "words": 96,
-      "flags": []
-    },
-    {
-      "slug": "coffeebit",
-      "name": "Coffee & Bitcoin - Falls Church",
-      "words": 144,
       "flags": []
     },
     {

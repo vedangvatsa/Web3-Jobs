@@ -11,32 +11,12 @@
   },
   "previousCatalog": [
     {
-      "id": "ma-blockcon-punta-cana-2026",
-      "slug": "blockcon-punta-cana",
-      "aliases": [
-        "bpc"
-      ],
-      "startDate": "2026-11-25",
-      "endDate": "2026-11-28",
-      "descriptionSha256": "8ea4879ceea4ac02846522f32bcffbadaee00c9a8731e648b1859f67d1878025"
-    },
-    {
       "id": "premier-auscryptocon-2026",
       "slug": "auscryptocon",
       "aliases": [],
       "startDate": "2026-11-28T09:00:00+11:00",
       "endDate": "2026-11-29T18:00:00+11:00",
       "descriptionSha256": "cf6d3191d6921f3b60c4d95b5b9c13544f92eeae88c5b27cc9b2db2b9fa84cdd"
-    },
-    {
-      "id": "ma-blockchain-conference-brasil",
-      "slug": "blockchain-conference-brasil",
-      "aliases": [
-        "bcb"
-      ],
-      "startDate": "2026-11-28T00:00:00.000Z",
-      "endDate": "2026-11-29T00:00:00.000Z",
-      "descriptionSha256": "c322873325e9eaf638e742ce5c6bf37e4b58b3da3925008c41b26613eeee3bc4"
     },
     {
       "id": "premier-binancebw-2026",
@@ -406,43 +386,6 @@
         "width": 1200,
         "height": 630,
         "bytes": 36786
-      }
-    },
-    {
-      "id": "w3v-bitcoin-japan-26-11-27",
-      "name": "Bitcoin Japan 2026",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-28",
-      "disposition": "recovered",
-      "sourceFile": "events-cache.json",
-      "url": "https://btc-jpn.com/en",
-      "lane": "global",
-      "reason": "Exact URL/name/date identity exists in source cache. Rendered primary page supplies missing substantive program and venue; no tombstone match.",
-      "evidence": [
-        {
-          "url": "https://btc-jpn.com/en",
-          "fetchedAt": "2026-10-20T08:08:00.467Z",
-          "excerpt": "Nov. 27 (Fri) – 28 (Sat), 2026. SUMMIT Nov. 27 (Fri). FESTIVAL Nov. 28 (Sat). BITCOINER EXPO Nov. 28 (Sat). SUMMIT is designed for corporate leaders, decision-makers, and business development professionals exploring Bitcoin's potential. VENUE Bellesalle Akihabara. Sumitomo Fudosan Akihabara Building, 3-12-8 Sotokanda, Chiyoda-ku, Tokyo, Japan.",
-          "sha256": "2e3666910e0bb8d9fd467dd65101618bc86f92cadbaaf8f65e17012ef72f3daf",
-          "representation": "Rendered DOM HTML from ordinary Playwright browser navigation"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:29:48.894Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://storage.googleapis.com/production-os-assets/assets/ba82843c-7a4f-46f0-918c-f9f6d75e780b",
-        "fetchedAt": "2026-10-20T09:49:05.059Z",
-        "status": 200,
-        "local": "/events/w3v-bitcoin-japan-26-11-27-cab41899.webp",
-        "sourceSha256": "443a1dd71d2d0d7111b44c467fb4a2cb6c9ded25b5d5180404aa2e7453492ff4",
-        "sha256": "e86d404965932e8981b85fa1b491b3b76554fa3a1801d3c808b5ddb2eb9804b6",
-        "originalWidth": 1200,
-        "originalHeight": 630,
-        "width": 1200,
-        "height": 630,
-        "bytes": 11122
       }
     },
     {
@@ -2225,12 +2168,6 @@
       "url": "https://dutchblockchainweek.com/",
       "result": "verified",
       "note": "City week May 17-23; main summit May 19-20, 2027 at Johan Cruijff ArenA. Proposed recovery is the summit.",
-      "lane": "global"
-    },
-    {
-      "url": "https://btc-jpn.com/en",
-      "result": "verified-rendered",
-      "note": "Rendered organizer page confirms November 27-28, 2026 and Bellesalle Akihabara. Plain HTML is a JavaScript shell.",
       "lane": "global"
     },
     {
