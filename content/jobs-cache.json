@@ -1,5 +1,20 @@
 [
   {
+    "id": "8998982002",
+    "title": "Workforce Management, Real-Time Analyst",
+    "company": "Figure",
+    "link": "https://job-boards.greenhouse.io/figure/jobs/8998982002",
+    "date": "2026-12-28T20:16:59-05:00",
+    "dateSource": "Greenhouse.first_published",
+    "source": "Greenhouse: Figure [figure]",
+    "location": "Reno, NV; Charlotte, NC",
+    "department": "Workforce Management",
+    "active": true,
+    "salary": "$51.9k – $70k/yr",
+    "slug": "an452",
+    "dateVerified": true
+  },
+  {
     "id": "744000169179099",
     "title": "Account Executive",
     "company": "Strategy",
@@ -9,8 +24,8 @@
     "location": "Chicago, IL",
     "department": "Sales",
     "active": true,
-    "slug": "sls987",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sls987"
   },
   {
     "id": "18e177ce-40e6-4a43-99d2-35d96f12c8a9",
@@ -24,8 +39,8 @@
     "workplaceType": "Remote",
     "department": "Business Expansion",
     "active": true,
-    "slug": "aso1125",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "aso1125"
   },
   {
     "id": "a33dda18-b348-4689-8fd0-2f51596c1e9f",
@@ -39,8 +54,8 @@
     "workplaceType": "Remote",
     "department": "Business Expansion",
     "active": true,
-    "slug": "aso1124",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "aso1124"
   },
   {
     "id": "8982732002",
@@ -54,8 +69,8 @@
     "department": "Workplace",
     "active": true,
     "salary": "$65k – $75k/yr",
-    "slug": "ec7",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ec7"
   },
   {
     "id": "8995925002",
@@ -68,8 +83,8 @@
     "location": "Sioux Falls, SD",
     "department": "Internal Audit",
     "active": true,
-    "slug": "sec391",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec391"
   },
   {
     "id": "8995874002",
@@ -83,8 +98,8 @@
     "department": "Internal Audit",
     "active": true,
     "salary": "$165k – $215k/yr",
-    "slug": "sec390",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec390"
   },
   {
     "id": "9000913002",
@@ -98,8 +113,8 @@
     "department": "Legal",
     "active": true,
     "salary": "$220k – $240k/yr",
-    "slug": "cct22",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "cct22"
   },
   {
     "id": "8495249",
@@ -112,8 +127,8 @@
     "location": "Singapore",
     "department": "1510 Global Business Services",
     "active": true,
-    "slug": "dps4",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "dps4"
   },
   {
     "id": "8473601",
@@ -126,8 +141,8 @@
     "location": "Singapore",
     "department": "1510 Global Business Services",
     "active": true,
-    "slug": "ds89",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "ds89"
   },
   {
     "id": "5081379101",
@@ -140,8 +155,8 @@
     "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
     "department": "Security",
     "active": true,
-    "slug": "sec389",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "sec389"
   },
   {
     "id": "8511637",
@@ -155,8 +170,8 @@
     "department": "Legal",
     "active": true,
     "salary": "$136k – $165k/yr",
-    "slug": "mgr708",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mgr708"
   },
   {
     "id": "8511587",
@@ -170,8 +185,8 @@
     "department": "Marketing",
     "active": true,
     "salary": "$136k – $165k/yr",
-    "slug": "mkt420",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt420"
   },
   {
     "id": "8511562",
@@ -184,8 +199,8 @@
     "location": "London, UK",
     "department": "Marketing",
     "active": true,
-    "slug": "mkt419",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt419"
   },
   {
     "id": "8511566",
@@ -199,8 +214,8 @@
     "department": "Marketing",
     "active": true,
     "salary": "$136k – $165k/yr",
-    "slug": "mkt418",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt418"
   },
   {
     "id": "5338688007",
@@ -214,8 +229,8 @@
     "department": "Perception",
     "active": true,
     "salary": "$143k – $173k/yr",
-    "slug": "rs41",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "rs41"
   },
   {
     "id": "4569822009",
@@ -229,8 +244,8 @@
     "department": "Corporate",
     "active": true,
     "salary": "$115k – $150k/yr",
-    "slug": "mkt417",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "mkt417"
   },
   {
     "id": "8916666002",
@@ -243,8 +258,8 @@
     "location": "Lisbon, Portugal",
     "department": "SI and Annuities Technology",
     "active": true,
-    "slug": "eng1854",
-    "dateVerified": true
+    "dateVerified": true,
+    "slug": "eng1854"
   },
   {
     "id": "5088015101",
@@ -4282,6 +4297,21 @@
     "slug": "spcs"
   },
   {
+    "id": "bnbchain-103542636",
+    "title": "Community Manager Intern (Mandarin-speaking) - Web3 / DeFi / Crypto",
+    "company": "BNB Chain",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/103542636-community-manager-intern-mandarin-speaking-web3-defi-crypto",
+    "applyUrl": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/103542636-community-manager-intern-mandarin-speaking-web3-defi-crypto",
+    "date": "2026-12-19T20:01:49.000Z",
+    "dateVerified": true,
+    "dateSource": "BNB Chain Ecosystem Job Board",
+    "source": "BNB Chain Job Board [getro-bnbchain]",
+    "location": "Hong Kong, Singapore, Taiwan, China, Remote, Malaysia",
+    "department": "(Community Management)",
+    "active": true,
+    "slug": "cm33"
+  },
+  {
     "id": "744000168002819",
     "title": "Customer Success Manager",
     "company": "Strategy",
@@ -8306,7 +8336,7 @@
     "link": "https://apply.workable.com/j/9EBFE726F1",
     "date": "2026-12-16T00:00:00.000Z",
     "source": "Workable: GoMining [gomining]",
-    "location": "Serbia",
+    "location": "Kazakhstan",
     "department": "Marketing",
     "active": true,
     "dateVerified": true,
@@ -14389,6 +14419,21 @@
     "slug": "ops245"
   },
   {
+    "id": "bnbchain-102333619",
+    "title": "Developer Relations (Devrel) Manager - (Web3 / DeFi / Crypto)",
+    "company": "BNB Chain",
+    "link": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/102333619-developer-relations-devrel-manager-web3-defi-crypto",
+    "applyUrl": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/102333619-developer-relations-devrel-manager-web3-defi-crypto",
+    "date": "2026-12-09T07:21:16.000Z",
+    "dateVerified": true,
+    "dateSource": "BNB Chain Ecosystem Job Board",
+    "source": "BNB Chain Job Board [getro-bnbchain]",
+    "location": "United States, Remote, New York, NY, USA",
+    "department": "(DevOps)",
+    "active": true,
+    "slug": "dr13"
+  },
+  {
     "id": "5072877101",
     "title": "General Manager, Ukraine",
     "company": "Binance",
@@ -20356,7 +20401,7 @@
     "link": "https://apply.workable.com/j/C2B5F3B544",
     "date": "2026-12-07",
     "source": "Workable: GoMining [gomining]",
-    "location": "Poland",
+    "location": "Georgia",
     "department": "Finance",
     "active": true,
     "dateVerified": true,
@@ -23645,7 +23690,7 @@
     "link": "https://apply.workable.com/j/F02D596CAF",
     "date": "2026-12-02",
     "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Egypt",
+    "location": "South Africa",
     "department": "Business Development",
     "active": true,
     "dateVerified": true,
@@ -23658,7 +23703,7 @@
     "link": "https://apply.workable.com/j/60351E0955",
     "date": "2026-12-02",
     "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Uruguay",
+    "location": "Colombia",
     "department": "Business Development",
     "active": true,
     "dateVerified": true,
@@ -23671,7 +23716,7 @@
     "link": "https://apply.workable.com/j/1FC962F9F9",
     "date": "2026-12-02",
     "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Vietnam",
+    "location": "Malaysia",
     "department": "Business Development",
     "active": true,
     "dateVerified": true,
@@ -23697,7 +23742,7 @@
     "link": "https://apply.workable.com/j/C9C552C4FF",
     "date": "2026-12-02",
     "source": "Workable: ChainGPT [chaingpt]",
-    "location": "United Arab Emirates",
+    "location": "Cyprus",
     "department": "Business Development",
     "active": true,
     "dateVerified": true,
@@ -23723,7 +23768,7 @@
     "link": "https://apply.workable.com/j/3497511A98",
     "date": "2026-12-02",
     "source": "Workable: ChainGPT [chaingpt]",
-    "location": "United States",
+    "location": "Canada",
     "department": "Business Development",
     "active": true,
     "dateVerified": true,
@@ -23736,7 +23781,7 @@
     "link": "https://apply.workable.com/j/955FF45604",
     "date": "2026-12-02",
     "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Mexico",
+    "location": "Chile",
     "department": "Marketing",
     "active": true,
     "dateVerified": true,
@@ -23749,24 +23794,11 @@
     "link": "https://apply.workable.com/j/C7DD19A6C9",
     "date": "2026-12-02",
     "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Indonesia",
+    "location": "Malaysia",
     "department": "Marketing",
     "active": true,
     "dateVerified": true,
     "slug": "mkt227"
-  },
-  {
-    "id": "909930204E",
-    "title": "Marketing Lead HeyBrain - Europe",
-    "company": "ChainGPT",
-    "link": "https://apply.workable.com/j/909930204E",
-    "date": "2026-12-02",
-    "source": "Workable: ChainGPT [chaingpt]",
-    "location": "Spain",
-    "department": "Marketing",
-    "active": true,
-    "dateVerified": true,
-    "slug": "mkt225"
   },
   {
     "id": "5A7EDE72F4",
@@ -23782,6 +23814,19 @@
     "slug": "mkt223"
   },
   {
+    "id": "909930204E",
+    "title": "Marketing Lead HeyBrain - Europe",
+    "company": "ChainGPT",
+    "link": "https://apply.workable.com/j/909930204E",
+    "date": "2026-12-02",
+    "source": "Workable: ChainGPT [chaingpt]",
+    "location": "United Kingdom",
+    "department": "Marketing",
+    "active": true,
+    "dateVerified": true,
+    "slug": "mkt225"
+  },
+  {
     "id": "1B4419446B",
     "title": "Marketing Lead HeyBrain - North America",
     "company": "ChainGPT",
@@ -23793,28 +23838,6 @@
     "active": true,
     "dateVerified": true,
     "slug": "mkt222"
-  },
-  {
-    "id": "e6393cca0c9e",
-    "title": "Product Designer",
-    "company": "Bitdeer",
-    "link": "https://bitdeer.breezy.hr/p/e6393cca0c9e-product-designer",
-    "date": "2026-12-02",
-    "dateVerified": true,
-    "dateSource": "Breezy.JobPosting.datePosted",
-    "source": "Breezy: Bitdeer [bitdeer]",
-    "location": "Singapore, SG",
-    "isRemote": false,
-    "department": "Product Management",
-    "active": true,
-    "dateEvidence": {
-      "url": "https://bitdeer.breezy.hr/p/e6393cca0c9e-product-designer",
-      "checkedAt": "2026-12-03T09:32:05.347Z",
-      "bodySha256": "e5f6224bf4969a3b27552de2a405f7eb2d62a6c5eb92c417d51845765bee8822",
-      "provider": "breezy",
-      "datePosted": "2026-12-02"
-    },
-    "slug": "pm951"
   },
   {
     "id": "12d7331bbcdc",
@@ -23837,6 +23860,28 @@
       "datePosted": "2026-12-02"
     },
     "slug": "pm926"
+  },
+  {
+    "id": "e6393cca0c9e",
+    "title": "Product Designer",
+    "company": "Bitdeer",
+    "link": "https://bitdeer.breezy.hr/p/e6393cca0c9e-product-designer",
+    "date": "2026-12-02",
+    "dateVerified": true,
+    "dateSource": "Breezy.JobPosting.datePosted",
+    "source": "Breezy: Bitdeer [bitdeer]",
+    "location": "Singapore, SG",
+    "isRemote": false,
+    "department": "Product Management",
+    "active": true,
+    "dateEvidence": {
+      "url": "https://bitdeer.breezy.hr/p/e6393cca0c9e-product-designer",
+      "checkedAt": "2026-12-03T09:32:05.347Z",
+      "bodySha256": "e5f6224bf4969a3b27552de2a405f7eb2d62a6c5eb92c417d51845765bee8822",
+      "provider": "breezy",
+      "datePosted": "2026-12-02"
+    },
+    "slug": "pm951"
   },
   {
     "id": "d5ed72b801f7",

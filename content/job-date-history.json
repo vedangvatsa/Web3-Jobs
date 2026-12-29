@@ -73386,5 +73386,10 @@
       "provider": "breezy",
       "datePosted": "2026-12-25"
     }
+  },
+  "greenhouse:8998982002": {
+    "date": "2026-12-28T20:16:59-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
   }
 }
