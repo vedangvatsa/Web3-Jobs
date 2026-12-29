@@ -330279,9 +330279,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "1be9c5b5f68171fb0021",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T20:56:12.000Z",
       "lastSeenAt": "2026-12-29T00:26:33.148Z",
       "articleSlug": "aavekelp",
@@ -330299,7 +330299,25 @@
         "updatedAt": "2026-12-29T01:01:22.314Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Aave Proposal 565 passage (99.18%, 383,239 for / 3,181 against), 39,639 ETH cap, 52,964 WETH Core deficit, funding sources and execution status across the Aave governance forum, Crypto Briefing and Cointelegraph. Draft 888 words, audits clean, image self-hosted from Wikimedia Commons.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+          "outcome": "read"
+        },
+        {
+          "url": "https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptobriefing.com/aave-dao-approves-kelp-exploit-bad-debt/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:05:51.263Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "f1180b3bd85c3033732e": {
       "source": "CryptoSlate",
@@ -650836,6 +650854,27 @@
             }
           ],
           "reviewedAt": "2026-12-29T00:54:14.904Z"
+        },
+        "1be9c5b5f68171fb0021": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Aave Proposal 565 passage (99.18%, 383,239 for / 3,181 against), 39,639 ETH cap, 52,964 WETH Core deficit, funding sources and execution status across the Aave governance forum, Crypto Briefing and Cointelegraph. Draft 888 words, audits clean, image self-hosted from Wikimedia Commons.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+              "outcome": "read"
+            },
+            {
+              "url": "https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/aave-dao-approves-kelp-exploit-bad-debt/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:05:51.263Z",
+          "articleSlug": "aavekelp"
         }
       },
       "baselineSlugs": [
