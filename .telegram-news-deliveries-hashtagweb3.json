@@ -4052,7 +4052,7 @@
     "sentAt": "2026-12-28T21:39:12.936Z"
   },
   "69422114-0844-47d4-b04d-46559dbb6091": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-29T04:31:56.813Z",
     "stories": [
       {
@@ -4080,6 +4080,8 @@
         "originalTitle": "HMRC clarifies 0.5% transfer tax relief for tokenized UK funds"
       }
     ],
-    "slotKey": "2026-12-29:morning"
+    "slotKey": "2026-12-29:morning",
+    "messageId": 156954,
+    "sentAt": "2026-12-29T04:31:59.833Z"
   }
 }
