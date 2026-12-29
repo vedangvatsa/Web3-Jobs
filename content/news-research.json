@@ -330741,7 +330741,47 @@
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T11:56:31.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "articleSlug": "tokenfund",
+      "draftProgress": {
+        "id": "720d198b062d9a45be5a",
+        "day": "2026-12-29",
+        "articleSlug": "tokenfund",
+        "note": "Read Cointelegraph, TokenPost, HMRC Cryptoassets Manual CRYPTO75000/75120/75210/75230 and HM Treasury Dec 7 release; image and draft pending.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75230",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75120",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75210",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75000",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.tokenpost.com/news/regulation/82959",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-29T00:40:43.365Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "ee8635902beec98c4ee6": {
       "source": "CryptoSlate",
@@ -651011,7 +651051,10 @@
         ],
         "total": 94,
         "checkedAt": "2026-12-29T00:26:33.148Z"
-      }
+      },
+      "validationErrors": [
+        "Source link HTTP 403: https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours"
+      ]
     }
   }
 }
