@@ -14233,5 +14233,121 @@
     "slotKey": "2026-12-28:evening",
     "messageId": 156951,
     "sentAt": "2026-12-28T21:38:46.242Z"
+  },
+  "6a307490-be8a-4e1f-b2d0-907448b91f07": {
+    "status": "reserved",
+    "reservedAt": "2026-12-29T04:30:39.382Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8488438",
+          "title": "Solutions Architect, Platforms (Spanish Fluency)",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8488438",
+          "date": "2026-12-21T09:21:17-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Madrid",
+          "department": "1152 Solutions Architecture (EMEA)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "arc70"
+        },
+        "key": "8488438",
+        "slug": "arc70",
+        "url": "https://hashtagweb3.com/arc70?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Solutions Architect"
+      },
+      {
+        "snapshot": {
+          "id": "5510690008",
+          "title": "Account Executive, Mid-Market",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5510690008?gh_jid=5510690008",
+          "date": "2026-12-14T16:56:35-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Toronto, Ontario, Canada",
+          "department": "20213 S&M - Sales - Square Outside",
+          "active": true,
+          "salary": "$91.4k – $137.1k/yr",
+          "dateVerified": true,
+          "slug": "sls737"
+        },
+        "key": "5510690008",
+        "slug": "sls737",
+        "url": "https://hashtagweb3.com/sls737?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "daf85596-5c9a-429b-a5ff-05e0a12ac0a9",
+          "title": "API Enterprise Sales Executive (US Market)",
+          "company": "Revolut",
+          "link": "https://www.revolut.com/careers/position/api-enterprise-sales-executive-us-market-daf85596-5c9a-429b-a5ff-05e0a12ac0a9/",
+          "applyUrl": "https://www.revolut.com/careers/apply/daf85596-5c9a-429b-a5ff-05e0a12ac0a9/",
+          "date": "2026-12-09",
+          "dateVerified": true,
+          "dateSource": "Revolut Careers open listing",
+          "source": "Revolut Careers [revolut]",
+          "location": "Mexico City · Remote: Mexico - Remote, US - Remote",
+          "department": "Sales",
+          "active": true,
+          "slug": "sls633"
+        },
+        "key": "daf85596-5c9a-429b-a5ff-05e0a12ac0a9",
+        "slug": "sls633",
+        "url": "https://hashtagweb3.com/sls633?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Revolut",
+        "title": "API Enterprise Sales Executive"
+      },
+      {
+        "snapshot": {
+          "id": "5056749101",
+          "title": "Campaign Operation Specialist - Web3",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5056749101",
+          "date": "2026-12-09T00:45:11-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Singapore; Taiwan; United Arab Emirates",
+          "department": "W3W BD",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cosw"
+        },
+        "key": "5056749101",
+        "slug": "cosw",
+        "url": "https://hashtagweb3.com/cosw?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Campaign Operation Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "8223105003",
+          "title": "Sr. Finance Manager, OKX Brazil",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8223105003",
+          "date": "2026-12-03T13:42:39-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "São Paulo, Brazil",
+          "department": "Finance Department",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr293"
+        },
+        "key": "8223105003",
+        "slug": "mgr293",
+        "url": "https://hashtagweb3.com/mgr293?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Sr. Finance Manager"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/arc70?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solutions Architect, Platforms</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/sls737?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Mid-Market</a>\n- Revolut is hiring <a href=\"https://hashtagweb3.com/sls633?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">API Enterprise Sales Executive</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/cosw?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Campaign Operation Specialist - Web3</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mgr293?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sr. Finance Manager, OKX Brazil</a>",
+    "slotKey": "2026-12-29:morning"
   }
 }
