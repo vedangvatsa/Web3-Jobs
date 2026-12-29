@@ -4116,5 +4116,36 @@
     "slotKey": "2026-12-29:afternoon",
     "messageId": 156960,
     "sentAt": "2026-12-29T11:36:17.354Z"
+  },
+  "f03f54fc-4571-424a-9b74-946e2c6eb87e": {
+    "status": "reserved",
+    "reservedAt": "2026-12-29T21:51:02.715Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Nomura to sell crypto subsidiary Laser Digital to Marex",
+        "summary": "The transfer of the Swiss-based firm expects completion by mid-2027 subject to regulatory approval.",
+        "link": "https://hashtagweb3.com/lasersale?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Nomura to sell crypto subsidiary Laser Digital to Marex"
+      },
+      {
+        "index": -1,
+        "headline": "South Korea mandates post-quantum cryptography for crypto firms by 2027",
+        "summary": "Financial regulators will require asset providers to implement quantum-resistant security measures beginning in late 2027.",
+        "link": "https://hashtagweb3.com/koreapqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "South Korea sets Q4 2027 startup date for crypto firms to move to post-quantum cryptography"
+      },
+      {
+        "index": -1,
+        "headline": "Zcash completes Network Upgrade 8",
+        "summary": "The update introduces post-quantum transparent payments using Bonsai signatures at block 3,685,000.",
+        "link": "https://hashtagweb3.com/zcashnu8?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Zcash activates Network Upgrade 8 with post-quantum transparent payments"
+      }
+    ],
+    "slotKey": "2026-12-29:evening"
   }
 }
