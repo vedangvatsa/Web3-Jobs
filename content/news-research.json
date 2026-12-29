@@ -331077,7 +331077,43 @@
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T21:00:50.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "articleSlug": "solanaalert",
+      "draftProgress": {
+        "id": "ebe3528396a592e575fe",
+        "day": "2026-12-29",
+        "articleSlug": "solanaalert",
+        "note": "Read Coinbase status incident pages, CryptoSlate and TokenPost; drafting solanaalert article, image and audits pending.",
+        "sourceChecks": [
+          {
+            "url": "https://status.coinbase.com/incidents/6yknf8kz188n",
+            "outcome": "read"
+          },
+          {
+            "url": "https://status.coinbase.com/incidents/597rkt6rvlgd",
+            "outcome": "read"
+          },
+          {
+            "url": "https://status.coinbase.com/incidents/tzf8cpj42534",
+            "outcome": "read"
+          },
+          {
+            "url": "https://status.coinbase.com/incidents/bk5f2jylk4ww",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.tokenpost.com/news/business/83181",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-29T01:16:15.708Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "b1e7b97238fb1fc99755": {
       "source": "CryptoSlate",
