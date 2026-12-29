@@ -330671,9 +330671,9 @@
         "The Defiant"
       ],
       "id": "d7ab2a7cabe6180143ad",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T12:16:09.000Z",
       "lastSeenAt": "2026-12-29T00:26:33.148Z",
       "articleSlug": "ecash",
@@ -330691,7 +330691,29 @@
         "updatedAt": "2026-12-29T00:36:12.780Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Cashtab web wallet breach across Cointelegraph, BitcoinInsider and OnchainBeat; confirmed Dec 27 15:35-20:15 UTC window, advisory at 21:36 UTC, seed-phrase warning, unaffected mobile/extension, XECX pause, and no loss figure. Draft 619 words, quality/link checks clean.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours",
+          "outcome": "read"
+        },
+        {
+          "url": "https://onchainbeat.com/news/2026/12/ecash-s-cashtab-web-wallet-hacked-seed-phrases-at-risk",
+          "outcome": "read"
+        },
+        {
+          "url": "https://x.com/eCash/status/2137301617942872143",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-29T00:39:31.706Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "720d198b062d9a45be5a": {
       "source": "Cointelegraph",
@@ -650253,6 +650275,31 @@
           ],
           "reviewedAt": "2026-12-29T00:35:57.824Z",
           "articleSlug": "scex"
+        },
+        "d7ab2a7cabe6180143ad": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Cashtab web wallet breach across Cointelegraph, BitcoinInsider and OnchainBeat; confirmed Dec 27 15:35-20:15 UTC window, advisory at 21:36 UTC, seed-phrase warning, unaffected mobile/extension, XECX pause, and no loss figure. Draft 619 words, quality/link checks clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours",
+              "outcome": "read"
+            },
+            {
+              "url": "https://onchainbeat.com/news/2026/12/ecash-s-cashtab-web-wallet-hacked-seed-phrases-at-risk",
+              "outcome": "read"
+            },
+            {
+              "url": "https://x.com/eCash/status/2137301617942872143",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-29T00:39:31.706Z",
+          "articleSlug": "ecash"
         }
       },
       "baselineSlugs": [
