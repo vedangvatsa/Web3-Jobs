@@ -330711,9 +330711,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "7c5d74d948eb11721f56",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T21:14:45.000Z",
       "lastSeenAt": "2026-12-29T00:26:33.148Z",
       "articleSlug": "bitgetskill",
@@ -330743,7 +330743,33 @@
         "updatedAt": "2026-12-29T01:09:39.871Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified four malicious PyPI packages impersonating Bitget Wallet AI tools across Cointelegraph, Corgea, OSV MAL-2026-22348 and crypto.news; confirmed package versions, upload window, key exfiltration and recipient swap mechanics, npm takedown and Bitget Wallet denial. Draft 847 words, quality/formatting audits clean, Wikimedia photo self-hosted.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
+          "outcome": "read"
+        },
+        {
+          "url": "https://corgea.com/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026",
+          "outcome": "read"
+        },
+        {
+          "url": "https://osv.dev/vulnerability/MAL-2026-22348",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/bitget-wallet-denies-breach-malicious-pypi-packages",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/bitget-wallet-ai-lab/bitget-wallet-skill",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:15:22.979Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "4b3440d8f7197c1bbf41": {
       "source": "BeInCrypto",
@@ -651036,6 +651062,35 @@
           "reviewedAt": "2026-12-29T01:09:01.033Z",
           "duplicateOf": "strategyskip",
           "mergedInto": "4c5bf2d991af18163d95"
+        },
+        "7c5d74d948eb11721f56": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified four malicious PyPI packages impersonating Bitget Wallet AI tools across Cointelegraph, Corgea, OSV MAL-2026-22348 and crypto.news; confirmed package versions, upload window, key exfiltration and recipient swap mechanics, npm takedown and Bitget Wallet denial. Draft 847 words, quality/formatting audits clean, Wikimedia photo self-hosted.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
+              "outcome": "read"
+            },
+            {
+              "url": "https://corgea.com/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026",
+              "outcome": "read"
+            },
+            {
+              "url": "https://osv.dev/vulnerability/MAL-2026-22348",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/bitget-wallet-denies-breach-malicious-pypi-packages",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/bitget-wallet-ai-lab/bitget-wallet-skill",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:15:22.979Z",
+          "articleSlug": "bitgetskill"
         }
       },
       "baselineSlugs": [
