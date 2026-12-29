@@ -331408,11 +331408,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "cc0d25bea3582deca2e9",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T16:57:19.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "reason": "opinion",
+      "note": "First-person Bitcoin Magazine print feature by an Afribit Kibera co-founder describing the project's community work in Kibera. It is an essay/retrospective, not a concrete news event, and reports its figures as self-reported and not externally verified.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:19:51.420Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "357f4a19e2264689060b": {
       "source": "Cointelegraph",
@@ -651308,6 +651318,18 @@
             }
           ],
           "reviewedAt": "2026-12-29T01:18:48.805Z"
+        },
+        "cc0d25bea3582deca2e9": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "First-person Bitcoin Magazine print feature by an Afribit Kibera co-founder describing the project's community work in Kibera. It is an essay/retrospective, not a concrete news event, and reports its figures as self-reported and not externally verified.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:19:51.420Z"
         }
       },
       "baselineSlugs": [
