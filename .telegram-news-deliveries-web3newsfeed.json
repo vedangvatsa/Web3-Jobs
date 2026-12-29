@@ -3419,5 +3419,36 @@
     "slotKey": "2026-12-28:evening",
     "messageId": 65930,
     "sentAt": "2026-12-28T21:39:39.227Z"
+  },
+  "2075ae82-9f54-4a48-9ff0-09064122e3c6": {
+    "status": "reserved",
+    "reservedAt": "2026-12-29T04:32:06.151Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Anthropic Disables Background Device Check in Claude Desktop",
+        "summary": "Anthropic deactivated an encrypted module after developers discovered it executed over 100 background system queries offline.",
+        "link": "https://hashtagweb3.com/claudescan?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Anthropic disables hidden Claude Desktop device check after spyware backlash"
+      },
+      {
+        "index": -1,
+        "headline": "Bitget Wallet Denies Breach Over Fake Python Packages",
+        "summary": "Four quarantined malicious Python packages impersonated the firm's AI tools without compromising its core infrastructure.",
+        "link": "https://hashtagweb3.com/bitgetskill?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitget Wallet denies breach after four fake AI tool packages found on PyPI"
+      },
+      {
+        "index": -1,
+        "headline": "Coinbase restores Solana transfers after third disruption since Christmas",
+        "summary": "Coinbase resolved a 15-hour service issue on December 27 despite the Solana network reporting no internal technical outages.",
+        "link": "https://hashtagweb3.com/solanaalert?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase resolves third Solana transfer alert since Christmas Day"
+      }
+    ],
+    "slotKey": "2026-12-29:morning"
   }
 }
