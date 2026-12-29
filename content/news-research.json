@@ -330491,11 +330491,27 @@
       ],
       "alsoCoveredBy": [],
       "id": "e445bd80856784dd8260",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T16:22:15.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "reason": "duplicate",
+      "note": "Same Dec. 28 Strategy Form 8-K reporting no BTC purchases, 4,870,765 MSTR shares sold for $300.0M, 2,477,886 STRC shares repurchased for $242.6M and $57.4M to USD Cash. Decrypt and Unchained match the ready strategyskip article.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:09:01.033Z",
+      "duplicateOf": "strategyskip",
+      "mergedInto": "4c5bf2d991af18163d95",
+      "lastReviewedDay": "2026-12-29"
     },
     "00b8c380e0f85f4c714a": {
       "source": "Bitcoin Magazine",
@@ -650974,6 +650990,24 @@
           ],
           "reviewedAt": "2026-12-29T01:07:39.968Z",
           "articleSlug": "hppbase"
+        },
+        "e445bd80856784dd8260": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same Dec. 28 Strategy Form 8-K reporting no BTC purchases, 4,870,765 MSTR shares sold for $300.0M, 2,477,886 STRC shares repurchased for $242.6M and $57.4M to USD Cash. Decrypt and Unchained match the ready strategyskip article.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:09:01.033Z",
+          "duplicateOf": "strategyskip",
+          "mergedInto": "4c5bf2d991af18163d95"
         }
       },
       "baselineSlugs": [
@@ -651687,6 +651721,7 @@
         "checkedAt": "2026-12-29T00:26:33.148Z"
       },
       "validationErrors": [
+        "Source link HTTP 403: https://cryptobriefing.com/aave-dao-approves-kelp-exploit-bad-debt/",
         "Source link HTTP 403: https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours",
         "Source link HTTP 403: https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
       ]
