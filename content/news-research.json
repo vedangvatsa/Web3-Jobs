@@ -331606,11 +331606,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "fd221a5927af5bc48141",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T14:57:58.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "reason": "duplicate",
+      "note": "Bitcoin Magazine reports Strive's Dec. 19-24 purchase of 94 BTC at an average of 8,344 lifting holdings to 44,444 BTC and the same Dec. 28 8-K details already covered in the ready strategyskip article, including held STRC shares.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:20:12.485Z",
+      "duplicateOf": "strategyskip",
+      "mergedInto": "4c5bf2d991af18163d95",
+      "lastReviewedDay": "2026-12-29"
     },
     "fa569c1000fb5aa108f7": {
       "source": "Cointelegraph",
@@ -651352,6 +651364,20 @@
             }
           ],
           "reviewedAt": "2026-12-29T01:19:59.283Z"
+        },
+        "fd221a5927af5bc48141": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Bitcoin Magazine reports Strive's Dec. 19-24 purchase of 94 BTC at an average of 8,344 lifting holdings to 44,444 BTC and the same Dec. 28 8-K details already covered in the ready strategyskip article, including held STRC shares.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:20:12.485Z",
+          "duplicateOf": "strategyskip",
+          "mergedInto": "4c5bf2d991af18163d95"
         }
       },
       "baselineSlugs": [
