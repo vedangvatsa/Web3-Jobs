@@ -331177,9 +331177,9 @@
         "CryptoSlate"
       ],
       "id": "4c5bf2d991af18163d95",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T15:58:28.000Z",
       "lastSeenAt": "2026-12-29T00:26:33.148Z",
       "articleSlug": "strategyskip",
@@ -331217,7 +331217,37 @@
         "updatedAt": "2026-12-29T00:44:57.166Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Strategy and Strive 8-K filings for Dec. 21-27 and Dec. 19-24 respectively against The Block, CryptoSlate, Bitcoin Magazine and Unchained. All links 200; quality and formatting audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt6ca7abcc8b5fe005/6b31d89e43c94841b6dbe859/form-8-k_12-28-2026.pdf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026081212/asst-20261228.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T00:45:27.053Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "fd221a5927af5bc48141": {
       "source": "Bitcoin Magazine",
@@ -650493,6 +650523,39 @@
             }
           ],
           "reviewedAt": "2026-12-29T00:44:06.100Z"
+        },
+        "4c5bf2d991af18163d95": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Strategy and Strive 8-K filings for Dec. 21-27 and Dec. 19-24 respectively against The Block, CryptoSlate, Bitcoin Magazine and Unchained. All links 200; quality and formatting audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt6ca7abcc8b5fe005/6b31d89e43c94841b6dbe859/form-8-k_12-28-2026.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026081212/asst-20261228.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T00:45:27.053Z",
+          "articleSlug": "strategyskip"
         }
       },
       "baselineSlugs": [
