@@ -332293,9 +332293,9 @@
         "Unchained"
       ],
       "id": "e33ec7f2352928a6c389",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T13:37:34.000Z",
       "lastSeenAt": "2026-12-29T00:26:33.148Z",
       "articleSlug": "usat",
@@ -332317,7 +332317,37 @@
         "updatedAt": "2026-12-29T00:48:36.871Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Ethena's USAT announcement across Unchained, Crypto Economy and The Crypto Guide, plus the primary Risk Committee review and Anchorage reserve page. Drafted usat.md and downloaded a public-domain Eccles Building photo.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/ethena-adds-tethers-usat-to-the-assets-backing-its-5-billion-stablecoin/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://gov.ethenafoundation.com/t/proposal-usa-usat-as-a-usde-backing-asset/956",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.anchorage.com/platform/usat-reserve-attestations",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto-economy.com/ethena-adds-usat-to-back-usde-with-100m-cap-advised",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thecryptoguide.org/blog/tether-usat-ethena-usde-backing-ethena-pay-deposits-what-changes",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/defi/ethena-adds-usat-as-a-usde-backing-and-redemption-asset",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-29T00:52:11.027Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "56ca16bd35ef6ecf663b": {
       "source": "BeInCrypto",
@@ -650610,6 +650640,39 @@
           "reviewedAt": "2026-12-29T00:45:35.234Z",
           "duplicateOf": "strategyskip",
           "mergedInto": "4c5bf2d991af18163d95"
+        },
+        "e33ec7f2352928a6c389": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Ethena's USAT announcement across Unchained, Crypto Economy and The Crypto Guide, plus the primary Risk Committee review and Anchorage reserve page. Drafted usat.md and downloaded a public-domain Eccles Building photo.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/ethena-adds-tethers-usat-to-the-assets-backing-its-5-billion-stablecoin/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://gov.ethenafoundation.com/t/proposal-usa-usat-as-a-usde-backing-asset/956",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.anchorage.com/platform/usat-reserve-attestations",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto-economy.com/ethena-adds-usat-to-back-usde-with-100m-cap-advised",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thecryptoguide.org/blog/tether-usat-ethena-usde-backing-ethena-pay-deposits-what-changes",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/defi/ethena-adds-usat-as-a-usde-backing-and-redemption-asset",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-29T00:52:11.027Z",
+          "articleSlug": "usat"
         }
       },
       "baselineSlugs": [
