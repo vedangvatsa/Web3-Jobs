@@ -331042,11 +331042,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "ee8635902beec98c4ee6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T22:00:16.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate's piece is a calculation of weekly XRP ETF holdings from XRPFlows and CryptoKeyhole data, filed under Analysis, not a discrete event. Its 99.1% Bitwise share is the outlet's own arithmetic and the article notes reported holdings cannot establish exchange buying; no independent outlet confirms the same weekly breakdown.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitwise-accounted-for-99-of-the-xrp-five-etfs-added-over-christmas-week/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:15:47.049Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "ebe3528396a592e575fe": {
       "source": "CryptoSlate",
@@ -651091,6 +651101,18 @@
           ],
           "reviewedAt": "2026-12-29T01:15:22.979Z",
           "articleSlug": "bitgetskill"
+        },
+        "ee8635902beec98c4ee6": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate's piece is a calculation of weekly XRP ETF holdings from XRPFlows and CryptoKeyhole data, filed under Analysis, not a discrete event. Its 99.1% Bitwise share is the outlet's own arithmetic and the article notes reported holdings cannot establish exchange buying; no independent outlet confirms the same weekly breakdown.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitwise-accounted-for-99-of-the-xrp-five-etfs-added-over-christmas-week/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:15:47.049Z"
         }
       },
       "baselineSlugs": [
