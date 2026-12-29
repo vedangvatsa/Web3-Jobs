@@ -3454,7 +3454,7 @@
     "sentAt": "2026-12-29T04:32:08.833Z"
   },
   "fb3f134a-edcd-48c8-98e5-4fe0ac0113e0": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-29T11:39:00.255Z",
     "stories": [
       {
@@ -3482,6 +3482,8 @@
         "originalTitle": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin"
       }
     ],
-    "slotKey": "2026-12-29:afternoon"
+    "slotKey": "2026-12-29:afternoon",
+    "messageId": 65932,
+    "sentAt": "2026-12-29T11:39:04.142Z"
   }
 }

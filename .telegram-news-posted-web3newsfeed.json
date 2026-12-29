@@ -306,6 +306,9 @@
   "https://hashtagweb3.com/claudescan?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bitgetskill?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/solanaalert?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/hppbase?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/japantaxtrust?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -917,6 +920,12 @@
   "Bitget Wallet denies breach after four fake AI tool packages found on PyPI",
   "Coinbase restores Solana transfers after third disruption since Christmas",
   "Coinbase resolves third Solana transfer alert since Christmas Day",
+  "House Party Protocol Will Sunset Mainnet and Join Base",
+  "HPP to Shut Down Ethereum L2 Mainnet and Move Stack to Base",
+  "Japan proposes ending reporting rules for trust-type stablecoin holders",
+  "Japan ruling parties propose ending holder reports for trust-type yen stablecoins",
+  "USDT market share exceeds 9% for 27 straight days",
+  "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1223,5 +1232,8 @@
   "fp:000|against|air|allegedly|bet|bett|brief|classifi|forc|futur",
   "fp:anthropic|background|backlash|check|deactivat|desktop|devic|disabl|discover|encrypt",
   "fp:bitget|breach|compromis|cor|deny|fak|firm|found|four|impersonat",
-  "fp:alert|christma|coinbas|day|december27|despit|disruption|hour|internal|issu"
+  "fp:alert|christma|coinbas|day|december27|despit|disruption|hour|internal|issu",
+  "fp:2027|bas|bridg|complet|deposit|disabl|down|feb1|feb28|hous",
+  "fp:approval|asset|beneficiary|diet|end|fil|fiscal2027|holder|japan|party",
+  "fp:abov|bad|ceil|day|dominanc|exceeds9|extend|for27|historical|hit"
 ]
