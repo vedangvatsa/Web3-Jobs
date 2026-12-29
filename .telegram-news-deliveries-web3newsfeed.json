@@ -3487,7 +3487,7 @@
     "sentAt": "2026-12-29T11:39:04.142Z"
   },
   "b460d494-9dce-41e4-b61c-600483af2dcc": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-29T21:52:26.701Z",
     "stories": [
       {
@@ -3515,6 +3515,8 @@
         "originalTitle": "Casa says breach exposed customer emails and subscription data"
       }
     ],
-    "slotKey": "2026-12-29:evening"
+    "slotKey": "2026-12-29:evening",
+    "messageId": 65933,
+    "sentAt": "2026-12-29T21:52:29.354Z"
   }
 }

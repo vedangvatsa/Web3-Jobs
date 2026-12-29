@@ -309,6 +309,9 @@
   "https://hashtagweb3.com/hppbase?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/japantaxtrust?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+  "https://hashtagweb3.com/velo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/kalshicali?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/casabreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -926,6 +929,12 @@
   "Japan ruling parties propose ending holder reports for trust-type yen stablecoins",
   "USDT market share exceeds 9% for 27 straight days",
   "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+  "Unauthorized Transfers Affect 733 Velo Finance Wallets",
+  "Velo Says Unauthorized Transfers Hit 733 Wallets",
+  "CFTC sues California officials over Kalshi prediction market case",
+  "CFTC sues California to block its Kalshi gambling case",
+  "Casa reports data breach affecting customer emails and plans",
+  "Casa says breach exposed customer emails and subscription data",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1235,5 +1244,8 @@
   "fp:alert|christma|coinbas|day|december27|despit|disruption|hour|internal|issu",
   "fp:2027|bas|bridg|complet|deposit|disabl|down|feb1|feb28|hous",
   "fp:approval|asset|beneficiary|diet|end|fil|fiscal2027|holder|japan|party",
-  "fp:abov|bad|ceil|day|dominanc|exceeds9|extend|for27|historical|hit"
+  "fp:abov|bad|ceil|day|dominanc|exceeds9|extend|for27|historical|hit",
+  "fp:220m|affect733|approval|contract|december26|enabl|financ|hit733|movement|old",
+  "fp:authority|bett|block|california|cas|cftc|challeng|election|federal|fil",
+  "fp:access|affect|balanc|breach|but|casa|customer|december13|email|expos"
 ]
