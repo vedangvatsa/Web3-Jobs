@@ -303,6 +303,9 @@
   "https://hashtagweb3.com/mineyear?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/aimalware?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/polymarketindict?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/claudescan?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bitgetskill?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/solanaalert?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -908,6 +911,12 @@
   "China virus center warns of mining Trojan targeting AI developers",
   "Israeli major indicted for using classified data for Polymarket bets",
   "Israeli Air Force major indicted over Polymarket bets on Iran strikes",
+  "Anthropic Disables Background Device Check in Claude Desktop",
+  "Anthropic disables hidden Claude Desktop device check after spyware backlash",
+  "Bitget Wallet Denies Breach Over Fake Python Packages",
+  "Bitget Wallet denies breach after four fake AI tool packages found on PyPI",
+  "Coinbase restores Solana transfers after third disruption since Christmas",
+  "Coinbase resolves third Solana transfer alert since Christmas Day",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1211,5 +1220,8 @@
   "fp:166b|50k|btc|cloud|conflict|cuba|drop|gox|know|military",
   "fp:adjustment|after594|annual|around|below|declin|difficulty|drop|expect|head",
   "fp:browser|center|china|credential|cryptocurrency|different|malwar|min|steal|target",
-  "fp:000|against|air|allegedly|bet|bett|brief|classifi|forc|futur"
+  "fp:000|against|air|allegedly|bet|bett|brief|classifi|forc|futur",
+  "fp:anthropic|background|backlash|check|deactivat|desktop|devic|disabl|discover|encrypt",
+  "fp:bitget|breach|compromis|cor|deny|fak|firm|found|four|impersonat",
+  "fp:alert|christma|coinbas|day|december27|despit|disruption|hour|internal|issu"
 ]
