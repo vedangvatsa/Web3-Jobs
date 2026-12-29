@@ -330244,11 +330244,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "34e8e8d89134554a17b5",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T19:45:00.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "reason": "not-a-concrete-event",
+      "note": "The Dec. 28 piece reports remarks Kain Warwick made on a Dec. 25 podcast episode about the April Arbitrum freeze and Synthetix's Oct. 30 recovery of SNX taken in the Binance hack. It is commentary on past events with no new concrete development; Arbitrum's Oct. 30 freeze notice confirms that action was three months earlier.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/kain-warwick-says-arbitrums-april-freeze-spurred-synthetix-to-act-after-the-binance-hack/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://forum.arbitrum.foundation/t/security-council-emergency-action-30-10-2026/31625",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T00:54:14.904Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "1be9c5b5f68171fb0021": {
       "source": "Cointelegraph",
@@ -650790,6 +650804,22 @@
             }
           ],
           "reviewedAt": "2026-12-29T00:53:59.877Z"
+        },
+        "34e8e8d89134554a17b5": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "The Dec. 28 piece reports remarks Kain Warwick made on a Dec. 25 podcast episode about the April Arbitrum freeze and Synthetix's Oct. 30 recovery of SNX taken in the Binance hack. It is commentary on past events with no new concrete development; Arbitrum's Oct. 30 freeze notice confirms that action was three months earlier.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/kain-warwick-says-arbitrums-april-freeze-spurred-synthetix-to-act-after-the-binance-hack/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://forum.arbitrum.foundation/t/security-council-emergency-action-30-10-2026/31625",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T00:54:14.904Z"
         }
       },
       "baselineSlugs": [
