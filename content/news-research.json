@@ -330737,9 +330737,9 @@
         "The Defiant"
       ],
       "id": "720d198b062d9a45be5a",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T11:56:31.000Z",
       "lastSeenAt": "2026-12-29T00:26:33.148Z",
       "articleSlug": "tokenfund",
@@ -330781,7 +330781,49 @@
         "updatedAt": "2026-12-29T00:40:43.365Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified HMRC Cryptoassets Manual update dated Dec 24 against primary gov.uk sections CRYPTO75000/75120/75210/75230/75180, Cointelegraph, TokenPost and HM Treasury Dec 7 release. All links return 200; quality and formatting audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75000",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75120",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75180",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75210",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75230",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/regulation/82959",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/converge/regulation/hmrc-clarifies-transfer-tax-relief-for-tokenized-uk-funds",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-29T00:43:52.818Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "ee8635902beec98c4ee6": {
       "source": "CryptoSlate",
@@ -650340,6 +650382,51 @@
           ],
           "reviewedAt": "2026-12-29T00:39:31.706Z",
           "articleSlug": "ecash"
+        },
+        "720d198b062d9a45be5a": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified HMRC Cryptoassets Manual update dated Dec 24 against primary gov.uk sections CRYPTO75000/75120/75210/75230/75180, Cointelegraph, TokenPost and HM Treasury Dec 7 release. All links return 200; quality and formatting audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75000",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75120",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75180",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75210",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75230",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/regulation/82959",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/converge/regulation/hmrc-clarifies-transfer-tax-relief-for-tokenized-uk-funds",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-29T00:43:52.818Z",
+          "articleSlug": "tokenfund"
         }
       },
       "baselineSlugs": [
