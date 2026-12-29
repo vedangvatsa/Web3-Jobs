@@ -331481,11 +331481,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "b6b7c0e6ad7ebd980030",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T16:40:32.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate analysis of DefiLlama app revenue and fee rankings for the week and 30 days ending Dec. 26, 2026. It compares weekly totals and ratios with no launch, filing, ruling, upgrade or other discrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/solana-apps-earned-more-than-ethereum-apps-in-christmas-week-even-as-users-paid-8-million-less/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:19:59.283Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "4c5bf2d991af18163d95": {
       "source": "The Block",
@@ -651330,6 +651340,18 @@
             }
           ],
           "reviewedAt": "2026-12-29T01:19:51.420Z"
+        },
+        "b6b7c0e6ad7ebd980030": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate analysis of DefiLlama app revenue and fee rankings for the week and 30 days ending Dec. 26, 2026. It compares weekly totals and ratios with no launch, filing, ruling, upgrade or other discrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/solana-apps-earned-more-than-ethereum-apps-in-christmas-week-even-as-users-paid-8-million-less/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:19:59.283Z"
         }
       },
       "baselineSlugs": [
