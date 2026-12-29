@@ -565,30 +565,20 @@ async function refreshJobsCache() {
     { board: 'bybit', company: 'Bybit' },
     { board: 'bitmex', company: 'BitMEX' },
     { board: 'binance', company: 'Binance' },
-    { board: 'luno', company: 'Luno' },
     // --- New Web3 companies ---
     { board: 'a16z', company: 'a16z' },
-    { board: 'securitize', company: 'Securitize' },
-    { board: 'copperco', company: 'Copper.co' },
     { board: 'figment', company: 'Figment' },
-    { board: 'openzeppelin', company: 'OpenZeppelin' },
-    { board: 'immunefi', company: 'Immunefi' },
-    { board: 'b2c2', company: 'B2C2' },
     { board: 'brave', company: 'Brave' },
     // --- Apr 2026 expansion ---
-    { board: 'ritual', company: 'Ritual' },
     { board: 'flowtraders', company: 'Flow Traders' },
     { board: 'taxbit', company: 'TaxBit' },
     // --- Apr 2026 expansion (wave 2) ---
     { board: 'grayscaleinvestments', company: 'Grayscale' },
-    { board: 'zetachain', company: 'ZetaChain' },
     { board: 'complyadvantage', company: 'ComplyAdvantage' },
     { board: 'rampnetwork', company: 'Ramp Network' },
     // --- Apr 2026 expansion (wave 3) ---
     { board: 'orderly', company: 'Orderly Network' },
     // --- Apr 2026 expansion (wave 4) ---
-    { board: 'bitpanda', company: 'Bitpanda' },
-    { board: 'bitso', company: 'Bitso' },
     { board: 'woo', company: 'WOO Network' },
     { board: 'shakepay', company: 'Shakepay' },
     { board: 'polychaincapital', company: 'Polychain Capital' },
@@ -657,12 +647,8 @@ async function refreshJobsCache() {
     { board: 'icapitalnetwork', company: 'iCapital', fullBoard: true }, // crunchbase csv — full board; never web3TitlesOnly
     { board: 'crossriverbank', company: 'Cross River Bank', fullBoard: true }, // crunchbase csv — full board; never web3TitlesOnly
     { board: 'monzo', company: 'Monzo', fullBoard: true }, // competitor gap — full board (UK neobank + crypto)
-    { board: 'twentyonecapital', company: 'Twenty One Capital' }, // crunchbase csv 2026-12-08
     { board: 'public', company: 'Public' }, // crunchbase csv 2026-12-08
-    { board: 'azragamesoa', company: 'Azra Games' }, // crunchbase csv 2026-12-08
     { board: 'via99', company: 'VIA' }, // crunchbase csv 2026-12-08
-    { board: 'courtyardinc', company: 'Courtyard' }, // crunchbase csv 2026-12-08
-    { board: 'assetreality', company: 'Asset Reality' }, // crunchbase csv 2026-12-08
     { board: 'virtu', company: 'Virtu Financial' }, // crunchbase csv 2026-12-08
     { board: 'adyen', company: 'Adyen', web3TitlesOnly: true },
     { board: 'ebury', company: 'Ebury', web3TitlesOnly: true },
@@ -821,7 +807,6 @@ async function refreshJobsCache() {
     { board: 'milocredit', company: 'Milo' },
     { board: 'xsolla', company: 'Xsolla', web3TitlesOnly: true },
     { board: 'getmidas', company: 'Midas', fullBoard: true }, // crunchbase csv — full board; never web3TitlesOnly
-    { board: 'milocredit', company: 'Milo' }, // crunchbase csv 2026-12-08
     { board: 'cleanspark', company: 'CleanSpark' },
     { board: 'daos-hub', company: 'DAOS Hub' },
     // --- StableTable directory discovery (2026-12-29) ---
@@ -1038,16 +1023,13 @@ async function refreshJobsCache() {
     { board: 'variant-fund', company: 'Variant Fund' },
     // --- Additional Top Web3 Companies (August 2026 expansion) ---
     { board: 'somnia', company: 'Somnia' },
-    { board: 'movement', company: 'Movement Labs' },
     { board: 'Anagram', company: 'Anagram' },
     { board: 'stronghold', company: 'Stronghold' },
-    { board: 'sei-labs', company: 'Sei Labs' },
     { board: 'kalshi', company: 'Kalshi' },
     { board: 'partisiablockchain', company: 'Partisia Blockchain' },
     { board: 'dakota', company: 'Dakota' },
     { board: 'molecule', company: 'Molecule' },
     { board: 'brale', company: 'Brale' },
-    { board: 'matter-labs', company: 'Matter Labs' },
     { board: 'Aspora', company: 'Aspora' },
     { board: 'Augustus', company: 'Augustus' },
     { board: 'wormholelabs', company: 'Wormhole Labs' },
