@@ -2438,6 +2438,29 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-28T13:26:34.588Z"
       }
+    ],
+    "2026-12-29": [
+      {
+        "date": "2026-12-29",
+        "id": "52414301257-1",
+        "sourceCommit": "73c0ab47438364a98ac6768e5c81cac865ef866c",
+        "jobsCheckedAt": "2026-12-29T00:25:22.768Z",
+        "newsCompletedAt": "2026-12-29T02:23:57.333Z",
+        "articleSlugs": [
+          "hppbase",
+          "scex",
+          "bitgetskill",
+          "tokenfund",
+          "solanaalert",
+          "claudescan",
+          "usat",
+          "velo"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-29T02:25:29.819Z",
+        "buildId": "daily-20261229-52414301257-1",
+        "rolloutId": "daily-20261229-52414301257-1"
+      }
     ]
   }
 }
