@@ -330283,7 +330283,23 @@
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T20:56:12.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "articleSlug": "aavekelp",
+      "draftProgress": {
+        "id": "1be9c5b5f68171fb0021",
+        "day": "2026-12-29",
+        "articleSlug": "aavekelp",
+        "note": "Read Cointelegraph report on DAO vote approving up to 39,639 ETH to DeFi United; verifying governance forum and independent second source.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-29T01:01:22.314Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "f1180b3bd85c3033732e": {
       "source": "CryptoSlate",
