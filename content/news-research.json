@@ -331349,11 +331349,27 @@
         "Unchained"
       ],
       "id": "db04f90093aa2c60944a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T14:04:14.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "reason": "duplicate",
+      "note": "Same Dec. 28 Strategy Form 8-K and Strive 94 BTC purchase covered by the ready strategyskip article. Bitcoin Magazine and Unchained report the same filings and figures.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T00:45:35.234Z",
+      "duplicateOf": "strategyskip",
+      "mergedInto": "4c5bf2d991af18163d95",
+      "lastReviewedDay": "2026-12-29"
     },
     "59e1af647217621f937a": {
       "source": "BeInCrypto",
@@ -650556,6 +650572,24 @@
           ],
           "reviewedAt": "2026-12-29T00:45:27.053Z",
           "articleSlug": "strategyskip"
+        },
+        "db04f90093aa2c60944a": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same Dec. 28 Strategy Form 8-K and Strive 94 BTC purchase covered by the ready strategyskip article. Bitcoin Magazine and Unchained report the same filings and figures.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T00:45:35.234Z",
+          "duplicateOf": "strategyskip",
+          "mergedInto": "4c5bf2d991af18163d95"
         }
       },
       "baselineSlugs": [
