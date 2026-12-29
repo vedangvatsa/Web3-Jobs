@@ -2456,10 +2456,12 @@
           "usat",
           "velo"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-29T02:25:29.819Z",
         "buildId": "daily-20261229-52414301257-1",
-        "rolloutId": "daily-20261229-52414301257-1"
+        "rolloutId": "daily-20261229-52414301257-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-29T02:42:29.684Z"
       }
     ]
   }
