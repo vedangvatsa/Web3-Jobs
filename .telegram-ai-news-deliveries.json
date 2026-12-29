@@ -2850,5 +2850,40 @@
     "slotKey": "2026-12-28:evening",
     "messageId": 193720,
     "sentAt": "2026-12-28T21:39:46.032Z"
+  },
+  "be57fd06-6ac7-48fc-a77d-b7ecdff227ad": {
+    "status": "reserved",
+    "reservedAt": "2026-12-29T04:31:26.101Z",
+    "stories": [
+      {
+        "index": 14,
+        "original_title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+        "headline": "AI agents are standardizing scientific research and peer review",
+        "summary": "Analysis of 1.4 million preprints shows AI tools have increased the adoption of specific research practices by 16-fold.",
+        "event_rationale": "This highlights the structural shift in scientific methodology caused by AI, distinct from general AI adoption or consumer product news.",
+        "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+        "source": "The Decoder",
+        "originalTitle": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science"
+      },
+      {
+        "index": 22,
+        "original_title": "Meet Orion: A New Superhuman Optimization Software",
+        "headline": "SLAI and AutoKernel release Orion optimization software",
+        "summary": "The new mathematical solver achieves performance gains on linear problems without relying on large language model architecture.",
+        "event_rationale": "This represents a significant non-LLM research breakthrough in mathematical optimization, distinct from the other selected stories.",
+        "link": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+        "source": "MarkTechPost",
+        "originalTitle": "Meet Orion: A New Superhuman Optimization Software"
+      },
+      {
+        "index": 1,
+        "headline": "Google DeepMind restricts Gemini from breaking standard cryptography",
+        "summary": "Gemini Carbon and Neon now block attempts to crack encryption while permitting academic study and security research.",
+        "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+        "source": "MarkTechPost",
+        "originalTitle": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon"
+      }
+    ],
+    "slotKey": "2026-12-29:morning"
   }
 }
