@@ -331164,11 +331164,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "b1e7b97238fb1fc99755",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T20:30:22.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate labels this piece Analysis; it is an explainer on Glassnode median vs average realized price metrics and hypothetical loss/gain examples, tied to Bitcoin's weekend price, with no launch, filing, ruling or other concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/how-losses-on-less-than-half-of-bitcoin-can-erase-gains-across-the-rest/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:18:48.805Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "168a0bdaf1922eaf5575": {
       "source": "The Defiant",
@@ -331265,11 +331275,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "b9b7ff08ffc93887d0fd",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T19:17:10.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "reason": "price-chatter",
+      "note": "Cointelegraph piece is a year-end price-performance recap: gold down about 17% and Bitcoin down more than 43% in 2026, with ETF flow and rate commentary. It centers on asset-price moves, not a discrete corporate, regulatory or protocol event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-for-back-to-back-annual-losses",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:18:48.805Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "2bd7676b04712414b735": {
       "source": "CryptoSlate",
@@ -331286,11 +331306,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "2bd7676b04712414b735",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T17:40:36.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate article is a tax-rule explainer on Section 1256 mark-to-market treatment of open Bitcoin futures, using a hypothetical $1,000 price move and hypothetical investor. No concrete filing, rule change or event occurred; background law only.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:18:48.805Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "7c4d7cc4cf205d3faa8a": {
       "source": "Bitcoin Magazine",
@@ -331307,11 +331337,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "7c4d7cc4cf205d3faa8a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T17:30:23.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "reason": "opinion",
+      "note": "Bitcoin Magazine video post relays Todd Ault's opinion that the quantum threat to Bitcoin is a hit job; it is a single-source interview commentary with no independent corroboration or concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:18:48.805Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "3c7ab8d09497af5fff9c": {
       "source": "BeInCrypto",
@@ -651220,6 +651260,54 @@
           ],
           "reviewedAt": "2026-12-29T01:17:44.965Z",
           "articleSlug": "solanaalert"
+        },
+        "b1e7b97238fb1fc99755": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate labels this piece Analysis; it is an explainer on Glassnode median vs average realized price metrics and hypothetical loss/gain examples, tied to Bitcoin's weekend price, with no launch, filing, ruling or other concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/how-losses-on-less-than-half-of-bitcoin-can-erase-gains-across-the-rest/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:18:48.805Z"
+        },
+        "b9b7ff08ffc93887d0fd": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Cointelegraph piece is a year-end price-performance recap: gold down about 17% and Bitcoin down more than 43% in 2026, with ETF flow and rate commentary. It centers on asset-price moves, not a discrete corporate, regulatory or protocol event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-for-back-to-back-annual-losses",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:18:48.805Z"
+        },
+        "2bd7676b04712414b735": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate article is a tax-rule explainer on Section 1256 mark-to-market treatment of open Bitcoin futures, using a hypothetical $1,000 price move and hypothetical investor. No concrete filing, rule change or event occurred; background law only.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:18:48.805Z"
+        },
+        "7c4d7cc4cf205d3faa8a": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Bitcoin Magazine video post relays Todd Ault's opinion that the quantum threat to Bitcoin is a hit job; it is a single-source interview commentary with no independent corroboration or concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:18:48.805Z"
         }
       },
       "baselineSlugs": [
