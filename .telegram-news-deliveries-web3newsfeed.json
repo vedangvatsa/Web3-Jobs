@@ -3452,5 +3452,36 @@
     "slotKey": "2026-12-29:morning",
     "messageId": 65931,
     "sentAt": "2026-12-29T04:32:08.833Z"
+  },
+  "fb3f134a-edcd-48c8-98e5-4fe0ac0113e0": {
+    "status": "reserved",
+    "reservedAt": "2026-12-29T11:39:00.255Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "House Party Protocol Will Sunset Mainnet and Join Base",
+        "summary": "The project will disable bridge deposits on Feb. 1 before completing its Base transition on Feb. 28, 2027.",
+        "link": "https://hashtagweb3.com/hppbase?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "HPP to Shut Down Ethereum L2 Mainnet and Move Stack to Base"
+      },
+      {
+        "index": -1,
+        "headline": "Japan proposes ending reporting rules for trust-type stablecoin holders",
+        "summary": "The fiscal 2027 tax plan removes beneficiary filing requirements for these assets pending approval by the Diet.",
+        "link": "https://hashtagweb3.com/japantaxtrust?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Japan ruling parties propose ending holder reports for trust-type yen stablecoins"
+      },
+      {
+        "index": 1,
+        "headline": "USDT market share exceeds 9% for 27 straight days",
+        "summary": "The stablecoin's extended dominance above its historical ceiling suggests a lack of momentum for Bitcoin's price recovery.",
+        "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+        "source": "CoinDesk",
+        "originalTitle": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin"
+      }
+    ],
+    "slotKey": "2026-12-29:afternoon"
   }
 }
