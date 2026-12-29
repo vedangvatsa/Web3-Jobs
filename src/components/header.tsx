@@ -139,23 +139,23 @@ export function Header() {
           </div>
         </div>
       </div>
-      <div className="w-full bg-foreground text-background/85">
+      <div className="w-full bg-primary text-primary-foreground/85">
         <div className="site-container flex min-h-9 flex-col items-center justify-between gap-1 py-1.5 text-xs sm:flex-row sm:text-sm">
           <a
             href="https://cvin.bio?utm_source=hashtagweb3&utm_medium=header_banner&utm_campaign=sponsor_slot_1"
             target="_blank"
             rel="noopener noreferrer"
-            className="transition-colors hover:text-background"
+            className="transition-colors hover:text-primary-foreground"
           >
-            <span className="font-semibold text-background">Sponsored:</span>{' '}
+            <span className="font-semibold text-primary-foreground">Sponsored:</span>{' '}
             CVinBio - Turn your CV into a Website →
           </a>
           <Link
             href="/community#advertise"
             prefetch={false}
-            className="transition-colors hover:text-background"
+            className="transition-colors hover:text-primary-foreground"
           >
-            <span className="font-semibold text-background">Advertise here:</span>{' '}
+            <span className="font-semibold text-primary-foreground">Advertise here:</span>{' '}
             Reach 200k+ Web3 builders →
           </Link>
         </div>
