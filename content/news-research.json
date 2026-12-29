@@ -331665,7 +331665,23 @@
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 0,
       "expiresAt": "2026-12-31T18:56:30.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "articleSlug": "claudescan",
+      "draftProgress": {
+        "id": "dbd3e4bc8f8f7dd20591",
+        "day": "2026-12-29",
+        "articleSlug": "claudescan",
+        "note": "Read Decrypt report on Umber Finch device check; need second independent source and primary LiteLoaderCC/GitHub verification before drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-29T00:27:33.433Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "8ec92babb129442ffef6": {
       "source": "The Defiant",
