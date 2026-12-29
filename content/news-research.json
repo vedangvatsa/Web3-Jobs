@@ -330193,9 +330193,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "e13e8b9ba10906bd7abf",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T20:34:24.000Z",
       "lastSeenAt": "2026-12-29T00:26:33.148Z",
       "articleSlug": "secbroker",
@@ -330213,7 +330213,21 @@
         "updatedAt": "2026-12-29T00:53:28.566Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "stale",
+      "note": "The SEC broker-dealer crypto custody proposal was issued Dec. 8, 2026 and opened for a 60-day comment period; the Dec. 28 CoinDesk piece is an analysis of that three-week-old proposal speaking with industry executives, not a new event. SEC release opened and read.",
+      "sourceChecks": [
+        {
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-29T00:53:59.877Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "34e8e8d89134554a17b5": {
       "source": "Unchained",
@@ -650760,6 +650774,22 @@
           ],
           "reviewedAt": "2026-12-29T00:53:20.160Z",
           "articleSlug": "velo"
+        },
+        "e13e8b9ba10906bd7abf": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "The SEC broker-dealer crypto custody proposal was issued Dec. 8, 2026 and opened for a 60-day comment period; the Dec. 28 CoinDesk piece is an analysis of that three-week-old proposal speaking with industry executives, not a new event. SEC release opened and read.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-29T00:53:59.877Z"
         }
       },
       "baselineSlugs": [
