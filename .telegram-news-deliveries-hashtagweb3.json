@@ -4050,5 +4050,36 @@
     "slotKey": "2026-12-28:evening",
     "messageId": 156952,
     "sentAt": "2026-12-28T21:39:12.936Z"
+  },
+  "69422114-0844-47d4-b04d-46559dbb6091": {
+    "status": "reserved",
+    "reservedAt": "2026-12-29T04:31:56.813Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Anthropic disables Claude Desktop system check after developer discovery",
+        "summary": "Anthropic deactivated the Umber Finch module after researchers found it performed over 150 unauthorized system queries.",
+        "link": "https://hashtagweb3.com/claudescan?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Anthropic disables hidden Claude Desktop device check after spyware backlash"
+      },
+      {
+        "index": -1,
+        "headline": "Bitget Wallet Denies Breach After Malicious PyPI Packages Discovered",
+        "summary": "Developers quarantined four fraudulent AI tools impersonating the wallet's software on the Python Package Index.",
+        "link": "https://hashtagweb3.com/bitgetskill?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitget Wallet denies breach after four fake AI tool packages found on PyPI"
+      },
+      {
+        "index": -1,
+        "headline": "HMRC Updates Guidance on Tokenized Fund Transfer Taxes",
+        "summary": "New rules specify when tokenized fund transfers are exempt from the standard 0.5% stamp duty.",
+        "link": "https://hashtagweb3.com/tokenfund?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "HMRC clarifies 0.5% transfer tax relief for tokenized UK funds"
+      }
+    ],
+    "slotKey": "2026-12-29:morning"
   }
 }
