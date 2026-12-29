@@ -330279,7 +330279,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "1be9c5b5f68171fb0021",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T20:56:12.000Z",
@@ -330300,8 +330300,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified Aave Proposal 565 passage (99.18%, 383,239 for / 3,181 against), 39,639 ETH cap, 52,964 WETH Core deficit, funding sources and execution status across the Aave governance forum, Crypto Briefing and Cointelegraph. Draft 888 words, audits clean, image self-hosted from Wikimedia Commons.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptobriefing.com/aave-dao-approves-kelp-exploit-bad-debt/; Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798; Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798/3. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
@@ -330316,8 +330316,41 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-29T01:05:51.263Z",
-      "lastReviewedDay": "2026-12-29"
+      "reviewedAt": "2026-12-29T02:23:26.809Z",
+      "lastReviewedDay": "2026-12-29",
+      "retrySearches": [
+        "Repair and revalidate the preserved aavekelp draft against its original sources: Source link HTTP 403: https://cryptobriefing.com/aave-dao-approves-kelp-exploit-bad-debt/; Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798; Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798/3"
+      ],
+      "nextReviewDate": "2026-12-30",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Aave Proposal 565 passage (99.18%, 383,239 for / 3,181 against), 39,639 ETH cap, 52,964 WETH Core deficit, funding sources and execution status across the Aave governance forum, Crypto Briefing and Cointelegraph. Draft 888 words, audits clean, image self-hosted from Wikimedia Commons.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+              "outcome": "read"
+            },
+            {
+              "url": "https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptobriefing.com/aave-dao-approves-kelp-exploit-bad-debt/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:05:51.263Z",
+          "articleSlug": "aavekelp"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptobriefing.com/aave-dao-approves-kelp-exploit-bad-debt/",
+          "Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798",
+          "Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798/3"
+        ],
+        "isolatedAt": "2026-12-29T02:23:26.809Z"
+      }
     },
     "f1180b3bd85c3033732e": {
       "source": "CryptoSlate",
@@ -330396,7 +330429,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "b3f7e996197a1f7577db",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T19:40:06.000Z",
@@ -330434,7 +330467,8 @@
         }
       ],
       "reviewedAt": "2026-12-29T01:07:39.968Z",
-      "lastReviewedDay": "2026-12-29"
+      "lastReviewedDay": "2026-12-29",
+      "publishedAt": "2026-12-29T02:23:57.333Z"
     },
     "1b5c116e20eea2b99ebb": {
       "source": "The Defiant",
@@ -330564,7 +330598,7 @@
         "The Block"
       ],
       "id": "dab8ed40d93dd3e6060b",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T13:48:41.000Z",
@@ -330614,7 +330648,8 @@
         }
       ],
       "reviewedAt": "2026-12-29T00:35:57.824Z",
-      "lastReviewedDay": "2026-12-29"
+      "lastReviewedDay": "2026-12-29",
+      "publishedAt": "2026-12-29T02:23:57.333Z"
     },
     "8ba30a04d9f4cda32637": {
       "source": "BeInCrypto",
@@ -330711,7 +330746,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "7c5d74d948eb11721f56",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T21:14:45.000Z",
@@ -330769,7 +330804,8 @@
         }
       ],
       "reviewedAt": "2026-12-29T01:15:22.979Z",
-      "lastReviewedDay": "2026-12-29"
+      "lastReviewedDay": "2026-12-29",
+      "publishedAt": "2026-12-29T02:23:57.333Z"
     },
     "4b3440d8f7197c1bbf41": {
       "source": "BeInCrypto",
@@ -330873,7 +330909,7 @@
         "The Defiant"
       ],
       "id": "d7ab2a7cabe6180143ad",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T12:16:09.000Z",
@@ -330894,8 +330930,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified Cashtab web wallet breach across Cointelegraph, BitcoinInsider and OnchainBeat; confirmed Dec 27 15:35-20:15 UTC window, advisory at 21:36 UTC, seed-phrase warning, unaffected mobile/extension, XECX pause, and no loss figure. Draft 619 words, quality/link checks clean.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
@@ -330914,8 +330950,43 @@
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-29T00:39:31.706Z",
-      "lastReviewedDay": "2026-12-29"
+      "reviewedAt": "2026-12-29T02:23:26.809Z",
+      "lastReviewedDay": "2026-12-29",
+      "retrySearches": [
+        "Repair and revalidate the preserved ecash draft against its original sources: Source link HTTP 403: https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours"
+      ],
+      "nextReviewDate": "2026-12-30",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Cashtab web wallet breach across Cointelegraph, BitcoinInsider and OnchainBeat; confirmed Dec 27 15:35-20:15 UTC window, advisory at 21:36 UTC, seed-phrase warning, unaffected mobile/extension, XECX pause, and no loss figure. Draft 619 words, quality/link checks clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours",
+              "outcome": "read"
+            },
+            {
+              "url": "https://onchainbeat.com/news/2026/12/ecash-s-cashtab-web-wallet-hacked-seed-phrases-at-risk",
+              "outcome": "read"
+            },
+            {
+              "url": "https://x.com/eCash/status/2137301617942872143",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-29T00:39:31.706Z",
+          "articleSlug": "ecash"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours"
+        ],
+        "isolatedAt": "2026-12-29T02:23:26.809Z"
+      }
     },
     "720d198b062d9a45be5a": {
       "source": "Cointelegraph",
@@ -330939,7 +331010,7 @@
         "The Defiant"
       ],
       "id": "720d198b062d9a45be5a",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T11:56:31.000Z",
@@ -331025,7 +331096,8 @@
         }
       ],
       "reviewedAt": "2026-12-29T00:43:52.818Z",
-      "lastReviewedDay": "2026-12-29"
+      "lastReviewedDay": "2026-12-29",
+      "publishedAt": "2026-12-29T02:23:57.333Z"
     },
     "ee8635902beec98c4ee6": {
       "source": "CryptoSlate",
@@ -331073,7 +331145,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "ebe3528396a592e575fe",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T21:00:50.000Z",
@@ -331147,7 +331219,8 @@
         }
       ],
       "reviewedAt": "2026-12-29T01:17:44.965Z",
-      "lastReviewedDay": "2026-12-29"
+      "lastReviewedDay": "2026-12-29",
+      "publishedAt": "2026-12-29T02:23:57.333Z"
     },
     "b1e7b97238fb1fc99755": {
       "source": "CryptoSlate",
@@ -331519,7 +331592,7 @@
         "CryptoSlate"
       ],
       "id": "4c5bf2d991af18163d95",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T15:58:28.000Z",
@@ -331560,8 +331633,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified Strategy and Strive 8-K filings for Dec. 21-27 and Dec. 19-24 respectively against The Block, CryptoSlate, Bitcoin Magazine and Unchained. All links 200; quality and formatting audits clean.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt6ca7abcc8b5fe005/6b31d89e43c94841b6dbe859/form-8-k_12-28-2026.pdf",
@@ -331588,8 +331661,51 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-29T00:45:27.053Z",
-      "lastReviewedDay": "2026-12-29"
+      "reviewedAt": "2026-12-29T02:23:26.809Z",
+      "lastReviewedDay": "2026-12-29",
+      "retrySearches": [
+        "Repair and revalidate the preserved strategyskip draft against its original sources: Source link HTTP 403: https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
+      ],
+      "nextReviewDate": "2026-12-30",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Strategy and Strive 8-K filings for Dec. 21-27 and Dec. 19-24 respectively against The Block, CryptoSlate, Bitcoin Magazine and Unchained. All links 200; quality and formatting audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt6ca7abcc8b5fe005/6b31d89e43c94841b6dbe859/form-8-k_12-28-2026.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026081212/asst-20261228.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T00:45:27.053Z",
+          "articleSlug": "strategyskip"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
+        ],
+        "isolatedAt": "2026-12-29T02:23:26.809Z"
+      }
     },
     "fd221a5927af5bc48141": {
       "source": "Bitcoin Magazine",
@@ -332337,7 +332453,7 @@
         "Unchained"
       ],
       "id": "dbd3e4bc8f8f7dd20591",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T18:56:30.000Z",
@@ -332395,7 +332511,8 @@
         }
       ],
       "reviewedAt": "2026-12-29T00:34:24.821Z",
-      "lastReviewedDay": "2026-12-29"
+      "lastReviewedDay": "2026-12-29",
+      "publishedAt": "2026-12-29T02:23:57.333Z"
     },
     "8ec92babb129442ffef6": {
       "source": "The Defiant",
@@ -332707,7 +332824,7 @@
         "Unchained"
       ],
       "id": "e33ec7f2352928a6c389",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T13:37:34.000Z",
@@ -332761,7 +332878,8 @@
         }
       ],
       "reviewedAt": "2026-12-29T00:52:11.027Z",
-      "lastReviewedDay": "2026-12-29"
+      "lastReviewedDay": "2026-12-29",
+      "publishedAt": "2026-12-29T02:23:57.333Z"
     },
     "56ca16bd35ef6ecf663b": {
       "source": "BeInCrypto",
@@ -332823,7 +332941,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "85621a1bce33b5f70fe7",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
       "attempts": 1,
       "expiresAt": "2026-12-31T12:15:35.000Z",
@@ -332869,7 +332987,8 @@
         }
       ],
       "reviewedAt": "2026-12-29T00:53:20.160Z",
-      "lastReviewedDay": "2026-12-29"
+      "lastReviewedDay": "2026-12-29",
+      "publishedAt": "2026-12-29T02:23:57.333Z"
     },
     "21f99f1f20106bd2be76": {
       "source": "Chainwire",
@@ -649880,7 +649999,7 @@
     "2026-12-29": {
       "day": "2026-12-29",
       "startedAt": "2026-12-29T00:26:33.148Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "232698bac702c0738f46",
         "47a4d53606afece06d9e",
@@ -650891,7 +651010,7 @@
           ]
         },
         "dbd3e4bc8f8f7dd20591": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Umber Finch teardown across Decrypt, BleepingComputer, Tom's Hardware, and LiteLoaderCC primary reports; confirmed 153 queries/136 fields offline, Dec 27 Osmani statement, and removal in 20.3155.2. Draft 740 words, quality/formatting/link checks clean.",
           "sourceChecks": [
@@ -650929,10 +651048,11 @@
             }
           ],
           "reviewedAt": "2026-12-29T00:34:24.821Z",
-          "articleSlug": "claudescan"
+          "articleSlug": "claudescan",
+          "publishedAt": "2026-12-29T02:23:57.333Z"
         },
         "dab8ed40d93dd3e6060b": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph, The Block, Vietnam Financial Times and National Assembly newspaper; verified license 01/GP-BTC dated Dec 24, four permitted services, VND 10T charter capital, ownership and pilot penalty rules. Draft 637 words, quality/formatting/link checks clean.",
           "sourceChecks": [
@@ -650958,12 +651078,13 @@
             }
           ],
           "reviewedAt": "2026-12-29T00:35:57.824Z",
-          "articleSlug": "scex"
+          "articleSlug": "scex",
+          "publishedAt": "2026-12-29T02:23:57.333Z"
         },
         "d7ab2a7cabe6180143ad": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified Cashtab web wallet breach across Cointelegraph, BitcoinInsider and OnchainBeat; confirmed Dec 27 15:35-20:15 UTC window, advisory at 21:36 UTC, seed-phrase warning, unaffected mobile/extension, XECX pause, and no loss figure. Draft 619 words, quality/link checks clean.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
@@ -650982,11 +651103,45 @@
               "outcome": "blocked"
             }
           ],
-          "reviewedAt": "2026-12-29T00:39:31.706Z",
-          "articleSlug": "ecash"
+          "reviewedAt": "2026-12-29T02:23:26.809Z",
+          "articleSlug": "ecash",
+          "retrySearches": [
+            "Repair and revalidate the preserved ecash draft against its original sources: Source link HTTP 403: https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified Cashtab web wallet breach across Cointelegraph, BitcoinInsider and OnchainBeat; confirmed Dec 27 15:35-20:15 UTC window, advisory at 21:36 UTC, seed-phrase warning, unaffected mobile/extension, XECX pause, and no loss figure. Draft 619 words, quality/link checks clean.",
+              "sourceChecks": [
+                {
+                  "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://onchainbeat.com/news/2026/12/ecash-s-cashtab-web-wallet-hacked-seed-phrases-at-risk",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://x.com/eCash/status/2137301617942872143",
+                  "outcome": "blocked"
+                }
+              ],
+              "reviewedAt": "2026-12-29T00:39:31.706Z",
+              "articleSlug": "ecash"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours"
+            ],
+            "isolatedAt": "2026-12-29T02:23:26.809Z"
+          }
         },
         "720d198b062d9a45be5a": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified HMRC Cryptoassets Manual update dated Dec 24 against primary gov.uk sections CRYPTO75000/75120/75210/75230/75180, Cointelegraph, TokenPost and HM Treasury Dec 7 release. All links return 200; quality and formatting audits clean.",
           "sourceChecks": [
@@ -651028,7 +651183,8 @@
             }
           ],
           "reviewedAt": "2026-12-29T00:43:52.818Z",
-          "articleSlug": "tokenfund"
+          "articleSlug": "tokenfund",
+          "publishedAt": "2026-12-29T02:23:57.333Z"
         },
         "357f4a19e2264689060b": {
           "status": "rejected",
@@ -651047,9 +651203,9 @@
           "reviewedAt": "2026-12-29T00:44:06.100Z"
         },
         "4c5bf2d991af18163d95": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified Strategy and Strive 8-K filings for Dec. 21-27 and Dec. 19-24 respectively against The Block, CryptoSlate, Bitcoin Magazine and Unchained. All links 200; quality and formatting audits clean.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt6ca7abcc8b5fe005/6b31d89e43c94841b6dbe859/form-8-k_12-28-2026.pdf",
@@ -651076,8 +651232,50 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-29T00:45:27.053Z",
-          "articleSlug": "strategyskip"
+          "reviewedAt": "2026-12-29T02:23:26.809Z",
+          "articleSlug": "strategyskip",
+          "retrySearches": [
+            "Repair and revalidate the preserved strategyskip draft against its original sources: Source link HTTP 403: https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified Strategy and Strive 8-K filings for Dec. 21-27 and Dec. 19-24 respectively against The Block, CryptoSlate, Bitcoin Magazine and Unchained. All links 200; quality and formatting audits clean.",
+              "sourceChecks": [
+                {
+                  "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt6ca7abcc8b5fe005/6b31d89e43c94841b6dbe859/form-8-k_12-28-2026.pdf",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026081212/asst-20261228.htm",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks/",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-29T00:45:27.053Z",
+              "articleSlug": "strategyskip"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
+            ],
+            "isolatedAt": "2026-12-29T02:23:26.809Z"
+          }
         },
         "db04f90093aa2c60944a": {
           "status": "rejected",
@@ -651098,7 +651296,7 @@
           "mergedInto": "4c5bf2d991af18163d95"
         },
         "e33ec7f2352928a6c389": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Ethena's USAT announcement across Unchained, Crypto Economy and The Crypto Guide, plus the primary Risk Committee review and Anchorage reserve page. Drafted usat.md and downloaded a public-domain Eccles Building photo.",
           "sourceChecks": [
@@ -651128,10 +651326,11 @@
             }
           ],
           "reviewedAt": "2026-12-29T00:52:11.027Z",
-          "articleSlug": "usat"
+          "articleSlug": "usat",
+          "publishedAt": "2026-12-29T02:23:57.333Z"
         },
         "85621a1bce33b5f70fe7": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Velo's community update and onchain figures via Unchained, crypto.news and The Crypto Guide; Defiant source returned 403. Drafted velo.md with a Ledger wallet photo.",
           "sourceChecks": [
@@ -651157,7 +651356,8 @@
             }
           ],
           "reviewedAt": "2026-12-29T00:53:20.160Z",
-          "articleSlug": "velo"
+          "articleSlug": "velo",
+          "publishedAt": "2026-12-29T02:23:57.333Z"
         },
         "e13e8b9ba10906bd7abf": {
           "status": "rejected",
@@ -651192,9 +651392,9 @@
           "reviewedAt": "2026-12-29T00:54:14.904Z"
         },
         "1be9c5b5f68171fb0021": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified Aave Proposal 565 passage (99.18%, 383,239 for / 3,181 against), 39,639 ETH cap, 52,964 WETH Core deficit, funding sources and execution status across the Aave governance forum, Crypto Briefing and Cointelegraph. Draft 888 words, audits clean, image self-hosted from Wikimedia Commons.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptobriefing.com/aave-dao-approves-kelp-exploit-bad-debt/; Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798; Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798/3. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
@@ -651209,8 +651409,40 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-29T01:05:51.263Z",
-          "articleSlug": "aavekelp"
+          "reviewedAt": "2026-12-29T02:23:26.809Z",
+          "articleSlug": "aavekelp",
+          "retrySearches": [
+            "Repair and revalidate the preserved aavekelp draft against its original sources: Source link HTTP 403: https://cryptobriefing.com/aave-dao-approves-kelp-exploit-bad-debt/; Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798; Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798/3"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified Aave Proposal 565 passage (99.18%, 383,239 for / 3,181 against), 39,639 ETH cap, 52,964 WETH Core deficit, funding sources and execution status across the Aave governance forum, Crypto Briefing and Cointelegraph. Draft 888 words, audits clean, image self-hosted from Wikimedia Commons.",
+              "sourceChecks": [
+                {
+                  "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptobriefing.com/aave-dao-approves-kelp-exploit-bad-debt/",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-29T01:05:51.263Z",
+              "articleSlug": "aavekelp"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptobriefing.com/aave-dao-approves-kelp-exploit-bad-debt/",
+              "Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798",
+              "Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798/3"
+            ],
+            "isolatedAt": "2026-12-29T02:23:26.809Z"
+          }
         },
         "f1180b3bd85c3033732e": {
           "status": "rejected",
@@ -651237,7 +651469,7 @@
           "reviewedAt": "2026-12-29T01:06:14.685Z"
         },
         "b3f7e996197a1f7577db": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified HPP mainnet sunset and Base migration against the official HPP blog, Crypto.news and Cointelegraph: Feb 28 2027 shutdown, Feb 1 bridge deposit halt, Feb 19 withdrawal guidance, token supply and staking changes. Draft 855 words, audits clean, self-hosted Wikimedia photo.",
           "sourceChecks": [
@@ -651255,7 +651487,8 @@
             }
           ],
           "reviewedAt": "2026-12-29T01:07:39.968Z",
-          "articleSlug": "hppbase"
+          "articleSlug": "hppbase",
+          "publishedAt": "2026-12-29T02:23:57.333Z"
         },
         "e445bd80856784dd8260": {
           "status": "rejected",
@@ -651276,7 +651509,7 @@
           "mergedInto": "4c5bf2d991af18163d95"
         },
         "7c5d74d948eb11721f56": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified four malicious PyPI packages impersonating Bitget Wallet AI tools across Cointelegraph, Corgea, OSV MAL-2026-22348 and crypto.news; confirmed package versions, upload window, key exfiltration and recipient swap mechanics, npm takedown and Bitget Wallet denial. Draft 847 words, quality/formatting audits clean, Wikimedia photo self-hosted.",
           "sourceChecks": [
@@ -651302,7 +651535,8 @@
             }
           ],
           "reviewedAt": "2026-12-29T01:15:22.979Z",
-          "articleSlug": "bitgetskill"
+          "articleSlug": "bitgetskill",
+          "publishedAt": "2026-12-29T02:23:57.333Z"
         },
         "ee8635902beec98c4ee6": {
           "status": "rejected",
@@ -651317,7 +651551,7 @@
           "reviewedAt": "2026-12-29T01:15:47.049Z"
         },
         "ebe3528396a592e575fe": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Coinbase status incidents (Dec 25, Dec 26 and Dec 26-27 Solana sends/receives, plus Dec 26 Onramp), Solana status page and TokenPost. Confirmed three alert windows, durations, 46-minute gap, Onramp overlap and no reported Solana network incident. Draft 660 words, quality/formatting audits clean, link checks 200, Wikimedia photo self-hosted.",
           "sourceChecks": [
@@ -651351,7 +651585,8 @@
             }
           ],
           "reviewedAt": "2026-12-29T01:17:44.965Z",
-          "articleSlug": "solanaalert"
+          "articleSlug": "solanaalert",
+          "publishedAt": "2026-12-29T02:23:57.333Z"
         },
         "b1e7b97238fb1fc99755": {
           "status": "rejected",
@@ -652164,13 +652399,113 @@
         "total": 94,
         "checkedAt": "2026-12-29T00:26:33.148Z"
       },
-      "validationErrors": [
-        "Source link HTTP 403: https://cryptobriefing.com/aave-dao-approves-kelp-exploit-bad-debt/",
-        "Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798",
-        "Source link HTTP 403: https://governance.aave.com/t/direct-to-aip-closing-the-weth-deficit-on-aave-v3-ethereum-core/26798/3",
-        "Source link HTTP 403: https://www.bitcoininsider.org/article/ecash-cashtab-web-wallet-compromised-sunday-users-told-to-move-funds-seed-phrases-exposed-nearly-five-hours",
-        "Source link HTTP 403: https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-29T02:23:57.333Z",
+        "publishedIds": [
+          "b3f7e996197a1f7577db",
+          "dab8ed40d93dd3e6060b",
+          "7c5d74d948eb11721f56",
+          "720d198b062d9a45be5a",
+          "ebe3528396a592e575fe",
+          "dbd3e4bc8f8f7dd20591",
+          "e33ec7f2352928a6c389",
+          "85621a1bce33b5f70fe7"
+        ],
+        "articleSlugs": [
+          "hppbase",
+          "scex",
+          "bitgetskill",
+          "tokenfund",
+          "solanaalert",
+          "claudescan",
+          "usat",
+          "velo"
+        ],
+        "pendingIds": [
+          "232698bac702c0738f46",
+          "47a4d53606afece06d9e",
+          "6103434233723bf83c3c",
+          "39f247309f798a260e5b",
+          "0cde6a859d39a14c9a65",
+          "b1ded79db40553283ed4",
+          "f086f516f41b1e65bec9",
+          "7db652e3e916cebf20a9",
+          "11c21d7f85ed96cbc472",
+          "1be9c5b5f68171fb0021",
+          "1b5c116e20eea2b99ebb",
+          "8ba30a04d9f4cda32637",
+          "13f128d72e0588251676",
+          "4b3440d8f7197c1bbf41",
+          "d0e412140b2e4155a1e1",
+          "d7ab2a7cabe6180143ad",
+          "168a0bdaf1922eaf5575",
+          "f919a1f2fd0de6088d4c",
+          "3c7ab8d09497af5fff9c",
+          "4c5bf2d991af18163d95",
+          "59e1af647217621f937a",
+          "74eed46f3959be5386c8",
+          "732f633e698bd7364559",
+          "38496d28f7e309beb117",
+          "5267dabeaa699f23f951",
+          "ccfe839a8f4b4c8898a5",
+          "64cbbd62f6043e2b65fa",
+          "2df836cec7a3d984944c",
+          "5a032f95522238ca5121",
+          "dafad71eb83126767a85",
+          "2f800a869ede0dbf6886",
+          "602ca08d0da9626bef56",
+          "9ed0db8120ebe12fe80a",
+          "54b8525c12befbbad67f",
+          "5a6b8b8c47330a52c8f0",
+          "8ec92babb129442ffef6",
+          "bd770522ff5e556381cf",
+          "710b903840fa7e0cb288",
+          "bfcb5d6ae87e845406fd",
+          "a5edf84968799f549527",
+          "604fbee441f670cc62cd",
+          "ba73e76a32c86f40a787",
+          "66789435f301bf9475a7",
+          "1ae0c7802fc4281ebd3e",
+          "1b52a2642a819a29122f",
+          "a607b06c64178d34e4a3",
+          "56ca16bd35ef6ecf663b",
+          "21f99f1f20106bd2be76",
+          "d29c97e8d2c2697d91f8",
+          "de110b3916219820ac5d",
+          "4de065ea9cacafec6dd5",
+          "06cbe9d7dc87c0beb93a",
+          "31fce5ac424232c35f18",
+          "7654f7273484e08257f3",
+          "6a5a6ed6a0769e296576",
+          "49cad8dc30210782c239",
+          "d192cd844f1afb12e6b4",
+          "8b072846681de279f32a",
+          "c1ca056d4d592461f3e8",
+          "0451e68ee0fb97cf38e3",
+          "b7e0f778847754986533",
+          "b90abb48a87fa2fb7fce",
+          "624c02349d22cce5c16b",
+          "a936db171c2d5b3790aa",
+          "34393222f344d1436e88",
+          "9a940ac1e35c63ee78c9",
+          "14eee0afb0e809416b1d",
+          "01b00ddc9e5f79cae466",
+          "a306da240767a36292e0",
+          "671bc17b3b0afaf1ec94",
+          "ccf8ec9cdf6e18a92ffc",
+          "f8d28022d590673e356b",
+          "e235708a657a66750675",
+          "b4f333d9dc896df2d7f0",
+          "9bcc33f817adce545bba",
+          "1f89993b8bf822c98b59",
+          "8ef131bd44d6d3297d31",
+          "87685891a84c8aaffad6",
+          "52c3ee78daf09d5d0cf9",
+          "20fb34cb532785346c13"
+        ]
+      }
     }
   }
 }

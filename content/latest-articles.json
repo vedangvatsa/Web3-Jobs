@@ -1,42 +1,42 @@
 [
   {
-    "slug": "aimalware",
-    "title": "China virus center warns of mining Trojan targeting AI developers",
-    "description": "China's National Computer Virus Emergency Response Center says a Windows Trojan is mining more than 30 cryptocurrencies and stealing credentials from AI coding tools and browsers.",
+    "slug": "bitgetskill",
+    "title": "Bitget Wallet denies breach after four fake AI tool packages found on PyPI",
+    "description": "Bitget Wallet says its infrastructure was not compromised after four malicious PyPI packages impersonating its AI agent tools were quarantined.",
     "category": "News",
-    "publishedDate": "2026-12-28",
-    "image": "/images/news/aimalware.jpg"
+    "publishedDate": "2026-12-29",
+    "image": "/images/news/bitgetskill.jpg"
   },
   {
-    "slug": "coinbasebug",
-    "title": "Coinbase Patches Deposit Bug After Christmas Day Corporate Cash Theft",
-    "description": "Coinbase fixed a deposit processing bug used to take corporate cash on Dec. 25, while outside blockchain trackers estimated the loss at $80 million to $87.5 million.",
+    "slug": "claudescan",
+    "title": "Anthropic disables hidden Claude Desktop device check after spyware backlash",
+    "description": "Anthropic turned off an encrypted Umber Finch module in Claude Desktop that ran up to 153 system queries in an offline test, after independent developers published a teardown.",
     "category": "News",
-    "publishedDate": "2026-12-28",
-    "image": "/images/news/coinbasebug.jpg"
+    "publishedDate": "2026-12-29",
+    "image": "/images/news/claudescan.jpg"
   },
   {
-    "slug": "koreapqc",
-    "title": "South Korea sets Q4 2027 startup date for crypto firms to move to post-quantum cryptography",
-    "description": "The Financial Services Commission outlined a staged transition to post-quantum cryptography for banks and virtual asset service providers, with crypto systems protecting user assets to convert from the fourth quarter of 2027.",
+    "slug": "hppbase",
+    "title": "HPP to Shut Down Ethereum L2 Mainnet and Move Stack to Base",
+    "description": "House Party Protocol will retire HPP Mainnet on Feb. 28, 2027, halt bridge deposits on Feb. 1 and move its products and services to Coinbase's Base network.",
     "category": "News",
-    "publishedDate": "2026-12-28",
-    "image": "/images/news/koreapqc.jpg"
+    "publishedDate": "2026-12-29",
+    "image": "/images/news/hppbase.jpg"
   },
   {
-    "slug": "lasersale",
-    "title": "Nomura to sell crypto subsidiary Laser Digital to Marex",
-    "description": "Nomura Holdings agreed to transfer its entire stake in Switzerland-based Laser Digital to Marex, with the deal expected to close in the first half of 2027 pending regulatory approval.",
+    "slug": "scex",
+    "title": "Vietnam licenses SCEX as its first crypto exchange under pilot program",
+    "description": "Vietnam's Ministry of Finance granted Sacom Crypto Asset Exchange a license to organize a crypto trading market, the first under the country's pilot framework.",
     "category": "News",
-    "publishedDate": "2026-12-28",
-    "image": "/images/news/lasersale.jpg"
+    "publishedDate": "2026-12-29",
+    "image": "/images/news/scex.jpg"
   },
   {
-    "slug": "mineyear",
-    "title": "Bitcoin mining difficulty set for first annual decline after 5.94% drop",
-    "description": "Difficulty fell at block 981,792 to leave the network 14.6% below its January level, with the next adjustment not expected until around Jan. 10.",
+    "slug": "solanaalert",
+    "title": "Coinbase resolves third Solana transfer alert since Christmas Day",
+    "description": "Coinbase closed its third Solana sends and receives incident on Dec. 27 after 15 hours and four minutes, with Solana's network reporting no outage.",
     "category": "News",
-    "publishedDate": "2026-12-28",
-    "image": "/images/news/mineyear.jpg"
+    "publishedDate": "2026-12-29",
+    "image": "/images/news/solanaalert.jpg"
   }
 ]
