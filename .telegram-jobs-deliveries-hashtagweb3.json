@@ -14235,7 +14235,7 @@
     "sentAt": "2026-12-28T21:38:46.242Z"
   },
   "6a307490-be8a-4e1f-b2d0-907448b91f07": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-29T04:30:39.382Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -14348,6 +14348,8 @@
       }
     ],
     "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/arc70?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solutions Architect, Platforms</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/sls737?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive, Mid-Market</a>\n- Revolut is hiring <a href=\"https://hashtagweb3.com/sls633?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">API Enterprise Sales Executive</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/cosw?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Campaign Operation Specialist - Web3</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mgr293?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sr. Finance Manager, OKX Brazil</a>",
-    "slotKey": "2026-12-29:morning"
+    "slotKey": "2026-12-29:morning",
+    "messageId": 156953,
+    "sentAt": "2026-12-29T04:30:42.381Z"
   }
 }
