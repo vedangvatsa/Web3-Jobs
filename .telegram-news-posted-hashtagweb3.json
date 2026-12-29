@@ -369,6 +369,9 @@
   "https://hashtagweb3.com/claudescan?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bitgetskill?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/tokenfund?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/hppbase?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/scex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/polymarketindict?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1106,6 +1109,12 @@
   "Bitget Wallet denies breach after four fake AI tool packages found on PyPI",
   "HMRC Updates Guidance on Tokenized Fund Transfer Taxes",
   "HMRC clarifies 0.5% transfer tax relief for tokenized UK funds",
+  "House Party Protocol Retires Mainnet to Join Base",
+  "HPP to Shut Down Ethereum L2 Mainnet and Move Stack to Base",
+  "Vietnam approves SCEX as first pilot crypto trading platform",
+  "Vietnam licenses SCEX as its first crypto exchange under pilot program",
+  "Israeli major indicted for betting on Iran strikes via Polymarket",
+  "Israeli Air Force major indicted over Polymarket bets on Iran strikes",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1475,5 +1484,8 @@
   "fp:80m|875m|between|bug|cash|christma|coinbas|corporat|day|december25",
   "fp:anthropic|backlash|check|deactivat|desktop|devic|disabl|discovery|finch|found",
   "fp:bitget|breach|deny|discover|fak|found|four|fraudulent|impersonat|index",
-  "fp:are|clarifies05|duty|exempt|guidanc|hmrc|relief|rul|specify|stamp"
+  "fp:are|clarifies05|duty|exempt|guidanc|hmrc|relief|rul|specify|stamp",
+  "fp:2027|ahead|bas|bridg|complet|deposit|down|february1|february28|hous",
+  "fp:approv|approval|asset|country|exchang|financ|framework|licens|ministry|organiz",
+  "fp:000|against|air|allegedly|bet|bett|classifi|forc|futur|indict"
 ]

@@ -4085,7 +4085,7 @@
     "sentAt": "2026-12-29T04:31:59.833Z"
   },
   "08ae4ff3-c38d-4de5-8171-380e3a834e25": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-29T11:36:14.442Z",
     "stories": [
       {
@@ -4113,6 +4113,8 @@
         "originalTitle": "Israeli Air Force major indicted over Polymarket bets on Iran strikes"
       }
     ],
-    "slotKey": "2026-12-29:afternoon"
+    "slotKey": "2026-12-29:afternoon",
+    "messageId": 156960,
+    "sentAt": "2026-12-29T11:36:17.354Z"
   }
 }
