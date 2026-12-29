@@ -330334,11 +330334,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "f1180b3bd85c3033732e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-29T00:26:33.148Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2026-12-31T14:40:10.000Z",
-      "lastSeenAt": "2026-12-29T00:26:33.148Z"
+      "lastSeenAt": "2026-12-29T00:26:33.148Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the CryptoSlate article. It is a hypothetical tax explainer about how automatic BITO dividend reinvestment could trigger a wash sale on a ,000 loss; the underlying Dec. 30 dividend schedule is a routine fund calendar item, not a new event or development.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/how-a-bitcoin-etf-dividend-could-delay-part-of-your-tax-deduction-without-you-placing-an-order/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-29T01:06:05.483Z",
+      "lastReviewedDay": "2026-12-29"
     },
     "df53cbbbf0181e723c22": {
       "source": "Unchained",
@@ -650875,6 +650885,18 @@
           ],
           "reviewedAt": "2026-12-29T01:05:51.263Z",
           "articleSlug": "aavekelp"
+        },
+        "f1180b3bd85c3033732e": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the CryptoSlate article. It is a hypothetical tax explainer about how automatic BITO dividend reinvestment could trigger a wash sale on a ,000 loss; the underlying Dec. 30 dividend schedule is a routine fund calendar item, not a new event or development.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/how-a-bitcoin-etf-dividend-could-delay-part-of-your-tax-deduction-without-you-placing-an-order/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-29T01:06:05.483Z"
         }
       },
       "baselineSlugs": [
