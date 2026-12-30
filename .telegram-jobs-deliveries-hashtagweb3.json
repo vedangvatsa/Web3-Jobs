@@ -14702,7 +14702,7 @@
     "sentAt": "2026-12-30T11:11:40.004Z"
   },
   "e9343c5c-4460-4594-bff0-ed0326e8b48c": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-30T14:57:50.930Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -14815,6 +14815,8 @@
       }
     ],
     "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/int120?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Finance &amp; Strategy Intern</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/infra135?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Cloud Infrastructure</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/eng1243?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">DevSecOps Engineer</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/eng999?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Intrusion Detection Engineer</a>\n- Chainalysis is hiring <a href=\"https://hashtagweb3.com/eng713?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer</a>",
-    "slotKey": "2026-12-30:afternoon"
+    "slotKey": "2026-12-30:afternoon",
+    "messageId": 156978,
+    "sentAt": "2026-12-30T14:57:54.436Z"
   }
 }
