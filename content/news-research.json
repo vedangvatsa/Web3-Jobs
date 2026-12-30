@@ -333344,7 +333344,7 @@
         "Unchained"
       ],
       "id": "6c65c738aa1333bf3f28",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
       "attempts": 1,
       "expiresAt": "2027-01-01T12:58:52.000Z",
@@ -333394,7 +333394,8 @@
         }
       ],
       "reviewedAt": "2026-12-30T03:28:49.582Z",
-      "lastReviewedDay": "2026-12-30"
+      "lastReviewedDay": "2026-12-30",
+      "publishedAt": "2026-12-30T03:43:47.079Z"
     },
     "302de55cf3d5db872558": {
       "source": "Cointelegraph",
@@ -333418,7 +333419,7 @@
         "The Defiant"
       ],
       "id": "302de55cf3d5db872558",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
       "attempts": 1,
       "expiresAt": "2027-01-01T21:59:45.000Z",
@@ -333456,7 +333457,8 @@
         }
       ],
       "reviewedAt": "2026-12-30T03:37:42.934Z",
-      "lastReviewedDay": "2026-12-30"
+      "lastReviewedDay": "2026-12-30",
+      "publishedAt": "2026-12-30T03:43:47.079Z"
     },
     "66c4ebfddcdea5da21e1": {
       "source": "CryptoSlate",
@@ -333681,7 +333683,7 @@
         "The Defiant"
       ],
       "id": "328819a19c6a27ae7d86",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
       "attempts": 1,
       "expiresAt": "2027-01-01T17:41:49.000Z",
@@ -333715,7 +333717,8 @@
         }
       ],
       "reviewedAt": "2026-12-30T03:39:46.793Z",
-      "lastReviewedDay": "2026-12-30"
+      "lastReviewedDay": "2026-12-30",
+      "publishedAt": "2026-12-30T03:43:47.079Z"
     },
     "4f097a7b464f9388fcd5": {
       "source": "BeInCrypto",
@@ -333859,7 +333862,7 @@
         "Unchained"
       ],
       "id": "3192622c52f37dd3c727",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
       "attempts": 1,
       "expiresAt": "2027-01-01T13:46:45.000Z",
@@ -333893,7 +333896,8 @@
         }
       ],
       "reviewedAt": "2026-12-30T03:40:35.758Z",
-      "lastReviewedDay": "2026-12-30"
+      "lastReviewedDay": "2026-12-30",
+      "publishedAt": "2026-12-30T03:43:47.079Z"
     },
     "462a1f3b38f299fc405e": {
       "source": "Decrypt",
@@ -334691,7 +334695,7 @@
         "Bitcoin Magazine"
       ],
       "id": "d48a3591f67e46008aa3",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
       "attempts": 1,
       "expiresAt": "2027-01-01T19:11:41.000Z",
@@ -334714,7 +334718,8 @@
       ],
       "reviewedAt": "2026-12-30T03:29:59.740Z",
       "articleSlug": "perphalt",
-      "lastReviewedDay": "2026-12-30"
+      "lastReviewedDay": "2026-12-30",
+      "publishedAt": "2026-12-30T03:43:47.079Z"
     },
     "767697ded8f4974d54e9": {
       "source": "The Defiant",
@@ -656473,7 +656478,7 @@
     "2026-12-30": {
       "day": "2026-12-30",
       "startedAt": "2026-12-30T01:06:45.024Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "d7ab2a7cabe6180143ad",
         "38496d28f7e309beb117",
@@ -657745,7 +657750,7 @@
           ]
         },
         "6c65c738aa1333bf3f28": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Madiyev's Dec 29 government-meeting remarks via Qazinform, plus details on mining rules, reserve allocations, and the unresolved transfer amount across Unchained, Bitcoin Magazine, Cointelegraph and Decrypt.",
           "sourceChecks": [
@@ -657771,10 +657776,11 @@
             }
           ],
           "reviewedAt": "2026-12-30T03:28:49.582Z",
-          "articleSlug": "kazminereserve"
+          "articleSlug": "kazminereserve",
+          "publishedAt": "2026-12-30T03:43:47.079Z"
         },
         "d48a3591f67e46008aa3": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read the Dec. 29 SDNY opinion and order plus Decrypt and Bitcoin Magazine; draft covers the stay, seven-day compliance deadline, contract launch dates and trading figures.",
           "sourceChecks": [
@@ -657792,7 +657798,8 @@
             }
           ],
           "reviewedAt": "2026-12-30T03:29:59.740Z",
-          "articleSlug": "perphalt"
+          "articleSlug": "perphalt",
+          "publishedAt": "2026-12-30T03:43:47.079Z"
         },
         "4f8e5770d2de7b8bcdb1": {
           "status": "rejected",
@@ -657827,7 +657834,7 @@
           "reviewedAt": "2026-12-30T03:30:26.127Z"
         },
         "302de55cf3d5db872558": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph, crypto.news and Solana Compass reports; confirmed shutdown deadlines, exploit details and 0k loss across all three. Draft 652 words with local Wikimedia image.",
           "sourceChecks": [
@@ -657845,7 +657852,8 @@
             }
           ],
           "reviewedAt": "2026-12-30T03:37:42.934Z",
-          "articleSlug": "savewinddown"
+          "articleSlug": "savewinddown",
+          "publishedAt": "2026-12-30T03:43:47.079Z"
         },
         "5ac073ceb6a1610133d5": {
           "status": "rejected",
@@ -657866,7 +657874,7 @@
           "mergedInto": "d48a3591f67e46008aa3"
         },
         "328819a19c6a27ae7d86": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph and crypto.news reports; verified platform suspension, Scam Sniffer and GoPlus estimates, Bitquery flow findings and Dec. 10 reserve figures. 629 words, local Wikimedia Sao Paulo image.",
           "sourceChecks": [
@@ -657880,10 +657888,11 @@
             }
           ],
           "reviewedAt": "2026-12-30T03:39:46.793Z",
-          "articleSlug": "brasilbreach"
+          "articleSlug": "brasilbreach",
+          "publishedAt": "2026-12-30T03:43:47.079Z"
         },
         "3192622c52f37dd3c727": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph and Unchained reports; verified Nudge stake, Visa card MOU, pre-registration, reward mechanics and March 1.6% promise. 605 words, local Wikimedia Minato City image.",
           "sourceChecks": [
@@ -657897,7 +657906,8 @@
             }
           ],
           "reviewedAt": "2026-12-30T03:40:35.758Z",
-          "articleSlug": "metaplanetnudge"
+          "articleSlug": "metaplanetnudge",
+          "publishedAt": "2026-12-30T03:43:47.079Z"
         }
       },
       "baselineSlugs": [
@@ -658619,7 +658629,234 @@
         "total": 157,
         "checkedAt": "2026-12-30T01:06:45.024Z"
       },
-      "validationErrors": []
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-30T03:43:47.079Z",
+        "publishedIds": [
+          "6c65c738aa1333bf3f28",
+          "302de55cf3d5db872558",
+          "328819a19c6a27ae7d86",
+          "3192622c52f37dd3c727",
+          "d48a3591f67e46008aa3"
+        ],
+        "articleSlugs": [
+          "kazminereserve",
+          "savewinddown",
+          "brasilbreach",
+          "metaplanetnudge",
+          "perphalt"
+        ],
+        "pendingIds": [
+          "d7ab2a7cabe6180143ad",
+          "38496d28f7e309beb117",
+          "64cbbd62f6043e2b65fa",
+          "2f800a869ede0dbf6886",
+          "9594fa65e6fdd90a8dcd",
+          "5cccb78aba61a034ee39",
+          "93530dfa506b37726244",
+          "66c4ebfddcdea5da21e1",
+          "4bb6b453184c5d89743e",
+          "3ec27d09125741061ea8",
+          "25f98a082f64190357d8",
+          "4f097a7b464f9388fcd5",
+          "a3f043c6d22979fb6bf8",
+          "fd8161b8b0b42526642f",
+          "462a1f3b38f299fc405e",
+          "f79088dd936ec9f6d51f",
+          "80785fdfea488b1abe31",
+          "b7bffc265fba549d72a1",
+          "ad6af24f1d5b655e37e8",
+          "6b9a2bc1071541d9947b",
+          "18ae1f7dfbb1f97b65eb",
+          "b7eca7f18a5186905dfd",
+          "b31222e9bf77d0adab8a",
+          "c11dec72252ae8298c2c",
+          "701d887c708dff46228d",
+          "5166aff33c10aec08392",
+          "30e075842d93e2849eb8",
+          "24748f232ac782be58ef",
+          "f57c6ba779b5906a0060",
+          "ab14a0db5da14bfc86c9",
+          "3079482e463fef9a9a24",
+          "0ed30081a3103ff919b9",
+          "818ec40bbcd2877d9b8a",
+          "35760848bcd6f5c1c5cc",
+          "2c9ee002f5ff9bd34b48",
+          "9848013e44ce27b291e3",
+          "1b359b6998e24694cacd",
+          "a04fa31a57eca1ce1c26",
+          "767697ded8f4974d54e9",
+          "b4bf611e7c868e7bf583",
+          "8e0e5be313cdd76ab796",
+          "626cc9abc7bd92f63a57",
+          "43e7c9a4d863c6573ea1",
+          "a89de3bc7cae983d310c",
+          "de69985d06fde8967224",
+          "3733d523b5fb7c70464d",
+          "80ae28f49abfc0124ef6",
+          "9b6559900570021d9472",
+          "42f7c73fe658f372fc39",
+          "c07b26d9efee12b5a169",
+          "fc8ddb204918b36d1500",
+          "99108d26c3796850398d",
+          "5519f17eca998d972fdd",
+          "df2f528b39683e8d6ecc",
+          "ad8a6b8bbedc3d2ea7e4",
+          "396190781e43bcc2c11c",
+          "d48efa4123bd761cf787",
+          "c4fbfaf0b8bc930e68cf",
+          "3136a0a757b13f0e8f9d",
+          "25610d9e42e393e8625b",
+          "1d5d7fafe9a657e3700d",
+          "10e49a63e484db533f4f",
+          "272e648018a41fa1ee55",
+          "c64857b0625c9e8401d1",
+          "662b7712c8d47c9deaca",
+          "27e15dd75aaba19617d3",
+          "d11c50bea5d714bdd79f",
+          "47301f63d3e1a1e7416a",
+          "ea4aa7a97663b555db30",
+          "cc0aed6837eab6a4dffd",
+          "92d5c3bd27dd51cf83df",
+          "16c3f8f6c9b2339224b1",
+          "2e23b78a91ecdd30e717",
+          "69caaaafeceddaa40cfd",
+          "dddf54c84c6917b65b32",
+          "232003e4b3b3c2a5b310",
+          "c4c2590f7c62682cd7ed",
+          "604d1a38e7cbc9d8a134",
+          "285114fb0a9f7726485e",
+          "694f572e14ee9f448ddb",
+          "963dcac50cbba833ff6b",
+          "fdf17917fadec87ffc92",
+          "43c45e91818a01303424",
+          "5eec09a6ad9879aba975",
+          "cc3e51e27acb046080ed",
+          "3d575fd497468190b38e",
+          "8dc64ceef0f12b95ff49",
+          "1e7aab8aed7375e8f053",
+          "b849a26af9fea0ff6dee",
+          "9407da39918081712cf6",
+          "f2f9488164e1b9ea6f39",
+          "f381692788f6f4292ae8",
+          "b5c0a0f578f0359aa32e",
+          "ba2b0e2616c0e806eacf",
+          "34ba4b11830d8f8e62ae",
+          "ae2e8a70e08b2f30e2c3",
+          "89ed0d2a02ca8db3c00c",
+          "b39aef64583378c07703",
+          "1a2f88cebd821a27ac23",
+          "6604e1b8d0330355f754",
+          "363ca6130e8b482ad784",
+          "9e8c7eab4f29bebe3a5d",
+          "bd28315664513868db41",
+          "fbbeb0838161d54797fa",
+          "19144f360e40a62c6975",
+          "1e6697697fb214ab8cfe",
+          "0d87283a1ace8537cfa9",
+          "409b09b0e237dd3eb499",
+          "f353bebfd81267bf6375",
+          "e1e1b083243bc1fc0411",
+          "80878388b38947b1a542",
+          "6ecead56d52701f165c5",
+          "b935839862338ddd26ee",
+          "59a682f866b9c47b083e",
+          "24aaef3d21f3e4ee1e80",
+          "54259daa831c868e3cd8",
+          "2593ed301ab3dcb5ac33",
+          "0ac7861106f7b1c4ca0c",
+          "3c968127e882b7d1dce7",
+          "4576a3e7dc5ca648d465",
+          "a32ce5514a2f0c768a94",
+          "3cfd73335bf990d8b059",
+          "c6a5463b936c86d014be",
+          "a775029ab31505986010",
+          "c8fd02337999e5f60f31",
+          "1f47db8aa7f797cc19d2",
+          "e6e24380271582a446ce",
+          "b6332e23770069e97da7",
+          "feaf0864b36f6bdfa1f9",
+          "f40f2a825c7d4d30c5ee",
+          "829ef08ebb4333214b41",
+          "945cb971541fd1ae590c",
+          "edc3693f465ac7d7cfc5",
+          "9bf3401ae661a6115116",
+          "e5ed9126a8c51610d845",
+          "a421b58d2b379a31bd50",
+          "232698bac702c0738f46",
+          "0451e68ee0fb97cf38e3",
+          "47a4d53606afece06d9e",
+          "b7e0f778847754986533",
+          "b90abb48a87fa2fb7fce",
+          "624c02349d22cce5c16b",
+          "a936db171c2d5b3790aa",
+          "6103434233723bf83c3c",
+          "34393222f344d1436e88",
+          "9a940ac1e35c63ee78c9",
+          "39f247309f798a260e5b",
+          "0cde6a859d39a14c9a65",
+          "14eee0afb0e809416b1d",
+          "b1ded79db40553283ed4",
+          "01b00ddc9e5f79cae466",
+          "a306da240767a36292e0",
+          "f086f516f41b1e65bec9",
+          "7db652e3e916cebf20a9",
+          "671bc17b3b0afaf1ec94",
+          "ccf8ec9cdf6e18a92ffc",
+          "f8d28022d590673e356b",
+          "11c21d7f85ed96cbc472",
+          "e235708a657a66750675",
+          "b4f333d9dc896df2d7f0",
+          "9bcc33f817adce545bba",
+          "1f89993b8bf822c98b59",
+          "8ef131bd44d6d3297d31",
+          "87685891a84c8aaffad6",
+          "52c3ee78daf09d5d0cf9",
+          "20fb34cb532785346c13",
+          "1be9c5b5f68171fb0021",
+          "1b5c116e20eea2b99ebb",
+          "e445bd80856784dd8260",
+          "8ba30a04d9f4cda32637",
+          "13f128d72e0588251676",
+          "4b3440d8f7197c1bbf41",
+          "d0e412140b2e4155a1e1",
+          "168a0bdaf1922eaf5575",
+          "f919a1f2fd0de6088d4c",
+          "3c7ab8d09497af5fff9c",
+          "4c5bf2d991af18163d95",
+          "fd221a5927af5bc48141",
+          "fa569c1000fb5aa108f7",
+          "db04f90093aa2c60944a",
+          "59e1af647217621f937a",
+          "74eed46f3959be5386c8",
+          "732f633e698bd7364559",
+          "5267dabeaa699f23f951",
+          "ccfe839a8f4b4c8898a5",
+          "2df836cec7a3d984944c",
+          "5a032f95522238ca5121",
+          "dafad71eb83126767a85",
+          "9ed0db8120ebe12fe80a",
+          "54b8525c12befbbad67f",
+          "5a6b8b8c47330a52c8f0",
+          "8ec92babb129442ffef6",
+          "bd770522ff5e556381cf",
+          "710b903840fa7e0cb288",
+          "bfcb5d6ae87e845406fd",
+          "a5edf84968799f549527",
+          "604fbee441f670cc62cd",
+          "ba73e76a32c86f40a787",
+          "66789435f301bf9475a7",
+          "1ae0c7802fc4281ebd3e",
+          "1b52a2642a819a29122f",
+          "a607b06c64178d34e4a3",
+          "56ca16bd35ef6ecf663b",
+          "21f99f1f20106bd2be76",
+          "d29c97e8d2c2697d91f8",
+          "de110b3916219820ac5d",
+          "4de065ea9cacafec6dd5"
+        ]
+      }
     }
   }
 }
