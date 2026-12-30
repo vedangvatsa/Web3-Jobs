@@ -4151,7 +4151,7 @@
     "sentAt": "2026-12-29T21:51:05.604Z"
   },
   "690784c8-c040-451c-998f-bc97932c9bc6": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-30T11:12:23.503Z",
     "stories": [
       {
@@ -4179,6 +4179,8 @@
         "originalTitle": "Metaplanet invests in Nudge and opens waitlist for Bitcoin rewards card"
       }
     ],
-    "slotKey": "2026-12-30:morning"
+    "slotKey": "2026-12-30:morning",
+    "messageId": 156975,
+    "sentAt": "2026-12-30T11:12:29.118Z"
   }
 }

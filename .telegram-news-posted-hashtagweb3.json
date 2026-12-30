@@ -375,6 +375,9 @@
   "https://hashtagweb3.com/lasersale?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/koreapqc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/zcashnu8?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/brasilbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/kazminereserve?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/metaplanetnudge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1123,6 +1126,12 @@
   "South Korea sets Q4 2027 startup date for crypto firms to move to post-quantum cryptography",
   "Zcash completes Network Upgrade 8",
   "Zcash activates Network Upgrade 8 with post-quantum transparent payments",
+  "Brasil Bitcoin halts operations after $6.7M wallet breach",
+  "Brasil Bitcoin halts platform access after suspected $6.7M wallet breach",
+  "Kazakhstan stores government-mined Bitcoin in national crypto reserve",
+  "Kazakhstan adds locally mined Bitcoin to state crypto reserve",
+  "Metaplanet buys Nudge stake and opens bitcoin card waitlist",
+  "Metaplanet invests in Nudge and opens waitlist for Bitcoin rewards card",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1498,5 +1507,8 @@
   "fp:000|against|air|allegedly|bet|bett|classifi|forc|futur|indict",
   "fp:approval|bas|completion|digital|expect|firm|laser|marex|mid2027|nomura",
   "fp:2027|asset|beginn|by2027|cryptography|dat|financial|firm|implement|korea",
-  "fp:000|685|activat|block3|bonsai|complet|introduc|network|payment|post"
+  "fp:000|685|activat|block3|bonsai|complet|introduc|network|payment|post",
+  "fp:67m|access|across15|blockchain|brasil|breach|december29|detect|halt|hot",
+  "fp:add|confirm|cryptocurrency|deputy|directly|government|kazakhstan|locally|madiyev|min",
+  "fp:buy|card|credit|firm|invest|japanes|metaplanet|nudg|offer|open"
 ]
