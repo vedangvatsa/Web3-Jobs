@@ -346277,8 +346277,9 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "081a825c-e5ba-4f5c-a2b0-c409c722a19f",
-      "verification": "pending",
-      "postId": "6b351c2a897ea290668d3b43"
+      "verification": "verified",
+      "postId": "6b351c2a897ea290668d3b43",
+      "permalink": "https://twitter.com/hashtag_web3/status/2138288709136961988"
     }
   ]
 }
