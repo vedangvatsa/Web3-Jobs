@@ -1,57 +1,5 @@
 [
   {
-    "name": "BLOCK MONDAYS - NETWORK EVENT - KICK OFF - BLOCKCHAIN WEEK DUBAI BY ECOX NETWORK",
-    "startDate": "2026-11-30T02:30:00.000Z",
-    "endDate": "2026-11-30T07:00:00.000Z",
-    "timezone": "Asia/Dubai",
-    "registrationUrl": "https://luma.com/ecox-lnpi",
-    "coverImage": "/events/luma-crypto-xawsuccvz2zpu5b-9dd5fc94.webp",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "locationHidden": false,
-    "country": "United Arab Emirates",
-    "location": "Tacenda Lounge, JW Marriott Marquis Dubai - Tower B 68th floor - Business Bay - Dubai - United Arab Emirates",
-    "venueName": "Tacenda Lounge",
-    "streetAddress": "JW Marriott Marquis Dubai, Emirates Park Tower 2 - Tower B 68th floor",
-    "addressRegion": "Dubai",
-    "addressCountry": "AE",
-    "neighborhood": "Business Bay",
-    "coordinates": {
-      "latitude": 25.186229299999997,
-      "longitude": 55.258516699999994
-    },
-    "hosts": [
-      "Franco Fiore"
-    ],
-    "organizer": {
-      "type": "Organization",
-      "name": "EcoX Network Calendar",
-      "url": "https://www.ecox.pro/"
-    },
-    "price": "Free",
-    "approvalRequired": false,
-    "ticketOffers": [
-      {
-        "name": "Standard",
-        "url": "https://luma.com/ecox-lnpi",
-        "price": 0,
-        "availability": "InStock"
-      }
-    ],
-    "registrationAvailability": "open",
-    "sourceVerification": {
-      "url": "https://luma.com/ecox-lnpi",
-      "eventId": "evt-xaWsUCCvz2zpu5B",
-      "fetchedAt": "2026-11-24T20:48:19.304Z",
-      "method": "luma-api"
-    },
-    "id": "luma-crypto-xaWsUCCvz2zpu5B",
-    "slug": "block-mondays-network",
-    "description": "## About the Event\n\nKick off Dubai Blockchain Week with EcoX Network at the high-altitude Tacenda Lounge, located on the 68th floor of the JW Marriott Marquis in Business Bay. Block Mondays serves as the premier community gathering point for international crypto founders, Web3 builders, venture capitalists, and ecosystem leaders arriving in Dubai.\n\nHosted by EcoX founders Franco Fiore and Jorge Sebastiao, this evening mixer combines panoramic skyline views with curated networking, setting the stage for discussions spanning decentralized finance, layer-1 infrastructure, AI onchain agents, and regional digital asset regulations.\n\n## Evening Schedule & Highlights\n\n- 06:00 PM. Doors Open, Registration & Welcome Drinks\n- 07:00 PM. Welcome Address & Blockchain Week Overview by EcoX Network Founders\n- 07:30 PM. Open Networking, Partner Collaborations & Deal Discussions\n- 09:30 PM. Evening Mixer & Skyline Lounge Reception until Late\n\n## Key Event Details\n\n- Venue: Tacenda Lounge, JW Marriott Marquis Dubai (Tower B, 68th Floor), Business Bay, Dubai, UAE\n- Parking: Complimentary valet parking available at the hotel entrance\n- Access: Registration required via Luma. RSVP is required for venue entry; beverage packages are redeemable on-site.",
-    "url": "https://luma.com/ecox-lnpi",
-    "source": "luma-crypto"
-  },
-  {
     "name": "Sky Dive Dubai - BingX Dubai Week 5.0",
     "startDate": "2026-11-30T04:30:00.000Z",
     "endDate": "2026-12-02T09:00:00.000Z",
@@ -154,59 +102,6 @@
     ]
   },
   {
-    "id": "luma-crypto-CutFLJtQgAGhmNJ",
-    "slug": "orbscafe27",
-    "name": "「魔界の税理士 × ★しゅん」 カソツーの税金ぶっちゃけトーク！｜OrbsCafe #27",
-    "description": "## 暗号資産の税金、気になることはありませんか？\n\n11月のOrbsCafeは、暗号資産の税務に詳しい「魔界の税理士」村上ゆういち先生と、大人気Web3 YouTuberしゅんさんをお迎えします！\n\n確定申告やDeFi、ステーキングの税金、ハッキング対策など、暗号資産を取り巻く気になる話題について、ここだけのぶっちゃけトーク！\n\n税金の疑問を解消するヒントを見つけたり、リアルな話を聞いたりできる90分です。\n\n参加無料。税金以外の質問もOK！初参加の方、暗号資産初心者の方も、ぜひご参加ください\n\n## 開催概要\n\n日時： 11月30日（月）18:00〜19:30\n\n会場： GOX Tokyo 東新宿駅より徒歩約5分\n\n参加費： 無料（懇親会は実費）\n\n※必ず連絡のとれるメールアドレスでご予約ください。\n\n## ⏰ タイムテーブル\n\n18:00　受付開始\n\n18:20　オープニング Orbs紹介\n\n18:30　魔界の税理士 × しゅん トークセッション\n\n19:30　クロージング\n\n20:00　別会場で村上先生としゅんさんを囲んで懇親会（会費2500円）\n\n## スピーカー\n\n■ 村上 ゆういち先生｜魔界の税理士\n\n暗号資産・NFT・ブロックチェーンゲームなどの税務・節税に特化した税理士・公認会計士。\n\n自身も暗号資産投資を行い、「魔界の税理士」として活動。フォロワー4万人以上のXや、YouTube「魔界の税理士ちゃんねる」などで発信中。\n\n■ しゅんさん｜YouTuber\n\nチャンネル登録3万人！庶民派目線で「本当に役立つ」WEB3、クリプト情報を多数発信中。自身もSTEPNerであり、GameFiの税金にも注目している。\n\ntwitter.com/StarShunX\n\n会場への入り方、初めての方はチェックしてください\n\n## ご参加にあたって\n\n・ゴミの持ち帰りにご協力をお願いします。\n\n・キャンセルされる場合、ホストへの連絡にご協力ください。\n\n## イベント終了後の懇親会について\n\nイベント終了後、近隣の飲食店にて懇親会を予定しています。\n\n飲食代は各自ご負担となります。懇親会の詳細は参加確定後にお知らせします\n\n■ ホスト：Orbs / OrbsCafe\nOrbsは、高度なオンチェーン取引のために設計された分散型Layer-3ブロックチェーンです。主要DEXに統合され、CeFiに匹敵する効率的でスムーズなトレーディング体験をDeFi上で実現しています。\n\nOrbsCafeは、楽しく学び、仲間とつながるコミュニティです。ぜひXをフォローして、イベントにご参加ください\n\n■定員40名　承認制\n\n༶ ༶ ༶ ༶ ༶ ༶ ༶ ༶ ༶ ༶ ༶ ༶ ༶\n\nご参加前に必ず参加規約をお読みください\n\n## Hosts AinaOrbs — Orbs Japan Community Manager. 楽しいイベント、OrbsCafe 開催してます！\n\nAbout the organiser: ​トークイベント「OrbsCafe」を開催。Web3に興味のある方が気軽に集まり、学び、交流できる場を提供しています。 東京以外の開催はこちらへ➡\n\n## Tickets 受付で身分証を提示😎 立ち見（GOXトークセッション） 20時の懇親会から参加したい🍻",
-    "descriptionSource": {
-      "url": "https://luma.com/qp1s3ixo",
-      "fetchedAt": "2026-11-27T11:37:28.311Z",
-      "method": "official-section",
-      "pageTitle": "「魔界の税理士 × ★しゅん」 カソツーの税金ぶっちゃけトーク！｜OrbsCafe #27 · Luma",
-      "sha256": "9f7ec15103c3d6238b4591a0b1a0969c1792cde122c4acc5af7c89b700b9078a"
-    },
-    "sourceVerification": {
-      "url": "https://luma.com/qp1s3ixo",
-      "eventId": "evt-CutFLJtQgAGhmNJ",
-      "fetchedAt": "2026-11-10T22:14:26.058Z",
-      "method": "luma-page"
-    },
-    "startDate": "2026-11-30T09:00:00.000Z",
-    "endDate": "2026-11-30T10:30:00.000Z",
-    "city": "Shinjuku City",
-    "country": "Japan",
-    "location": "GOX TOKYO, Japan, 〒160-0021 Tokyo, Shinjuku City, Kabukichō, 2-chōme−19−１５ 6階",
-    "timezone": "Asia/Tokyo",
-    "url": "https://luma.com/qp1s3ixo",
-    "registrationUrl": "https://luma.com/qp1s3ixo",
-    "coverImage": "/events/luma-crypto-cutfljtqgaghmnj-1444ec9c.webp",
-    "source": "luma-crypto",
-    "hosts": [
-      "Yuichi Murakami",
-      "しゅん★",
-      "AinaOrbs",
-      "Orbs Japan"
-    ],
-    "organizer": {
-      "type": "Organization",
-      "name": "Orbs Japan",
-      "url": "https://coinpost.jp/?cat=1773"
-    },
-    "price": "Free",
-    "approvalRequired": true,
-    "registrationAvailability": "open",
-    "attendanceMode": "offline",
-    "visibility": "public",
-    "addressLocality": "Shinjuku City",
-    "addressRegion": "Tokyo",
-    "addressCountry": "JP",
-    "neighborhood": "19",
-    "coordinates": {
-      "latitude": 35.6980384,
-      "longitude": 139.7049065
-    }
-  },
-  {
     "id": "luma-crypto-gN8DMyMWBNlfeQi",
     "slug": "daosweek",
     "name": "Daos Week - Institutional & Stablecoins Summit",
@@ -248,24 +143,6 @@
     "attendanceMode": "offline",
     "visibility": "public",
     "locationHidden": true
-  },
-  {
-    "id": "luma-crypto-XSVqxBsfkUopBPq",
-    "slug": "pakistan-b",
-    "name": "Pakistan Blockchain Consortium X Binance blockchain Week Thailand- 2026",
-    "description": "Pakistan Blockchain Consortium X Binance blockchain Week Thailand- 2026. Web3 community event in Bangkok, Thailand.",
-    "startDate": "2026-11-30T09:00:00.000Z",
-    "endDate": "2026-11-30T11:00:00.000Z",
-    "city": "Bangkok",
-    "country": "Thailand",
-    "location": "Starbucks @ Asiatique The Riverfront, 2194 ถ. เจริญกรุง Khwaeng Wat Phraya Krai, Khet Bang Kho Laem, Krung Thep Maha Nakhon 10120, Thailand",
-    "url": "https://luma.com/8xyprbq1",
-    "registrationUrl": "https://luma.com/8xyprbq1",
-    "coverImage": "/events/luma-crypto-xsvqxbsfkuopbpq-576ae447.webp",
-    "source": "luma-crypto",
-    "sideEventFor": [
-      "bbw"
-    ]
   },
   {
     "id": "luma-crypto-VSYTGPFFtTimdQC",

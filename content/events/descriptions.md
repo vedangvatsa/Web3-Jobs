@@ -34,100 +34,6 @@ Find new opportunities in analytics, compliance, fraud protection, and AI automa
 - 10:30-17:00 - Conference & Expo
 - 16:30-18:00 - Farewell Drinks Don't miss the AI in iGaming Summit 2026 offers an exciting opportunity to interact, learn, and shape the future of AI-powered iGaming, from responsible innovation to intelligent automation.
 
-<a id="event-53168b6537c6e394"></a>
-
-## Web3India Coffee Meetup @ Binance Blockchain Week Bangkok 2026
-
-- Record: `luma-zuy62cty`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-30T02:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/zuy62cty>
-
-### About the event
-
-Web3India Coffee & Pastry Meetup | Bangkok 🇹🇭
-
-Join Web3India for a casual Coffee & Pastry Meetup during Binance Blockchain Week Bangkok 2026!
-
-We're bringing together people from across the global Web3 ecosystem - founders, KOLs, influencers, traders, developers, builders, investors, marketers, and community leaders.
-
-Whether you're building something exciting, trading markets, growing a community, or exploring the Web3 space, come connect with like-minded people.
-
-Coffee, pastries & good conversations Meet founders, KOLs, traders & ecosystem leaders Network with the global Web3 community Explore collaborations, partnerships & opportunities Exchange ideas around Web3, Blockchain, AI & DeFi
-
-Date: 30 November 2026 Location: Bangkok, Thailand Hosted by: Web3India
-
-Good Coffee. Great People. Meaningful Connections.
-
-Come say hello, make new friends, and be part of the Web3 community!
-
-Hosts Harsh Gupta. - Founder - Web3India - 163+ Sessions | 80+ Workshops - 300+ Meetups Across India - Web3 projects in APAC | MENA | LATIN
-
-<a id="event-c8f799877b38defd"></a>
-
-## Bangkok Convergence — Private Thai Fine-Dining Brunch
-
-- Record: `curated-bangkok-convergence-fine-dining-brunch`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-30T05:00:00.000Z
-- Description: Source-backed
-- Original page: <https://docsend.com/view/qvk97ef8pcmk8esc>
-
-### About the event
-
-Bangkok Convergence is a premier invitation-only Thai fine-dining brunch connecting institutional capital, traditional financial institutions, digital asset executives, and regulatory policy experts. Co-hosted by Phill Club Collective and DTC Group, the gathering provides a high-caliber setting for 50 select senior decision-makers to explore institutional crypto adoption, cross-border liquidity, and regional market expansion.
-
-### Schedule & Program
-
-- 12:00 - 12:30: Registration and welcome reception
-- 12:30 - 14:30: Multi-course contemporary Thai gastronomic brunch and keynote insights
-- 14:30 - 17:00: Extended salon for coffee, refreshments, and bilateral partner meetings
-
-### Venue
-
-Hosted at the Four Seasons Hotel Bangkok at Chao Phraya River, 300/1 Charoen Krung Road, Yannawa, Sathon, Bangkok 10120. Attendance is strictly reserved for pre-registered corporate partners, allocators, and invited leadership.
-
-<a id="event-1ef9074153706f2d"></a>
-
-## Investor Innovator Networking
-
-- Record: `luma-4c0cgfep`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-30T06:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/4c0cgfep>
-
-### About the event
-
-Dear crypto investors, traders, and innovators!
-
-Come join us for thoughtful discussion, meaningful connections, and new opportunities for collaboration during Binance Blockchain Week 2026
-
-(The venue will be near Binance Blockchain Week main conference hall QUEEN SIRIKIT NATIONAL CONVENTION CENTER)
-
-### Event Host
-
-FWL (Frens Wif Liquidity): is building a community of traders, founders, liquidity providers
-
-Kaia Investment Partners: Kaia Investment Partners (KIP) is the Singapore-based, Foundation-owned investment and incubation arm of the Kaia ecosystem that bridges traditional finance with onchain RWAs and stablecoin infrastructure using external LP capital.
-
-KTX Lounge: The research and incubation arm of KTX
-
-Injective: Injective is a Layer-1 blockchain purpose-built for finance, enabling users, institutions, and AI agents to trade, tokenize, and transact at scale.
-
-### Agenda
-
-1. Opening speech from hosts (self intro & company intro) 2. Networking
-
-### Event Disclaimer
-
-This event is intended to facilitate networking and collaboration between investors and builders in the AI and Web3 ecosystems. It is not directed at or intended to solicit Thai residents, local users, or traders.
-
-### Venue Instruction
-
-The venue is located inside the mall. Take the escalator to the 3rd floor.
-
 <a id="event-b3f42b7f040846fb"></a>
 
 ## RFC Official Launch 2026
@@ -155,31 +61,6 @@ The Livehouse by ATLAS, Ratchadaphisek Soi 4, Huai Khwang, Bangkok 10310, Thaila
 ### Registration
 
 Free admission open to community members, builders, and media partners. Prior registration is recommended to guarantee badge collection.
-
-<a id="event-04074aeb89770a76"></a>
-
-## The Institutional House: Where RWAs, Stablecoins & AI Meet Onchain Liquidity
-
-- Record: `luma-10wk87r5`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-30T09:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/10wk87r5>
-
-### About the event
-
-The Institutional House is a private executive salon hosted by lil room on Monday, November 30, 2026, during Binance Blockchain Week in Bangkok. The gathering brings together institutional asset allocators, banking partners, fintech infrastructure builders, and AI-crypto researchers to examine how real-world assets, fiat-backed stablecoins, and autonomous AI agents converge to power on-chain liquidity.
-
-### Session Topics & Agenda
-
-- Institutional Tokenization: Navigating legal frameworks, debt instruments, and real-world yield on-chain
-- Stablecoins & Global Settlement: Next-generation payment rails and merchant liquidity solutions
-- AI Meets Liquidity: How autonomous agent frameworks and predictive models are transforming on-chain capital allocation
-- Private Roundtable & Executive Networking Reception
-
-### Venue
-
-Hosted at a private executive venue in Bangkok, Thailand. Attendance is strictly limited to accredited institutional participants, fund partners, and invited protocol architects.
 
 <a id="event-010b6dd7fa3e2aec"></a>
 
@@ -3545,35 +3426,6 @@ The summit brings together industry leaders to explore how blockchain networks, 
 - **Location:** New York City (Venue details provided to registered attendees)
 - **Host:** Global Startup Ecosystem
 
-<a id="event-bdc0ee117de627c0"></a>
-
-## BLOCK MONDAYS - NETWORK EVENT - KICK OFF - BLOCKCHAIN WEEK DUBAI BY ECOX NETWORK
-
-- Record: `luma-crypto-xaWsUCCvz2zpu5B`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T02:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ecox-lnpi>
-
-### About the Event
-
-Kick off Dubai Blockchain Week with EcoX Network at the high-altitude Tacenda Lounge, located on the 68th floor of the JW Marriott Marquis in Business Bay. Block Mondays serves as the premier community gathering point for international crypto founders, Web3 builders, venture capitalists, and ecosystem leaders arriving in Dubai.
-
-Hosted by EcoX founders Franco Fiore and Jorge Sebastiao, this evening mixer combines panoramic skyline views with curated networking, setting the stage for discussions spanning decentralized finance, layer-1 infrastructure, AI onchain agents, and regional digital asset regulations.
-
-### Evening Schedule & Highlights
-
-- 06:00 PM. Doors Open, Registration & Welcome Drinks
-- 07:00 PM. Welcome Address & Blockchain Week Overview by EcoX Network Founders
-- 07:30 PM. Open Networking, Partner Collaborations & Deal Discussions
-- 09:30 PM. Evening Mixer & Skyline Lounge Reception until Late
-
-### Key Event Details
-
-- Venue: Tacenda Lounge, JW Marriott Marquis Dubai (Tower B, 68th Floor), Business Bay, Dubai, UAE
-- Parking: Complimentary valet parking available at the hotel entrance
-- Access: Registration required via Luma. RSVP is required for venue entry; beverage packages are redeemable on-site.
-
 <a id="event-96db4683316c61bc"></a>
 
 ## Sky Dive Dubai - BingX Dubai Week 5.0
@@ -3743,98 +3595,6 @@ It pioneers the frontier of on-chain trading through perpetual futures, spots, a
 
 中文：
 
-<a id="event-9fc5438092fc64f2"></a>
-
-## 「魔界の税理士 × ★しゅん」 カソツーの税金ぶっちゃけトーク！｜OrbsCafe #27
-
-- Record: `luma-crypto-CutFLJtQgAGhmNJ`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T09:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/qp1s3ixo>
-
-### About the event
-
-暗号資産の税金、気になることはありませんか？
-
-11月のOrbsCafeは、暗号資産の税務に詳しい「魔界の税理士」村上ゆういち先生と、大人気Web3 YouTuberしゅんさんをお迎えします！
-
-確定申告やDeFi、ステーキングの税金、ハッキング対策など、暗号資産を取り巻く気になる話題について、ここだけのぶっちゃけトーク！
-
-税金の疑問を解消するヒントを見つけたり、リアルな話を聞いたりできる90分です。
-
-参加無料。税金以外の質問もOK！初参加の方、暗号資産初心者の方も、ぜひご参加ください
-
-開催概要
-
-日時： 11月30日（月）18:00〜19:30
-
-会場： GOX Tokyo 東新宿駅より徒歩約5分
-
-参加費： 無料（懇親会は実費）
-
-※必ず連絡のとれるメールアドレスでご予約ください。
-
-タイムテーブル
-
-18:00　受付開始
-
-18:20　オープニング Orbs紹介
-
-18:30　魔界の税理士 × しゅん トークセッション
-
-19:30　クロージング
-
-20:00　別会場で村上先生としゅんさんを囲んで懇親会（会費2500円）
-
-スピーカー
-
-■ 村上 ゆういち先生｜魔界の税理士
-
-暗号資産・NFT・ブロックチェーンゲームなどの税務・節税に特化した税理士・公認会計士。
-
-自身も暗号資産投資を行い、「魔界の税理士」として活動。フォロワー4万人以上のXや、YouTube「魔界の税理士ちゃんねる」などで発信中。
-
-Jeanscpa
-
-makai-tax
-
-■ しゅんさん｜YouTuber
-
-チャンネル登録3万人！庶民派目線で「本当に役立つ」WEB3、クリプト情報を多数発信中。自身もSTEPNerであり、GameFiの税金にも注目している。
-
-StarShunX
-
-StarShunX
-
-会場への入り方、初めての方はチェックしてください
-
-ご参加にあたって
-
-・ゴミの持ち帰りにご協力をお願いします。
-
-・キャンセルされる場合、ホストへの連絡にご協力ください。
-
-イベント終了後の懇親会について
-
-イベント終了後、近隣の飲食店にて懇親会を予定しています。
-
-飲食代は各自ご負担となります。懇親会の詳細は参加確定後にお知らせします
-
-■ ホスト：Orbs / OrbsCafe
-
-Orbsは、高度なオンチェーン取引のために設計された分散型Layer-3ブロックチェーンです。主要DEXに統合され、CeFiに匹敵する効率的でスムーズなトレーディング体験をDeFi上で実現しています。
-
-OrbsCafeは、楽しく学び、仲間とつながるコミュニティです。ぜひXをフォローして、イベントにご参加ください
-
-JapanOrbs
-
-■定員40名　承認制
-
-༶ ༶ ༶ ༶ ༶ ༶ ༶ ༶ ༶ ༶ ༶ ༶ ༶
-
-ご参加前に必ず参加規約をお読みください
-
 <a id="event-3493a8554fda3c68"></a>
 
 ## Daos Week - Institutional & Stablecoins Summit
@@ -3864,18 +3624,6 @@ Every request is reviewed by the Daos team, so everyone around you is worth meet
 Request your place to hear first
 
 Daos Hub, Dubai Become a Partner - daos.co
-
-<a id="event-e9b01c2de9224ec1"></a>
-
-## Pakistan Blockchain Consortium X Binance blockchain Week Thailand- 2026
-
-- Record: `luma-crypto-XSVqxBsfkUopBPq`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T09:00:00.000Z
-- Description: Listing stub
-- Original page: <https://luma.com/8xyprbq1>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
 <a id="event-e331772156d76464"></a>
 
@@ -18403,18 +18151,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 Join the Global Blockchain Show Abu Dhabi 2026 - the premier crypto event uniting top Web3 leaders, innovators & investors across the UAE.
 
-<a id="event-01dcc3fbe7350d58"></a>
-
-## AURA: An Immersive Odyssey of Breathtaking Proportions
-
-- Record: `mu-317016304`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-29T20:00:00-08:00
-- Description: Unverified stored copy
-- Original page: <https://www.meetup.com/bay-area-millennials-and-gen-z-meetup-group/events/317016304/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-ec468f9f3f7c6a75"></a>
 
 ## The Future of Real Estate Is Here: Discover E-Estate & Tokenized Investing
@@ -18511,18 +18247,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-e3550d9cfaab0159"></a>
-
-## Web3India Coffee Meetup
-
-- Record: `w3v-web3india-coffee-meetup-binance-blockchain-week-26-11-30`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30T02:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/zuy62cty>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-b233634f4dcd707c"></a>
 
 ## Sky Dive Dubai - BingX Dubai Week 5.0
@@ -18547,18 +18271,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-f57527028815cffe"></a>
-
-## Investor Innovator Networking
-
-- Record: `w3v-investor-innovator-networking-26-11-30`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30T06:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/4c0cgfep>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-28f426f0ac116d6d"></a>
 
 ## Founders Fight Club Berlin by Unicorn Bakery x fertig.ai x SDRs of Germany
@@ -18580,18 +18292,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-30T09:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/daosweek-day1>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-e74e50c8e0955b29"></a>
-
-## THE INSTITUTIONAL HOUSE: Where RWAs, Stablecoins & AI Meet Onchain Liquidity
-
-- Record: `w3v-institutional-house-where-rwas-stablecoins-ai-26-11-30`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30T09:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/10wk87r5>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -25299,18 +24999,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-3fd257b19130133a"></a>
-
-## Blockchain and Business Networking \| Elevating Your Potential - Sevilla
-
-- Record: `eb-1986466067482`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-12-23
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-sevilla-tickets-1986466067482>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-feea444078ca4862"></a>
 
 ## Blockchain and Business Networking \| Multi-Industry Event - Denver
@@ -26223,18 +25911,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
-<a id="event-e52d9cea19bce9ba"></a>
-
-## Blockchain and Business Networking \| Elevating Your Potential - Valencia
-
-- Record: `eb-1986084296595`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-12-30
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-valencia-tickets-1986084296595>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-b4834aeb01a3b3b0"></a>
 
 ## Blockchain and Business Networking \| Elevating Your Potential - Louisville
@@ -26271,6 +25947,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-dabc2d3282d2f55a"></a>
+
+## Discover Amsterdam’s secrets with a scavenger hunt by World City Trail!
+
+- Record: `eb-2001193466529`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.sg/e/discover-amsterdams-secrets-with-a-scavenger-hunt-by-world-city-trail-tickets-2001193466529>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-6c56277b2dad16ec"></a>
 
 ## 友邦嘉年華 (普通時段) \| AIA Carnival (Standard)
@@ -26295,6 +25983,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-b67b48d21c7fe7cc"></a>
+
+## Familiefilm FROZEN de hartverwarmende  klassieker. Ned. gesproken.
+
+- Record: `eb-2005005939739`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.nl/e/tickets-familiefilm-frozen-de-hartverwarmende-klassieker-ned-gesproken-2005005939739>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-4402843afb31eec5"></a>
+
+## CINE CLUB \| UNA NAVIDAD DE PELÍCULA
+
+- Record: `eb-2005048401744`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.es/e/cine-club-una-navidad-de-pelicula-tickets-2005048401744>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-38fd607c7378da87"></a>
 
 ## Navidad con los coros juveniles del Orfeón Donostiarra y la Fundación GBC
@@ -26304,6 +26016,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-30
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.es/e/entradas-navidad-con-los-coros-juveniles-del-orfeon-donostiarra-y-la-fundacion-gbc-2007058536110>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-030da07ac34a98c5"></a>
+
+## XRP & AI: Understanding the XAB Club Opportunity \| Live Q&A with La Donna B
+
+- Record: `eb-2007974539902`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/xrp-ai-understanding-the-xab-club-opportunity-live-qa-with-la-donna-b-tickets-2007974539902>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -26487,6 +26211,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-4b16b71bc87656dc"></a>
+
+## Learn How to Trade & Invest in the Stock, Forex, Crypto Market for income
+
+- Record: `eb-1996342943484`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-31
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.co.uk/e/learn-how-to-trade-invest-in-the-stock-forex-crypto-market-for-income-tickets-1996342943484>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-f317b77bf016f901"></a>
 
 ## New Year’s Eve Hotel Georgia Gala 2027
@@ -26559,6 +26295,30 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-134f6e41468b96e2"></a>
+
+## New Years Eve in Williamsburg: NYE Party NYC at Polygon Brooklyn
+
+- Record: `eb-2005050828001`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-31
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/new-years-eve-in-williamsburg-nye-party-nyc-at-polygon-brooklyn-tickets-2005050828001>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-14aadf438162a3cb"></a>
+
+## Knights of Neldor x DEFIED // NYE: GLITTER & GOLD
+
+- Record: `eb-2005211841597`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-31
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.ca/e/knights-of-neldor-x-defied-nye-glitter-gold-tickets-2005211841597>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-31c14ef66ba721af"></a>
 
 ## New Years Eve 2027: Live Music at Heliopolis with Sonido Libre
@@ -26609,13 +26369,37 @@ An organizer description has not been verified for this record. Any previous cop
 
 <a id="event-51a683eb0e6597b2"></a>
 
-## New Year’s Eve 2026 at Time Out Market: 3 Levels 3 Experiences
+## New Year’s Eve 2026 at Time Out Market: 3 Parties, 3 Experiences
 
 - Record: `eb-2006086865818`
 - Source: [events-cache.json](sources/events-cache.json)
 - Starts: 2026-12-31
 - Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/new-years-eve-2026-at-time-out-market-3-levels-3-experiences-tickets-2006086865818>
+- Original page: <https://www.eventbrite.com/e/new-years-eve-2026-at-time-out-market-3-parties-3-experiences-tickets-2006086865818>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-690ca65f772adca7"></a>
+
+## DESI EUPHORIA 2027
+
+- Record: `eb-2006107775359`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-31
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.ca/e/desi-euphoria-2027-tickets-2006107775359>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-3747aee4a734b10f"></a>
+
+## Brinde em alto mar
+
+- Record: `eb-2006930470061`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-31
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.pt/e/brinde-em-alto-mar-tickets-2006930470061>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -26664,6 +26448,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-01
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.hk/e/aia-carnival-peak-tickets-2004273744724>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-b8c861a792040d8e"></a>
+
+## NEW YEAR ON THE PIER. Rise and Thrive 108 Challenge.
+
+- Record: `eb-2005728748680`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-01
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com.au/e/new-year-on-the-pier-rise-and-thrive-108-challenge-tickets-2005728748680>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -27039,6 +26835,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-4969050b62dad53a"></a>
+
+## Taco Tuesday \| AI, Tech & Crypto Meetup
+
+- Record: `eb-2006622105735`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com.ar/e/taco-tuesday-ai-tech-crypto-meetup-tickets-2006622105735>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-f3313ae205cdf92a"></a>
 
 ## 【Central Free Trial】 Kumon Mathematics Programme (K3-F3 (5-15 yrs)
@@ -27084,6 +26892,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-05T09:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://dorahacks.io/hackathon/solieum-testnet-bounty/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-30981af07c5e9c16"></a>
+
+## Portland Underwater Hockey
+
+- Record: `mu-317857110`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-05T19:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/portland-underwater-hockey/events/317857110/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -27459,6 +27279,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-feae5f7062eacd5d"></a>
+
+## Self Custody Workshop
+
+- Record: `eb-2008187638285`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-08
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/self-custody-workshop-tickets-2008187638285>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-68a54a5f25f9d626"></a>
 
 ## Cryptographic Agility, Preparing for Post-Quantum and Post-AI Era
@@ -27567,6 +27399,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-24db8c007a73a062"></a>
+
+## Founders & Investors Xplore by CEDAT
+
+- Record: `eb-2005768295967`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-09
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/founders-investors-xplore-by-cedat-tickets-2005768295967>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-6921d2ced35a2757"></a>
 
 ## Bitcoin Under The Hood
@@ -27672,6 +27516,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-09T10:00:00-08:00
 - Description: Unverified stored copy
 - Original page: <https://www.meetup.com/lesgaulois/events/317893711/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-6a6502e9623c3452"></a>
+
+## Saturday Stitching at Simply Coffee
+
+- Record: `mu-317979458`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-09T10:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/loops-stitches-society-of-east-county/events/317979458/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -27996,6 +27852,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-12
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.it/e/3ds-max-v-ray-corso-architettura-design-online-genfeb-2027-tickets-2005625200966>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-02ed79d15e90361f"></a>
+
+## Bitcoin Privacy Track
+
+- Record: `eb-2008188252121`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-12
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/bitcoin-privacy-track-tickets-2008188252121>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -28491,6 +28359,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-efb955fcd0b637c5"></a>
+
+## Concertos e eventos CastleRock - Pub & Hotel, Porto
+
+- Record: `eb-1992116866173`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-15
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.pt/e/bilhetes-concertos-e-eventos-castlerock-pub-hotel-porto-1992116866173>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-f0bfe1fbc252a140"></a>
 
 ## Bitcoin Self Custody Workshop
@@ -28973,13 +28853,13 @@ An organizer description has not been verified for this record. Any previous cop
 
 <a id="event-849b4cd61c25dae4"></a>
 
-## Vibe Coding Workshop
+## Agentic Engineering and Vibe Coding Workshop for Bitcoiners
 
 - Record: `eb-1507840243759`
 - Source: [events-cache.json](sources/events-cache.json)
 - Starts: 2027-01-20
 - Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/vibe-coding-workshop-tickets-1507840243759>
+- Original page: <https://www.eventbrite.com/e/agentic-engineering-and-vibe-coding-workshop-for-bitcoiners-tickets-1507840243759>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -29055,6 +28935,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-8afc4bc8fab5ff28"></a>
+
+## Certified DeFi Associate \| Boston
+
+- Record: `eb-2003383259258`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/certified-defi-associate-boston-tickets-2003383259258>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-12e9a3be135f091c"></a>
 
 ## Blockchain and Business Networking - Trinity-Bellwoods
@@ -29100,6 +28992,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-20
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.ca/e/vic-meetup-a-free-copy-of-martins-book-the-wealth-stack-tickets-2005933201203>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-5f81e4202fe3751d"></a>
+
+## Top 10 Financial Planning & Analysis Leadership and AI Issues for 2027
+
+- Record: `eb-2006920398938`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-20
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.co.uk/e/top-10-financial-planning-analysis-leadership-and-ai-issues-for-2027-tickets-2006920398938>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -29367,6 +29271,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-8a6fcba0c1c7b6a9"></a>
+
+## Post Quantum Cryptography Learning Group: Kickoff
+
+- Record: `mu-317840874`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-21T09:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-oregon/events/317840874/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-6fee8a6ec0dac98d"></a>
 
 ## Aliento Líquido: performance + coloquio con Juliana Castro Duperly
@@ -29496,6 +29412,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-23
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.pt/e/bilhetes-formare-2004317976021>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-a9bcdff47c1ac49c"></a>
+
+## FabLabKids: FLITZI – Dein Rennroboter mit Fernsteuerung: 3D-Design & Löten
+
+- Record: `eb-2004880865639`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-23
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.de/e/fablabkids-flitzi-dein-rennroboter-mit-fernsteuerung-3d-design-loten-tickets-2004880865639>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -29685,6 +29613,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-82635c6681f60f95"></a>
+
+## Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano
+
+- Record: `mu-317415661`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-26T08:00:00-08:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-oregon/events/317415661/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-b69edc02e915dd0f"></a>
 
 ## Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano
@@ -29853,6 +29793,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-cbc52d7bd3e4dde6"></a>
+
+## ¡Ven a descubrir la nueva gama híbrida de inversores SMA!
+
+- Record: `eb-2003764502567`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-27
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.es/e/entradas-ven-a-descubrir-la-nueva-gama-hibrida-de-inversores-sma-2003764502567>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-0a8b04e91c850caf"></a>
 
 ## Blockchain and Business Networking \| Multi-Industry Event - Charleston
@@ -29994,6 +29946,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-28
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/startup-tech-ai-networking-in-paris-tickets-2005803268571>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-73007830f2c06f2e"></a>
+
+## Riesgos geopolíticos y ciberataques: impacto empresarial e implicaciones legales
+
+- Record: `eb-2006704709806`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-28
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/riesgos-geopoliticos-y-ciberataques-impacto-empresarial-e-implicaciones-legales-tickets-2006704709806>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -30162,6 +30126,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-30
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/mad-comedians-blockchain-expo-tickets-2007964577103>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-7c3daefa011e1762"></a>
+
+## Mentalidade Poderosa
+
+- Record: `eb-2007984017249`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-30
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com.br/e/mentalidade-poderosa-tickets-2007984017249>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -30498,6 +30474,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-3fd257b19130133a"></a>
+
+## Blockchain and Business Networking \| Elevating Your Potential - Sevilla
+
+- Record: `eb-1986466067482`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-sevilla-tickets-1986466067482>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-bdd917fa3ea754ad"></a>
 
 ## Blockchain and Business Networking \| Elevating Your Potential - Glasgow
@@ -30738,6 +30726,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-70710871f7e8b062"></a>
+
+## Público Geral - 05/02/2027 - 19h30
+
+- Record: `eb-2006987522707`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com.br/e/publico-geral-05022027-19h30-tickets-2006987522707>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-ec9e25835dce62f7"></a>
 
 ## Becoming a Fulfillionaire: Redefining Wealth, Abundance, and Enough with JP Newman
@@ -30807,6 +30807,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-02-09
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.co.uk/e/london-crypto-hnwi-sector-february-networking-at-davys-at-stjames-tickets-2000379958304>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-a170a5f4a0685fc8"></a>
+
+## Product Review Club
+
+- Record: `eb-2008188159845`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-09
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/product-review-club-tickets-2008188159845>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-e52d9cea19bce9ba"></a>
+
+## Blockchain and Business Networking \| Elevating Your Potential - Valencia
+
+- Record: `eb-1986084296595`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-10
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-valencia-tickets-1986084296595>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 

@@ -23,29 +23,6 @@
       ]
     },
     {
-      "id": "luma-zuy62cty",
-      "name": "Web3India Coffee Meetup @ Binance Blockchain Week Bangkok 2026",
-      "url": "https://hashtagweb3.com/web3india-coffee-meetup-bangkok-2026",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "image",
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-crypto-xaWsUCCvz2zpu5B",
-      "name": "BLOCK MONDAYS - NETWORK EVENT - KICK OFF - BLOCKCHAIN WEEK DUBAI BY ECOX NETWORK",
-      "url": "https://hashtagweb3.com/block-mondays-network",
-      "eligible": true,
-      "issues": [],
-      "missingRecommended": []
-    },
-    {
       "id": "luma-crypto-EeanGh0V633peRZ",
       "name": "Sky Dive Dubai - BingX Dubai Week 5.0",
       "url": "https://hashtagweb3.com/sky-dive-dubai-bingx",
@@ -56,34 +33,6 @@
         "missing-detailed-address"
       ],
       "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "curated-bangkok-convergence-fine-dining-brunch",
-      "name": "Bangkok Convergence - Private Thai Fine-Dining Brunch",
-      "url": "https://hashtagweb3.com/bangkok-convergence-fine-dining-brunch",
-      "eligible": false,
-      "issues": [
-        "restricted-registration"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-4c0cgfep",
-      "name": "Investor Innovator Networking",
-      "url": "https://hashtagweb3.com/investor-innovator-networking-bangkok",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "image",
         "offers",
         "organizer"
       ]
@@ -104,19 +53,6 @@
       ]
     },
     {
-      "id": "luma-crypto-CutFLJtQgAGhmNJ",
-      "name": "「魔界の税理士 × しゅん」 カソツーの税金ぶっちゃけトーク！｜OrbsCafe #27",
-      "url": "https://hashtagweb3.com/orbscafe-2",
-      "eligible": false,
-      "issues": [
-        "restricted-registration"
-      ],
-      "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
       "id": "luma-crypto-gN8DMyMWBNlfeQi",
       "name": "Daos Week - Institutional & Stablecoins Summit",
       "url": "https://hashtagweb3.com/daos-week",
@@ -127,21 +63,6 @@
         "missing-detailed-address"
       ],
       "missingRecommended": [
-        "offers",
-        "organizer"
-      ]
-    },
-    {
-      "id": "luma-10wk87r5",
-      "name": "The Institutional House: Where RWAs, Stablecoins & AI Meet Onchain Liquidity",
-      "url": "https://hashtagweb3.com/the-institutional-house-rwas-stablecoins-ai",
-      "eligible": false,
-      "issues": [
-        "restricted-registration",
-        "missing-detailed-address"
-      ],
-      "missingRecommended": [
-        "image",
         "offers",
         "organizer"
       ]
