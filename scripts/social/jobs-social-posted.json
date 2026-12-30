@@ -346413,7 +346413,8 @@
       },
       "account": "channel:web3",
       "attemptId": "ca9880cd-9e7c-4aae-af9d-7c3a713cd705",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x348d7493408892cd2c1d36970dd558d8baf120b0"
     }
   ]
 }
