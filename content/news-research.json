@@ -333316,9 +333316,9 @@
         "Unchained"
       ],
       "id": "6c65c738aa1333bf3f28",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T12:58:52.000Z",
       "lastSeenAt": "2026-12-30T01:06:45.024Z",
       "articleSlug": "kazminereserve",
@@ -333340,7 +333340,33 @@
         "updatedAt": "2026-12-30T01:07:44.697Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Madiyev's Dec 29 government-meeting remarks via Qazinform, plus details on mining rules, reserve allocations, and the unresolved transfer amount across Unchained, Bitcoin Magazine, Cointelegraph and Decrypt.",
+      "sourceChecks": [
+        {
+          "url": "https://qazinform.com/news/kazakhstan-channels-locally-mined-bitcoin-into-state-crypto-reserve-3d55bf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/kazakhstan-says-some-bitcoin-mined-under-a-state-program-is-going-into-its-crypto-reserve/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:28:49.582Z",
+      "lastReviewedDay": "2026-12-30"
     },
     "302de55cf3d5db872558": {
       "source": "Cointelegraph",
@@ -657544,6 +657570,35 @@
             "Find independent reporting confirming the event in: Starknet Poll Favors Bitcoin Mining for New Chain",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "6c65c738aa1333bf3f28": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Madiyev's Dec 29 government-meeting remarks via Qazinform, plus details on mining rules, reserve allocations, and the unresolved transfer amount across Unchained, Bitcoin Magazine, Cointelegraph and Decrypt.",
+          "sourceChecks": [
+            {
+              "url": "https://qazinform.com/news/kazakhstan-channels-locally-mined-bitcoin-into-state-crypto-reserve-3d55bf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/kazakhstan-says-some-bitcoin-mined-under-a-state-program-is-going-into-its-crypto-reserve/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:28:49.582Z",
+          "articleSlug": "kazminereserve"
         }
       },
       "baselineSlugs": [
