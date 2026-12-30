@@ -334537,11 +334537,30 @@
         "Bitcoin Magazine"
       ],
       "id": "d48a3591f67e46008aa3",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T19:11:41.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "verified-event",
+      "note": "Read the Dec. 29 SDNY opinion and order plus Decrypt and Bitcoin Magazine; draft covers the stay, seven-day compliance deadline, contract launch dates and trading figures.",
+      "sourceChecks": [
+        {
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf",
+          "outcome": "read"
+        },
+        {
+          "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:29:59.740Z",
+      "articleSlug": "perphalt",
+      "lastReviewedDay": "2026-12-30"
     },
     "767697ded8f4974d54e9": {
       "source": "The Defiant",
@@ -657599,6 +657618,27 @@
           ],
           "reviewedAt": "2026-12-30T03:28:49.582Z",
           "articleSlug": "kazminereserve"
+        },
+        "d48a3591f67e46008aa3": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the Dec. 29 SDNY opinion and order plus Decrypt and Bitcoin Magazine; draft covers the stay, seven-day compliance deadline, contract launch dates and trading figures.",
+          "sourceChecks": [
+            {
+              "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf",
+              "outcome": "read"
+            },
+            {
+              "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:29:59.740Z",
+          "articleSlug": "perphalt"
         }
       },
       "baselineSlugs": [
