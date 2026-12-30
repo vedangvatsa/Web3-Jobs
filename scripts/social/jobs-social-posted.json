@@ -345484,6 +345484,39 @@
       "attemptId": "41cd6f49-67e9-4b54-b212-04b7aea5191f",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Wednesday, 30-Dec-26 03:13:29 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AEN_TRKaMsYhB8N9cINLM1F\"}"
+    },
+    {
+      "slug": "ops240",
+      "company": "Magic Eden",
+      "title": "People Operations Advisor",
+      "platform": "bluesky",
+      "postedAt": "2026-12-30T11:13:03.915Z",
+      "expectedText": "Magic Eden is hiring People Operations Advisor: https://hashtagweb3.com/ops240/bsky",
+      "snapshot": {
+        "id": "15a380c4-4ffc-413c-82bc-d0f44f15a309",
+        "title": "People Operations Advisor",
+        "company": "Magic Eden",
+        "link": "https://jobs.ashbyhq.com/magiceden/15a380c4-4ffc-413c-82bc-d0f44f15a309",
+        "date": "2026-12-09T07:43:39.930+00:00",
+        "source": "Ashby: Magic Eden [MagicEden]",
+        "location": "Remote, Australia",
+        "isRemote": null,
+        "workplaceType": null,
+        "department": "Central Functions",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops240"
+      },
+      "payload": {
+        "text": "Magic Eden is hiring People Operations Advisor: https://hashtagweb3.com/ops240/bsky",
+        "linkUrl": "https://hashtagweb3.com/ops240/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/ops240.png?v=8",
+        "company": "Magic Eden",
+        "title": "People Operations Advisor",
+        "description": "Join Magic Eden as People Operations Advisor. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "180d4702-1b88-45bf-8715-ab9cfb2d5f17",
+      "verification": "creating"
     }
   ]
 }
