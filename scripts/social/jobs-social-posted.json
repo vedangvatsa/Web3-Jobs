@@ -347796,6 +347796,35 @@
       "verification": "pending",
       "postId": "6b355102897ea29066a7ace0",
       "error": "LinkedIn CVin.Bio receipt 6b355102897ea29066a7ace0 remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "an207",
+      "company": "Bitstack",
+      "title": "AML/CFT & Fraud Analyst",
+      "platform": "facebook",
+      "postedAt": "2026-12-30T18:39:21.695Z",
+      "expectedText": "Bitstack is hiring CFT & Fraud Analyst: https://hashtagweb3.com/an207/fb",
+      "snapshot": {
+        "id": "16997efc-e5a9-4d4d-9685-e2059426f3ab",
+        "title": "AML/CFT & Fraud Analyst",
+        "company": "Bitstack",
+        "link": "https://jobs.ashbyhq.com/bitstack/16997efc-e5a9-4d4d-9685-e2059426f3ab",
+        "date": "2026-12-08T15:10:13.629+00:00",
+        "source": "Ashby: Bitstack [bitstack]",
+        "location": "Remote (France)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an207"
+      },
+      "payload": {
+        "message": "Bitstack is hiring CFT & Fraud Analyst: https://hashtagweb3.com/an207/fb",
+        "link": "https://hashtagweb3.com/an207/fb"
+      },
+      "attemptId": "2cbd2b57-700a-4b31-b698-c1622dae027e",
+      "verification": "creating"
     }
   ]
 }
