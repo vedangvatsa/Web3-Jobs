@@ -79,6 +79,25 @@ function buildSocialShareUrl(slug: string, suffix: string): string {
   return `${SITE_URL}/${slug}/${suffix}`;
 }
 
+function isRemotePreferredJob(job: Job): boolean {
+  const workplace = String(job.workplaceType || '').trim().toLowerCase();
+  const location = String(job.location || '').trim().toLowerCase();
+  if (workplace === 'hybrid' || workplace === 'on-site' || workplace === 'onsite') return false;
+  if (workplace === 'remote') return true;
+  if (/\bhybrid\b/.test(location)) return false;
+  return Boolean(job.isRemote) || /\bremote\b/.test(location);
+}
+
+function jobDayKey(job: Job): number {
+  const ms = Date.parse(String(job.date || ''));
+  return Number.isFinite(ms) ? Math.floor(ms / 86_400_000) : 0;
+}
+
+function jobTimestamp(job: Job): number {
+  const ms = Date.parse(String(job.date || ''));
+  return Number.isFinite(ms) ? ms : 0;
+}
+
 async function loadJobs(): Promise<Job[]> {
   const raw: Job[] = await loadPublishedJobs();
   let removedSlugs = new Set<string>();
@@ -86,21 +105,29 @@ async function loadJobs(): Promise<Job[]> {
     const removed = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../content/removed-job-paths.json'), 'utf8'));
     if (Array.isArray(removed)) removedSlugs = new Set(removed.map(String));
   } catch { /* Optional tombstone list */ }
-  return raw.filter((j) => {
-    if (!isJobAgeEligible(j)) return false;
-    if (!j.slug || !j.title || !j.company || !j.link) return false;
-    if (removedSlugs.has(j.slug)) return false;
-    const titleLower = j.title.toLowerCase();
-    if (
-      titleLower.includes('general application') ||
-      titleLower.includes('talent pool') ||
-      titleLower.includes('speculative') ||
-      titleLower.includes('future opportunities')
-    ) {
-      return false;
-    }
-    return true;
-  });
+  return raw
+    .filter((j) => {
+      if (!isJobAgeEligible(j)) return false;
+      if (!j.slug || !j.title || !j.company || !j.link) return false;
+      if (removedSlugs.has(j.slug)) return false;
+      const titleLower = j.title.toLowerCase();
+      if (
+        titleLower.includes('general application') ||
+        titleLower.includes('talent pool') ||
+        titleLower.includes('speculative') ||
+        titleLower.includes('future opportunities')
+      ) {
+        return false;
+      }
+      return true;
+    })
+    .sort((a, b) => {
+      const dayDiff = jobDayKey(b) - jobDayKey(a);
+      if (dayDiff !== 0) return dayDiff;
+      const remoteDiff = Number(isRemotePreferredJob(b)) - Number(isRemotePreferredJob(a));
+      if (remoteDiff !== 0) return remoteDiff;
+      return jobTimestamp(b) - jobTimestamp(a);
+    });
 }
 
 function isSocialPlatform(platform: string): platform is SocialPlatform {
@@ -173,21 +200,19 @@ function pickNextUnpostedJob(
     : null;
 
   for (let i = 0; i < totalJobs; i++) {
-    const idx = (state.lastIndex + i) % totalJobs;
-    const candidate = jobs[idx];
+    const candidate = jobs[i];
     if (
       isFreshRotationJob(state, candidate.slug, postedSet) &&
       candidate.company.toLowerCase() !== lastPostedCompany
     ) {
-      state.lastIndex = (idx + 1) % totalJobs;
+      state.lastIndex = (i + 1) % totalJobs;
       return candidate;
     }
   }
   for (let i = 0; i < totalJobs; i++) {
-    const idx = (state.lastIndex + i) % totalJobs;
-    const candidate = jobs[idx];
+    const candidate = jobs[i];
     if (isFreshRotationJob(state, candidate.slug, postedSet)) {
-      state.lastIndex = (idx + 1) % totalJobs;
+      state.lastIndex = (i + 1) % totalJobs;
       return candidate;
     }
   }
@@ -1216,22 +1241,20 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
     const posted = new Set(state.postedSlugs);
     posted.add(excludeSlug);
     for (let i = 0; i < totalJobs; i++) {
-      const idx = (state.lastIndex + i) % totalJobs;
-      const candidate = jobs[idx];
+      const candidate = jobs[i];
       if (
         isFreshRotationJob(state, candidate.slug, posted) &&
         !excludedSlugs.has(candidate.slug) &&
         candidate.company.toLowerCase() !== excludeCompany
       ) {
-        state.lastIndex = (idx + 1) % totalJobs;
+        state.lastIndex = (i + 1) % totalJobs;
         return candidate;
       }
     }
     for (let i = 0; i < totalJobs; i++) {
-      const idx = (state.lastIndex + i) % totalJobs;
-      const candidate = jobs[idx];
+      const candidate = jobs[i];
       if (isFreshRotationJob(state, candidate.slug, posted) && !excludedSlugs.has(candidate.slug)) {
-        state.lastIndex = (idx + 1) % totalJobs;
+        state.lastIndex = (i + 1) % totalJobs;
         return candidate;
       }
     }

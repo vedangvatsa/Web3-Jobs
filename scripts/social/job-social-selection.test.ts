@@ -199,3 +199,15 @@ test('expired fresh candidates cannot bypass age guards to escape quarantine', a
   assert.equal(h.mutations.length, 0);
   unchangedRecovered(h);
 });
+
+test('fresh rotation picks newest day first and prefers remote over onsite regardless of lastIndex', async t => {
+  const h = await fixture(t, ['--platform', 'x']);
+  const olderRemote = {...fresh, id: 'old-remote', slug: 'old-remote', company: 'Older Co', date: '2026-10-10T12:00:00Z', isRemote: true, workplaceType: 'Remote', location: 'Remote'};
+  const newestOnsite = {...fresh, id: 'new-onsite', slug: 'new-onsite', company: 'New Onsite Co', date: '2026-10-15T18:00:00Z', isRemote: false, workplaceType: 'On-site', location: 'New York'};
+  const newestRemote = {...fresh, id: 'new-remote', slug: 'new-remote', company: 'New Remote Co', date: '2026-10-15T09:00:00Z', isRemote: true, workplaceType: 'Remote', location: 'Remote'};
+  h.jobs.splice(0, h.jobs.length, olderRemote, newestOnsite, newestRemote);
+  h.state.lastIndex = 1;
+  await h.run();
+  assert.ok(h.mutations.some(m => m.text.includes('/new-remote/')));
+  assert.ok(!h.mutations.some(m => m.text.includes('/old-remote/') || m.text.includes('/new-onsite/')));
+});
