@@ -347168,7 +347168,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "176daafc-0b09-4c50-8e67-66545231a555",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcba79b0d6a1108d70c0785b12e837d3aec895515"
     }
   ]
 }
