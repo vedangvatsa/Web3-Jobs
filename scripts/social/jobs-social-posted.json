@@ -347420,7 +347420,8 @@
       },
       "account": "channel:founders",
       "attemptId": "98525bb4-2fda-46a6-b363-29d98b4e3474",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x67af16353517b0bf70e773063e23045149f87bcf"
     }
   ]
 }
