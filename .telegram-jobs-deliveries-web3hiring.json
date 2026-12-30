@@ -25596,7 +25596,7 @@
     "slotKey": "2026-12-28:afternoon"
   },
   "32c50f13-2b30-43d1-a6a0-07e3926b26b7": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-30T11:11:23.476Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -25709,6 +25709,8 @@
       }
     ],
     "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/eng1643?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer, Network Primitives</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/infra136?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Cloud Infrastructure</a>\n- Checkout​.com is hiring <a href=\"https://hashtagweb3.com/eng1626?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager, Solutions Engineering</a>\n- Morpho is hiring <a href=\"https://hashtagweb3.com/sls752?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Manager</a>\n- Spiko is hiring <a href=\"https://hashtagweb3.com/cmp508?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Manager</a>",
-    "slotKey": "2026-12-30:morning"
+    "slotKey": "2026-12-30:morning",
+    "messageId": 16798,
+    "sentAt": "2026-12-30T11:11:26.425Z"
   }
 }
