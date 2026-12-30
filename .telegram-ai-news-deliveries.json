@@ -3004,5 +3004,42 @@
     "slotKey": "2026-12-30:morning",
     "messageId": 193729,
     "sentAt": "2026-12-30T11:12:23.033Z"
+  },
+  "b42ec45e-7ff0-42ee-ab29-2fd8f8b871aa": {
+    "status": "reserved",
+    "reservedAt": "2026-12-30T14:57:58.850Z",
+    "stories": [
+      {
+        "index": 1,
+        "original_title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+        "headline": "ByteDance releases SeedWorld 4D programmable world model",
+        "summary": "The model generates interactive four-dimensional environments with physics and audio from keyboard or voice commands.",
+        "event_rationale": "ByteDance launched a 4D world model, covering physics-based world generation distinct from recent text and coding models.",
+        "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+        "source": "The Decoder",
+        "originalTitle": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds"
+      },
+      {
+        "index": 5,
+        "original_title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+        "headline": "Anthropic alters business data retention policy for Opus model",
+        "summary": "Prompts and responses are now kept for 30 days to detect jailbreaks and state-sponsored cyber espionage.",
+        "event_rationale": "Anthropic modified its enterprise data retention terms, which is distinct from recent desktop data collection controversies.",
+        "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+        "source": "The Decoder",
+        "originalTitle": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6"
+      },
+      {
+        "index": 12,
+        "original_title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+        "headline": "Telegram open-sources TinyASR speech recognition model",
+        "summary": "The lightweight model supports 75 languages in packages under 38 megabytes for on-device speech processing.",
+        "event_rationale": "Telegram re-licensed its speech recognition model under Apache 2.0, providing a distinct open-source model release.",
+        "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+        "source": "MarkTechPost",
+        "originalTitle": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model"
+      }
+    ],
+    "slotKey": "2026-12-30:afternoon"
   }
 }
