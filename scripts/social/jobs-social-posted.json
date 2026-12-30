@@ -347753,6 +347753,47 @@
       "verification": "pending",
       "postId": "6b3550e12d966fc1e3c3e5d7",
       "error": "LinkedIn #Web3 receipt 6b3550e12d966fc1e3c3e5d7 remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "an207",
+      "company": "Bitstack",
+      "title": "AML/CFT & Fraud Analyst",
+      "platform": "linkedin",
+      "postedAt": "2026-12-30T18:39:21.695Z",
+      "expectedText": "Bitstack is hiring CFT & Fraud Analyst: https://hashtagweb3.com/an207/li",
+      "snapshot": {
+        "id": "16997efc-e5a9-4d4d-9685-e2059426f3ab",
+        "title": "AML/CFT & Fraud Analyst",
+        "company": "Bitstack",
+        "link": "https://jobs.ashbyhq.com/bitstack/16997efc-e5a9-4d4d-9685-e2059426f3ab",
+        "date": "2026-12-08T15:10:13.629+00:00",
+        "source": "Ashby: Bitstack [bitstack]",
+        "location": "Remote (France)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an207"
+      },
+      "payload": {
+        "text": "Bitstack is hiring CFT & Fraud Analyst: https://hashtagweb3.com/an207/li",
+        "link": {
+          "url": "https://hashtagweb3.com/an207/li",
+          "title": "AML/CFT & Fraud Analyst at Bitstack | Hashtag Web3",
+          "description": "Join Bitstack as AML/CFT & Fraud Analyst. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/an207.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "62d77b25-0d55-4ea5-a9cd-1552f289fd50",
+      "verification": "creating"
     }
   ]
 }
