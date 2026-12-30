@@ -2965,5 +2965,42 @@
     "slotKey": "2026-12-29:evening",
     "messageId": 193726,
     "sentAt": "2026-12-29T21:50:26.380Z"
+  },
+  "4775883d-f188-4dd6-8bf5-148ee4b14c7d": {
+    "status": "reserved",
+    "reservedAt": "2026-12-30T11:12:20.248Z",
+    "stories": [
+      {
+        "index": 1,
+        "original_title": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
+        "headline": "Sam Altman and Mark Zuckerberg to testify at US AI hearing",
+        "summary": "Leaders from major technology companies will appear before lawmakers in February as Democrats draft new AI regulation.",
+        "event_rationale": "Covers the scheduled US congressional hearing on AI regulation with top tech executives, distinct from previous legislative posts.",
+        "link": "https://techxplore.com/news/2026-12-musk-zuckerberg-altman-congress-ai.html",
+        "source": "TechXplore",
+        "originalTitle": "Musk, Zuckerberg, Altman to face US Congress AI hearing"
+      },
+      {
+        "index": 3,
+        "original_title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+        "headline": "Alibaba releases Qwen-Image-3.5 model for sequential image editing",
+        "summary": "The hosted image model supports up to ten reference images and multi-round editing at fixed pricing tiers.",
+        "event_rationale": "Details Alibaba's release of the Qwen-Image-3.5 editing model, distinct from all previously logged model announcements.",
+        "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+        "source": "MarkTechPost",
+        "originalTitle": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing"
+      },
+      {
+        "index": 14,
+        "original_title": "PlayStation has been training AI on your personal data for months",
+        "headline": "Sony trained AI models on PlayStation user data without notice",
+        "summary": "Sony automatically gathered player account data for months before notifying users about its artificial intelligence training practices.",
+        "event_rationale": "Covers Sony's unannounced use of PlayStation player data for AI training, distinct from enterprise app data collection issues.",
+        "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "source": "The Verge",
+        "originalTitle": "PlayStation has been training AI on your personal data for months"
+      }
+    ],
+    "slotKey": "2026-12-30:morning"
   }
 }
