@@ -25712,5 +25712,121 @@
     "slotKey": "2026-12-30:morning",
     "messageId": 16798,
     "sentAt": "2026-12-30T11:11:26.425Z"
+  },
+  "544894b0-59e2-4358-9d45-ddb3a0706ebb": {
+    "status": "reserved",
+    "reservedAt": "2026-12-30T11:11:28.611Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8470904",
+          "title": "Staff Software Engineer, Network Primitives",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8470904",
+          "date": "2026-12-23T11:44:32-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "New York, NY",
+          "department": "8276 Core Connect - Eng",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1643"
+        },
+        "key": "8470904",
+        "slug": "eng1643",
+        "url": "https://hashtagweb3.com/eng1643?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Staff Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5516018008",
+          "title": "Software Engineer, Cloud Infrastructure - Platform Foundations",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5516018008?gh_jid=5516018008",
+          "date": "2026-12-18T18:53:33-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "New York, NY, United States of America",
+          "department": "10402 Engineering  - Product Platform Engineering",
+          "active": true,
+          "salary": "$180k – $270k/yr",
+          "dateVerified": true,
+          "slug": "infra136"
+        },
+        "key": "5516018008",
+        "slug": "infra136",
+        "url": "https://hashtagweb3.com/infra136?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "75c5375d-4dec-402d-b5e0-d11cc8f7fea6",
+          "title": "Manager, Solutions Engineering (Sales)",
+          "company": "Checkout.com",
+          "link": "https://jobs.ashbyhq.com/checkout.com/75c5375d-4dec-402d-b5e0-d11cc8f7fea6",
+          "date": "2026-12-18T17:15:05.427+00:00",
+          "source": "Ashby: Checkout.com [checkout.com]",
+          "location": "San Francisco",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "All Departments",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1626"
+        },
+        "key": "75c5375d-4dec-402d-b5e0-d11cc8f7fea6",
+        "slug": "eng1626",
+        "url": "https://hashtagweb3.com/eng1626?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Checkout.com",
+        "title": "Manager, Solutions Engineering"
+      },
+      {
+        "snapshot": {
+          "id": "6fa149a9-7e8b-4c56-90b1-f17c07992639",
+          "title": "Business Development Manager - Capital Markets",
+          "company": "Morpho",
+          "link": "https://jobs.ashbyhq.com/morpho/6fa149a9-7e8b-4c56-90b1-f17c07992639",
+          "date": "2026-12-15T17:18:38.287+00:00",
+          "source": "Ashby: Morpho [Morpho]",
+          "location": "Remote (US)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "GTM",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls752"
+        },
+        "key": "6fa149a9-7e8b-4c56-90b1-f17c07992639",
+        "slug": "sls752",
+        "url": "https://hashtagweb3.com/sls752?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Morpho",
+        "title": "Business Development Manager"
+      },
+      {
+        "snapshot": {
+          "id": "e373f998-f8c6-4c36-8292-083a293e8261",
+          "title": "Compliance Manager - Intermediated Distribution",
+          "company": "Spiko",
+          "link": "https://spiko.teamtailor.com/jobs/8905437-compliance-manager-intermediated-distribution",
+          "date": "2026-12-17T13:51:55.000Z",
+          "source": "Teamtailor: Spiko [spiko]",
+          "location": "Paris, France",
+          "department": "Legal & Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp508"
+        },
+        "key": "e373f998-f8c6-4c36-8292-083a293e8261",
+        "slug": "cmp508",
+        "url": "https://hashtagweb3.com/cmp508?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Spiko",
+        "title": "Compliance Manager"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/eng1643?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer, Network Primitives</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/infra136?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Cloud Infrastructure</a>\n- Checkout​.com is hiring <a href=\"https://hashtagweb3.com/eng1626?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager, Solutions Engineering</a>\n- Morpho is hiring <a href=\"https://hashtagweb3.com/sls752?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Manager</a>\n- Spiko is hiring <a href=\"https://hashtagweb3.com/cmp508?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Manager</a>",
+    "slotKey": "2026-12-30:morning"
   }
 }
