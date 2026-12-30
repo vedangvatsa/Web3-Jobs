@@ -347751,7 +347751,8 @@
       "provider": "buffer",
       "attemptId": "bf276ede-3a9c-447e-826a-e4b07190652a",
       "verification": "pending",
-      "postId": "6b3550e12d966fc1e3c3e5d7"
+      "postId": "6b3550e12d966fc1e3c3e5d7",
+      "error": "LinkedIn #Web3 receipt 6b3550e12d966fc1e3c3e5d7 remains pending: provider status=sending; read-only reconciliation required"
     }
   ]
 }
