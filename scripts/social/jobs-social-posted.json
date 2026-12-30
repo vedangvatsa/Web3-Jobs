@@ -346129,6 +346129,47 @@
       "attemptId": "f97701d6-b513-4233-81af-2e4ff8b41d84",
       "verification": "verified",
       "postId": "0xe6a3fc5a9eb3022fe903fe6fbf534a9bf8d25960"
+    },
+    {
+      "slug": "ops240",
+      "company": "Magic Eden",
+      "title": "People Operations Advisor",
+      "platform": "linkedin",
+      "postedAt": "2026-12-30T11:13:03.915Z",
+      "expectedText": "Magic Eden is hiring People Operations Advisor: https://hashtagweb3.com/ops240/li",
+      "snapshot": {
+        "id": "15a380c4-4ffc-413c-82bc-d0f44f15a309",
+        "title": "People Operations Advisor",
+        "company": "Magic Eden",
+        "link": "https://jobs.ashbyhq.com/magiceden/15a380c4-4ffc-413c-82bc-d0f44f15a309",
+        "date": "2026-12-09T07:43:39.930+00:00",
+        "source": "Ashby: Magic Eden [MagicEden]",
+        "location": "Remote, Australia",
+        "isRemote": null,
+        "workplaceType": null,
+        "department": "Central Functions",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops240"
+      },
+      "payload": {
+        "text": "Magic Eden is hiring People Operations Advisor: https://hashtagweb3.com/ops240/li",
+        "link": {
+          "url": "https://hashtagweb3.com/ops240/li",
+          "title": "People Operations Advisor at Magic Eden | Hashtag Web3",
+          "description": "Join Magic Eden as People Operations Advisor. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/ops240.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "fa0b3538-2766-4894-aa85-35ff2b021616",
+      "verification": "creating"
     }
   ]
 }
