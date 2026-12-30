@@ -333418,9 +333418,9 @@
         "The Defiant"
       ],
       "id": "302de55cf3d5db872558",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T21:59:45.000Z",
       "lastSeenAt": "2026-12-30T01:06:45.024Z",
       "articleSlug": "savewinddown",
@@ -333438,7 +333438,25 @@
         "updatedAt": "2026-12-30T03:31:15.650Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph, crypto.news and Solana Compass reports; confirmed shutdown deadlines, exploit details and 0k loss across all three. Draft 652 words with local Wikimedia image.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/save-shutdown-solana-borrowers-ai-security-risks/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://solanacompass.com/news/solana-lender-save-formerly-solend-is-shutting-down-saying-ai-has-made-exploits-faster-and-cheaper",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:37:42.934Z",
+      "lastReviewedDay": "2026-12-30"
     },
     "66c4ebfddcdea5da21e1": {
       "source": "CryptoSlate",
@@ -657715,6 +657733,27 @@
             }
           ],
           "reviewedAt": "2026-12-30T03:30:26.127Z"
+        },
+        "302de55cf3d5db872558": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph, crypto.news and Solana Compass reports; confirmed shutdown deadlines, exploit details and 0k loss across all three. Draft 652 words with local Wikimedia image.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/save-shutdown-solana-borrowers-ai-security-risks/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://solanacompass.com/news/solana-lender-save-formerly-solend-is-shutting-down-saying-ai-has-made-exploits-faster-and-cheaper",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:37:42.934Z",
+          "articleSlug": "savewinddown"
         }
       },
       "baselineSlugs": [
