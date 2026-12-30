@@ -348210,7 +348210,8 @@
       },
       "account": "channel:build",
       "attemptId": "0d0b5dc9-fe85-4c64-9bbb-0bbf4d0e4121",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd0ec1c7c636b93cd98d4f43d1f4779adf6366ec4"
     }
   ]
 }
