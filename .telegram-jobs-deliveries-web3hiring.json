@@ -25477,7 +25477,9 @@
     "sentAt": "2026-12-28T12:16:38.708Z"
   },
   "a764fc8d-601b-4c13-9c24-b5315a7fd2ed": {
-    "status": "reserved",
+    "status": "rejected",
+    "rejectedAt": "2026-12-30T09:55:00.000Z",
+    "rejectedReason": "stale reservation cleared",
     "reservedAt": "2026-12-28T12:16:40.543Z",
     "chatId": "@jobsweb3",
     "jobs": [

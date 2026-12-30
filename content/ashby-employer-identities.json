@@ -1679,5 +1679,119 @@
     "organizationId": "cbbbf01c-afdf-437f-871a-7ea5ca9422c0",
     "owner": "Astra",
     "website": "https://astra.finance/"
+  },
+  "ashby:airwallex": {
+    "companies": [
+      "Airwallex"
+    ],
+    "organizationId": "6e23f7f7-cd7d-4ce0-9c98-a110a190ef11",
+    "owner": "Airwallex",
+    "website": "https://www.airwallex.com"
+  },
+  "ashby:binance.us": {
+    "companies": [
+      "Binance.US"
+    ],
+    "organizationId": "db060d86-8303-46e9-9fb4-2e1d88d73d8c",
+    "owner": "Binance.US",
+    "website": "https://www.binance.us/"
+  },
+  "ashby:flex": {
+    "companies": [
+      "Flex"
+    ],
+    "organizationId": "d4a29311-1c2b-4acc-8bd2-b619e051a867",
+    "owner": "Flex",
+    "website": "https://www.flex.one/"
+  },
+  "ashby:formance": {
+    "companies": [
+      "Formance"
+    ],
+    "organizationId": "9009d928-5354-44f3-a7c9-c9a43335dc96",
+    "owner": "Formance",
+    "website": "https://www.formance.com/"
+  },
+  "ashby:karta": {
+    "companies": [
+      "Karta",
+      "Karta Inc."
+    ],
+    "organizationId": "61938a83-0286-4fd4-a915-1684891f9c89",
+    "owner": "Karta",
+    "website": "https://www.conkarta.com/"
+  },
+  "ashby:latitude-global": {
+    "companies": [
+      "Latitude"
+    ],
+    "organizationId": "14ffb9c5-17cb-4781-ab7b-a3ea1ab97c1d",
+    "owner": "Latitude",
+    "website": "https://latitude.xyz"
+  },
+  "ashby:lemfi": {
+    "companies": [
+      "LemFi"
+    ],
+    "organizationId": "339bfd28-df96-4723-b4a3-77b792623586",
+    "owner": "LemFi",
+    "website": "https://lemfi.com/"
+  },
+  "ashby:openrouter": {
+    "companies": [
+      "OpenRouter"
+    ],
+    "organizationId": "2203f48e-ca19-43cb-b6c5-0c74c2ef11f8",
+    "owner": "OpenRouter",
+    "website": "https://openrouter.ai/"
+  },
+  "ashby:paymentology": {
+    "companies": [
+      "Paymentology"
+    ],
+    "organizationId": "452c1b56-f3c8-4cc2-85fa-2f8c27029b50",
+    "owner": "Paymentology",
+    "website": "https://www.paymentology.com/"
+  },
+  "ashby:persona": {
+    "companies": [
+      "Persona"
+    ],
+    "organizationId": "23b4ffce-f389-4fd7-b641-398a0577e736",
+    "owner": "Persona",
+    "website": "https://withpersona.com"
+  },
+  "ashby:slash-financial": {
+    "companies": [
+      "Slash",
+      "Slash Financial"
+    ],
+    "organizationId": "ece5491b-bdf5-4feb-bbbe-56c4272188ac",
+    "owner": "Slash",
+    "website": "https://www.slash.com/"
+  },
+  "ashby:sokin": {
+    "companies": [
+      "Sokin"
+    ],
+    "organizationId": "f4a70c91-392c-4e73-9990-f83eb4b5f457",
+    "owner": "Sokin",
+    "website": "https://sokin.com"
+  },
+  "ashby:solidgate": {
+    "companies": [
+      "Solidgate"
+    ],
+    "organizationId": "0556c563-f54c-471d-9c11-9ff8fad21f2d",
+    "owner": "Solidgate",
+    "website": "https://solidgate.com/"
+  },
+  "ashby:whop": {
+    "companies": [
+      "Whop"
+    ],
+    "organizationId": "e7c0a8c8-8cb1-4451-a14b-a376410bc844",
+    "owner": "Whop",
+    "website": "https://whop.com/"
   }
 }
