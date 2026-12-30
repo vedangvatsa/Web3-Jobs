@@ -25832,7 +25832,7 @@
     "sentAt": "2026-12-30T11:11:31.363Z"
   },
   "712e55da-421c-4bf3-80c7-749a914759c4": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-30T14:57:37.132Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -25946,6 +25946,8 @@
       }
     ],
     "message": "- Tempo is hiring <a href=\"https://hashtagweb3.com/cmp468?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Legal &amp; Compliance Operations</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/pm794?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Legal Counsel</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/ops241?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Operations</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/des26?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Social &amp; Motion Brand Designer</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/mgr333?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Non-Financial Regulatory Reporting Manager</a>",
-    "slotKey": "2026-12-30:afternoon"
+    "slotKey": "2026-12-30:afternoon",
+    "messageId": 16799,
+    "sentAt": "2026-12-30T14:57:40.291Z"
   }
 }
