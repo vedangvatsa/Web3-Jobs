@@ -346277,7 +346277,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "081a825c-e5ba-4f5c-a2b0-c409c722a19f",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b351c2a897ea290668d3b43"
     }
   ]
 }
