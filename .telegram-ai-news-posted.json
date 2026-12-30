@@ -224,6 +224,9 @@
   "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
   "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
   "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "https://techxplore.com/news/2026-12-musk-zuckerberg-altman-congress-ai.html",
+  "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -674,6 +677,12 @@
   "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
   "North Korean hackers use AI to attack cryptocurrency exchanges",
   "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "Sam Altman and Mark Zuckerberg to testify at US AI hearing",
+  "Musk, Zuckerberg, Altman to face US Congress AI hearing",
+  "Alibaba releases Qwen-Image-3.5 model for sequential image editing",
+  "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+  "Sony trained AI models on PlayStation user data without notice",
+  "PlayStation has been training AI on your personal data for months",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -898,5 +907,8 @@
   "fp:automat|capability|desktop|devic|follow|get|handheld|hardwar|os3|overhaul",
   "fp:address|an18|anonymous|assist|complex|equation|github|grand|langland|lin",
   "fp:allow|app|application|bas|browser|cloud|codex|directly|ipad|iphon",
-  "fp:against|are|attack|automat|cryptocurrency|employe|engineer|exchang|financial|group"
+  "fp:against|are|attack|automat|cryptocurrency|employe|engineer|exchang|financial|group",
+  "fp:appear|congress|democrat|draft|fac|february|hear|lawmaker|leader|major",
+  "fp:alibaba|edit|fix|for100|host|imag|image35|multi|qwen|referenc",
+  "fp:account|automatically|gather|month|notic|notify|personal|player|playstation|practic"
 ]
