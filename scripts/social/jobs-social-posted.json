@@ -348500,6 +348500,41 @@
       "attemptId": "6afb0936-b0f7-41c4-b958-ae75774ca6ee",
       "verification": "verified",
       "postId": "0x8cb2e091c9eeaf3a213b176d32e476568dd7cef9"
+    },
+    {
+      "slug": "sls592",
+      "company": "QuickNode",
+      "title": "Senior Account Executive",
+      "platform": "farcaster",
+      "postedAt": "2026-12-30T21:16:48.857Z",
+      "expectedText": "QuickNode is hiring Senior Account Executive\n\nhttps://hashtagweb3.com/sls592/fc",
+      "snapshot": {
+        "id": "678fad72-977c-46c5-a4bb-eab5ab823af4",
+        "title": "Senior Account Executive",
+        "company": "QuickNode",
+        "link": "https://jobs.ashbyhq.com/quicknode/678fad72-977c-46c5-a4bb-eab5ab823af4",
+        "date": "2026-12-07T22:49:45.564+00:00",
+        "source": "Ashby: QuickNode [QuickNode]",
+        "location": "Remote (New York, NY)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Sales",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls592"
+      },
+      "payload": {
+        "text": "QuickNode is hiring Senior Account Executive\n\nhttps://hashtagweb3.com/sls592/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls592/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "4c631316-d2c7-44cd-8db6-15b59d783031",
+      "verification": "creating"
     }
   ]
 }
