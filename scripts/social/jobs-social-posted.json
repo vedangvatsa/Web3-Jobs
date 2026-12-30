@@ -347132,7 +347132,8 @@
       },
       "account": "profile",
       "attemptId": "75616f0a-52fb-487c-bb28-41f0bc5bed8a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x2b7b12fd6e8dc9a6df7893718f8d371c0f175762"
     }
   ]
 }
