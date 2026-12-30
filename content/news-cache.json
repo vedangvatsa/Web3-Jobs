@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-29T21:48:38.182Z",
+  "generatedAt": "2026-12-30T00:56:55.080Z",
   "items": [
+    {
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 29 Dec 2026 23:02:40 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin Tests $51K Resistance Amid Holiday Rally and ETF Inflows",
+      "link": "https://blockchain.news/news/bitcoin-tests-51k-resistance-holiday-rally",
+      "pubDate": "Tue, 29 Dec 2026 22:46:31 GMT",
+      "creator": "Blockchain.News",
+      "contentSnippet": "Bitcoin surged to $51K resistance during a Christmas rally driven by futures, with spot ETFs showing modest inflows after a year of net outflows. (Rea...",
+      "source": "Blockchain.News"
+    },
+    {
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 29 Dec 2026 22:12:43 +0000",
+      "creator": "Adrian Zmudzinski",
+      "contentSnippet": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 29 Dec 2026 22:09:54 +0000",
+      "creator": "Jona Jaupi",
+      "contentSnippet": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 29 Dec 2026 21:59:45 +0000",
+      "creator": "Nate Kostar",
+      "contentSnippet": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
       "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
@@ -370,22 +410,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Can crypto self-custody survive the next decade?",
-      "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 28 Dec 2026 12:00:00 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phr...",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-      "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 28 Dec 2026 11:39:47 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Bybit Reinforces Support for VIP Clients With Extended Tier Protection",
       "link": "https://dailyhodl.com/2026/12/28/bybit-reinforces-support-for-vip-clients-with-extended-tier-protection/",
       "pubDate": "Mon, 28 Dec 2026 11:14:32 +0000",
@@ -394,20 +418,20 @@
       "source": "Daily Hodl"
     },
     {
-      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-      "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 28 Dec 2026 10:36:35 +0000",
-      "creator": "William Suberg",
-      "contentSnippet": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked ...",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
       "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
       "pubDate": "Mon, 28 Dec 2026 10:20:49 +0000",
       "creator": "Shaurya Malwa",
       "contentSnippet": "Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewa...",
       "source": "Coindesk"
+    },
+    {
+      "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+      "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+      "pubDate": "Mon, 28 Dec 2026 09:45:58 +0000",
+      "creator": "Danny Park",
+      "contentSnippet": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
+      "source": "The Block"
     },
     {
       "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
