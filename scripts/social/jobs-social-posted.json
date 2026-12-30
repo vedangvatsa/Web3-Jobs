@@ -347994,7 +347994,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "599d6757-8c02-42f6-b355-372c149714a1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xe26e3c5e15f9e5d17c6aac6907f145e4f6e64d61"
     }
   ]
 }
