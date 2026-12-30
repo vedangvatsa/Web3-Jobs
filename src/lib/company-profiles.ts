@@ -918,6 +918,8 @@ export const COMPANY_RICH_ABOUT: Record<string, string> = {
 
   "bakkt": `Bakkt is a US-based institutional digital asset infrastructure company founded in 2018 and publicly traded on the NYSE. It provides regulated crypto custody, institutional trading execution, loyalty redemption, and stablecoin payment rails for banks, fintechs, and enterprise partners. Operating across North America and global markets, Bakkt focuses on compliant, API-first infrastructure for integrating digital assets and tokenized settlement into mainstream financial services.`,
 
+  "fipto": `Fipto is a Paris-based licensed payment institution and stablecoin infrastructure provider built for businesses and financial institutions. Regulated as a Payment Institution by the ACPR and registered as a Digital Asset Service Provider (DASP) with the AMF, Fipto enables global companies to send, receive, and convert EUR, USD, and major stablecoins such as USDC and EURC with 24/7 settlement, treasury management, and API-driven cross-border payment rails.`,
+
   "sokin": `Sokin is a global payments provider offering multi-currency business accounts, international transfers, and FX solutions for enterprises, fintechs, and sports organizations.`,
 
   "solidgate": `Solidgate builds global payment orchestration, acquiring, and subscription billing infrastructure helping online businesses process cards and alternative payment methods across borders.`,

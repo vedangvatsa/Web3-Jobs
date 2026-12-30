@@ -182,7 +182,7 @@ async function main() {
   const cachePath = path.resolve(process.cwd(), 'content/jobs-cache.json');
   const existingJobs: Job[] = JSON.parse(fs.readFileSync(cachePath, 'utf8'));
 
-  const companiesToIngest = ['Bitso', 'Ripio', 'Fasset'];
+  const companiesToIngest = ['Bitso', 'Ripio', 'Fasset', 'Fipto'];
   const companiesLower = new Set(companiesToIngest.map((c) => c.toLowerCase()));
 
   // Retain legacy slugs for existing jobs of these companies
@@ -241,6 +241,20 @@ async function main() {
     Object.assign(descriptions, fasset.descriptions);
   } catch (err: any) {
     console.warn(`Failed to fetch Fasset: ${err.message}`);
+  }
+
+  // 4. Fipto (Teamtailor)
+  console.log('Fetching Fipto jobs from Teamtailor...');
+  try {
+    const fipto = await fetchTeamtailorJobs('fipto', 'Fipto', 'https://fipto.teamtailor.com/jobs.rss');
+    console.log(`Received ${fipto.jobs.length} Fipto jobs.`);
+    for (const j of fipto.jobs) {
+      if (previousById.has(j.id)) j.slug = previousById.get(j.id)!.slug;
+      newJobs.push(j);
+    }
+    Object.assign(descriptions, fipto.descriptions);
+  } catch (err: any) {
+    console.warn(`Failed to fetch Fipto: ${err.message}`);
   }
 
   // Assign slugs to all new jobs

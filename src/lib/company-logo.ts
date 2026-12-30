@@ -264,6 +264,7 @@ const COMPANY_FAVICON_DOMAINS: Record<string, string> = {
   'startale-group': 'startale.com',
   deblock: 'deblock.com',
   bakkt: 'bakkt.com',
+  fipto: 'fipto.com',
 };
 
 function faviconUrlForDomain(domain: string): string {

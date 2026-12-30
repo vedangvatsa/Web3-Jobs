@@ -158,6 +158,7 @@ const DOMAIN_OVERRIDES: Record<string, string> = {
   'startale-group': 'startale.com',
   deblock: 'deblock.com',
   bakkt: 'bakkt.com',
+  fipto: 'fipto.com',
 };
 
 /** When slug.png is missing but a related file exists, copy/reuse it. */

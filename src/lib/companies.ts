@@ -583,6 +583,7 @@ export const COMPANY_WEBSITE_OVERRIDES: Record<string, string> = {
  'startale-group': 'https://startale.com',
  deblock: 'https://deblock.com',
  bakkt: 'https://www.bakkt.com',
+ fipto: 'https://www.fipto.com',
 };
 
 /**
