@@ -63,6 +63,28 @@ export function persistJobsState(options = {}) {
   return persistTelegramState({ ...options, pattern, mergeState: mergeJobsState, kind: 'jobs' });
 }
 
+const STALE_RESERVATION_MS = 6 * 60 * 60 * 1000;
+
+function expireStaleReservations(ledger, chatId, slot) {
+  const now = Date.now();
+  let changed = false;
+  for (const [id, entry] of Object.entries(ledger)) {
+    if (entry.chatId !== chatId || entry.status !== 'reserved') continue;
+    const reservedMs = Date.parse(entry.reservedAt);
+    if (!Number.isFinite(reservedMs) || now - reservedMs <= STALE_RESERVATION_MS) continue;
+    if (slot && entry.slotKey && entry.slotKey === slot.key) continue;
+    ledger[id] = {
+      ...entry,
+      status: 'rejected',
+      rejectedAt: new Date(now).toISOString(),
+      rejectedReason: 'stale reservation expired before next slot',
+    };
+    changed = true;
+    console.warn(`Expired stale Telegram job reservation ${id} for ${chatId} (${entry.slotKey || entry.reservedAt}).`);
+  }
+  return changed;
+}
+
 function assertAvailable(ledger, chatId, slot) {
   assertUnsentSlot(ledger, slot, chatId);
   if (Object.values(ledger).some(entry => entry.chatId === chatId && entry.status === 'reserved')) throw new Error(`Unconfirmed Telegram job delivery requires review: ${chatId}`);
@@ -96,10 +118,14 @@ export async function deliverJobsOnce({ jobs, message, chatIds, postedFile, last
   for (const chatId of chatIds) {
     const ledger = readJobsState(ledgerFile, {});
     if (hasSentSlot(ledger, slot, chatId)) continue;
+    if (expireStaleReservations(ledger, chatId, slot)) {
+      writeJobsState(ledgerFile, ledger);
+      persist({ cwd });
+    }
     assertAvailable(ledger, chatId, slot);
     await preflight(jobs, message);
     const id = randomUUID();
-    const receipt = { status: 'reserved', reservedAt: new Date().toISOString(), chatId, jobs, message, ...(slot ? { slotKey: slot.key } : {}) };
+    const receipt = { status: 'reserved', reservedAt: new Date(Date.now()).toISOString(), chatId, jobs, message, ...(slot ? { slotKey: slot.key } : {}) };
     ledger[id] = receipt;
     writeJobsState(ledgerFile, ledger);
     try {

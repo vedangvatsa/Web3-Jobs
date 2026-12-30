@@ -134,3 +134,19 @@ test('a pre-send preflight failure after reservation rejects the receipt instead
     assert.ok(!Object.values(ledger).some(receipt => receipt.status === 'reserved'));
   });
 });
+
+test('stale reservations from a past slot older than 6 hours auto-expire instead of blocking future days', async t => {
+  const f = fixture(t);
+  await assert.rejects(deliverJobsOnce({ ...f, chatIds: ['@primary'], send: async () => { throw new Error('connection lost'); } }), /connection lost/);
+  // Same slot within 6 hours still blocks to prevent duplicate sends.
+  await assert.rejects(deliverJobsOnce({ ...f, chatIds: ['@primary'], send: async () => assert.fail('Must not resend in same slot') }), /Unconfirmed/);
+  // Next day's evening slot (>6 hours later) expires the stale reservation and sends cleanly.
+  const nextSlot = postingSlot('evening', '2026-09-30');
+  t.mock.method(Date, 'now', () => nextSlot.start + 60000);
+  await deliverJobsOnce({ ...f, slot: nextSlot, chatIds: ['@primary'], send: async () => ({ ok: true, result: { message_id: 777 } }) });
+  const receipts = Object.values(readJobsState(f.ledgerFile, {}));
+  assert.equal(receipts[0].status, 'rejected');
+  assert.match(receipts[0].rejectedReason, /stale reservation expired before next slot/);
+  assert.equal(receipts[1].status, 'sent');
+  assert.equal(receipts[1].messageId, 777);
+});

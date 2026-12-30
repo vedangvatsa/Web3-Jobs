@@ -1316,10 +1316,13 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
   }
 
   // Verify OG Image responds with 200 (hard requirement before broadcasting to social channels)
+  let ogGone = false;
   try {
     const ogCheck = await fetch(ogImageUrl, { method: 'HEAD', signal: AbortSignal.timeout(10000) });
     console.log(`OG Image Health Check: HTTP ${ogCheck.status} (${ogCheck.headers.get('content-type') || 'unknown'})`);
-    if (!ogCheck.ok) {
+    if (ogCheck.status === 410 && !isDryRun && !targetSlug) {
+      ogGone = true;
+    } else if (!ogCheck.ok) {
       throw new Error(`OG card returned HTTP ${ogCheck.status}: ${ogCheck.statusText}. Waiting for production rollout.`);
     }
   } catch (err) {
@@ -1327,6 +1330,17 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
       throw new Error(`Blocking social broadcast: OG Image ${ogImageUrl} is not live on production yet: ${(err as Error).message}`);
     }
     console.warn(`Warning: OG Image check encountered error (dry-run):`, (err as Error).message);
+  }
+  if (ogGone) {
+    console.warn(`Skipped ${slug}: OG Image returned HTTP 410 (Gone).`);
+    rejectedPreviewSlugs.add(slug);
+    const replacement = pickNextJob(company.toLowerCase(), slug, new Set([...rejectedPreviewSlugs, ...jobsToPost.map(job => job.slug)]));
+    if (!replacement) {
+      await save();
+      return;
+    }
+    jobsToPost.splice(round--, 1, replacement);
+    continue;
   }
 
   // Warm the shared link-preview image.
