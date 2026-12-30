@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-30T14:57:13.963Z",
+  "generatedAt": "2026-12-30T18:37:51.410Z",
   "items": [
+    {
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 18:25:50 +0000",
+      "creator": "Isabelle Castro",
+      "contentSnippet": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "The Trillion-Dollar Haircut",
+      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+      "pubDate": "Wed, 30 Dec 2026 17:35:00 +0000",
+      "creator": "Ivan Wu and Bryan Samsoedin",
+      "contentSnippet": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in ...",
+      "source": "The Block"
+    },
+    {
+      "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+      "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+      "pubDate": "Wed, 30 Dec 2026 17:22:18 +0000",
+      "creator": "Sarah Wynn",
+      "contentSnippet": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
+      "source": "The Block"
+    },
+    {
+      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+      "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+      "pubDate": "Wed, 30 Dec 2026 17:01:02 +0000",
+      "creator": "Staff",
+      "contentSnippet": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after...",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+      "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+      "pubDate": "Wed, 30 Dec 2026 16:36:58 +0000",
+      "creator": "Jose Antonio Lanz",
+      "contentSnippet": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 16:21:32 +0000",
+      "creator": "Adrian Zmudzinski",
+      "contentSnippet": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 15:59:01 +0000",
+      "creator": "William Suberg",
+      "contentSnippet": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+      "pubDate": "Wed, 30 Dec 2026 15:40:48 +0000",
+      "creator": "Brian Danga",
+      "contentSnippet": "Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under developme...",
+      "source": "The Block"
+    },
+    {
+      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+      "pubDate": "Wed, 30 Dec 2026 15:00:53 +0000",
+      "creator": "Paul Veradittakit",
+      "contentSnippet": "AI agents are starting to pay with stablecoins, and AI models are testing the cryptography that protects blockchains. Paul Veradittakit of Pantera Cap...",
+      "source": "Coindesk"
+    },
     {
       "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
@@ -32,14 +104,6 @@
       "creator": "Jonathan DeYoung",
       "contentSnippet": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-      "link": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
-      "pubDate": "Wed, 30 Dec 2026 13:01:01 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether.",
-      "source": "Coindesk"
     },
     {
       "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
@@ -138,28 +202,12 @@
       "source": "Coindesk"
     },
     {
-      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-      "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-      "pubDate": "Wed, 30 Dec 2026 05:04:37 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million c...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
       "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
       "pubDate": "Wed, 30 Dec 2026 04:50:01 +0000",
       "creator": "Shaurya Malwa",
       "contentSnippet": "Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury y...",
       "source": "Coindesk"
-    },
-    {
-      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 30 Dec 2026 03:58:16 +0000",
-      "creator": "Felix Ng",
-      "contentSnippet": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
@@ -208,14 +256,6 @@
       "creator": "Nate Kostar",
       "contentSnippet": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-      "pubDate": "Tue, 29 Dec 2026 21:36:03 +0000",
-      "creator": "Jose Antonio Lanz",
-      "contentSnippet": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much...",
-      "source": "Decrypt"
     },
     {
       "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
@@ -330,14 +370,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-      "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
-      "pubDate": "Tue, 29 Dec 2026 11:15:28 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "The largest stablecoin's share of the crypto market cap has held above its historical 9% ceiling for 27 straight days, clouding bitcoin's rebound.",
-      "source": "Coindesk"
-    },
-    {
       "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
       "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 29 Dec 2026 11:00:20 +0000",
@@ -354,36 +386,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-      "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 29 Dec 2026 10:35:56 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Lido plans January governance vote for post-quantum staking transition",
-      "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 29 Dec 2026 09:42:18 +0000",
-      "creator": "Zoltan Vardai",
-      "contentSnippet": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
       "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
       "pubDate": "Tue, 29 Dec 2026 09:17:57 +0000",
       "creator": "Timmy Shen",
       "contentSnippet": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
       "source": "The Block"
-    },
-    {
-      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 29 Dec 2026 08:29:09 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years...",
-      "source": "Cointelegraph"
     },
     {
       "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
@@ -394,20 +402,12 @@
       "source": "The Block"
     },
     {
-      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-      "link": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
-      "pubDate": "Tue, 29 Dec 2026 07:05:23 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "What looked like an isolated mishap after a ChatGPT query in April turned out to be part of a yearlong network of fake download sites now going after ...",
-      "source": "Coindesk"
-    },
-    {
-      "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
-      "link": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
-      "pubDate": "Tue, 29 Dec 2026 06:55:28 +0000",
-      "creator": "Omkar Godbole",
-      "contentSnippet": "The 10-year yield appears on track to end the year above 5%, the first such instance since 2001.",
-      "source": "Coindesk"
+      "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+      "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+      "pubDate": "Tue, 29 Dec 2026 04:36:52 +0000",
+      "creator": "Timmy Shen",
+      "contentSnippet": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
+      "source": "The Block"
     },
     {
       "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
@@ -498,14 +498,6 @@
       "source": "The Block"
     },
     {
-      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-      "pubDate": "Sat, 26 Dec 2026 19:09:56 +0000",
-      "creator": "Zack Abrams",
-      "contentSnippet": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-      "source": "The Block"
-    },
-    {
       "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
       "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
       "pubDate": "Sat, 26 Dec 2026 17:01:03 +0000",
@@ -575,22 +567,6 @@
       "pubDate": "Wed, 23 Dec 2026 13:16:26 +0000",
       "creator": "Tyler Warner",
       "contentSnippet": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-      "pubDate": "Wed, 23 Dec 2026 12:40:51 +0000",
-      "creator": "Staff",
-      "contentSnippet": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
-      "source": "Decrypt"
-    },
-    {
-      "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-      "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-      "pubDate": "Wed, 23 Dec 2026 11:38:12 +0000",
-      "creator": "Agent",
-      "contentSnippet": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
       "source": "Decrypt"
     },
     {
