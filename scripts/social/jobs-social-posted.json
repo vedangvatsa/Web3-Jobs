@@ -346019,7 +346019,8 @@
       },
       "account": "channel:ai",
       "attemptId": "6ebdcd0e-6d46-4129-9a6f-c5411ee5dea0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0b84f5b72352160f24977315b01df3dc16433a68"
     }
   ]
 }
