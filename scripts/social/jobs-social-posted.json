@@ -348030,7 +348030,8 @@
       },
       "account": "channel:web3",
       "attemptId": "900c2116-e1c1-4418-a6d5-16e14420b4d0",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x03ad2000972ac7bed414f0a65a730683dd64d6f4"
     }
   ]
 }
