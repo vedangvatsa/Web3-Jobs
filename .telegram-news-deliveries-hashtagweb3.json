@@ -4184,7 +4184,7 @@
     "sentAt": "2026-12-30T11:12:29.118Z"
   },
   "bc84a2da-fe6e-4d78-adc8-fb8547a5ea6e": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-30T15:01:45.030Z",
     "stories": [
       {
@@ -4212,6 +4212,8 @@
         "originalTitle": "Aptos approves post-quantum signatures with 100% support"
       }
     ],
-    "slotKey": "2026-12-30:afternoon"
+    "slotKey": "2026-12-30:afternoon",
+    "messageId": 156979,
+    "sentAt": "2026-12-30T15:01:54.321Z"
   }
 }

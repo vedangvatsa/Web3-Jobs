@@ -378,6 +378,9 @@
   "https://hashtagweb3.com/brasilbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/kazminereserve?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/metaplanetnudge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/savewinddown?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/velo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/aptosquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1132,6 +1135,12 @@
   "Kazakhstan adds locally mined Bitcoin to state crypto reserve",
   "Metaplanet buys Nudge stake and opens bitcoin card waitlist",
   "Metaplanet invests in Nudge and opens waitlist for Bitcoin rewards card",
+  "Solana Protocol Save Closes Down After $10,000 Exploit",
+  "Solana lender Save to shut down after $10,000 exploit",
+  "Unauthorized Transfers Affect 733 Velo Finance Wallets",
+  "Velo Says Unauthorized Transfers Hit 733 Wallets",
+  "Aptos Approves Post-Quantum Signatures for Mainnet Accounts",
+  "Aptos approves post-quantum signatures with 100% support",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1510,5 +1519,8 @@
   "fp:000|685|activat|block3|bonsai|complet|introduc|network|payment|post",
   "fp:67m|access|across15|blockchain|brasil|breach|december29|detect|halt|hot",
   "fp:add|confirm|cryptocurrency|deputy|directly|government|kazakhstan|locally|madiyev|min",
-  "fp:buy|card|credit|firm|invest|japanes|metaplanet|nudg|offer|open"
+  "fp:buy|card|credit|firm|invest|japanes|metaplanet|nudg|offer|open",
+  "fp:000|all|borrow|down|exploit|formerly|january12|known|lender|outstand",
+  "fp:220m|affect733|approval|attacker|contract|december26|financ|hit733|mov|old",
+  "fp:128|account|address|aip137|allow|approv|apto|chang|current|dsa"
 ]
