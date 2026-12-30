@@ -347240,7 +347240,8 @@
       },
       "account": "channel:bounties",
       "attemptId": "2aaed8f7-c871-4856-b0b2-51bebfdd9f18",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa65152586cff76614d89f4c067db775a5261c1d7"
     }
   ]
 }
