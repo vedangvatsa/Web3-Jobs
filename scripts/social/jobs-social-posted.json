@@ -346377,7 +346377,8 @@
       },
       "account": "profile",
       "attemptId": "1be119aa-e9c7-4d30-a4e3-094d6b9a7bf4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xfd58c966342f0d24c2f88da012ba4559471f4fbc"
     }
   ]
 }
