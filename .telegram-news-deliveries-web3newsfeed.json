@@ -3584,5 +3584,36 @@
     "slotKey": "2026-12-30:afternoon",
     "messageId": 65935,
     "sentAt": "2026-12-30T15:03:09.400Z"
+  },
+  "b75a5ea1-fcb7-44b5-b557-1e307056f2cf": {
+    "status": "reserved",
+    "reservedAt": "2026-12-30T21:17:39.831Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bangladeshi Banks Resume Online Services Following Central Bank Warning",
+        "summary": "Most institutions resumed operations on December 21, though Rupali Bank maintained specific transaction limits for security.",
+        "link": "https://hashtagweb3.com/bankrestore?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bangladesh banks begin restoring online services after cyber scare"
+      },
+      {
+        "index": -1,
+        "headline": "Binance Restricts KuCoin Transfers Due to EU Russia Sanctions",
+        "summary": "The exchange suspended services for sixteen platforms to comply with the European Union's latest regulatory measures against Russia.",
+        "link": "https://hashtagweb3.com/binancekucoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance halts KuCoin transfers after EU adopts 22nd Russia sanctions package"
+      },
+      {
+        "index": -1,
+        "headline": "BitGo Adds Jupiter as SOL Staking Option for Clients",
+        "summary": "Institutional BitGo clients can now stake SOL tokens using the Jupiter validator.",
+        "link": "https://hashtagweb3.com/bitgojupiter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "BitGo adds Jupiter validator as SOL staking option for custody clients"
+      }
+    ],
+    "slotKey": "2026-12-30:evening"
   }
 }
