@@ -333861,7 +333861,23 @@
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
       "attempts": 0,
       "expiresAt": "2027-01-01T13:46:45.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "articleSlug": "metaplanetnudge",
+      "draftProgress": {
+        "id": "3192622c52f37dd3c727",
+        "day": "2026-12-30",
+        "articleSlug": "metaplanetnudge",
+        "note": "Reading Cointelegraph and Unchained reports on Metaplanet's investment in Nudge and Bitcoin rewards card.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-30T03:39:54.325Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "462a1f3b38f299fc405e": {
       "source": "Decrypt",
