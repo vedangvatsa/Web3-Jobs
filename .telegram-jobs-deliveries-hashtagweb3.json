@@ -14700,5 +14700,121 @@
     "slotKey": "2026-12-30:morning",
     "messageId": 156974,
     "sentAt": "2026-12-30T11:11:40.004Z"
+  },
+  "e9343c5c-4460-4594-bff0-ed0326e8b48c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-30T14:57:50.930Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8496305",
+          "title": "Finance & Strategy Intern",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8496305",
+          "date": "2026-12-17T13:01:49-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "San Francisco, NY",
+          "department": "6441 Corporate F&S",
+          "active": true,
+          "dateVerified": true,
+          "slug": "int120"
+        },
+        "key": "8496305",
+        "slug": "int120",
+        "url": "https://hashtagweb3.com/int120?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Finance & Strategy Intern"
+      },
+      {
+        "snapshot": {
+          "id": "5514415008",
+          "title": "Software Engineer, Cloud Infrastructure - Platform Foundations",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5514415008?gh_jid=5514415008",
+          "date": "2026-12-18T18:51:21-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Bay Area, CA, United States of America",
+          "department": "10402 Engineering  - Product Platform Engineering",
+          "active": true,
+          "salary": "$180k – $270k/yr",
+          "dateVerified": true,
+          "slug": "infra135"
+        },
+        "key": "5514415008",
+        "slug": "infra135",
+        "url": "https://hashtagweb3.com/infra135?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "6289969004",
+          "title": "DevSecOps Engineer",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6289969004",
+          "date": "2026-12-14T15:22:32-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - Americas",
+          "department": "Information Security",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1243"
+        },
+        "key": "6289969004",
+        "slug": "eng1243",
+        "url": "https://hashtagweb3.com/eng1243?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "DevSecOps Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "5040880101",
+          "title": "AI Intrusion Detection Engineer",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5040880101",
+          "date": "2026-12-07T02:22:51-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Australia; Hong Kong; Japan; Singapore; Taiwan",
+          "department": "AI-Data Services",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng999"
+        },
+        "key": "5040880101",
+        "slug": "eng999",
+        "url": "https://hashtagweb3.com/eng999?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "AI Intrusion Detection Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "9d8d56f5-eed0-4845-a470-c8fead95ee92",
+          "title": "Senior Software Engineer - Threat and Program Intelligence",
+          "company": "Chainalysis",
+          "link": "https://jobs.ashbyhq.com/chainalysis-careers/9d8d56f5-eed0-4845-a470-c8fead95ee92",
+          "date": "2026-12-03T20:35:36.752+00:00",
+          "source": "Ashby: Chainalysis [chainalysis-careers]",
+          "location": "Tel Aviv Office",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "R&D",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng713"
+        },
+        "key": "9d8d56f5-eed0-4845-a470-c8fead95ee92",
+        "slug": "eng713",
+        "url": "https://hashtagweb3.com/eng713?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainalysis",
+        "title": "Senior Software Engineer"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/int120?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Finance &amp; Strategy Intern</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/infra135?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Cloud Infrastructure</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/eng1243?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">DevSecOps Engineer</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/eng999?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">AI Intrusion Detection Engineer</a>\n- Chainalysis is hiring <a href=\"https://hashtagweb3.com/eng713?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Software Engineer</a>",
+    "slotKey": "2026-12-30:afternoon"
   }
 }
