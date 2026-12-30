@@ -345551,7 +345551,8 @@
       },
       "account": "profile",
       "attemptId": "7258b91a-4088-47ba-ba25-e4799d94b35a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x96e44d3fbbbc1e7184f17b4c2484ecc35caf5dd3"
     }
   ]
 }
