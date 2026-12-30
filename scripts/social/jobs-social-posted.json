@@ -346212,8 +346212,9 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "38174a84-f552-4aab-85d0-89d9dca0e17d",
-      "verification": "pending",
-      "postId": "6b34e82fefeef029ca0060af"
+      "verification": "verified",
+      "postId": "6b34e82fefeef029ca0060af",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7543998674167820288"
     }
   ]
 }
