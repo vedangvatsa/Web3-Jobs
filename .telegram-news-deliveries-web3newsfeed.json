@@ -3553,7 +3553,7 @@
     "sentAt": "2026-12-30T11:13:23.095Z"
   },
   "9b464064-c527-4ec9-834e-2e31aedf484e": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-30T15:02:59.541Z",
     "stories": [
       {
@@ -3581,6 +3581,8 @@
         "originalTitle": "Paribu resumes lira and crypto deposits, keeps withdrawals shut after hot wallet incident"
       }
     ],
-    "slotKey": "2026-12-30:afternoon"
+    "slotKey": "2026-12-30:afternoon",
+    "messageId": 65935,
+    "sentAt": "2026-12-30T15:03:09.400Z"
   }
 }
