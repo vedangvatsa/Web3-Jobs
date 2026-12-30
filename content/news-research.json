@@ -333190,11 +333190,25 @@
         "The Defiant"
       ],
       "id": "4f8e5770d2de7b8bcdb1",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T16:52:31.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "price-chatter",
+      "note": "Cointelegraph piece is a market analysis of Bitcoin's price action, 10-year Treasury yields and a trader's 5K downside target, not a discrete reported event. The paired Defiant link covers a different topic (bitcoin treasuries versus spot ETFs) and returned 403.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/converge/markets/bitcoin-treasuries-pass-us-spot-etfs-in-sosovalue-tally",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:30:11.564Z",
+      "lastReviewedDay": "2026-12-30"
     },
     "93530dfa506b37726244": {
       "source": "The Defiant",
@@ -657639,6 +657653,22 @@
           ],
           "reviewedAt": "2026-12-30T03:29:59.740Z",
           "articleSlug": "perphalt"
+        },
+        "4f8e5770d2de7b8bcdb1": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Cointelegraph piece is a market analysis of Bitcoin's price action, 10-year Treasury yields and a trader's 5K downside target, not a discrete reported event. The paired Defiant link covers a different topic (bitcoin treasuries versus spot ETFs) and returned 403.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/converge/markets/bitcoin-treasuries-pass-us-spot-etfs-in-sosovalue-tally",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:30:11.564Z"
         }
       },
       "baselineSlugs": [
