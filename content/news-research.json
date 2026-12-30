@@ -333320,7 +333320,27 @@
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
       "attempts": 0,
       "expiresAt": "2027-01-01T12:58:52.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "articleSlug": "kazminereserve",
+      "draftProgress": {
+        "id": "6c65c738aa1333bf3f28",
+        "day": "2026-12-30",
+        "articleSlug": "kazminereserve",
+        "note": "Read Cointelegraph and Decrypt; verifying Kazinform primary statement and final draft.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+            "outcome": "read"
+          },
+          {
+            "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-30T01:07:44.697Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "302de55cf3d5db872558": {
       "source": "Cointelegraph",
