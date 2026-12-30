@@ -333422,7 +333422,23 @@
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
       "attempts": 0,
       "expiresAt": "2027-01-01T21:59:45.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "articleSlug": "savewinddown",
+      "draftProgress": {
+        "id": "302de55cf3d5db872558",
+        "day": "2026-12-30",
+        "articleSlug": "savewinddown",
+        "note": "Read Cointelegraph report; verifying independent coverage and primary announcement.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-30T03:31:15.650Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "66c4ebfddcdea5da21e1": {
       "source": "CryptoSlate",
@@ -658419,7 +658435,8 @@
         ],
         "total": 157,
         "checkedAt": "2026-12-30T01:06:45.024Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
