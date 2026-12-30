@@ -3518,5 +3518,36 @@
     "slotKey": "2026-12-29:evening",
     "messageId": 65933,
     "sentAt": "2026-12-29T21:52:29.354Z"
+  },
+  "05d425cc-95cf-4a39-a045-7e82af01f410": {
+    "status": "reserved",
+    "reservedAt": "2026-12-30T11:13:16.085Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Brasil Bitcoin Halts Platform Access After $6.7 Million Breach",
+        "summary": "The exchange paused operations on December 29 after researchers detected suspicious hot wallet outflows across 15 blockchains.",
+        "link": "https://hashtagweb3.com/brasilbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Brasil Bitcoin halts platform access after suspected $6.7M wallet breach"
+      },
+      {
+        "index": -1,
+        "headline": "Kazakhstan adds state-mined Bitcoin to national reserve",
+        "summary": "Deputy Prime Minister Zhaslan Madiyev announced the country's first state crypto mining initiative.",
+        "link": "https://hashtagweb3.com/kazminereserve?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Kazakhstan adds locally mined Bitcoin to state crypto reserve"
+      },
+      {
+        "index": -1,
+        "headline": "Metaplanet buys Nudge stake, prepares Bitcoin rewards card",
+        "summary": "Pre-registration is now open for the Visa card, which pays customer rewards in bitcoin.",
+        "link": "https://hashtagweb3.com/metaplanetnudge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Metaplanet invests in Nudge and opens waitlist for Bitcoin rewards card"
+      }
+    ],
+    "slotKey": "2026-12-30:morning"
   }
 }
