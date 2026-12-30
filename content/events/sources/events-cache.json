@@ -1396,32 +1396,6 @@
     "month": "September 2027"
   },
   {
-    "id": "w3v-bitcoin-thailand-conference-2026",
-    "name": "Bitcoin Thailand Conference 2026",
-    "description": "Bitcoin Thailand Conference 2026: Bitcoin talks, workshops, Lightning payments and technical sessions in Bangkok on November 28-29.",
-    "startDate": "2026-11-28T02:00:00.000Z",
-    "endDate": "2026-11-29T11:00:00.000Z",
-    "city": "Bangkok",
-    "country": "TH",
-    "location": "Bangkok, TH",
-    "url": "https://bitcointhailand.co",
-    "coverImage": "/events/w3v-bitcoin-thailand-conference-2026-4222799d.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-binance-blockchain-week-bangkok-2026",
-    "name": "Binance Blockchain Week Bangkok 2026",
-    "description": "Binance Blockchain Week Bangkok 2026: Bitcoin, stablecoins, DeFi, tokenization, AI and finance at QSNCC on November 28-29.",
-    "startDate": "2026-11-28T02:00:00.000Z",
-    "endDate": "2026-11-29T11:00:00.000Z",
-    "city": "Bangkok",
-    "country": "TH",
-    "location": "Bangkok, TH",
-    "url": "https://www.binanceblockchainweek.com/event/Bangkok2026/Home",
-    "coverImage": null,
-    "month": "November 2026"
-  },
-  {
     "id": "w3v-ai-future-forum-dubai-2026",
     "name": "AI Future Forum 2026 Dubai",
     "description": "AI Future Forum 2026: a December 1-2 Dubai conference covering AI, blockchain, cybersecurity, machine learning and emerging technology.",
@@ -1460,20 +1434,6 @@
     "url": "https://hackathon.qie.digital",
     "coverImage": null,
     "month": "August 2026"
-  },
-  {
-    "id": "luma-evt-BbEzTO0HBSjVSFd",
-    "name": "CryptoCon - Sydney, 2026 - Australia's largest crypto event!",
-    "description": "",
-    "startDate": "2026-11-27T22:00:00.000Z",
-    "endDate": "2026-11-29T05:30:00.000Z",
-    "city": "Sydney",
-    "country": "Australia",
-    "location": "Sydney, Australia",
-    "url": "https://lu.ma/AusCryptoCon26",
-    "coverImage": "/events/luma-evt-bbezto0hbsjvsfd-55aa9cfd.webp",
-    "source": "luma",
-    "month": "November 2026"
   },
   {
     "id": "luma-evt-LIUIaRbnVLDhyrX",
@@ -2078,20 +2038,6 @@
     "month": "December 2026"
   },
   {
-    "id": "luma-evt-3rNqGwMujDZfIZ4",
-    "name": "Seeds to carry forward - workshop",
-    "description": "",
-    "startDate": "2026-11-29T21:00:00.000Z",
-    "endDate": "2026-11-29T23:30:00.000Z",
-    "city": "Burnaby",
-    "country": "Canada",
-    "location": "Burnaby, Canada",
-    "url": "https://lu.ma/pp6gke5x",
-    "coverImage": "/events/luma-evt-3rnqgwmujdzfiz4-ebb8d661.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "mu-317016304",
     "name": "AURA: An Immersive Odyssey of Breathtaking Proportions",
     "description": "Experience San Francisco's most famous cathedral like never before as AURA transforms this iconic landmark into a living canvas.\n\nImmerse yourself as you watch the walls come to life with 360-degree p",
@@ -2271,7 +2217,10 @@
     "url": "https://www.eventbrite.co.uk/e/entradas-valencia-tech-job-fair-spring-2027-feria-de-empleo-de-tecnologia-de-valencia-primavera-2027-1988984962565",
     "coverImage": "/events/eb-1988984962565-d027d027.webp",
     "source": "eventbrite",
-    "month": "May 2027"
+    "month": "May 2027",
+    "speakers": [
+      "Orador Público"
+    ]
   },
   {
     "id": "eb-1989760530309",
@@ -3658,20 +3607,6 @@
     "month": "December 2026"
   },
   {
-    "id": "mu-316828259",
-    "name": "REAL TRADER IN 3 HOURS | Full Trading Workshop | Forex | Crypto | Stocks",
-    "description": "Most traders lose because they enter too early, manage risk poorly, and spend countless hours staring at charts without understanding what actually moves the market. This live online workshop is desig",
-    "startDate": "2026-11-29T08:00:00-05:00",
-    "endDate": "2026-11-29T08:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/traderfriends-ca/events/316828259/",
-    "coverImage": "/events/mu-316828259-3760ec59.webp",
-    "source": "meetup",
-    "month": "November 2026"
-  },
-  {
     "id": "eb-1996438308724",
     "name": "Bitcoin Beginner Workshops - Entdecke Bitcoin",
     "description": "Unsere Workshops erleichtern dir durch fundiertes Wissen und praktische Anwendung den Einstieg in das Thema Bitcoin.",
@@ -4109,34 +4044,6 @@
     "month": "December 2026"
   },
   {
-    "id": "luma-evt-ugvCZ4n7iT5Tn5c",
-    "name": "Coinfest Asia: Tuk Fast, Tuk Curious @ BBW, Bangkok",
-    "description": "",
-    "startDate": "2026-11-28T03:00:00.000Z",
-    "endDate": "2026-11-29T10:00:00.000Z",
-    "city": "",
-    "country": "Thailand",
-    "location": "Thailand",
-    "url": "https://lu.ma/ba856ek2",
-    "coverImage": "/events/luma-evt-ugvcz4n7it5tn5c-91492724.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-isxShGx1iDlvZoY",
-    "name": "The Reserved Table_ Binance Blockchain Week",
-    "description": "",
-    "startDate": "2026-11-29T11:00:00.000Z",
-    "endDate": "2026-11-29T15:00:00.000Z",
-    "city": "",
-    "country": "Thailand",
-    "location": "Thailand",
-    "url": "https://lu.ma/1pg6w6u7",
-    "coverImage": "/events/luma-evt-isxshgx1idlvzoy-3cee229b.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-vYMI6o77J2L7BLt",
     "name": "Bitcoin Indonesia Community Meetup Bekasi 5 Desember 2026",
     "description": "",
@@ -4359,20 +4266,6 @@
     "coverImage": null,
     "source": "meetup",
     "month": "December 2026"
-  },
-  {
-    "id": "eb-2000664068084",
-    "name": "D AMSTERDAM COOLDOWN - SEXY IN BLACK",
-    "description": "For the 1st time ever, TriniConnection brings The legendary Cooldown Cruise to Amsterdam",
-    "startDate": "2026-11-29",
-    "endDate": "2026-11-29",
-    "city": "Amsterdam",
-    "country": "NL",
-    "location": "Amsterdam, NL",
-    "url": "https://www.eventbrite.nl/e/tickets-d-amsterdam-cooldown-sexy-in-black-2000664068084",
-    "coverImage": "/events/eb-2000664068084-5576bedd.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
   },
   {
     "id": "eb-2005023764052",
@@ -4984,124 +4877,6 @@
     "location": "Global",
     "url": "https://www.loops.house/agents-open-for-business",
     "coverImage": "/events/w3v-agents-open-for-business-dbd3cda2.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-2004901686916",
-    "name": "AFRORAVE VOL. 16: AFRO-DESI EDITION",
-    "description": "16th edition of our underground music event catered towards lesser-known Afro genres with heavy electronic influences.",
-    "startDate": "2026-11-28",
-    "endDate": "2026-11-29",
-    "city": "Hong Kong",
-    "country": "HK",
-    "location": "Hong Kong, HK",
-    "url": "https://www.eventbrite.hk/e/afrorave-vol-16-afro-desi-edition-tickets-2004901686916",
-    "coverImage": "/events/eb-2004901686916-436a9734.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-coinfest-asia-tuk-fast-tuk-curious-26-11-28",
-    "name": "Coinfest Asia: Tuk Fast, Tuk Curious @ BBW, Bangkok",
-    "description": "Coinfest Asia: Tuk Fast, Tuk Curious @ BBW, Bangkok: Recorded crypto interviews aboard a Bangkok tuk-tuk, 28–29 November 2026.",
-    "startDate": "2026-11-28T03:00:00.000Z",
-    "endDate": "2026-11-29T10:00:00.000Z",
-    "city": "Bangkok",
-    "country": "TH",
-    "location": "Bangkok, TH",
-    "url": "https://luma.com/ba856ek2",
-    "coverImage": "/events/w3v-coinfest-asia-tuk-fast-tuk-curious-26-11-28-59382a21.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-walletconnect-pop-up-bbw-bangkok-26-11-28",
-    "name": "WalletConnect Pop Up @ BBW, Bangkok",
-    "description": "WalletConnect Pop Up @ BBW, Bangkok: a two-day Bangkok pop-up with WalletConnect merch, WalletConnect Pay onchain payments and 2× WCT cashback.",
-    "startDate": "2026-11-28T04:00:00.000Z",
-    "endDate": "2026-11-29T13:00:00.000Z",
-    "city": "Bangkok",
-    "country": "TH",
-    "location": "Bangkok, TH",
-    "url": "https://luma.com/n5i9uvfs",
-    "coverImage": "/events/w3v-walletconnect-pop-up-bbw-bangkok-26-11-28-c5a5d5f1.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-best-event-alpha-bangkok-26-11-29",
-    "name": "The Best Event: Alpha Bangkok",
-    "description": "The Best Event: Alpha Bangkok: an evening for traders, KOLs and DeFi projects on November 29, 2026. Registration requires host approval.",
-    "startDate": "2026-11-29T11:00:00.000Z",
-    "endDate": "2026-11-29T15:00:00.000Z",
-    "city": "Bangkok",
-    "country": "TH",
-    "location": "Bangkok, TH",
-    "url": "https://luma.com/TBE-AlphaBKK26",
-    "coverImage": "/events/w3v-best-event-alpha-bangkok-26-11-29-bd4cd5d8.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-reserved-table-binance-blockchain-week-26-11-29",
-    "name": "The Reserved Table_ Binance Blockchain Week",
-    "description": "The Reserved Table_ Binance Blockchain Week: a private, approval-only dinner and mixer for founders and investors in Bangkok on 29 November 2026.",
-    "startDate": "2026-11-29T11:00:00.000Z",
-    "endDate": "2026-11-29T15:00:00.000Z",
-    "city": "Bangkok",
-    "country": "TH",
-    "location": "Bangkok, TH",
-    "url": "https://luma.com/1pg6w6u7",
-    "coverImage": "/events/w3v-reserved-table-binance-blockchain-week-26-11-2-632d9861.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-payments-night-bangkok-26-11-29",
-    "name": "Payments Night: Bangkok",
-    "description": "Payments Night: Bangkok: A side event in Bangkok on November 29, 2026, for founders, investors, and Web3 payments communities.",
-    "startDate": "2026-11-29T12:00:00.000Z",
-    "endDate": "2026-11-29T15:00:00.000Z",
-    "city": "Bangkok",
-    "country": "TH",
-    "location": "Bangkok, TH",
-    "url": "https://luma.com/ihlfvyzf",
-    "coverImage": "/events/w3v-payments-night-bangkok-26-11-29-8158c038.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-web3-networking-night-26-11-29",
-    "name": "Web3 Networking Night",
-    "description": "Web3 Networking Night: An independent Web3 community gathering in Bangkok on November 29, 2026, with free entry that requires host approval.",
-    "startDate": "2026-11-29T12:00:00.000Z",
-    "endDate": "2026-11-29T15:00:00.000Z",
-    "city": "Bangkok",
-    "country": "TH",
-    "location": "Bangkok, TH",
-    "url": "https://luma.com/w4squx8i",
-    "coverImage": "/events/w3v-web3-networking-night-26-11-29-849e8e2a.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-private-dinner-with-moss",
-    "name": "Private Dinner with Moss",
-    "description": "Private Dinner with Moss: an invite-only Binance Blockchain Week dinner in Bangkok focused on AI agents, onchain assets and the future of agent-driven markets.",
-    "startDate": "2026-11-29T11:30:00.000Z",
-    "endDate": "2026-11-29T14:30:00.000Z",
-    "city": "Bangkok",
-    "country": "TH",
-    "location": "Bangkok, TH",
-    "url": "https://luma.com/r13r2x1w",
-    "coverImage": "/events/w3v-private-dinner-with-moss-c8e2da2f.webp",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-masterchef-kitchen-bangkok-private-dinner",
-    "name": "MasterChef Kitchen: Bangkok Private Dinner",
-    "description": "MasterChef Kitchen: Bangkok Private Dinner: an invite-only Pancake dinner during Binance Blockchain Week with a five-course menu, app demo and networking.",
-    "startDate": "2026-11-29T12:00:00.000Z",
-    "endDate": "2026-11-29T15:00:00.000Z",
-    "city": "Bangkok",
-    "country": "TH",
-    "location": "Bangkok, TH",
-    "url": "https://luma.com/862k3vql",
-    "coverImage": "/events/w3v-masterchef-kitchen-bangkok-private-dinner-0ae9563f.webp",
     "month": "November 2026"
   },
   {
@@ -5862,62 +5637,6 @@
     "month": "December 2026"
   },
   {
-    "id": "eb-1978714128223",
-    "name": "Making it Big in Crypto",
-    "description": "Learn to buy into new crypto projects and make it big. Case study: I bought cake token at $0.18 and sold at $50 after 6 months!",
-    "startDate": "2026-11-29",
-    "endDate": "2026-11-29",
-    "city": "Okota Lagos",
-    "country": "NG",
-    "location": "Okota Lagos, NG",
-    "url": "https://www.eventbrite.com/e/making-it-big-in-crypto-tickets-1978714128223",
-    "coverImage": "/events/eb-1978714128223-449f8d95.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-1983153511538",
-    "name": "Free $100 for 1st $100 investment in Crypto",
-    "description": "Invest in layer 1&2 crypto projects with min of $100 & make it big. Case study: I bought cake token at $0.18 and sold at $50 after 6 months!",
-    "startDate": "2026-11-29",
-    "endDate": "2026-11-29",
-    "city": "Okota Lagos",
-    "country": "NG",
-    "location": "Okota Lagos, NG",
-    "url": "https://www.eventbrite.com/e/free-100-for-1st-100-investment-in-crypto-tickets-1983153511538",
-    "coverImage": "/events/eb-1983153511538-7446086c.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "eb-1989756590525",
-    "name": "LAGOS BLOCKCHAIN SUMMIT",
-    "description": "JOIN US and turn your financial vision into reality by learning and grabbing profitable blockchain investment offers",
-    "startDate": "2026-11-29",
-    "endDate": "2026-11-29",
-    "city": "Lagos",
-    "country": "NG",
-    "location": "Lagos, NG",
-    "url": "https://www.eventbrite.com/e/lagos-blockchain-summit-tickets-1989756590525",
-    "coverImage": "/events/eb-1989756590525-2adc20c1.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-IdogLj6VXr2Cl6O",
-    "name": "Beginner Soldering Workshop: Electronics 101",
-    "description": "",
-    "startDate": "2026-11-29T18:00:00.000Z",
-    "endDate": "2026-11-29T21:00:00.000Z",
-    "city": "Brooklyn",
-    "country": "United States",
-    "location": "Brooklyn, United States",
-    "url": "https://lu.ma/t4qfiuhp",
-    "coverImage": "/events/luma-evt-idoglj6vxr2cl6o-4d575d60.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "eb-2003772540609",
     "name": "Tech Startups Networking Event: Founders, CTOs & Technical Partners",
     "description": "Connect with business founders, CTOs, and technical partners to build strong startup teams, explore collaborations, and scale your venture.",
@@ -6275,20 +5994,6 @@
     "coverImage": "/events/eb-923-9ef84c46.webp",
     "source": "eventbrite",
     "month": "September 2027"
-  },
-  {
-    "id": "mu-315813240",
-    "name": "Rockville Stitch and Bitch @ Filicori Zecchini",
-    "description": "",
-    "startDate": "2026-11-29T09:00:00-05:00",
-    "endDate": "2026-11-29T09:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/rockville-stitch-and-bitch/events/315813240/",
-    "coverImage": "/events/mu-315813240-71c8ae13.webp",
-    "source": "meetup",
-    "month": "November 2026"
   },
   {
     "id": "eb-2004010135261",
@@ -6884,20 +6589,6 @@
     "month": "December 2026"
   },
   {
-    "id": "eb-2001069024319",
-    "name": "NFTC Presents: Dustin Lowman, Shaylynn Anderson and The Down & Out",
-    "description": "Three acts, one unforgettable night of alternative, folk and rock at Drake Underground, featuring Dustin Lowman's Canadian debut.",
-    "startDate": "2026-11-29",
-    "endDate": "2026-11-29",
-    "city": "Toronto",
-    "country": "CA",
-    "location": "Toronto, CA",
-    "url": "https://www.eventbrite.ca/e/nftc-presents-dustin-lowman-shaylynn-anderson-and-the-down-out-tickets-2001069024319",
-    "coverImage": "/events/eb-2001069024319-4253e644.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
     "id": "eb-2003273752721",
     "name": "Decoding Bitcoin study cohort",
     "description": "Free 10-week online cohort: learn how Bitcoin works with Decoding Bitcoin. Mondays 7pm UTC+8 on Discord from 16 Nov.",
@@ -7098,33 +6789,6 @@
     "coverImage": "/events/eb-2004585065894-f890b2cc.webp",
     "source": "eventbrite",
     "month": "January 2027"
-  },
-  {
-    "id": "luma-host-evt-evt-NOfTU0WNtBSpMpR",
-    "name": "SuperteamTR x Dev3pack: University Hackathon Bursa Demo Day ⚡️",
-    "description": "",
-    "startDate": "2026-11-29T09:00:00.000Z",
-    "endDate": "2026-11-29T13:00:00.000Z",
-    "city": "Osmangazi̇",
-    "country": "Türkiye",
-    "location": "Osmangazi̇, Türkiye",
-    "url": "https://luma.com/5ultysfh",
-    "coverImage": "/events/luma-host-evt-evt-noftu0wntbspmpr-e15d0a06.webp",
-    "source": "luma-trusted",
-    "month": "November 2026"
-  },
-  {
-    "id": "w3v-whitebit-au-vintage-darts-night",
-    "name": "WhiteBIT AU Vintage Darts Night",
-    "description": "WhiteBIT AU Vintage Darts Night: a private Australian Crypto Convention side event in Sydney with institutional networking, drinks and a vintage darts tournament.",
-    "startDate": "2026-11-29T05:00:00.000Z",
-    "endDate": "2026-11-29T07:00:00.000Z",
-    "city": "The Rocks",
-    "country": "AU",
-    "location": "The Rocks, AU",
-    "url": "https://luma.com/8llbdwet",
-    "coverImage": "/events/w3v-whitebit-au-vintage-darts-night-3f210f78.webp",
-    "month": "November 2026"
   },
   {
     "id": "w3v-further-network-summit-adfw-26-12-07",
@@ -8585,20 +8249,6 @@
     "month": "December 2026"
   },
   {
-    "id": "eb-2005477736897",
-    "name": "WalletConnect Pop Up @ BBW, Bangkok",
-    "description": "Come hang out and dive into all things WalletConnect with fellow crypto fans at this chill pop-up event!",
-    "startDate": "2026-11-28",
-    "endDate": "2026-11-29",
-    "city": "Khet Khlong Toei",
-    "country": "TH",
-    "location": "Khet Khlong Toei, TH",
-    "url": "https://www.eventbrite.com/e/walletconnect-pop-up-bbw-bangkok-tickets-2005477736897",
-    "coverImage": "/events/eb-2005477736897-2e83c204.webp",
-    "source": "eventbrite",
-    "month": "November 2026"
-  },
-  {
     "id": "eb-2004470783071",
     "name": "AI & Tech Networking Event in Boston by Ascent Valley",
     "description": "Dive into tech with other professionals! Network and build strong relationships with investors, tech experts, and entrepreneurs in Boston",
@@ -8807,20 +8457,6 @@
     "coverImage": "/events/eb-2005480199262-a3e81bfd.webp",
     "source": "eventbrite",
     "month": "January 2027"
-  },
-  {
-    "id": "luma-evt-ZSDCip0grXrsT2C",
-    "name": "Meet Dapplewood Books: make a picture book for a kid you love",
-    "description": "",
-    "startDate": "2026-11-29T09:00:00.000Z",
-    "endDate": "2026-11-29T14:00:00.000Z",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "location": "Amsterdam, Netherlands",
-    "url": "https://lu.ma/pam4txbi",
-    "coverImage": "/events/luma-evt-zsdcip0grxrst2c-8f807660.webp",
-    "source": "luma",
-    "month": "November 2026"
   },
   {
     "id": "luma-evt-IC4o7iTLCv10WuA",
@@ -14547,13 +14183,13 @@
     "id": "luma-evt-XKLFm64arfRnOGt",
     "name": "Lenovo Innovation Accelerator Summit - Silicon Valley",
     "description": "",
-    "startDate": "2027-01-11T18:30:00.000Z",
-    "endDate": "2027-01-12T02:00:00.000Z",
+    "startDate": "2027-01-11T17:30:00.000Z",
+    "endDate": "2027-01-12T01:00:00.000Z",
     "city": "Sunnyvale",
     "country": "United States",
     "location": "Sunnyvale, United States",
     "url": "https://lu.ma/pnpsv-iji8",
-    "coverImage": "/events/luma-evt-xklfm64arfrnogt-aaa145cf.webp",
+    "coverImage": "/events/luma-evt-xklfm64arfrnogt-041118ea.webp",
     "source": "luma",
     "month": "January 2027"
   },
@@ -15060,7 +14696,7 @@
     "country": "us",
     "location": "Mesa, us",
     "url": "https://www.meetup.com/arizona-bitcoin-meetup/events/317689464/",
-    "coverImage": "/events/mu-317689464-0eeaeac6.webp",
+    "coverImage": null,
     "source": "meetup",
     "month": "January 2027"
   },
@@ -18580,7 +18216,7 @@
     "country": "AD",
     "location": "Andorra la Vella, AD",
     "url": "https://luma.com/hayzgxfj",
-    "coverImage": null,
+    "coverImage": "/events/w3v-cryptomondays-andorra-from-2027-01-11-87ac4eda.webp",
     "month": "January 2027"
   },
   {
@@ -18619,7 +18255,7 @@
     "country": "HK",
     "location": "Hong Kong, HK",
     "url": "https://luma.com/3mr4208k",
-    "coverImage": null,
+    "coverImage": "/events/w3v-programmable-finance-from-2027-02-02-d56668ad.webp",
     "month": "February 2027"
   },
   {
@@ -18886,5 +18522,100 @@
     "coverImage": null,
     "source": "meetup",
     "month": "January 2027"
+  },
+  {
+    "id": "luma-evt-jgTgdDne8J47Esv",
+    "name": "Silicon Valley Night Gathering | Unfiltered Conversations with AI Founders & Investors",
+    "description": "",
+    "startDate": "2027-01-10T02:00:00.000Z",
+    "endDate": "2027-01-10T04:00:00.000Z",
+    "city": "San Jose",
+    "country": "United States",
+    "location": "San Jose, United States",
+    "url": "https://lu.ma/tpjtgii5",
+    "coverImage": "/events/luma-evt-jgtgddne8j47esv-6c6898a3.webp",
+    "source": "luma",
+    "month": "January 2027"
+  },
+  {
+    "id": "luma-evt-fNDFY7wNIZxxmRY",
+    "name": "Ant Group Strategic Investment | Silicon Valley AI & Venture Capital Forum",
+    "description": "",
+    "startDate": "2027-01-10T22:00:00.000Z",
+    "endDate": "2027-01-11T02:00:00.000Z",
+    "city": "Mountain View",
+    "country": "United States",
+    "location": "Mountain View, United States",
+    "url": "https://lu.ma/5usldt4b",
+    "coverImage": "/events/luma-evt-fndfy7wnizxxmry-aaa66c4c.webp",
+    "source": "luma",
+    "month": "January 2027"
+  },
+  {
+    "id": "luma-evt-lWPBh2O6PS2ngmG",
+    "name": "Zug Ethereum Meetup #4- Zuitzerland x Techcluster",
+    "description": "",
+    "startDate": "2027-01-18T15:30:00.000Z",
+    "endDate": "2027-01-18T17:30:00.000Z",
+    "city": "Zug",
+    "country": "Switzerland",
+    "location": "Zug, Switzerland",
+    "url": "https://lu.ma/jp2ulepe",
+    "coverImage": "/events/luma-evt-lwpbh2o6ps2ngmg-9d7a4321.webp",
+    "source": "luma",
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-team1-x-ai-2027-01-19",
+    "name": "Team1 x AI Builders Meetup Singapore",
+    "description": "Team1 x AI Builders Meetup Singapore: the official Team1 Singapore launch featuring Avalanche, AI agents and technical talks.",
+    "startDate": "2027-01-19T11:00:00.000Z",
+    "endDate": "2027-01-19T13:00:00.000Z",
+    "city": "Singapore",
+    "country": "SG",
+    "location": "Singapore, SG",
+    "url": "https://luma.com/ph65yjl7",
+    "coverImage": "/events/w3v-team1-x-ai-2027-01-19-123a0928.webp",
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-upay-midnight-settlement-2027-01-26",
+    "name": "UPay Midnight Settlement at BlockDown Dubai 2027",
+    "description": "UPay Midnight Settlement: a private cocktail reception focused on digital payments and stablecoins during BlockDown Dubai 2027.",
+    "startDate": "2027-01-26T15:00:00.000Z",
+    "endDate": "2027-01-26T21:00:00.000Z",
+    "city": "Dubai",
+    "country": "AE",
+    "location": "Dubai, AE",
+    "url": "https://luma.com/478ny8o8",
+    "coverImage": "/events/w3v-upay-midnight-settlement-2027-01-26-0d1c1206.webp",
+    "month": "January 2027"
+  },
+  {
+    "id": "mu-317415612",
+    "name": "Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano",
+    "description": "When people talk about decentralisation in blockchains, they usually mean who mines or validates blocks. A less-asked question is who decides how the rules change. In Bitcoin, Ethereum and Cardano, pr",
+    "startDate": "2027-01-26T09:00:00-07:00",
+    "endDate": "2027-01-26T09:00:00-07:00",
+    "city": "",
+    "country": "",
+    "location": "Online",
+    "url": "https://www.meetup.com/lfdt-phoenix/events/317415612/",
+    "coverImage": null,
+    "source": "meetup",
+    "month": "January 2027"
+  },
+  {
+    "id": "w3v-global-onchain-summit-2027-04-20",
+    "name": "Global Onchain Summit Dubai 2027",
+    "description": "Global Onchain Summit Dubai 2027: an institutional finance conference covering tokenization, DeFi, stablecoins and digital assets.",
+    "startDate": "2027-04-20T06:00:00.000Z",
+    "endDate": "2027-04-20T13:00:00.000Z",
+    "city": "Dubai",
+    "country": "AE",
+    "location": "Dubai, AE",
+    "url": "https://luma.com/z4d42ohd",
+    "coverImage": "/events/w3v-global-onchain-summit-2027-04-20-5c93d315.webp",
+    "month": "April 2027"
   }
 ]

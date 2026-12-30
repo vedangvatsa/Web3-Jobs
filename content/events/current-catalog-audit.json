@@ -66,38 +66,6 @@
       }
     },
     {
-      "id": "premier-auscryptocon-2026",
-      "oldSlug": "auscryptocon",
-      "slug": "auscryptocon",
-      "candidate": false,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 4391,
-      "characters": 651,
-      "source": {
-        "url": "https://auscryptocon.com/",
-        "fetchedAt": "2026-10-12T11:25:31.642Z",
-        "status": 200,
-        "sha256": "22ebfacfc4070a8697b73cb3983576c979539c5d1635a75fd1b921bd04aff6bf"
-      }
-    },
-    {
-      "id": "premier-binancebw-2026",
-      "oldSlug": "bbw",
-      "slug": "binance-blockchain-week",
-      "candidate": false,
-      "outcome": "reviewed-no-change",
-      "descriptionChanged": false,
-      "previousCharacters": 768,
-      "characters": 768,
-      "source": {
-        "url": "https://www.binanceblockchainweek.com/event/Bangkok2026/Home",
-        "fetchedAt": "2026-10-12T11:25:32.090Z",
-        "status": 200,
-        "sha256": "c23cb65260fa758ebc9f6b56a1884d6ea110306e0a2d54ff96fbb44fe4f79d17"
-      }
-    },
-    {
       "id": "premier-blockchain-life-2026",
       "oldSlug": "blockchain-life",
       "slug": "blockchain-life",

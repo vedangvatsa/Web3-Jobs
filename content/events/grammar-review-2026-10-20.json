@@ -398,64 +398,6 @@
   ],
   "records": [
     {
-      "id": "premier-binancebw-2026",
-      "slug": "binance-blockchain-week",
-      "name": "Binance Blockchain Week 2026",
-      "startDate": "2026-11-28T09:00:00.000Z",
-      "endDate": "2026-11-29T18:00:00.000Z",
-      "beforeSha256": "7adb74d9c153e20decb0c6fdd00a03e3a688b872e76ea387191b109b419c9b59",
-      "afterSha256": "055db93ff0007785c48a6ae2b9cd0c119920266a934db13dcb3838177f59d669",
-      "beforeDescription": "One of the biggest dates in the crypto calendar returns for a special Asia edition live from Bangkok, Thailand, this November.\n\nFinance is making an evolutionary leap and this year's Binance Blockchain Week theme, EVOLVE, is built around it.\n\nTradFi and blockchain are converging, and the markets that once ran on business hours are becoming global, open and always-on.\n\nAt the same time, AI is transforming how freely people move, manage and grow their money carrying us toward a world where financial freedom is effortless and self-directed.\n\nThe definition of finance is being rewritten in real time. EVOLVE is our recognition that we're not just watching that happen - we're part of the evolution.\n\nFor Speaking opportunities, please submit interest via this form.",
-      "changes": [
-        {
-          "before": "grow their money carrying us toward",
-          "after": "grow their money, carrying us toward",
-          "reason": "Adds the comma separating the supplementary participial clause from the main clause."
-        },
-        {
-          "before": "For Speaking opportunities",
-          "after": "For speaking opportunities",
-          "reason": "Corrects an incorrectly capitalized common word within a sentence."
-        }
-      ],
-      "facts": {
-        "id": "premier-binancebw-2026",
-        "slug": "binance-blockchain-week",
-        "name": "Binance Blockchain Week 2026",
-        "startDate": "2026-11-28T09:00:00.000Z",
-        "endDate": "2026-11-29T18:00:00.000Z",
-        "city": "Bangkok",
-        "country": "Thailand",
-        "location": "Queen Sirikit National Convention Center, 60 Ratchadaphisek Road, Khlong Toei, Bangkok 10110, Thailand",
-        "url": "https://www.binanceblockchainweek.com/event/Bangkok2026/Home",
-        "website": "https://www.binanceblockchainweek.com/event/Bangkok2026/Home",
-        "coverImage": "/events/binance-blockchain-week.webp",
-        "twitter": null,
-        "source": "curated-premier",
-        "venueName": "Queen Sirikit National Convention Center",
-        "streetAddress": "60 Ratchadaphisek Road, Khlong Toei Sub-district, Khlong Toei District",
-        "addressLocality": "Bangkok",
-        "postalCode": "10110",
-        "addressCountry": "TH",
-        "venueAddressSource": {
-          "checkedAt": "2026-10-19T19:55:25.489Z",
-          "urls": [
-            "https://www.binanceblockchainweek.com/event/Bangkok2026/Home",
-            "https://www.qsncc.com/en/contact-us/"
-          ],
-          "venueName": "Queen Sirikit National Convention Center",
-          "streetAddress": "60 Ratchadaphisek Road, Khlong Toei Sub-district, Khlong Toei District",
-          "addressLocality": "Bangkok",
-          "addressCountry": "TH",
-          "location": "Queen Sirikit National Convention Center, 60 Ratchadaphisek Road, Khlong Toei, Bangkok 10110, Thailand"
-        },
-        "month": "November 2026",
-        "aliases": [
-          "bbw"
-        ]
-      }
-    },
-    {
       "id": "premier-vienna-blockchain-week-2027",
       "slug": "vienna-blockchain-week",
       "name": "Vienna Blockchain Week 2027",

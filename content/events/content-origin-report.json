@@ -36,39 +36,6 @@
       ]
     },
     {
-      "id": "premier-auscryptocon-2026",
-      "slug": "auscryptocon",
-      "name": "CryptoCon Sydney 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://auscryptocon.com/",
-        "fetchedAt": "2026-09-20T00:20:47.943Z"
-      },
-      "sections": [
-        "Australia's flagship crypto, blockchain and Web3 event",
-        "Built for Australia's crypto community",
-        "Hear from the people building the future of crypto",
-        "Your Access to Australia's Biggest Crypto Event Starts Here",
-        "More than a conference floor",
-        "Community Proof",
-        "Connect with the brands backing the ecosystem",
-        "CryptoCon Sydney. Your Ticket is FREE"
-      ]
-    },
-    {
-      "id": "premier-binancebw-2026",
-      "slug": "bbw",
-      "name": "Binance Blockchain Week 2026",
-      "status": "source-backed",
-      "source": {
-        "url": "https://www.binanceblockchainweek.com/event/Bangkok2026/Home",
-        "fetchedAt": "2026-09-20T00:20:09.477Z"
-      },
-      "sections": [
-        "About the event"
-      ]
-    },
-    {
       "id": "premier-blockchain-life-2026",
       "slug": "blockchain-life",
       "name": "Blockchain Life 2026",

@@ -44,11 +44,6 @@
     "method": "human-editorial-polish-conservative",
     "words": 233
   },
-  "premier-binancebw-2026": {
-    "reviewedAt": "2026-11-25T12:55:40.392Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 301
-  },
   "premier-mainnet-2026": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
@@ -99,11 +94,6 @@
     "method": "human-editorial-polish-v2",
     "words": 22
   },
-  "premier-auscryptocon-2026": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-conservative",
-    "words": 642
-  },
   "premier-blockchain-life-2026": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-conservative",
@@ -144,16 +134,6 @@
     "method": "human-editorial-polish-v2",
     "words": 445
   },
-  "curated-health-is-wealth-padel-networking": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 147
-  },
-  "curated-the-alpha-table-bnb-and-beyond": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 151
-  },
   "curated-bangkok-convergence-fine-dining-brunch": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
@@ -168,36 +148,6 @@
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
     "words": 154
-  },
-  "luma-n5i9uvfs": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 226
-  },
-  "luma-0ig29n0b": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 123
-  },
-  "luma-1pg6w6u7": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 233
-  },
-  "curated-picnic-in-the-park-bangkok-2026": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 150
-  },
-  "curated-futurezonic-web3-networking-party": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 140
-  },
-  "curated-pancake-bbw-private-dinner": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 137
   },
   "luma-4c0cgfep": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
@@ -293,51 +243,6 @@
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
     "words": 92
-  },
-  "luma-crypto-UTPHjGo6CEUAFhg": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 427
-  },
-  "luma-crypto-uH6u5jf6PJjmDlS": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 181
-  },
-  "luma-crypto-PcQFoQxIo3e0fjE": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 135
-  },
-  "luma-crypto-nToyO3NE55zEmK4": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 173
-  },
-  "luma-crypto-jkeJHkim9eeT4yG": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 218
-  },
-  "luma-crypto-XaGS8mxfY2MRL5C": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 221
-  },
-  "luma-crypto-UvbEHrDSqYeArxj": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 196
-  },
-  "luma-crypto-2xGTTGyT4yIDpfC": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 250
-  },
-  "luma-crypto-GA41QTIByVpFqx7": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 112
   },
   "luma-crypto-xaWsUCCvz2zpu5B": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
@@ -1529,16 +1434,6 @@
     "method": "human-editorial-polish-v2",
     "words": 33
   },
-  "w3v-bitcoin-thailand-conference-2026": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 17
-  },
-  "w3v-binance-blockchain-week-bangkok-2026": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 17
-  },
   "w3v-ai-future-forum-dubai-2026": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
@@ -2024,11 +1919,6 @@
     "method": "human-editorial-polish-v2",
     "words": 31
   },
-  "mu-316828259": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 31
-  },
   "eb-1996438308724": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
@@ -2219,11 +2109,6 @@
     "method": "human-editorial-polish-v2",
     "words": 34
   },
-  "eb-2000664068084": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 13
-  },
   "eb-2005023764052": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
@@ -2398,51 +2283,6 @@
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
     "words": 19
-  },
-  "eb-2004901686916": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 16
-  },
-  "w3v-coinfest-asia-tuk-fast-tuk-curious-26-11-28": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 19
-  },
-  "w3v-walletconnect-pop-up-bbw-bangkok-26-11-28": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 21
-  },
-  "w3v-best-event-alpha-bangkok-26-11-29": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 21
-  },
-  "w3v-reserved-table-binance-blockchain-week-26-11-29": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 22
-  },
-  "w3v-payments-night-bangkok-26-11-29": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 19
-  },
-  "w3v-web3-networking-night-26-11-29": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 21
-  },
-  "w3v-private-dinner-with-moss": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 24
-  },
-  "w3v-masterchef-kitchen-bangkok-private-dinner": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 21
   },
   "eb-2005122449222": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
@@ -2658,21 +2498,6 @@
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
     "words": 30
-  },
-  "eb-1978714128223": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 26
-  },
-  "eb-1983153511538": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 29
-  },
-  "eb-1989756590525": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 17
   },
   "eb-2003772540609": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
@@ -2999,11 +2824,6 @@
     "method": "human-editorial-polish-v2",
     "words": 18
   },
-  "eb-2001069024319": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 18
-  },
   "eb-2003273752721": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
@@ -3073,11 +2893,6 @@
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
     "words": 24
-  },
-  "w3v-whitebit-au-vintage-darts-night": {
-    "reviewedAt": "2026-11-25T09:12:37.453Z",
-    "method": "human-editorial-polish-v2",
-    "words": 23
   },
   "w3v-further-network-summit-adfw-26-12-07": {
     "reviewedAt": "2026-11-25T09:12:37.453Z",
@@ -3383,15 +3198,5 @@
     "reviewedAt": "2026-11-25T09:12:37.453Z",
     "method": "human-editorial-polish-v2",
     "words": 139
-  },
-  "luma-crypto-0YBDk1Rx7rWv5oY": {
-    "reviewedAt": "2026-11-25T12:55:40.393Z",
-    "method": "human-editorial-polish-v2",
-    "words": 772
-  },
-  "luma-crypto-NFJcILxMp6SiU8F": {
-    "reviewedAt": "2026-11-25T12:55:40.393Z",
-    "method": "human-editorial-polish-v2",
-    "words": 249
   }
 }

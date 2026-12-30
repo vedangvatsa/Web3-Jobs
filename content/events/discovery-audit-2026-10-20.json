@@ -11,24 +11,6 @@
   },
   "previousCatalog": [
     {
-      "id": "premier-auscryptocon-2026",
-      "slug": "auscryptocon",
-      "aliases": [],
-      "startDate": "2026-11-28T09:00:00+11:00",
-      "endDate": "2026-11-29T18:00:00+11:00",
-      "descriptionSha256": "cf6d3191d6921f3b60c4d95b5b9c13544f92eeae88c5b27cc9b2db2b9fa84cdd"
-    },
-    {
-      "id": "premier-binancebw-2026",
-      "slug": "binance-blockchain-week",
-      "aliases": [
-        "bbw"
-      ],
-      "startDate": "2026-11-28T09:00:00.000Z",
-      "endDate": "2026-11-29T18:00:00.000Z",
-      "descriptionSha256": "7adb74d9c153e20decb0c6fdd00a03e3a688b872e76ea387191b109b419c9b59"
-    },
-    {
       "id": "premier-blockchain-life-2026",
       "slug": "blockchain-life",
       "aliases": [],
@@ -1700,12 +1682,6 @@
       "url": "https://consensus.coindesk.com/",
       "id": "premier-consensus-miami-2027",
       "reason": "Already active with May 4-6, 2027. Source-only ma-consensus-2027 incorrectly says May 12-14; it must not be recovered as a second event.",
-      "lane": "global"
-    },
-    {
-      "url": "https://auscryptocon.com/",
-      "id": "premier-auscryptocon-2026",
-      "reason": "Australian Crypto Convention lead is the active CryptoCon Sydney 2026 identity, November 28-29.",
       "lane": "global"
     }
   ],

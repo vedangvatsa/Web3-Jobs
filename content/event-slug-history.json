@@ -88,16 +88,6 @@
       "global-blockchain-show-abu-dhabi"
     ]
   },
-  "premier-auscryptocon-2026": {
-    "slug": "auscryptocon",
-    "aliases": []
-  },
-  "premier-binancebw-2026": {
-    "slug": "bbw",
-    "aliases": [
-      "binance-blockchain-week"
-    ]
-  },
   "premier-blockchain-life-2026": {
     "slug": "blockchainli",
     "aliases": [
@@ -883,60 +873,6 @@
     "slug": "sff-founder",
     "aliases": []
   },
-  "luma-n5i9uvfs": {
-    "slug": "wcbbw",
-    "aliases": [
-      "bbw2",
-      "walletconnect-pop-up-bbw-bangkok"
-    ]
-  },
-  "curated-picnic-in-the-park-bangkok-2026": {
-    "slug": "picnicpark",
-    "aliases": [
-      "picnic-in-the-park-bangkok-2026",
-      "picnic-park"
-    ]
-  },
-  "curated-health-is-wealth-padel-networking": {
-    "slug": "healthpadel",
-    "aliases": [
-      "health-is-wealth-padel-networking",
-      "hwpn"
-    ]
-  },
-  "luma-0ig29n0b": {
-    "slug": "traders",
-    "aliases": [
-      "traders-night-bangkok-2026"
-    ]
-  },
-  "luma-1pg6w6u7": {
-    "slug": "reservedtable",
-    "aliases": [
-      "rtbb",
-      "the-reserved-table-binance-blockchain-week"
-    ]
-  },
-  "curated-the-alpha-table-bnb-and-beyond": {
-    "slug": "alphatablebnb",
-    "aliases": [
-      "bnb3",
-      "the-alpha-table-bnb-and-beyond"
-    ]
-  },
-  "curated-futurezonic-web3-networking-party": {
-    "slug": "fwnp",
-    "aliases": [
-      "futurezonic-web3-networking-party"
-    ]
-  },
-  "curated-pancake-bbw-private-dinner": {
-    "slug": "pancakedinner",
-    "aliases": [
-      "mkpd",
-      "pancake-bbw-private-dinner"
-    ]
-  },
   "luma-zuy62cty": {
     "slug": "web3indiabbw",
     "aliases": [
@@ -969,49 +905,6 @@
     "aliases": [
       "web3-fomo-fest-after-party",
       "web3-fomo-fest-after-party-bangkok"
-    ]
-  },
-  "luma-crypto-UTPHjGo6CEUAFhg": {
-    "slug": "antifragile",
-    "aliases": [
-      "anti-fragi"
-    ]
-  },
-  "luma-crypto-uH6u5jf6PJjmDlS": {
-    "slug": "catfooding2",
-    "aliases": [
-      "day-2-catf"
-    ]
-  },
-  "luma-crypto-PcQFoQxIo3e0fjE": {
-    "slug": "tokenizedfuture",
-    "aliases": [
-      "future-is"
-    ]
-  },
-  "luma-crypto-nToyO3NE55zEmK4": {
-    "slug": "dashdevday",
-    "aliases": [
-      "dash-dev-d"
-    ]
-  },
-  "luma-crypto-UvbEHrDSqYeArxj": {
-    "slug": "proofofai",
-    "aliases": [
-      "proof-ai-b"
-    ]
-  },
-  "luma-crypto-2xGTTGyT4yIDpfC": {
-    "slug": "alphatable",
-    "aliases": [
-      "alpha-tabl"
-    ]
-  },
-  "luma-crypto-GA41QTIByVpFqx7": {
-    "slug": "fightnight",
-    "aliases": [
-      "web3-event2",
-      "web3-eventktu"
     ]
   },
   "luma-crypto-Bnxnu2332UNyBSP": {
@@ -1446,18 +1339,6 @@
       "padel-social-adfw"
     ]
   },
-  "luma-crypto-jkeJHkim9eeT4yG": {
-    "slug": "cbcpc",
-    "aliases": [
-      "crypto-brunch-dubai"
-    ]
-  },
-  "luma-crypto-XaGS8mxfY2MRL5C": {
-    "slug": "cycpc",
-    "aliases": [
-      "conclave-yacht-dubai"
-    ]
-  },
   "luma-crypto-xaWsUCCvz2zpu5B": {
     "slug": "bmnekoben",
     "aliases": [
@@ -1835,43 +1716,11 @@
       "dubai-venture-capital"
     ]
   },
-  "luma-crypto-0YBDk1Rx7rWv5oY": {
-    "slug": "tbe",
-    "aliases": [
-      "tbe-alpha-insilico-terminal-instaswap-bangkok"
-    ]
-  },
-  "luma-crypto-NFJcILxMp6SiU8F": {
-    "slug": "pdm",
-    "aliases": [
-      "private-dinner-with-moss-bbw-bangkok"
-    ]
-  },
   "ibw-sheet-evt-WP32nMhXbmHisMb": {
     "slug": "dabaohack",
     "aliases": [
       "dabao-open-hardware-hackathon"
     ]
-  },
-  "luma-ba856ek2": {
-    "slug": "coinfestasiatuk",
-    "aliases": []
-  },
-  "luma-ufucjl00": {
-    "slug": "cryptoquant",
-    "aliases": []
-  },
-  "luma-w4squx8i": {
-    "slug": "web3netnight",
-    "aliases": []
-  },
-  "luma-ihlfvyzf": {
-    "slug": "paymentsnight-bangkok",
-    "aliases": []
-  },
-  "curated-hot-pot-after-hours": {
-    "slug": "hotpotafter",
-    "aliases": []
   },
   "connect-rfc-official-launch-2026": {
     "slug": "rfclaunch",
@@ -2359,26 +2208,6 @@
   },
   "premier-ai-igaming-summit": {
     "slug": "ai-igaming-summit-vienna",
-    "aliases": []
-  },
-  "premier-dev3pack-global-hackathon": {
-    "slug": "dev3pack-global-hackathon-2026",
-    "aliases": []
-  },
-  "premier-aibt2026": {
-    "slug": "aibt2026-2026",
-    "aliases": []
-  },
-  "premier-hack-days-georgia": {
-    "slug": "hack-days-georgia-tbilisi",
-    "aliases": []
-  },
-  "premier-mymoney-expo": {
-    "slug": "mymoney-expo-sydney",
-    "aliases": []
-  },
-  "premier-international-business-magazine": {
-    "slug": "international-business-magazine-dubai",
     "aliases": []
   },
   "premier-clo-summit": {

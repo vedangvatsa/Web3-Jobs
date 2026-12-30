@@ -4,39 +4,6 @@ import type { EventEditorialArticle } from "./events";
 // Facts sourced from each event's official website / organizer announcements.
 export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
 
-
-  binancebw: {
-    summaryLead:
-      "Binance Blockchain Week closes out the year in Bangkok on November 28 and 29, bringing the world's largest exchange's leadership, ecosystem partners, and user community together for two days of keynotes, panels, and workshops at one of the industry's most attended single-company events.",
-    sections: [
-      {
-        heading: "Scale and distribution",
-        content: [
-          "Binance events function simultaneously as product showcases and community celebrations. Announcements typically span exchange features, Web3 wallet strategy, BNB Chain ecosystem developments, and regulatory milestones across the jurisdictions where Binance holds licenses, delivered with the confidence of a platform whose user base numbers in the hundreds of millions.",
-          "The attendee profile differs from developer conferences: serious retail traders, regional exchange staff, payment partners, and projects courting listings and launchpad opportunities dominate. For teams seeking distribution in Asian retail markets, few rooms offer equivalent reach; equally, the event is a poor fit for pure research audiences.",
-        ],
-      },
-      {
-        heading: "Bangkok returns",
-        content: [
-          "Thailand hosted previous editions to large crowds, backed by a government that has actively courted digital-asset business through licensing and tourism-linked pilot programs. Bangkok's event infrastructure, hotel depth, and global flight connectivity make it a low-friction destination, and late-November weather is dry and mild.",
-          "Passes sell through quickly given Binance's distribution muscle; register via the official Binance Blockchain Week site and watch the official channels for side-event calendars, which fill fast around the main program.",
-        ],
-      },
-      {
-        heading: "BNB Chain and beyond",
-        content: [
-          "While Binance's exchange dominates attention, Blockchain Week programming dedicates significant space to BNB Chain ecosystem development: opBNB layer-two performance metrics, Greenfield storage adoption, and the incubation programs feeding new projects into the ecosystem. Builder-track sessions connect teams directly with Binance Labs investment staff and launchpad consideration processes.",
-          "Bangkok's Queen Sirikit National Convention Center or similar major venues typically host, with riverside and Sukhumvit hotels offering convenient bases. Thai visa exemptions cover many nationalities for thirty-day stays, the BTS handles venue access cleanly, and November's dry season makes post-event beach extensions to Phuket or Koh Samui a common decompression ritual.",
-                  "Binance Blockchain Week's Bangkok edition continues the exchange's practice of rotating flagship events through strategically significant jurisdictions. Thailand's digital asset licensing regime, among Southeast Asia's earliest, hosts multiple licensed platforms and active retail participation. Programming typically includes executive keynotes addressing global regulatory developments, regional market deep-dives covering Southeast Asian growth metrics, and BNB Chain technical updates spanning opBNB layer-two performance and Greenfield storage adoption. Attendee badges skew toward practicing traders and regional business development professionals rather than developers, so technical teams should calibrate expectations and prioritize dedicated builder workshops running parallel to mainstage programming.",
-                  "Binance distributes tickets through official channels with early tiers priced for broad accessibility consistent with the exchange's retail base. Side events concentrate around Sukhumvit, and Bangkok's airport rail link keeps thirty-minute arrivals realistic even during late-November traffic peaks.",
-                  "Binance typically streams mainstage keynotes live through official channels for remote viewing, though networking floors, regional meetups, and partner lounges remain firmly in-person value propositions.",
-                  "BNB Chain builder sessions require separate workshop registration from general admission, and past attendees recommend securing both immediately since developer-track capacity fills fastest among all ticket types.",
-        ],
-      },
-    ],
-  },
-
   mainnet: {
     summaryLead:
       "Messari Mainnet returns to Miami on December 10 to 12, the most research-driven event on the calendar, built around the analysts whose sector theses and year-in-review reports shape institutional crypto narratives heading into the next year.",
@@ -344,34 +311,6 @@ export const EVENT_GUIDES: Record<string, EventEditorialArticle> = {
         heading: "Institutional digital assets and banking integration",
         content: [
           "Australian banks and payments networks are pioneers in tokenized deposit pilots, real-world asset trials, and stablecoin settlements. Panels highlight bank-grade security, enterprise compliance, and institutional DeFi integration.",
-        ],
-      },
-    ],
-  },
-  bbw: {
-    summaryLead:
-      "Binance Blockchain Week runs November 28 and 29 in Bangkok, Thailand, at the Queen Sirikit National Convention Center. The event page calls it a special Asia edition run in partnership with Binance TH. Early-bird tickets are listed at $29 against a full price of $129. The page points to 2025 highlights and past speakers without naming the full 2026 lineup, and it links forms for speaking and sponsorship inquiries. No attendance figure or agenda appears on the page, so visitors should check the official site as the program is published.",
-    ticketPricing: "Early-bird $29 (full price $129)",
-    sections: [
-      {
-        heading: "A Bangkok Asia edition",
-        content: [
-          "The event page places the 2026 edition at the Queen Sirikit National Convention Center on November 28 and 29. It is presented as a special Asia edition in partnership with Binance TH. The page carries 2025 highlights and a previous speakers section for flavor, but the current lineup is not yet named.",
-          "Speaking and sponsorship interest go through dedicated 2026 forms linked on the page. That setup suggests the program is still being assembled. Social links are posted for updates as names and sessions land.",
-        ],
-      },
-      {
-        heading: "Tickets",
-        content: [
-          "Early-bird tickets are listed at $29 against a stated full price of $129. Buy-now buttons appear in several spots on the page and lead to the official checkout. The discount framing rewards early commitment, as usual for this series.",
-          "No ticket tiers beyond the early-bird and full price appear on the page. What each tier includes is not spelled out in the fetched content, so buyers should read the checkout terms before paying.",
-        ],
-      },
-      {
-        heading: "Program status",
-        content: [
-          "No agenda, session list, or attendance figure appears on the page. The 2025 highlights section is the only programming evidence offered. Visitors deciding between this and neighboring events should wait for the schedule before comparing.",
-          "Bangkok in late November is a workable conference season, and the QSNCC is the city's main convention venue. None of that substitutes for a published program, so treat this guide as a placeholder until the organizers post sessions and speakers.",
         ],
       },
     ],

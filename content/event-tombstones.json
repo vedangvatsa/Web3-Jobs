@@ -14825,7 +14825,6 @@
   "luma-crypto-4p9ABFWpQNTMXhb": {
     "until": "2027-12-24T05:15:14.243Z",
     "slugs": [
-      "cryptomond",
       "cryptomondays-institutional-featuring-fireside-chat-w-franklin-templetons-chris-perkins",
       "luma-crypto-4p9abfwpqntmxhb"
     ]
@@ -15767,6 +15766,279 @@
     "slugs": [
       "coffeebit",
       "luma-crypto-czfvymlvwotrp2s"
+    ]
+  },
+  "premier-binancebw-2026": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "bbw",
+      "binance-blockchain-week",
+      "premier-binancebw-2026",
+      "binancebw-2026"
+    ]
+  },
+  "premier-auscryptocon-2026": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "auscryptocon",
+      "premier-auscryptocon-2026",
+      "auscryptocon-2026"
+    ]
+  },
+  "curated-health-is-wealth-padel-networking": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "healthpadel",
+      "health-is-wealth-padel-networking",
+      "hwpn",
+      "curated-health-is-wealth-padel-networking"
+    ]
+  },
+  "curated-the-alpha-table-bnb-and-beyond": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "alphatablebnb",
+      "bnb3",
+      "the-alpha-table-bnb-and-beyond",
+      "curated-the-alpha-table-bnb-and-beyond"
+    ]
+  },
+  "luma-n5i9uvfs": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "wcbbw",
+      "bbw2",
+      "walletconnect-pop-up-bbw-bangkok",
+      "luma-n5i9uvfs"
+    ]
+  },
+  "luma-0ig29n0b": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "traders",
+      "traders-night-bangkok-2026",
+      "luma-0ig29n0b"
+    ]
+  },
+  "luma-1pg6w6u7": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "reservedtable",
+      "rtbb",
+      "the-reserved-table-binance-blockchain-week",
+      "luma-1pg6w6u7"
+    ]
+  },
+  "curated-picnic-in-the-park-bangkok-2026": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "picnicpark",
+      "picnic-in-the-park-bangkok-2026",
+      "picnic-park",
+      "curated-picnic-in-the-park-bangkok-2026"
+    ]
+  },
+  "curated-futurezonic-web3-networking-party": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "fwnp",
+      "futurezonic-web3-networking-party",
+      "curated-futurezonic-web3-networking-party"
+    ]
+  },
+  "curated-pancake-bbw-private-dinner": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "pancakedinner",
+      "mkpd",
+      "pancake-bbw-private-dinner",
+      "curated-pancake-bbw-private-dinner"
+    ]
+  },
+  "luma-ba856ek2": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "coinfestasiatuk",
+      "luma-ba856ek2"
+    ]
+  },
+  "luma-ufucjl00": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "cryptoquant",
+      "luma-ufucjl00"
+    ]
+  },
+  "luma-w4squx8i": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "web3netnight",
+      "luma-w4squx8i"
+    ]
+  },
+  "luma-ihlfvyzf": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "paymentsnight-bangkok",
+      "luma-ihlfvyzf",
+      "paymentsnight"
+    ]
+  },
+  "curated-hot-pot-after-hours": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "hotpotafter",
+      "curated-hot-pot-after-hours"
+    ]
+  },
+  "premier-hack-days-georgia": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "hack-days-georgia-tbilisi",
+      "premier-hack-days-georgia",
+      "hack-days-georgia"
+    ]
+  },
+  "premier-mymoney-expo": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "mymoney-expo-sydney",
+      "premier-mymoney-expo",
+      "mymoney-expo"
+    ]
+  },
+  "premier-dev3pack-global-hackathon": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "dev3pack-global-hackathon-2026",
+      "premier-dev3pack-global-hackathon",
+      "dev3pack-global-hackathon"
+    ]
+  },
+  "premier-aibt2026": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "aibt2026-2026",
+      "premier-aibt2026",
+      "aibt2026"
+    ]
+  },
+  "premier-international-business-magazine": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "international-business-magazine-dubai",
+      "premier-international-business-magazine",
+      "international-business-magazine"
+    ]
+  },
+  "luma-crypto-UTPHjGo6CEUAFhg": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "antifragile",
+      "anti-fragi",
+      "luma-crypto-utphjgo6ceuafhg"
+    ]
+  },
+  "luma-crypto-uH6u5jf6PJjmDlS": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "catfooding2",
+      "day-2-catf",
+      "luma-crypto-uh6u5jf6pjjmdls"
+    ]
+  },
+  "luma-crypto-PcQFoQxIo3e0fjE": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "tokenizedfuture",
+      "future-is",
+      "luma-crypto-pcqfoqxio3e0fje"
+    ]
+  },
+  "luma-crypto-HFeAtBljPvWojCl": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "luma-crypto-hfeatbljpvwojcl",
+      "women-x-co"
+    ]
+  },
+  "luma-crypto-nToyO3NE55zEmK4": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "dashdevday",
+      "dash-dev-d",
+      "luma-crypto-ntoyo3ne55zemk4"
+    ]
+  },
+  "luma-crypto-jkeJHkim9eeT4yG": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "cbcpc",
+      "crypto-brunch-dubai",
+      "luma-crypto-jkejhkim9eet4yg"
+    ]
+  },
+  "luma-crypto-OSpm36mtHHEXYZL": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "luma-crypto-ospm36mthhexyzl",
+      "bitcoin-inupz"
+    ]
+  },
+  "luma-crypto-VUQpN8RPZ4dN7Zz": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "luma-crypto-vuqpn8rpz4dn7zz",
+      "consumer-a"
+    ]
+  },
+  "luma-crypto-XaGS8mxfY2MRL5C": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "cycpc",
+      "conclave-yacht-dubai",
+      "luma-crypto-xags8mxfy2mrl5c"
+    ]
+  },
+  "luma-crypto-UvbEHrDSqYeArxj": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "proofofai",
+      "proof-ai-b",
+      "luma-crypto-uvbehrdsqyearxj"
+    ]
+  },
+  "luma-crypto-0YBDk1Rx7rWv5oY": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "tbe",
+      "tbe-alpha-insilico-terminal-instaswap-bangkok",
+      "luma-crypto-0ybdk1rx7rwv5oy"
+    ]
+  },
+  "luma-crypto-NFJcILxMp6SiU8F": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "pdm",
+      "private-dinner-with-moss-bbw-bangkok",
+      "luma-crypto-nfjcilxmp6siu8f"
+    ]
+  },
+  "luma-crypto-2xGTTGyT4yIDpfC": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "alphatable",
+      "alpha-tabl",
+      "luma-crypto-2xgttgyt4yidpfc"
+    ]
+  },
+  "luma-crypto-GA41QTIByVpFqx7": {
+    "until": "2027-12-30T01:12:24.308Z",
+    "slugs": [
+      "fightnight",
+      "web3-event2",
+      "web3-eventktu",
+      "luma-crypto-ga41qtibyvpfqx7"
     ]
   }
 }

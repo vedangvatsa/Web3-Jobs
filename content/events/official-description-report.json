@@ -35,21 +35,6 @@
       "preview": "The Bridge Between TradFi & Digital Assets. The Institutional Summit for Digital Assets. Paris, July 6-7, 2027."
     },
     {
-      "id": "premier-binancebw-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://www.binanceblockchainweek.com/event/Bangkok2026/Home",
-        "fetchedAt": "2026-09-20T00:20:09.477Z",
-        "method": "official-section",
-        "pageTitle": "Home - Binance Blockchain Week 2026 | Bangkok, Nov 28–29",
-        "sha256": "c88e8b74fa183a4dd6ac7a03f3157705bdca1db8a5e7c92b3b81bd44e727ca1f"
-      },
-      "previousStartDate": "2026-11-28T09:00:00.000Z",
-      "characters": 768,
-      "preview": "One of the biggest dates in the crypto calendar returns for a special Asia edition live from Bangkok, Thailand, this November.\n\nFinance is making an evolutionary leap and this year's Binance Blockchain Week theme, EVOLVE, is built around it.\n\nTradFi and blockchain are converging, and the markets that once ran on business hours are becoming global, open and always-on.\n\nAt the same time, AI is transforming how freely people move, manage and grow their money carrying us toward a world where financial freedom is effortless and self-directed.\n\nThe definition of finance is being rewritten in real time. EVOLVE is our recognition that we're not just watching that happen - we’re part of the evolution.\n\nFor Speaking opportunities, please submit interest via this form."
-    },
-    {
       "id": "premier-consensus-hk-2027",
       "file": "curated-events.json",
       "status": "source-backed",
@@ -146,21 +131,6 @@
       "previousStartDate": "2026-09-28T08:00:00-04:00",
       "characters": 155,
       "preview": "A closed-door conference on corporate bitcoin treasury strategy — allocators, executives, and strategists in one room. September 28, 2026 in New York City."
-    },
-    {
-      "id": "premier-auscryptocon-2026",
-      "file": "curated-events.json",
-      "status": "source-backed",
-      "source": {
-        "url": "https://auscryptocon.com/",
-        "fetchedAt": "2026-09-20T00:20:47.943Z",
-        "method": "official-section",
-        "pageTitle": "Home - CryptoCon Sydney",
-        "sha256": "2a17fda5cf11577b78ec0a29a7e7a50846b418c9029ad38a35eb165f323b89b0"
-      },
-      "previousStartDate": "2026-11-28T09:00:00+11:00",
-      "characters": 4391,
-      "preview": "## Australia's flagship crypto, blockchain and Web3 event\n\nCryptoCon Sydney brings founders, investors, builders, institutions, industry professionals and the wider crypto community together for two days of insight, networking, startup discovery and premium networking events.\n\n## Built for Australia's crypto community\n\nFrom market trends and regulation to startups, investing, blockchain infrastructure and brand growth, CryptoCon Sydney is designed for people who want to understand where the industry is going and meet the people shaping it.\n\n## Hear from the people building the future of crypto\n\nMeet founders, investors, operators, creators, VCs, builders, policy voices and Web3 leaders sharing practical insight from across the industry.\n\n## Your Access to Australia’s Biggest Crypto Event S"
     },
     {
       "id": "premier-blockchain-life-2026",
