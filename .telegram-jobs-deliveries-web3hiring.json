@@ -25949,5 +25949,122 @@
     "slotKey": "2026-12-30:afternoon",
     "messageId": 16799,
     "sentAt": "2026-12-30T14:57:40.291Z"
+  },
+  "d2ea0177-b4d8-4612-a2de-38f959e7b73c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-30T14:57:42.578Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "2e5a40a3-17f8-4c78-8a40-ad7fa2728e8a",
+          "title": "Legal & Compliance Operations",
+          "company": "Tempo",
+          "link": "https://jobs.ashbyhq.com/tempo-xyz/2e5a40a3-17f8-4c78-8a40-ad7fa2728e8a",
+          "date": "2026-12-21T18:58:00.971+00:00",
+          "source": "Ashby: Tempo [tempo-xyz]",
+          "location": "New York, San Francisco",
+          "department": "Legal",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "applyUrl": "https://jobs.ashbyhq.com/tempo-xyz/2e5a40a3-17f8-4c78-8a40-ad7fa2728e8a/application",
+          "slug": "cmp468",
+          "active": true,
+          "dateVerified": true
+        },
+        "key": "2e5a40a3-17f8-4c78-8a40-ad7fa2728e8a",
+        "slug": "cmp468",
+        "url": "https://hashtagweb3.com/cmp468?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Tempo",
+        "title": "Legal & Compliance Operations"
+      },
+      {
+        "snapshot": {
+          "id": "5080353101",
+          "title": "Senior Legal Counsel - Product & Commercial",
+          "company": "BVNK",
+          "link": "https://job-boards.eu.greenhouse.io/bvnk/jobs/5080353101",
+          "date": "2026-12-16T04:55:18-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: BVNK [bvnk]",
+          "location": "Malta / Spain / Bulgaria / Poland",
+          "department": "Legal/Risk/Regulatory",
+          "active": true,
+          "salary": "€80k – €130k/yr",
+          "dateVerified": true,
+          "slug": "pm794"
+        },
+        "key": "5080353101",
+        "slug": "pm794",
+        "url": "https://hashtagweb3.com/pm794?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "BVNK",
+        "title": "Senior Legal Counsel"
+      },
+      {
+        "snapshot": {
+          "id": "5059025101",
+          "title": "Head of Operations",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5059025101",
+          "date": "2026-12-09T08:26:59-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Hong Kong SAR",
+          "department": "Wealth Business Unit (WBU)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops241"
+        },
+        "key": "5059025101",
+        "slug": "ops241",
+        "url": "https://hashtagweb3.com/ops241?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Head of Operations"
+      },
+      {
+        "snapshot": {
+          "id": "8223101003",
+          "title": "Social & Motion Brand Designer",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8223101003",
+          "date": "2026-12-03T01:55:07-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "London, England, United Kingdom; EMEA (Remote)",
+          "department": "Global Commercial Center",
+          "active": true,
+          "dateVerified": true,
+          "slug": "des26"
+        },
+        "key": "8223101003",
+        "slug": "des26",
+        "url": "https://hashtagweb3.com/des26?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Social & Motion Brand Designer"
+      },
+      {
+        "snapshot": {
+          "id": "6278317004",
+          "title": "Non-Financial Regulatory Reporting Manager",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6278317004",
+          "date": "2026-12-07T21:40:19-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Global - Remote North America",
+          "department": "Brokerage",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr333"
+        },
+        "key": "6278317004",
+        "slug": "mgr333",
+        "url": "https://hashtagweb3.com/mgr333?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Non-Financial Regulatory Reporting Manager"
+      }
+    ],
+    "message": "- Tempo is hiring <a href=\"https://hashtagweb3.com/cmp468?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Legal &amp; Compliance Operations</a>\n- BVNK is hiring <a href=\"https://hashtagweb3.com/pm794?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Legal Counsel</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/ops241?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Operations</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/des26?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Social &amp; Motion Brand Designer</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/mgr333?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Non-Financial Regulatory Reporting Manager</a>",
+    "slotKey": "2026-12-30:afternoon"
   }
 }
