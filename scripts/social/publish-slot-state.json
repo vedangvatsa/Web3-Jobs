@@ -2465,6 +2465,26 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2026-12-29T02:43:03.656Z"
       }
+    ],
+    "2026-12-30": [
+      {
+        "date": "2026-12-30",
+        "id": "52668248878-1",
+        "sourceCommit": "fe6077c61b8d3490dbf694a926bbe444eceb518e",
+        "jobsCheckedAt": "2026-12-29T02:46:56.547Z",
+        "newsCompletedAt": "2026-12-30T03:43:47.079Z",
+        "articleSlugs": [
+          "kazminereserve",
+          "savewinddown",
+          "brasilbreach",
+          "metaplanetnudge",
+          "perphalt"
+        ],
+        "phase": "building",
+        "startedAt": "2026-12-30T03:45:01.621Z",
+        "buildId": "daily-20261230-52668248878-1",
+        "rolloutId": "daily-20261230-52668248878-1"
+      }
     ]
   }
 }
