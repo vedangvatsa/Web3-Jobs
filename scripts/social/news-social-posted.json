@@ -539,6 +539,26 @@
       "slot": "evening",
       "date": "2026-12-07",
       "queuedAt": "2026-12-07T20:38:30.491Z"
+    },
+    {
+      "slug": "claudescan",
+      "platform": "x",
+      "channelId": "6ab62682ea19ca0bdee284bd",
+      "postId": "6b3456ec929979eff7879075",
+      "status": "queued",
+      "slot": "evening",
+      "date": "2026-12-29",
+      "queuedAt": "2026-12-30T00:57:16.690Z"
+    },
+    {
+      "slug": "claudescan",
+      "platform": "linkedin",
+      "channelId": "69c5b139af47dacb695b5feb",
+      "postId": "6b3456ed83506ddadd032c64",
+      "status": "queued",
+      "slot": "evening",
+      "date": "2026-12-29",
+      "queuedAt": "2026-12-30T00:57:16.690Z"
     }
   ]
 }
