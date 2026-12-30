@@ -345553,6 +345553,41 @@
       "attemptId": "7258b91a-4088-47ba-ba25-e4799d94b35a",
       "verification": "verified",
       "postId": "0x96e44d3fbbbc1e7184f17b4c2484ecc35caf5dd3"
+    },
+    {
+      "slug": "ops240",
+      "company": "Magic Eden",
+      "title": "People Operations Advisor",
+      "platform": "farcaster",
+      "postedAt": "2026-12-30T11:13:03.915Z",
+      "expectedText": "Magic Eden is hiring People Operations Advisor\n\nhttps://hashtagweb3.com/ops240/fc",
+      "snapshot": {
+        "id": "15a380c4-4ffc-413c-82bc-d0f44f15a309",
+        "title": "People Operations Advisor",
+        "company": "Magic Eden",
+        "link": "https://jobs.ashbyhq.com/magiceden/15a380c4-4ffc-413c-82bc-d0f44f15a309",
+        "date": "2026-12-09T07:43:39.930+00:00",
+        "source": "Ashby: Magic Eden [MagicEden]",
+        "location": "Remote, Australia",
+        "isRemote": null,
+        "workplaceType": null,
+        "department": "Central Functions",
+        "active": true,
+        "dateVerified": true,
+        "slug": "ops240"
+      },
+      "payload": {
+        "text": "Magic Eden is hiring People Operations Advisor\n\nhttps://hashtagweb3.com/ops240/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/ops240/fc"
+          }
+        ],
+        "channel_id": "jobs"
+      },
+      "account": "channel:jobs",
+      "attemptId": "3611c8d4-918c-43a0-8ea8-aa06ac1c6314",
+      "verification": "creating"
     }
   ]
 }
