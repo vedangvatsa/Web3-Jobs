@@ -2480,10 +2480,12 @@
           "metaplanetnudge",
           "perphalt"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-30T03:45:01.621Z",
         "buildId": "daily-20261230-52668248878-1",
-        "rolloutId": "daily-20261230-52668248878-1"
+        "rolloutId": "daily-20261230-52668248878-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-30T04:04:55.704Z"
       }
     ]
   }
