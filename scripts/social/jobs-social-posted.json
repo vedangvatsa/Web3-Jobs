@@ -347750,7 +347750,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "bf276ede-3a9c-447e-826a-e4b07190652a",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b3550e12d966fc1e3c3e5d7"
     }
   ]
 }
