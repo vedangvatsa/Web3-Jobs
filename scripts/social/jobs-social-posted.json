@@ -345803,7 +345803,8 @@
       },
       "account": "channel:build",
       "attemptId": "a6ee0d71-b1bc-4c52-b307-96327e25b525",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x01c3e482067ed0a2bdaf7529738ee6c1a6283da3"
     }
   ]
 }
