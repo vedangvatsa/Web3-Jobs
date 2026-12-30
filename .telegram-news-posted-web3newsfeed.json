@@ -312,6 +312,9 @@
   "https://hashtagweb3.com/velo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/kalshicali?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/casabreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/brasilbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/kazminereserve?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/metaplanetnudge?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -935,6 +938,12 @@
   "CFTC sues California to block its Kalshi gambling case",
   "Casa reports data breach affecting customer emails and plans",
   "Casa says breach exposed customer emails and subscription data",
+  "Brasil Bitcoin Halts Platform Access After $6.7 Million Breach",
+  "Brasil Bitcoin halts platform access after suspected $6.7M wallet breach",
+  "Kazakhstan adds state-mined Bitcoin to national reserve",
+  "Kazakhstan adds locally mined Bitcoin to state crypto reserve",
+  "Metaplanet buys Nudge stake, prepares Bitcoin rewards card",
+  "Metaplanet invests in Nudge and opens waitlist for Bitcoin rewards card",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1247,5 +1256,8 @@
   "fp:abov|bad|ceil|day|dominanc|exceeds9|extend|for27|historical|hit",
   "fp:220m|affect733|approval|contract|december26|enabl|financ|hit733|movement|old",
   "fp:authority|bett|block|california|cas|cftc|challeng|election|federal|fil",
-  "fp:access|affect|balanc|breach|but|casa|customer|december13|email|expos"
+  "fp:access|affect|balanc|breach|but|casa|customer|december13|email|expos",
+  "fp:67m|access|across15|blockchain|brasil|breach|december29|detect|exchang|halt",
+  "fp:add|announc|country|deputy|initiativ|kazakhstan|locally|madiyev|min|minister",
+  "fp:buy|card|customer|invest|metaplanet|now|nudg|open|pay|pre"
 ]
