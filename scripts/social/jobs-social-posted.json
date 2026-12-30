@@ -346967,9 +346967,10 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "2eb52cfd-dd18-4e9d-9387-c816fb842d16",
-      "verification": "pending",
+      "verification": "verified",
       "postId": "6b351dacefeef029ca1a3706",
-      "error": "LinkedIn CVin.Bio receipt 6b351dacefeef029ca1a3706 remains pending: provider status=sending; read-only reconciliation required"
+      "error": "LinkedIn CVin.Bio receipt 6b351dacefeef029ca1a3706 remains pending: provider status=sending; read-only reconciliation required",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544056108794183680"
     },
     {
       "slug": "fs74",
