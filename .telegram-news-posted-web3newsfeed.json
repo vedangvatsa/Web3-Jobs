@@ -318,6 +318,9 @@
   "https://hashtagweb3.com/savewinddown?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/usat?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/paribuhalt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bankrestore?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/binancekucoin?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bitgojupiter?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -953,6 +956,12 @@
   "Ethena Adds Tether's USAT as USDe Backing and Redemption Asset",
   "Paribu resumes deposits but keeps withdrawals shut after wallet incident",
   "Paribu resumes lira and crypto deposits, keeps withdrawals shut after hot wallet incident",
+  "Bangladeshi Banks Resume Online Services Following Central Bank Warning",
+  "Bangladesh banks begin restoring online services after cyber scare",
+  "Binance Restricts KuCoin Transfers Due to EU Russia Sanctions",
+  "Binance halts KuCoin transfers after EU adopts 22nd Russia sanctions package",
+  "BitGo Adds Jupiter as SOL Staking Option for Clients",
+  "BitGo adds Jupiter validator as SOL staking option for custody clients",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1271,5 +1280,8 @@
   "fp:buy|card|customer|invest|metaplanet|now|nudg|open|pay|pre",
   "fp:000|all|borrow|down|exploit|follow|formerly|january12|known|lender",
   "fp:100m|add|anchorag|approv|asset|back|can|cap|ethena|mint",
-  "fp:affect|amount|asset|but|currently|deposit|digital|hot|incident|investigat"
+  "fp:affect|amount|asset|but|currently|deposit|digital|hot|incident|investigat",
+  "fp:bangladesh|bangladeshi|bank|begin|central|cyber|december21|follow|institution|limit",
+  "fp:22nd|adopt|against|binanc|comply|due|european|exchang|halt|kucoin",
+  "fp:add|bitgo|can|client|custody|institutional|jupiter|now|option|sol"
 ]
