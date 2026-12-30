@@ -347750,9 +347750,10 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "bf276ede-3a9c-447e-826a-e4b07190652a",
-      "verification": "pending",
+      "verification": "verified",
       "postId": "6b3550e12d966fc1e3c3e5d7",
-      "error": "LinkedIn #Web3 receipt 6b3550e12d966fc1e3c3e5d7 remains pending: provider status=sending; read-only reconciliation required"
+      "error": "LinkedIn #Web3 receipt 6b3550e12d966fc1e3c3e5d7 remains pending: provider status=sending; read-only reconciliation required",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544111091367337984"
     },
     {
       "slug": "an207",
