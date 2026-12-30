@@ -345623,7 +345623,8 @@
       },
       "account": "channel:web3",
       "attemptId": "2991ecfd-732d-45df-848c-ebb4fa500067",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9b1fd1b3ed53089da5b7368efed75ab34d035a14"
     }
   ]
 }
