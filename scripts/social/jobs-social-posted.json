@@ -346967,7 +346967,8 @@
       "provider": "buffer",
       "attemptId": "2eb52cfd-dd18-4e9d-9387-c816fb842d16",
       "verification": "pending",
-      "postId": "6b351dacefeef029ca1a3706"
+      "postId": "6b351dacefeef029ca1a3706",
+      "error": "LinkedIn CVin.Bio receipt 6b351dacefeef029ca1a3706 remains pending: provider status=sending; read-only reconciliation required"
     }
   ]
 }
