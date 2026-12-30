@@ -3045,7 +3045,7 @@
     "sentAt": "2026-12-30T14:58:02.320Z"
   },
   "3db05bd8-fe31-4744-a0cd-79ba7cf5ee57": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-30T21:14:38.109Z",
     "stories": [
       {
@@ -3079,6 +3079,8 @@
         "originalTitle": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot"
       }
     ],
-    "slotKey": "2026-12-30:evening"
+    "slotKey": "2026-12-30:evening",
+    "messageId": 193732,
+    "sentAt": "2026-12-30T21:14:40.549Z"
   }
 }

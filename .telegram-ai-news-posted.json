@@ -230,6 +230,9 @@
   "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
   "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
   "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+  "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+  "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+  "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -692,6 +695,12 @@
   "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
   "Telegram open-sources TinyASR speech recognition model",
   "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+  "SpaceX trained Grok AI model using Anthropic data",
+  "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+  "South Korea permits government workers to end AI agent calls",
+  "When AI agents call, South Korea says it's OK to hang up",
+  "OpenAI launches Skydive real-time AI agent",
+  "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -922,5 +931,8 @@
   "fp:account|automatically|gather|month|notic|notify|personal|player|playstation|practic",
   "fp:audio|bytedanc|command|creat|dimensional|environment|four|generat|interactiv|keyboard",
   "fp:alter|anthropic|are|business|cyber|day|detect|espionag|for30|jailbreak",
-  "fp:devic|lightweight|megabyt|open|packag|process|recognition|sourc|speech|supports75"
+  "fp:devic|lightweight|megabyt|open|packag|process|recognition|sourc|speech|supports75",
+  "fp:access|answer|anthropic|complaint|elon|engineer|follow|musk|output|party",
+  "fp:automat|call|caller|disconnect|discretion|emergency|employe|end|follow|giv",
+  "fp:assist|autopilot|computer|copilot|desktop|not|observ|openai|real|screen"
 ]
