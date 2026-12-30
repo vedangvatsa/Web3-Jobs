@@ -333857,9 +333857,9 @@
         "Unchained"
       ],
       "id": "3192622c52f37dd3c727",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T13:46:45.000Z",
       "lastSeenAt": "2026-12-30T01:06:45.024Z",
       "articleSlug": "metaplanetnudge",
@@ -333877,7 +333877,21 @@
         "updatedAt": "2026-12-30T03:39:54.325Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph and Unchained reports; verified Nudge stake, Visa card MOU, pre-registration, reward mechanics and March 1.6% promise. 605 words, local Wikimedia Minato City image.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/metaplanet-starts-a-waitlist-for-its-bitcoin-back-credit-card/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:40:35.758Z",
+      "lastReviewedDay": "2026-12-30"
     },
     "462a1f3b38f299fc405e": {
       "source": "Decrypt",
@@ -657864,6 +657878,23 @@
           ],
           "reviewedAt": "2026-12-30T03:39:46.793Z",
           "articleSlug": "brasilbreach"
+        },
+        "3192622c52f37dd3c727": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph and Unchained reports; verified Nudge stake, Visa card MOU, pre-registration, reward mechanics and March 1.6% promise. 605 words, local Wikimedia Minato City image.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/metaplanet-starts-a-waitlist-for-its-bitcoin-back-credit-card/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:40:35.758Z",
+          "articleSlug": "metaplanetnudge"
         }
       },
       "baselineSlugs": [
