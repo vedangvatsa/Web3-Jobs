@@ -346055,7 +346055,8 @@
       },
       "account": "channel:product",
       "attemptId": "d1d1e7fa-9368-4965-aa16-6ed276c0b2f9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xff3b54cc559fa945a31229b822f48cca96a5b80b"
     }
   ]
 }
