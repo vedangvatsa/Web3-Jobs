@@ -347600,7 +347600,8 @@
       },
       "account": "channel:ai",
       "attemptId": "0024f5c0-468e-4104-ace6-d1d966135deb",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd81b1491d6681b7c6e08928cc1a463cd5b7c03a6"
     }
   ]
 }
