@@ -4215,5 +4215,36 @@
     "slotKey": "2026-12-30:afternoon",
     "messageId": 156979,
     "sentAt": "2026-12-30T15:01:54.321Z"
+  },
+  "83abd440-24c7-4a46-9c9e-e9cc06605872": {
+    "status": "reserved",
+    "reservedAt": "2026-12-30T21:16:16.947Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Polymarket sues Ohio officials over sports contract licensing order",
+        "summary": "The platform claims state licensing mandates violate federal law and the Commerce Clause of the U.S. Constitution.",
+        "link": "https://hashtagweb3.com/polymarketohio?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Polymarket sues Ohio in federal court over sports event contract order"
+      },
+      {
+        "index": -1,
+        "headline": "Kalshi allows bitcoin and ether collateral for perpetual futures margin",
+        "summary": "Users secure margin loans with bitcoin, ether, and stablecoins stored at BitGo Bank.",
+        "link": "https://hashtagweb3.com/kalshibitgo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Kalshi lets Prime clients borrow against bitcoin and ether for perpetual futures margin"
+      },
+      {
+        "index": -1,
+        "headline": "Shinhan and SBI test yen stablecoin for Japan-Korea travel",
+        "summary": "The trial covers card payments, wallet transfers, and trade settlements using yen-pegged digital assets for cross-border travel.",
+        "link": "https://hashtagweb3.com/shinhanstable?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Shinhan Card and SBI test yen stablecoin payments for Japan-Korea travel"
+      }
+    ],
+    "slotKey": "2026-12-30:evening"
   }
 }
