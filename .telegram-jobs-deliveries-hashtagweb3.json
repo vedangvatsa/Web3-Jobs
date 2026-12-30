@@ -14589,7 +14589,7 @@
     "sentAt": "2026-12-29T21:49:01.934Z"
   },
   "aedc6a43-785d-489b-9b00-ad32651a1f63": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-30T11:11:36.983Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -14697,6 +14697,8 @@
       }
     ],
     "message": "- Binance is hiring <a href=\"https://hashtagweb3.com/sls898?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager</a>\n- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/mgr586?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Client Relationship Manager</a>\n- Spiko is hiring <a href=\"https://hashtagweb3.com/cmp508?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Manager</a>\n- Ondo Finance is hiring <a href=\"https://hashtagweb3.com/cm17?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Korean Community &amp; Content Manager</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/sls612?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Accountant</a>",
-    "slotKey": "2026-12-30:morning"
+    "slotKey": "2026-12-30:morning",
+    "messageId": 156974,
+    "sentAt": "2026-12-30T11:11:40.004Z"
   }
 }
