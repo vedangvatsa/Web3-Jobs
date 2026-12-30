@@ -346521,7 +346521,8 @@
       },
       "account": "channel:dev",
       "attemptId": "1ac0cfeb-bcf3-4fc6-80e8-5845b1499ff4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3d5ca7d3b99983206308c6a4b02178d834a643aa"
     }
   ]
 }
