@@ -346966,7 +346966,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "2eb52cfd-dd18-4e9d-9387-c816fb842d16",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b351dacefeef029ca1a3706"
     }
   ]
 }
