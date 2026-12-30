@@ -346923,9 +346923,10 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "0564707c-9bf8-44b1-abbd-49c550160c55",
-      "verification": "pending",
+      "verification": "verified",
       "postId": "6b351d84897ea290668e3f54",
-      "error": "LinkedIn #Web3 receipt 6b351d84897ea290668e3f54 remains pending: provider status=sending; read-only reconciliation required"
+      "error": "LinkedIn #Web3 receipt 6b351d84897ea290668e3f54 remains pending: provider status=sending; read-only reconciliation required",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544055938555662336"
     },
     {
       "slug": "fs74",
