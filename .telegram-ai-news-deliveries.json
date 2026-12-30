@@ -3043,5 +3043,42 @@
     "slotKey": "2026-12-30:afternoon",
     "messageId": 193730,
     "sentAt": "2026-12-30T14:58:02.320Z"
+  },
+  "3db05bd8-fe31-4744-a0cd-79ba7cf5ee57": {
+    "status": "reserved",
+    "reservedAt": "2026-12-30T21:14:38.109Z",
+    "stories": [
+      {
+        "index": 3,
+        "original_title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+        "headline": "SpaceX trained Grok AI model using Anthropic data",
+        "summary": "Engineers used third-party model outputs for over a year until the provider revoked access following complaints.",
+        "event_rationale": "Covers unauthorized model output usage for AI training, distinct from all listed regulatory and model announcements.",
+        "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+        "source": "The Decoder",
+        "originalTitle": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers"
+      },
+      {
+        "index": 4,
+        "original_title": "When AI agents call, South Korea says it's OK to hang up",
+        "headline": "South Korea permits government workers to end AI agent calls",
+        "summary": "Emergency guidelines give public employees discretion to disconnect automated callers following a rapid surge in usage.",
+        "event_rationale": "Covers South Korea's government policy response to citizens using automated voice agents for public services.",
+        "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+        "source": "The Decoder",
+        "originalTitle": "When AI agents call, South Korea says it's OK to hang up"
+      },
+      {
+        "index": 25,
+        "original_title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
+        "headline": "OpenAI launches Skydive real-time AI agent",
+        "summary": "The system assists users with desktop tasks by observing computer screens in real time.",
+        "event_rationale": "Covers the release of OpenAI's real-time computer-operating assistant.",
+        "link": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot"
+      }
+    ],
+    "slotKey": "2026-12-30:evening"
   }
 }
