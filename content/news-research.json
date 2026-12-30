@@ -333272,11 +333272,25 @@
         "The Defiant"
       ],
       "id": "ab749d1c7c9050f699a2",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T14:00:03.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate piece is an explainer on the payout threshold and risks of JPMorgan structured notes tied to IBIT; the first note was priced Dec. 22, a week before the Dec. 29 article, and the paired Defiant link is a different article that returned 403.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/converge/markets/blackrock-s-bitcoin-etf-options-rival-four-crypto-exchanges",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:30:26.127Z",
+      "lastReviewedDay": "2026-12-30"
     },
     "6c65c738aa1333bf3f28": {
       "source": "CoinDesk",
@@ -657669,6 +657683,22 @@
             }
           ],
           "reviewedAt": "2026-12-30T03:30:11.564Z"
+        },
+        "ab749d1c7c9050f699a2": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate piece is an explainer on the payout threshold and risks of JPMorgan structured notes tied to IBIT; the first note was priced Dec. 22, a week before the Dec. 29 article, and the paired Defiant link is a different article that returned 403.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/converge/markets/blackrock-s-bitcoin-etf-options-rival-four-crypto-exchanges",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:30:26.127Z"
         }
       },
       "baselineSlugs": [
