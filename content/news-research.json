@@ -333683,7 +333683,23 @@
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
       "attempts": 0,
       "expiresAt": "2027-01-01T17:41:49.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "articleSlug": "brasilbreach",
+      "draftProgress": {
+        "id": "328819a19c6a27ae7d86",
+        "day": "2026-12-30",
+        "articleSlug": "brasilbreach",
+        "note": "Reading Cointelegraph and crypto.news reporting; verifying Scam Sniffer figures and exchange statement.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-30T03:39:16.109Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "4f097a7b464f9388fcd5": {
       "source": "BeInCrypto",
