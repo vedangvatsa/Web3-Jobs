@@ -346247,6 +346247,37 @@
       "attemptId": "86fb1d89-fbc1-4b52-bfb7-cb04ae5bda35",
       "verification": "verified",
       "postId": "691827047618629_1193975623209671"
+    },
+    {
+      "slug": "fs74",
+      "company": "CoinGecko",
+      "title": "Full Stack Engineer (L2)",
+      "platform": "x",
+      "postedAt": "2026-12-30T14:58:39.970Z",
+      "expectedText": "CoinGecko is hiring Full Stack Engineer\n\nhttps://hashtagweb3.com/fs74/x",
+      "snapshot": {
+        "id": "e292fa7e-4727-4aa6-8681-f051e8364500",
+        "title": "Full Stack Engineer (L2)",
+        "company": "CoinGecko",
+        "link": "https://jobs.lever.co/coingecko/e292fa7e-4727-4aa6-8681-f051e8364500",
+        "date": "2026-12-09",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: CoinGecko [coingecko]",
+        "location": "Hybrid (Selangor)",
+        "workplaceType": "hybrid",
+        "department": "Engineering",
+        "active": true,
+        "slug": "fs74"
+      },
+      "payload": {
+        "text": "CoinGecko is hiring Full Stack Engineer\n\nhttps://hashtagweb3.com/fs74/x",
+        "channelId": "6ab62682ea19ca0bdee284bd"
+      },
+      "provider": "buffer",
+      "account": "hashtag_web3",
+      "attemptId": "081a825c-e5ba-4f5c-a2b0-c409c722a19f",
+      "verification": "creating"
     }
   ]
 }
