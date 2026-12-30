@@ -3006,7 +3006,7 @@
     "sentAt": "2026-12-30T11:12:23.033Z"
   },
   "b42ec45e-7ff0-42ee-ab29-2fd8f8b871aa": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-30T14:57:58.850Z",
     "stories": [
       {
@@ -3040,6 +3040,8 @@
         "originalTitle": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model"
       }
     ],
-    "slotKey": "2026-12-30:afternoon"
+    "slotKey": "2026-12-30:afternoon",
+    "messageId": 193730,
+    "sentAt": "2026-12-30T14:58:02.320Z"
   }
 }
