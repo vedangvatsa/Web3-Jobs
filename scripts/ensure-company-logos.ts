@@ -155,6 +155,9 @@ const DOMAIN_OVERRIDES: Record<string, string> = {
   sokin: 'sokin.com',
   solidgate: 'solidgate.com',
   whop: 'whop.com',
+  'startale-group': 'startale.com',
+  deblock: 'deblock.com',
+  bakkt: 'bakkt.com',
 };
 
 /** When slug.png is missing but a related file exists, copy/reuse it. */

@@ -659,6 +659,8 @@ async function refreshJobsCache() {
     { board: 'brex', company: 'Brex', web3TitlesOnly: true },
     { board: 'form3', company: 'Form3', web3TitlesOnly: true },
     { board: 'thunes', company: 'Thunes', web3TitlesOnly: true },
+    // --- FintechJobs.app discovery (2026-12-30) ---
+    { board: 'startale', company: 'Startale Group' },
   ];
 
   for (const gh of GREENHOUSE_BOARDS) {
@@ -1310,6 +1312,8 @@ async function refreshJobsCache() {
     { board: 'norbloc-se', company: 'norbloc' },
     { board: 'zodia-custody', company: 'Zodia Custody' },
     { board: 'rockawayx', company: 'RockawayX' },
+    // --- FintechJobs.app discovery (2026-12-30) ---
+    { board: 'deblock', company: 'Deblock' },
   ];
 
   for (const wb of WORKABLE_BOARDS) {
@@ -1979,6 +1983,8 @@ async function refreshJobsCache() {
     { board: 'plume-network', company: 'Plume Network' },
     // --- Web3 Expansion (Nov 2026, wave 2) ---
     { board: 'halborn-inc', company: 'Halborn' },
+    // --- FintechJobs.app discovery (2026-12-30) ---
+    { board: 'bakkt-llc', company: 'Bakkt' },
   ];
 
   for (const rp of RIPPLING_BOARDS) {

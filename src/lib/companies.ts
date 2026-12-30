@@ -580,6 +580,9 @@ export const COMPANY_WEBSITE_OVERRIDES: Record<string, string> = {
  sokin: 'https://sokin.com',
  solidgate: 'https://solidgate.com',
  whop: 'https://whop.com',
+ 'startale-group': 'https://startale.com',
+ deblock: 'https://deblock.com',
+ bakkt: 'https://www.bakkt.com',
 };
 
 /**

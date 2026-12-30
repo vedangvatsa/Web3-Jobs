@@ -914,6 +914,10 @@ export const COMPANY_RICH_ABOUT: Record<string, string> = {
 
   "slash": `Slash is a business banking and spend platform offering virtual cards, ACH/wire rails, crypto-native treasury workflows, and automated financial tooling for modern internet companies.`,
 
+  "deblock": `Deblock is a Paris-based fintech and crypto neobank founded by former Revolut and Ledger executives. Licensed in Europe, it combines a euro current account with French IBANs, Visa debit cards, and SEPA transfers alongside a non-custodial multi-chain crypto wallet in one app. Users can receive salaries, spend in fiat, and swap or self-custody digital assets without relying on centralized exchange custody.`,
+
+  "bakkt": `Bakkt is a US-based institutional digital asset infrastructure company founded in 2018 and publicly traded on the NYSE. It provides regulated crypto custody, institutional trading execution, loyalty redemption, and stablecoin payment rails for banks, fintechs, and enterprise partners. Operating across North America and global markets, Bakkt focuses on compliant, API-first infrastructure for integrating digital assets and tokenized settlement into mainstream financial services.`,
+
   "sokin": `Sokin is a global payments provider offering multi-currency business accounts, international transfers, and FX solutions for enterprises, fintechs, and sports organizations.`,
 
   "solidgate": `Solidgate builds global payment orchestration, acquiring, and subscription billing infrastructure helping online businesses process cards and alternative payment methods across borders.`,
