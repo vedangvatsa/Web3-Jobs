@@ -381,6 +381,9 @@
   "https://hashtagweb3.com/savewinddown?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/velo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/aptosquantum?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/polymarketohio?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/kalshibitgo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/shinhanstable?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1141,6 +1144,12 @@
   "Velo Says Unauthorized Transfers Hit 733 Wallets",
   "Aptos Approves Post-Quantum Signatures for Mainnet Accounts",
   "Aptos approves post-quantum signatures with 100% support",
+  "Polymarket sues Ohio officials over sports contract licensing order",
+  "Polymarket sues Ohio in federal court over sports event contract order",
+  "Kalshi allows bitcoin and ether collateral for perpetual futures margin",
+  "Kalshi lets Prime clients borrow against bitcoin and ether for perpetual futures margin",
+  "Shinhan and SBI test yen stablecoin for Japan-Korea travel",
+  "Shinhan Card and SBI test yen stablecoin payments for Japan-Korea travel",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1522,5 +1531,8 @@
   "fp:buy|card|credit|firm|invest|japanes|metaplanet|nudg|offer|open",
   "fp:000|all|borrow|down|exploit|formerly|january12|known|lender|outstand",
   "fp:220m|affect733|approval|attacker|contract|december26|financ|hit733|mov|old",
-  "fp:128|account|address|aip137|allow|approv|apto|chang|current|dsa"
+  "fp:128|account|address|aip137|allow|approv|apto|chang|current|dsa",
+  "fp:claim|claus|commerc|constitution|contract|court|event|federal|law|licens",
+  "fp:against|allow|bank|bitgo|borrow|client|collateral|ether|futur|kalshi",
+  "fp:asset|border|card|cover|cross|digital|japan|korea|payment|pegg"
 ]
