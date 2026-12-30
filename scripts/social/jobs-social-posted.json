@@ -346280,6 +346280,35 @@
       "verification": "verified",
       "postId": "6b351c2a897ea290668d3b43",
       "permalink": "https://twitter.com/hashtag_web3/status/2138288709136961988"
+    },
+    {
+      "slug": "fs74",
+      "company": "CoinGecko",
+      "title": "Full Stack Engineer (L2)",
+      "platform": "threads",
+      "postedAt": "2026-12-30T14:58:39.970Z",
+      "expectedText": "CoinGecko is hiring Full Stack Engineer: https://hashtagweb3.com/fs74/th",
+      "snapshot": {
+        "id": "e292fa7e-4727-4aa6-8681-f051e8364500",
+        "title": "Full Stack Engineer (L2)",
+        "company": "CoinGecko",
+        "link": "https://jobs.lever.co/coingecko/e292fa7e-4727-4aa6-8681-f051e8364500",
+        "date": "2026-12-09",
+        "dateVerified": true,
+        "dateSource": "Lever.JobPosting.datePosted",
+        "source": "Lever: CoinGecko [coingecko]",
+        "location": "Hybrid (Selangor)",
+        "workplaceType": "hybrid",
+        "department": "Engineering",
+        "active": true,
+        "slug": "fs74"
+      },
+      "payload": {
+        "text": "CoinGecko is hiring Full Stack Engineer: https://hashtagweb3.com/fs74/th",
+        "link_attachment": "https://hashtagweb3.com/fs74/th"
+      },
+      "attemptId": "762b8e70-bbe7-45af-b827-f246e8b4e069",
+      "verification": "creating"
     }
   ]
 }
