@@ -334058,11 +334058,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "30e075842d93e2849eb8",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T14:24:26.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Citrix Confirms Customer Data Theft in Cloud Breach\": https://thedefiant.io/frontier/technology/citrix-confirms-customer-data-theft-in-cloud-breach -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/technology/citrix-confirms-customer-data-theft-in-cloud-breach",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-30T03:20:21.293Z"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:20:29.711Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Citrix Confirms Customer Data Theft in Cloud Breach",
+        "Find independent reporting confirming the event in: Citrix Confirms Customer Data Theft in Cloud Breach",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-30",
+      "nextReviewDate": "2026-12-31"
     },
     "24748f232ac782be58ef": {
       "source": "BeInCrypto",
@@ -334119,11 +334138,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "f57c6ba779b5906a0060",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T13:50:01.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Ripio CEO Says Device Intrusion Prompted Service Halt\": https://thedefiant.io/news/security/ripio-ceo-says-device-intrusion-prompted-service-halt -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/security/ripio-ceo-says-device-intrusion-prompted-service-halt",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-30T03:20:21.330Z"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:20:29.711Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Ripio CEO Says Device Intrusion Prompted Service Halt",
+        "Find independent reporting confirming the event in: Ripio CEO Says Device Intrusion Prompted Service Halt",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-30",
+      "nextReviewDate": "2026-12-31"
     },
     "b454fa4db253a153997b": {
       "source": "The Defiant",
@@ -334169,11 +334207,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "ab14a0db5da14bfc86c9",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T13:00:15.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Save Pauses Deposits and Borrowing After Reported Exploit\": https://thedefiant.io/news/hacks/save-pauses-deposits-and-borrowing-after-reported-exploit -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/hacks/save-pauses-deposits-and-borrowing-after-reported-exploit",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-30T03:20:21.378Z"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:20:29.711Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Save Pauses Deposits and Borrowing After Reported Exploit",
+        "Find independent reporting confirming the event in: Save Pauses Deposits and Borrowing After Reported Exploit",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-30",
+      "nextReviewDate": "2026-12-31"
     },
     "3079482e463fef9a9a24": {
       "source": "The Defiant",
@@ -334190,11 +334247,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "3079482e463fef9a9a24",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T08:53:48.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"CertiK Links Swerve Exploit Wallet to About a Dozen Hacks\": https://thedefiant.io/news/hacks/certik-links-swerve-exploit-wallet-to-about-a-dozen-hacks -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/hacks/certik-links-swerve-exploit-wallet-to-about-a-dozen-hacks",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-30T03:20:21.414Z"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:20:29.711Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: CertiK Links Swerve Exploit Wallet to About a Dozen Hacks",
+        "Find independent reporting confirming the event in: CertiK Links Swerve Exploit Wallet to About a Dozen Hacks",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-30",
+      "nextReviewDate": "2026-12-31"
     },
     "0ed30081a3103ff919b9": {
       "source": "The Defiant",
@@ -334211,11 +334287,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "0ed30081a3103ff919b9",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T00:39:06.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs\": https://thedefiant.io/converge/tradfi-and-fintech/21shares-to-liquidate-ethereum-solana-and-dogecoin-etfs -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-to-liquidate-ethereum-solana-and-dogecoin-etfs",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-30T03:20:21.465Z"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:20:29.711Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: 21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs",
+        "Find independent reporting confirming the event in: 21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-30",
+      "nextReviewDate": "2026-12-31"
     },
     "818ec40bbcd2877d9b8a": {
       "source": "CryptoSlate",
@@ -334437,11 +334532,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "767697ded8f4974d54e9",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T18:14:20.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Solana Sets $150.8M Monthly Onchain Card Record: Paymentscan\": https://thedefiant.io/news/tradfi-and-fintech/solana-sets-150-8m-monthly-onchain-card-record-paymentscan -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/tradfi-and-fintech/solana-sets-150-8m-monthly-onchain-card-record-paymentscan",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-30T03:20:21.502Z"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:20:29.711Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Solana Sets $150.8M Monthly Onchain Card Record: Paymentscan",
+        "Find independent reporting confirming the event in: Solana Sets $150.8M Monthly Onchain Card Record: Paymentscan",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-30",
+      "nextReviewDate": "2026-12-31"
     },
     "b4bf611e7c868e7bf583": {
       "source": "The Defiant",
@@ -334458,11 +334572,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "b4bf611e7c868e7bf583",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T18:11:17.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Aave Approves Up to 39,639 ETH for Ethereum Shortfall\": https://thedefiant.io/news/defi/aave-approves-up-to-39-639-eth-for-ethereum-shortfall -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/defi/aave-approves-up-to-39-639-eth-for-ethereum-shortfall",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-30T03:20:21.525Z"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:20:29.711Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Aave Approves Up to 39,639 ETH for Ethereum Shortfall",
+        "Find independent reporting confirming the event in: Aave Approves Up to 39,639 ETH for Ethereum Shortfall",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-30",
+      "nextReviewDate": "2026-12-31"
     },
     "8e0e5be313cdd76ab796": {
       "source": "The Defiant",
@@ -334479,11 +334612,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "8e0e5be313cdd76ab796",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T17:49:27.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Ethereum Splits Hegotá to Speed Up Validator Key Switch\": https://thedefiant.io/news/blockchains/ethereum-splits-hegot-to-speed-up-validator-key-switch -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/blockchains/ethereum-splits-hegot-to-speed-up-validator-key-switch",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-30T03:20:21.546Z"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:20:29.711Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Ethereum Splits Hegotá to Speed Up Validator Key Switch",
+        "Find independent reporting confirming the event in: Ethereum Splits Hegotá to Speed Up Validator Key Switch",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-30",
+      "nextReviewDate": "2026-12-31"
     },
     "626cc9abc7bd92f63a57": {
       "source": "The Defiant",
@@ -334500,11 +334652,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "626cc9abc7bd92f63a57",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T17:47:50.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Aave V4 Deposits on Avalanche Climb to $675 Million\": https://thedefiant.io/news/defi/aave-v4-deposits-on-avalanche-climb-to-675-million -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/defi/aave-v4-deposits-on-avalanche-climb-to-675-million",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-30T03:20:21.565Z"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:20:29.711Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Aave V4 Deposits on Avalanche Climb to $675 Million",
+        "Find independent reporting confirming the event in: Aave V4 Deposits on Avalanche Climb to $675 Million",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-30",
+      "nextReviewDate": "2026-12-31"
     },
     "43e7c9a4d863c6573ea1": {
       "source": "CryptoSlate",
@@ -334563,11 +334734,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "de69985d06fde8967224",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T16:18:55.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"ZachXBT Links About $100M in Bitcoin to Extortion\": https://thedefiant.io/news/security/zachxbt-links-about-100m-in-bitcoin-to-extortion -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/security/zachxbt-links-about-100m-in-bitcoin-to-extortion",
+          "outcome": "blocked",
+          "status": 403,
+          "method": "GET",
+          "checkedAt": "2026-12-30T03:20:21.603Z"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:20:29.711Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: ZachXBT Links About $100M in Bitcoin to Extortion",
+        "Find independent reporting confirming the event in: ZachXBT Links About $100M in Bitcoin to Extortion",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-30",
+      "nextReviewDate": "2026-12-31"
     },
     "3733d523b5fb7c70464d": {
       "source": "The Block",
@@ -334645,11 +334835,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "9b6559900570021d9472",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T15:30:00.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "reason": "source-blocked",
+      "note": "Availability-only GET checks for \"Starknet Poll Favors Bitcoin Mining for New Chain\": https://thedefiant.io/news/blockchains/starknet-poll-favors-bitcoin-mining-for-new-chain -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/blockchains/starknet-poll-favors-bitcoin-mining-for-new-chain",
+          "outcome": "blocked",
+          "status": 429,
+          "method": "GET",
+          "checkedAt": "2026-12-30T03:20:21.637Z"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:20:29.711Z",
+      "retrySearches": [
+        "Find a readable primary announcement or filing for: Starknet Poll Favors Bitcoin Mining for New Chain",
+        "Find independent reporting confirming the event in: Starknet Poll Favors Bitcoin Mining for New Chain",
+        "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+      ],
+      "lastReviewedDay": "2026-12-30",
+      "nextReviewDate": "2026-12-31"
     },
     "42f7c73fe658f372fc39": {
       "source": "CryptoSlate",
@@ -657113,6 +657322,226 @@
           "retrySearches": [
             "Find a readable primary announcement or filing for: PopDEX Distributes 57,000+ USDT in Final MegaPop Draw of 2026",
             "Find independent reporting confirming the event in: PopDEX Distributes 57,000+ USDT in Final MegaPop Draw of 2026",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "30e075842d93e2849eb8": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Citrix Confirms Customer Data Theft in Cloud Breach\": https://thedefiant.io/frontier/technology/citrix-confirms-customer-data-theft-in-cloud-breach -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/technology/citrix-confirms-customer-data-theft-in-cloud-breach",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-30T03:20:21.293Z"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:20:29.711Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Citrix Confirms Customer Data Theft in Cloud Breach",
+            "Find independent reporting confirming the event in: Citrix Confirms Customer Data Theft in Cloud Breach",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "f57c6ba779b5906a0060": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Ripio CEO Says Device Intrusion Prompted Service Halt\": https://thedefiant.io/news/security/ripio-ceo-says-device-intrusion-prompted-service-halt -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/security/ripio-ceo-says-device-intrusion-prompted-service-halt",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-30T03:20:21.330Z"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:20:29.711Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Ripio CEO Says Device Intrusion Prompted Service Halt",
+            "Find independent reporting confirming the event in: Ripio CEO Says Device Intrusion Prompted Service Halt",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "ab14a0db5da14bfc86c9": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Save Pauses Deposits and Borrowing After Reported Exploit\": https://thedefiant.io/news/hacks/save-pauses-deposits-and-borrowing-after-reported-exploit -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/hacks/save-pauses-deposits-and-borrowing-after-reported-exploit",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-30T03:20:21.378Z"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:20:29.711Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Save Pauses Deposits and Borrowing After Reported Exploit",
+            "Find independent reporting confirming the event in: Save Pauses Deposits and Borrowing After Reported Exploit",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "3079482e463fef9a9a24": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"CertiK Links Swerve Exploit Wallet to About a Dozen Hacks\": https://thedefiant.io/news/hacks/certik-links-swerve-exploit-wallet-to-about-a-dozen-hacks -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/hacks/certik-links-swerve-exploit-wallet-to-about-a-dozen-hacks",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-30T03:20:21.414Z"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:20:29.711Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: CertiK Links Swerve Exploit Wallet to About a Dozen Hacks",
+            "Find independent reporting confirming the event in: CertiK Links Swerve Exploit Wallet to About a Dozen Hacks",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "0ed30081a3103ff919b9": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs\": https://thedefiant.io/converge/tradfi-and-fintech/21shares-to-liquidate-ethereum-solana-and-dogecoin-etfs -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-to-liquidate-ethereum-solana-and-dogecoin-etfs",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-30T03:20:21.465Z"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:20:29.711Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: 21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs",
+            "Find independent reporting confirming the event in: 21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "767697ded8f4974d54e9": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Solana Sets $150.8M Monthly Onchain Card Record: Paymentscan\": https://thedefiant.io/news/tradfi-and-fintech/solana-sets-150-8m-monthly-onchain-card-record-paymentscan -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/tradfi-and-fintech/solana-sets-150-8m-monthly-onchain-card-record-paymentscan",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-30T03:20:21.502Z"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:20:29.711Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Solana Sets $150.8M Monthly Onchain Card Record: Paymentscan",
+            "Find independent reporting confirming the event in: Solana Sets $150.8M Monthly Onchain Card Record: Paymentscan",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "b4bf611e7c868e7bf583": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Aave Approves Up to 39,639 ETH for Ethereum Shortfall\": https://thedefiant.io/news/defi/aave-approves-up-to-39-639-eth-for-ethereum-shortfall -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/defi/aave-approves-up-to-39-639-eth-for-ethereum-shortfall",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-30T03:20:21.525Z"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:20:29.711Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Aave Approves Up to 39,639 ETH for Ethereum Shortfall",
+            "Find independent reporting confirming the event in: Aave Approves Up to 39,639 ETH for Ethereum Shortfall",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "8e0e5be313cdd76ab796": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Ethereum Splits Hegotá to Speed Up Validator Key Switch\": https://thedefiant.io/news/blockchains/ethereum-splits-hegot-to-speed-up-validator-key-switch -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/ethereum-splits-hegot-to-speed-up-validator-key-switch",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-30T03:20:21.546Z"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:20:29.711Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Ethereum Splits Hegotá to Speed Up Validator Key Switch",
+            "Find independent reporting confirming the event in: Ethereum Splits Hegotá to Speed Up Validator Key Switch",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "626cc9abc7bd92f63a57": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Aave V4 Deposits on Avalanche Climb to $675 Million\": https://thedefiant.io/news/defi/aave-v4-deposits-on-avalanche-climb-to-675-million -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/defi/aave-v4-deposits-on-avalanche-climb-to-675-million",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-30T03:20:21.565Z"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:20:29.711Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Aave V4 Deposits on Avalanche Climb to $675 Million",
+            "Find independent reporting confirming the event in: Aave V4 Deposits on Avalanche Climb to $675 Million",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "de69985d06fde8967224": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"ZachXBT Links About $100M in Bitcoin to Extortion\": https://thedefiant.io/news/security/zachxbt-links-about-100m-in-bitcoin-to-extortion -> HTTP 403. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/security/zachxbt-links-about-100m-in-bitcoin-to-extortion",
+              "outcome": "blocked",
+              "status": 403,
+              "method": "GET",
+              "checkedAt": "2026-12-30T03:20:21.603Z"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:20:29.711Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: ZachXBT Links About $100M in Bitcoin to Extortion",
+            "Find independent reporting confirming the event in: ZachXBT Links About $100M in Bitcoin to Extortion",
+            "Retry the attempted URLs after any Retry-After time, within the existing verification window."
+          ]
+        },
+        "9b6559900570021d9472": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "Availability-only GET checks for \"Starknet Poll Favors Bitcoin Mining for New Chain\": https://thedefiant.io/news/blockchains/starknet-poll-favors-bitcoin-mining-for-new-chain -> HTTP 429. All known URLs returned definite access/unavailability responses. This pass did not read source content, verify facts, or perform alternate searches. Temporary deferral; primary and independent alternatives still need research.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/blockchains/starknet-poll-favors-bitcoin-mining-for-new-chain",
+              "outcome": "blocked",
+              "status": 429,
+              "method": "GET",
+              "checkedAt": "2026-12-30T03:20:21.637Z"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:20:29.711Z",
+          "retrySearches": [
+            "Find a readable primary announcement or filing for: Starknet Poll Favors Bitcoin Mining for New Chain",
+            "Find independent reporting confirming the event in: Starknet Poll Favors Bitcoin Mining for New Chain",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
         }
