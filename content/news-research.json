@@ -333545,7 +333545,23 @@
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
       "attempts": 0,
       "expiresAt": "2027-01-01T18:54:26.000Z",
-      "lastSeenAt": "2026-12-30T01:06:45.024Z"
+      "lastSeenAt": "2026-12-30T01:06:45.024Z",
+      "articleSlug": "cftcperphault",
+      "draftProgress": {
+        "id": "5ac073ceb6a1610133d5",
+        "day": "2026-12-30",
+        "articleSlug": "cftcperphault",
+        "note": "Reading The Block and court order; need two independent readable sources.",
+        "sourceChecks": [
+          {
+            "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-30T03:37:51.335Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "3ec27d09125741061ea8": {
       "source": "The Defiant",
