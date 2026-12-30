@@ -333541,7 +333541,7 @@
         "The Defiant"
       ],
       "id": "5ac073ceb6a1610133d5",
-      "status": "ready",
+      "status": "rejected",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
       "attempts": 1,
       "expiresAt": "2027-01-01T18:54:26.000Z",
@@ -333562,8 +333562,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Read The Block and American Banker reports on the Dec. 29 SDNY order; verified Nov. 3 approvals, stay terms, Selig appeal quote and SEC jurisdiction issue. 645 words, local Wikimedia Manhattan image.",
+      "reason": "duplicate",
+      "note": "Same Dec. 29 SDNY ruling as the already-ready /perphalt article drafted earlier by a parallel reviewer; removed my duplicate draft and image.",
       "sourceChecks": [
         {
           "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
@@ -333574,8 +333574,10 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-30T03:39:08.432Z",
-      "lastReviewedDay": "2026-12-30"
+      "reviewedAt": "2026-12-30T03:40:54.550Z",
+      "lastReviewedDay": "2026-12-30",
+      "duplicateOf": "perphalt",
+      "mergedInto": "d48a3591f67e46008aa3"
     },
     "3ec27d09125741061ea8": {
       "source": "The Defiant",
@@ -657846,9 +657848,9 @@
           "articleSlug": "savewinddown"
         },
         "5ac073ceb6a1610133d5": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read The Block and American Banker reports on the Dec. 29 SDNY order; verified Nov. 3 approvals, stay terms, Selig appeal quote and SEC jurisdiction issue. 645 words, local Wikimedia Manhattan image.",
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same Dec. 29 SDNY ruling as the already-ready /perphalt article drafted earlier by a parallel reviewer; removed my duplicate draft and image.",
           "sourceChecks": [
             {
               "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
@@ -657859,8 +657861,9 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-30T03:39:08.432Z",
-          "articleSlug": "cftcperphault"
+          "reviewedAt": "2026-12-30T03:40:54.550Z",
+          "duplicateOf": "perphalt",
+          "mergedInto": "d48a3591f67e46008aa3"
         },
         "328819a19c6a27ae7d86": {
           "status": "ready",
