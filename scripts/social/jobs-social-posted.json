@@ -347242,6 +347242,41 @@
       "attemptId": "2aaed8f7-c871-4856-b0b2-51bebfdd9f18",
       "verification": "verified",
       "postId": "0xa65152586cff76614d89f4c067db775a5261c1d7"
+    },
+    {
+      "slug": "an207",
+      "company": "Bitstack",
+      "title": "AML/CFT & Fraud Analyst",
+      "platform": "farcaster",
+      "postedAt": "2026-12-30T18:39:21.695Z",
+      "expectedText": "Bitstack is hiring CFT & Fraud Analyst\n\nhttps://hashtagweb3.com/an207/fc",
+      "snapshot": {
+        "id": "16997efc-e5a9-4d4d-9685-e2059426f3ab",
+        "title": "AML/CFT & Fraud Analyst",
+        "company": "Bitstack",
+        "link": "https://jobs.ashbyhq.com/bitstack/16997efc-e5a9-4d4d-9685-e2059426f3ab",
+        "date": "2026-12-08T15:10:13.629+00:00",
+        "source": "Ashby: Bitstack [bitstack]",
+        "location": "Remote (France)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Compliance",
+        "active": true,
+        "dateVerified": true,
+        "slug": "an207"
+      },
+      "payload": {
+        "text": "Bitstack is hiring CFT & Fraud Analyst\n\nhttps://hashtagweb3.com/an207/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/an207/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "edb64cf7-e7e0-404a-b25a-f64e8756d89b",
+      "verification": "creating"
     }
   ]
 }
