@@ -14587,5 +14587,116 @@
     "slotKey": "2026-12-29:evening",
     "messageId": 156962,
     "sentAt": "2026-12-29T21:49:01.934Z"
+  },
+  "aedc6a43-785d-489b-9b00-ad32651a1f63": {
+    "status": "reserved",
+    "reservedAt": "2026-12-30T11:11:36.983Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5088393101",
+          "title": "Financial Accountant/ Manager (CIS) (12 months contract)",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5088393101",
+          "date": "2026-12-23T22:53:33-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Kazakhstan",
+          "department": "Finance Controllership",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls898"
+        },
+        "key": "5088393101",
+        "slug": "sls898",
+        "url": "https://hashtagweb3.com/sls898?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Financial Accountant/ Manager"
+      },
+      {
+        "snapshot": {
+          "id": "sygnum-VN285",
+          "title": "Client Relationship Manager - UAE",
+          "company": "Sygnum Bank",
+          "link": "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN285",
+          "date": "2026-12-21T00:15:00.008Z",
+          "source": "Salesforce: Sygnum Bank [sygnum]",
+          "location": "Abu Dhabi, United Arab Emirates",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr586"
+        },
+        "key": "sygnum-VN285",
+        "slug": "mgr586",
+        "url": "https://hashtagweb3.com/mgr586?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Sygnum Bank",
+        "title": "Client Relationship Manager"
+      },
+      {
+        "snapshot": {
+          "id": "e373f998-f8c6-4c36-8292-083a293e8261",
+          "title": "Compliance Manager - Intermediated Distribution",
+          "company": "Spiko",
+          "link": "https://spiko.teamtailor.com/jobs/8905437-compliance-manager-intermediated-distribution",
+          "date": "2026-12-17T13:51:55.000Z",
+          "source": "Teamtailor: Spiko [spiko]",
+          "location": "Paris, France",
+          "department": "Legal & Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp508"
+        },
+        "key": "e373f998-f8c6-4c36-8292-083a293e8261",
+        "slug": "cmp508",
+        "url": "https://hashtagweb3.com/cmp508?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Spiko",
+        "title": "Compliance Manager"
+      },
+      {
+        "snapshot": {
+          "id": "4528501009",
+          "title": "Korean Community & Content Manager",
+          "company": "Ondo Finance",
+          "link": "https://job-boards.greenhouse.io/ondofinance/jobs/4528501009",
+          "date": "2026-12-01T08:26:12-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ondo Finance [ondofinance]",
+          "location": "APAC",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cm17"
+        },
+        "key": "4528501009",
+        "slug": "cm17",
+        "url": "https://hashtagweb3.com/cm17?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ondo Finance",
+        "title": "Korean Community & Content Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5073124101",
+          "title": "Senior Accountant",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5073124101",
+          "date": "2026-12-09T06:48:37-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
+          "department": "Finance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls612"
+        },
+        "key": "5073124101",
+        "slug": "sls612",
+        "url": "https://hashtagweb3.com/sls612?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Senior Accountant"
+      }
+    ],
+    "message": "- Binance is hiring <a href=\"https://hashtagweb3.com/sls898?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Manager</a>\n- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/mgr586?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Client Relationship Manager</a>\n- Spiko is hiring <a href=\"https://hashtagweb3.com/cmp508?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Manager</a>\n- Ondo Finance is hiring <a href=\"https://hashtagweb3.com/cm17?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Korean Community &amp; Content Manager</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/sls612?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Accountant</a>",
+    "slotKey": "2026-12-30:morning"
   }
 }
