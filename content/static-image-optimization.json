@@ -777,10 +777,6 @@
       "sha256": "99d25adda1ce2e4b3419265f0cea0be77cfc3a957e18cc4d9ddfda8d85cc3aca",
       "status": "retained"
     },
-    "/events/eb-1997980150414-2d7a0615.webp": {
-      "sha256": "195c67e60ea2e88522dca6b36fc8da7ee3a1701bc6ffee041a592e0c693b7227",
-      "status": "optimized"
-    },
     "/events/eb-1998252223191-8069f07b.webp": {
       "sha256": "3d652a5f88090f0cfb5fe9ad1201e8feffcf67edfab13e4c990211c546f9dd97",
       "status": "retained"

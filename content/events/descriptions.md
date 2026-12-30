@@ -26187,6 +26187,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-fca1658b144da2e7"></a>
+
+## Mundo Lingo RJ / Jardim Botânico
+
+- Record: `eb-1207332537119`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/mundo-lingo-rj-jardim-botanico-tickets-1207332537119>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-78d226ca7537d4f1"></a>
 
 ## Urban Sketching - Singapore Shophouse w. Watercolour Painting 城市速写(Wed.周三)
@@ -26196,6 +26208,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-30
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.sg/e/urban-sketching-singapore-shophouse-w-watercolour-painting-wed-tickets-1984126794654>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-77fb425828242a1f"></a>
+
+## Urban Sketching - Singapore Shophouse w. Watercolour Painting 城市速写(Wed.周三)
+
+- Record: `eb-1984126795657`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.sg/e/urban-sketching-singapore-shophouse-w-watercolour-painting-wed-tickets-1984126795657>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -26223,6 +26247,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-f37afca8017e0626"></a>
+
+## Learn How to Trade & Invest in the Stock, Forex, Crypto Market for income
+
+- Record: `eb-1996342942481`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.co.uk/e/learn-how-to-trade-invest-in-the-stock-forex-crypto-market-for-income-tickets-1996342942481>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-1b55cd00566984f2"></a>
 
 ## Blockchain and Business Networking \| Elevate Your Potential - Orange County
@@ -26232,6 +26268,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-30
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-elevate-your-potential-orange-county-tickets-1998252223191>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-6c56277b2dad16ec"></a>
+
+## 友邦嘉年華 (普通時段) \| AIA Carnival (Standard)
+
+- Record: `eb-2004273638406`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-30
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.hk/e/aia-carnival-standard-tickets-2004273638406>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -26403,6 +26451,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-153064105428658c"></a>
+
+## Urban Sketching - Singapore Shophouse w. Watercolour Painting 城市速写(Thur.周四)
+
+- Record: `eb-1984127194851`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-31
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.sg/e/urban-sketching-singapore-shophouse-w-watercolour-painting-thur-tickets-1984127194851>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-f5d01a236ebc05e2"></a>
 
 ## Seminar: Getting  Started with Blockchain and Cryptocurrencies
@@ -26451,6 +26511,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-6ce4647901fb14e6"></a>
+
+## New Year’s Eve Decades Party
+
+- Record: `eb-2003647736316`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-31
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com.au/e/new-years-eve-decades-party-tickets-2003647736316>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-beabf835d8c95c3b"></a>
 
 ## New Year's Eve at Velvet Room \| DJ Nico
@@ -26460,6 +26532,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-12-31
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.es/e/new-years-eve-at-velvet-room-dj-nico-tickets-2004026474131>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-8b3edb92606b7573"></a>
+
+## 友邦嘉年華 (高峰時段) \| AIA Carnival (Peak)
+
+- Record: `eb-2004273741715`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-31
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.hk/e/aia-carnival-peak-tickets-2004273741715>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -26511,6 +26595,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-97769bd93e155652"></a>
+
+## New Year's Eve Limited Tickets
+
+- Record: `eb-2006000647938`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2026-12-31
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com.au/e/new-years-eve-limited-tickets-tickets-2006000647938>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-51a683eb0e6597b2"></a>
 
 ## New Year’s Eve 2026 at Time Out Market: 3 Levels 3 Experiences
@@ -26535,6 +26631,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-3380fc4bf81770de"></a>
+
+## AI, Founders, Crypto,  NFT, Web3,Sustainability, FinTech Networking
+
+- Record: `eb-1979667977211`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-01
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.co.uk/e/ai-founders-crypto-nft-web3sustainability-fintech-networking-tickets-1979667977211>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-fa9fe7f3d258818f"></a>
 
 ## Dubai WEB3 Community  Friday at the Porsche cafe DRVN
@@ -26544,6 +26652,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-01
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.co.uk/e/dubai-web3-community-friday-at-the-porsche-cafe-drvn-tickets-2002938044609>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-cb8c8cb578946a4e"></a>
+
+## 友邦嘉年華 (高峰時段) \| AIA Carnival (Peak)
+
+- Record: `eb-2004273744724`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-01
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.hk/e/aia-carnival-peak-tickets-2004273744724>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -26607,6 +26727,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-b651111baa1cc34e"></a>
+
+## DeFi for Canadians: Liquidity Pools, Fees, and Risk Basics
+
+- Record: `eb-2004411328240`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-02
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.ca/e/defi-for-canadians-liquidity-pools-fees-and-risk-basics-tickets-2004411328240>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-30eb672d6121bf6b"></a>
 
 ## Build Live, Build Together: Serverpod Hackathon
@@ -26616,6 +26748,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-02
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/build-live-build-together-serverpod-hackathon-tickets-2006182524937>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-24de360fab445726"></a>
+
+## Blockchain & Cryptocurrency Training Series for Beginners
+
+- Record: `eb-2006929763949`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-cryptocurrency-training-series-for-beginners-tickets-2006929763949>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-c20bdac041a70795"></a>
+
+## Rockville Stitch and Bitch @ Filicori Zecchini
+
+- Record: `mu-316242966`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-03T09:00:00-05:00
+- Description: Missing
+- Original page: <https://www.meetup.com/rockville-stitch-and-bitch/events/316242966/>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -26700,6 +26856,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-04
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/maryland-blockchain-association-monthly-virtual-meet-ups-tickets-1134557515069>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-23d7e993f33e58da"></a>
+
+## The Future of Real Estate Is Here: Discover E-Estate & Tokenized Investing
+
+- Record: `eb-1994249893114`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-04
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/the-future-of-real-estate-is-here-discover-e-estate-tokenized-investing-tickets-1994249893114>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-b28b86a5fe1ce24f"></a>
+
+## Decoding Bitcoin study cohort
+
+- Record: `eb-2003273757736`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-04
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/decoding-bitcoin-study-cohort-tickets-2003273757736>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -26835,6 +27015,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-f55955631cf0a0d4"></a>
+
+## Startup Tech & AI Networking in Toronto
+
+- Record: `eb-2004810762960`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/startup-tech-ai-networking-in-toronto-tickets-2004810762960>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-a256c1465052f980"></a>
 
 ## AI & Tech Networking Event in Toronto by Ascent Valley
@@ -26868,6 +27060,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-05
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/welcome-2027-tickets-2007053762833>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-13cc181799f98631"></a>
+
+## FREE Interactive Trading Class on Zoom: No Indicators, No News
+
+- Record: `eb-2008175857047`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-05
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/free-interactive-trading-class-on-zoom-no-indicators-no-news-tickets-2008175857047>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -27171,6 +27375,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-6b4a70de70dedda7"></a>
+
+## AI & Tech Networking Event in Vancouver by Ascent Valley
+
+- Record: `eb-2004828926287`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-07
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/ai-tech-networking-event-in-vancouver-by-ascent-valley-tickets-2004828926287>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-82ba7302acc95f9c"></a>
 
 ## NYC Tech Connect: The Future of Tech
@@ -27363,6 +27579,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-fc82792d1ecf9b8b"></a>
+
+## Introduction to Bitcoin
+
+- Record: `eb-2006086490696`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-09
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/introduction-to-bitcoin-tickets-2006086490696>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-b940ec340bc09d86"></a>
 
 ## Learn Bitcoin in Abu Dhabi
@@ -27372,6 +27600,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-09
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/learn-bitcoin-in-abu-dhabi-tickets-2007521616195>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-b5908fd5226300cf"></a>
+
+## Paint Cosmos in UV light
+
+- Record: `eb-2007767524714`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-09
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.pt/e/paint-cosmos-in-uv-light-tickets-2007767524714>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -27555,6 +27795,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-e436a323bafc5a7d"></a>
+
+## REAL TRADER IN 3 HOURS \| Full Trading Workshop \| Forex \| Crypto \| Stocks
+
+- Record: `mu-317728479`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-10T08:00:00-05:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/traderfriends-ca/events/317728479/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-82f7d80dda5cc1bc"></a>
 
 ## Bitcoin for Beginners
@@ -27617,13 +27869,13 @@ An organizer description has not been verified for this record. Any previous cop
 
 <a id="event-739b97ab86f6cfa0"></a>
 
-## Crypto Networking New Year HNWI Sector Drinks at The Gherkin
+## Crypto Networking New Year HNWI Sector Early Start Drinks at The Gherkin
 
 - Record: `eb-2007207517718`
 - Source: [events-cache.json](sources/events-cache.json)
 - Starts: 2027-01-11
 - Description: Unverified stored copy
-- Original page: <https://www.eventbrite.co.uk/e/crypto-networking-new-year-hnwi-sector-drinks-at-the-gherkin-tickets-2007207517718>
+- Original page: <https://www.eventbrite.co.uk/e/crypto-networking-new-year-hnwi-sector-early-start-drinks-at-the-gherkin-tickets-2007207517718>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -27819,6 +28071,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-2f7c8e4fe75ae1a0"></a>
+
+## Unravelling NFTs (Non Fungible Tokens)\| San Francisco
+
+- Record: `eb-1968312438489`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-13
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/unravelling-nfts-non-fungible-tokens-san-francisco-tickets-1968312438489>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-63804ecb4ef082ab"></a>
 
 ## Integrating Blockchain and AI (Artificial Intelligence) \| Seattle
@@ -27888,6 +28152,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-13
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/startup-tech-ai-networking-in-zurich-tickets-2004504150875>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-d5c8acd55fe09cc3"></a>
+
+## Blockchain and Business Networking \| Elevate Your Potential - Venice
+
+- Record: `eb-2005295142753`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-13
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-elevate-your-potential-venice-tickets-2005295142753>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -28011,6 +28287,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-b91be5f9fcf395e1"></a>
+
+## HackerX - Vancouver (AI) - Employer Ticket - 1/14
+
+- Record: `eb-114`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-14
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/hackerx-vancouver-ai-employer-ticket-114-tickets-2004776745212>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-9b3924a9728fd9e9"></a>
 
 ## Jersey City Bitcoin Meetup
@@ -28119,6 +28407,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-66cd4c58f9f4a54f"></a>
+
+## ValER Talks - El ValOR de la Ciencia
+
+- Record: `eb-2007710260435`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-14
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.es/e/entradas-valer-talks-el-valor-de-la-ciencia-2007710260435>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-bef3526a3b9db15a"></a>
 
 ## Shift.forward(): Seattle Agentic AI Meetup in Redmond
@@ -28215,6 +28515,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-9f064df0c2569719"></a>
+
+## Mentor Walks Dubai: Walk and talk mentoring and community for women
+
+- Record: `eb-2006695138177`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-15
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com.au/e/mentor-walks-dubai-walk-and-talk-mentoring-and-community-for-women-registration-2006695138177>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-6666b113fd4326c0"></a>
 
 ## QIE Hackathon 4.0
@@ -28260,6 +28572,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-16
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/btc-melbourne-meet-up-tickets-2006114488438>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-1b9b13f6216f98b8"></a>
+
+## AFRORAVE VOL. 17:  LONDON TO LISBOA TO LUANDA
+
+- Record: `eb-2007897981915`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-16
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.hk/e/afrorave-vol-17-london-to-lisboa-to-luanda-tickets-2007897981915>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -28332,6 +28656,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-16T20:00:00.000Z
 - Description: Missing
 - Original page: <https://lu.ma/vu280ssv>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-a37e16351d497f35"></a>
+
+## PERIODICO DE AYER ¡Enero!
+
+- Record: `eb-2007875017227`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-17
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.es/e/periodico-de-ayer-enero-tickets-2007875017227>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -28512,6 +28848,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-19
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com/e/startup-tech-ai-networking-in-amsterdam-tickets-2004808928473>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-73d314a6e4217e2e"></a>
+
+## WEB 3191 Visitor Category Training
+
+- Record: `eb-2005632332296`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-19
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.co.uk/e/web-3191-visitor-category-training-tickets-2005632332296>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -28968,6 +29316,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-21
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.com.au/e/metaverse-virtual-real-estate-masterclass-zurich-tickets-1921707702469>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-9a516bbc7a4dcdba"></a>
+
+## Jersey City Bitcoin: Socratic Seminar Series
+
+- Record: `eb-1977992389483`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-21
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/jersey-city-bitcoin-socratic-seminar-series-tickets-1977992389483>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -29481,6 +29841,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-8157981c592fde39"></a>
+
+## Compliance Risk and Regulatory Awareness for BCOs
+
+- Record: `eb-2002610938225`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-27
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.sg/e/compliance-risk-and-regulatory-awareness-for-bcos-tickets-2002610938225>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-0a8b04e91c850caf"></a>
 
 ## Blockchain and Business Networking \| Multi-Industry Event - Charleston
@@ -29687,13 +30059,25 @@ An organizer description has not been verified for this record. Any previous cop
 
 <a id="event-10b9da2206bb423a"></a>
 
-## Crypto Networking Friday HNWI Sector Drinks at The Gherkin
+## Crypto Networking Friday HNWI Sector Early Start Drinks at The Gherkin
 
 - Record: `eb-2007208134563`
 - Source: [events-cache.json](sources/events-cache.json)
 - Starts: 2027-01-29
 - Description: Unverified stored copy
-- Original page: <https://www.eventbrite.co.uk/e/crypto-networking-friday-hnwi-sector-drinks-at-the-gherkin-tickets-2007208134563>
+- Original page: <https://www.eventbrite.co.uk/e/crypto-networking-friday-hnwi-sector-early-start-drinks-at-the-gherkin-tickets-2007208134563>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-b16c4acfc9fc76e3"></a>
+
+## Bitcoin Indonesia Community Online Meetup
+
+- Record: `eb-863542828847`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-29
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/bitcoin-indonesia-community-online-meetup-tickets-863542828847>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -29766,6 +30150,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-01-30
 - Description: Unverified stored copy
 - Original page: <https://www.eventbrite.co.uk/e/forward-deployed-engineering-on-aws-from-ai-prototypes-to-production-tickets-2005980903883>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-ce1b5c2ad04080b5"></a>
+
+## Mad Comedian's Blockchain Expo
+
+- Record: `eb-2007964577103`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-30
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/mad-comedians-blockchain-expo-tickets-2007964577103>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -30138,6 +30534,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-7a6ea6b63674adc4"></a>
+
+## Blockchain and Business Networking \| Elevating Your Potential - DC
+
+- Record: `eb-2006733910145`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-03
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-dc-tickets-2006733910145>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-059b390a6eabb9cc"></a>
 
 ## Blockchain & Business Networking \| Elevating Your Potential - Philadelphia
@@ -30474,6 +30882,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-11d31a8f56cf57e4"></a>
+
+## The Bitcoin Army Meetup
+
+- Record: `eb-1985206151038`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-13
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/the-bitcoin-army-meetup-tickets-1985206151038>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-fc40b3a75ff5d9e5"></a>
 
 ## FinTech Innovator’s Hackathon 2027
@@ -30524,13 +30944,13 @@ An organizer description has not been verified for this record. Any previous cop
 
 <a id="event-d0d8f71e5353158c"></a>
 
-## HackerX - Zurich (AI) - Employer Ticket - 2/18
+## HackerX - Munich (AI) - Employer Ticket - 2/18
 
 - Record: `eb-218`
 - Source: [events-cache.json](sources/events-cache.json)
 - Starts: 2027-02-18
 - Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/hackerx-zurich-ai-employer-ticket-218-tickets-2004500696543>
+- Original page: <https://www.eventbrite.com/e/hackerx-munich-ai-employer-ticket-218-tickets-2004500772771>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -30603,6 +31023,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-02-22T14:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://aibitcoinweek.com/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-585913314e544703"></a>
+
+## Startup Tech & AI Networking in Zurich
+
+- Record: `eb-2006230303845`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-23
+- Description: Unverified stored copy
+- Original page: <https://www.eventbrite.com/e/startup-tech-ai-networking-in-zurich-tickets-2006230303845>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -31280,13 +31712,13 @@ An organizer description has not been verified for this record. Any previous cop
 
 <a id="event-f29477e2cdeee209"></a>
 
-## Crypto Networking Late March HNWI Sector Drinks at The Gherkin
+## Crypto Networking Late March HNWI Sector Early Start Drinks at The Gherkin
 
 - Record: `eb-2007550799483`
 - Source: [events-cache.json](sources/events-cache.json)
 - Starts: 2027-03-23
 - Description: Unverified stored copy
-- Original page: <https://www.eventbrite.co.uk/e/crypto-networking-late-march-hnwi-sector-drinks-at-the-gherkin-tickets-2007550799483>
+- Original page: <https://www.eventbrite.co.uk/e/crypto-networking-late-march-hnwi-sector-early-start-drinks-at-the-gherkin-tickets-2007550799483>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -31424,13 +31856,13 @@ An organizer description has not been verified for this record. Any previous cop
 
 <a id="event-e84f7e11bd3696f6"></a>
 
-## BLI Global Summit: Nature of Real World Assets in World of AI & BlockchAIn
+## BLI Global Summit:Nature of Real World Assets in a World of AI & BlockchAIn
 
 - Record: `eb-1997980150414`
 - Source: [events-cache.json](sources/events-cache.json)
 - Starts: 2027-03-25
 - Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/bli-global-summit-nature-of-real-world-assets-in-world-of-ai-blockchain-tickets-1997980150414>
+- Original page: <https://www.eventbrite.com/e/bli-global-summitnature-of-real-world-assets-in-a-world-of-ai-blockchain-tickets-1997980150414>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
