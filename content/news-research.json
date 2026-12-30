@@ -333679,9 +333679,9 @@
         "The Defiant"
       ],
       "id": "328819a19c6a27ae7d86",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-30T01:06:45.024Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-01T17:41:49.000Z",
       "lastSeenAt": "2026-12-30T01:06:45.024Z",
       "articleSlug": "brasilbreach",
@@ -333699,7 +333699,21 @@
         "updatedAt": "2026-12-30T03:39:16.109Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph and crypto.news reports; verified platform suspension, Scam Sniffer and GoPlus estimates, Bitquery flow findings and Dec. 10 reserve figures. 629 words, local Wikimedia Sao Paulo image.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/brasil-bitcoin-suspends-access-6-5m-loss/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-30T03:39:46.793Z",
+      "lastReviewedDay": "2026-12-30"
     },
     "4f097a7b464f9388fcd5": {
       "source": "BeInCrypto",
@@ -657817,6 +657831,23 @@
           ],
           "reviewedAt": "2026-12-30T03:39:08.432Z",
           "articleSlug": "cftcperphault"
+        },
+        "328819a19c6a27ae7d86": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph and crypto.news reports; verified platform suspension, Scam Sniffer and GoPlus estimates, Bitquery flow findings and Dec. 10 reserve figures. 629 words, local Wikimedia Sao Paulo image.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/brasil-bitcoin-suspends-access-6-5m-loss/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-30T03:39:46.793Z",
+          "articleSlug": "brasilbreach"
         }
       },
       "baselineSlugs": [
