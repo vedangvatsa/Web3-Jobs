@@ -3551,5 +3551,36 @@
     "slotKey": "2026-12-30:morning",
     "messageId": 65934,
     "sentAt": "2026-12-30T11:13:23.095Z"
+  },
+  "9b464064-c527-4ec9-834e-2e31aedf484e": {
+    "status": "reserved",
+    "reservedAt": "2026-12-30T15:02:59.541Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Solana Lender Save Winds Down Following $10,000 Exploit",
+        "summary": "Formerly known as Solend, the protocol will close all open borrow positions on January 12.",
+        "link": "https://hashtagweb3.com/savewinddown?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Solana lender Save to shut down after $10,000 exploit"
+      },
+      {
+        "index": -1,
+        "headline": "Ethena Approves USAT Token as USDe Backing Asset",
+        "summary": "Users can now mint and redeem USDe with Anchorage's USAT token under a proposed $100 million cap.",
+        "link": "https://hashtagweb3.com/usat?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethena Adds Tether's USAT as USDe Backing and Redemption Asset"
+      },
+      {
+        "index": -1,
+        "headline": "Paribu resumes deposits but keeps withdrawals shut after wallet incident",
+        "summary": "The platform is currently investigating a minor security issue that affected a limited amount of digital assets.",
+        "link": "https://hashtagweb3.com/paribuhalt?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Paribu resumes lira and crypto deposits, keeps withdrawals shut after hot wallet incident"
+      }
+    ],
+    "slotKey": "2026-12-30:afternoon"
   }
 }
