@@ -3160,5 +3160,42 @@
     "slotKey": "2026-12-31:afternoon",
     "messageId": 193736,
     "sentAt": "2026-12-31T15:13:39.811Z"
+  },
+  "b74ba37a-235b-4050-bd4f-1df05e40ff37": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T21:21:38.719Z",
+    "stories": [
+      {
+        "index": 4,
+        "original_title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+        "headline": "New York implements AI safety legislation with significant financial penalties",
+        "summary": "State regulations now impose fines up to $3 million for repeat violations regarding artificial intelligence safety and compliance.",
+        "event_rationale": "This covers a specific, legally binding regulatory action that is distinct from the legislative proposals or general industry trends previously listed.",
+        "link": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+        "source": "ZDNet",
+        "originalTitle": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators"
+      },
+      {
+        "index": 5,
+        "original_title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+        "headline": "Carnegie Mellon researchers introduce Latent Space Programming for LLMs",
+        "summary": "This training-free method allows language models to edit frozen generative model latents, significantly improving performance on physics benchmarks.",
+        "event_rationale": "This is a distinct technical research breakthrough in model architecture and training methodology not covered by other entries.",
+        "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+        "source": "MarkTechPost",
+        "originalTitle": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ"
+      },
+      {
+        "index": 18,
+        "original_title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "headline": "Nvidia investment strategy faces uncertainty for AI infrastructure providers",
+        "summary": "Companies providing cloud compute resources face potential market instability in 2027 due to shifting support from their primary chip supplier.",
+        "event_rationale": "This addresses a major industry-wide infrastructure shift regarding the financial stability of AI compute providers, distinct from model releases or regulatory news.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "source": "The Verge",
+        "originalTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging"
+      }
+    ],
+    "slotKey": "2026-12-31:evening"
   }
 }
