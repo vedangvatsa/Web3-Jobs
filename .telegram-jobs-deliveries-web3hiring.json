@@ -26186,7 +26186,7 @@
     "sentAt": "2026-12-31T00:37:04.573Z"
   },
   "576e7771-049f-4c7d-ae62-7931766cfaa3": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-31T00:37:06.621Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -26297,6 +26297,8 @@
       }
     ],
     "message": "- DRW is hiring <a href=\"https://hashtagweb3.com/an336?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Risk Analyst</a>\n- Spiko is hiring <a href=\"https://hashtagweb3.com/mgr688?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Events Manager</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/sls894?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive</a>\n- MoonPay is hiring <a href=\"https://hashtagweb3.com/ps1m?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Payroll Specialist</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/ops304?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">People Support Associate</a>",
-    "slotKey": "2026-12-30:evening"
+    "slotKey": "2026-12-30:evening",
+    "messageId": 299,
+    "sentAt": "2026-12-31T00:37:09.195Z"
   }
 }
