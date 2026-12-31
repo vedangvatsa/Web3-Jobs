@@ -338116,11 +338116,26 @@
         "The Defiant"
       ],
       "id": "5e90d3edcdd9c074bacc",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T16:21:32.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "reason": "duplicate",
+      "note": "The Cointelegraph item is an analysis explaining how the Dec. 29 Schofield injunction and CME's swap-classification challenge could affect Coinbase's perpetuals clearing, the same ruling already covered in perphalt.md; it closes by directing readers to a newsletter analysis. The CryptoSlate candidate URL is an unrelated Satoshi mining article and The Defiant URL returned HTTP 403.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/converge/regulation/when-coinbase-could-need-a-new-bitcoin-perps-clearer",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-31T00:59:39.140Z",
+      "duplicateOf": "perphalt",
+      "lastReviewedDay": "2026-12-31"
     },
     "62e711fbcd19b588915f": {
       "source": "BeInCrypto",
@@ -663243,6 +663258,23 @@
             "Find the Federal Reserve's Dec. 30 FOMC minutes release and independent reporting from another accessible outlet on the rate outlook and the crypto market reaction",
             "Find accessible coverage of the Dec. 30 FOMC minutes and Nasdaq decline from a second independent site"
           ]
+        },
+        "5e90d3edcdd9c074bacc": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "The Cointelegraph item is an analysis explaining how the Dec. 29 Schofield injunction and CME's swap-classification challenge could affect Coinbase's perpetuals clearing, the same ruling already covered in perphalt.md; it closes by directing readers to a newsletter analysis. The CryptoSlate candidate URL is an unrelated Satoshi mining article and The Defiant URL returned HTTP 403.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/converge/regulation/when-coinbase-could-need-a-new-bitcoin-perps-clearer",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-31T00:59:39.140Z",
+          "duplicateOf": "perphalt"
         }
       },
       "baselineSlugs": [
