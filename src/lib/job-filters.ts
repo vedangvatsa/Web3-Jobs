@@ -11,6 +11,7 @@ const GENERAL_APP_REGEX = /(general application|general interest|general opening
 
 const PLACEHOLDER_TITLE_PATTERNS = [
   'default template',
+  'default job template',
   'new job template',
   'test job',
   '(sample)',

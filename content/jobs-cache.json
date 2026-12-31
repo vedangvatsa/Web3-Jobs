@@ -542,20 +542,6 @@
     "slug": "sec416"
   },
   {
-    "id": "e69920af-1f1c-4694-8c5b-f2ea3a455420",
-    "title": "Default Job Template",
-    "company": "Chainlink Labs",
-    "link": "https://jobs.ashbyhq.com/chainlink-labs/e69920af-1f1c-4694-8c5b-f2ea3a455420",
-    "date": "2026-12-30",
-    "dateVerified": true,
-    "source": "Ashby: Chainlink Labs [chainlink-labs]",
-    "location": "Remote (Brazil)",
-    "workplaceType": "Remote",
-    "department": "People",
-    "active": true,
-    "slug": "djt"
-  },
-  {
     "id": "2248073229",
     "title": "Head of Compliance & AML/CTF (PCF-12 / PCF-52)",
     "company": "CoinJar",
