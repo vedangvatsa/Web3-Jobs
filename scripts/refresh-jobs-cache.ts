@@ -2681,10 +2681,13 @@ async function refreshJobsCache() {
       const stJobs: any[] = await stRes.json();
       let added = 0;
 
+      const SUPERTEAM_EXCLUDED_COMPANIES = new Set(['coingeko', 'coingecko']);
+
       await runInBatches(stJobs, 6, async (job) => {
         const title = cleanTitle(job.title);
         const company = normalizeCompany(job.company || 'Superteam');
         if (!title || !company || !isConcreteOpening(title)) return;
+        if (SUPERTEAM_EXCLUDED_COMPANIES.has(company.toLowerCase().trim())) return;
 
         const slugPart = `${superteamSlugify(title)}-at-${superteamSlugify(company)}-${job.id}`;
         const jobUrl = `https://talent.superteam.fun/jobs/${slugPart}`;
