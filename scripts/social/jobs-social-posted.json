@@ -350147,7 +350147,8 @@
       },
       "account": "channel:growth",
       "attemptId": "410292a0-ed55-4d63-94d6-d0c909370163",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf7a0b908830a4de7127d1ad51ea89fc569118203"
     }
   ]
 }
