@@ -349448,6 +349448,35 @@
       "verification": "pending",
       "postId": "6b35a4f8897ea29066cc85e4",
       "error": "LinkedIn CVin.Bio receipt 6b35a4f8897ea29066cc85e4 remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "aso1125",
+      "company": "Kraken",
+      "title": "Sr. Executive Assistant",
+      "platform": "facebook",
+      "postedAt": "2026-12-31T00:37:59.408Z",
+      "expectedText": "Kraken is hiring Sr. Executive Assistant: https://hashtagweb3.com/aso1125/fb",
+      "snapshot": {
+        "id": "18e177ce-40e6-4a43-99d2-35d96f12c8a9",
+        "title": "Sr. Executive Assistant",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/18e177ce-40e6-4a43-99d2-35d96f12c8a9",
+        "date": "2026-12-28T22:54:21.912+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United Kingdom)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Business Expansion",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aso1125"
+      },
+      "payload": {
+        "message": "Kraken is hiring Sr. Executive Assistant: https://hashtagweb3.com/aso1125/fb",
+        "link": "https://hashtagweb3.com/aso1125/fb"
+      },
+      "attemptId": "d127edae-a18d-4dc3-8bc7-858281152e79",
+      "verification": "creating"
     }
   ]
 }
