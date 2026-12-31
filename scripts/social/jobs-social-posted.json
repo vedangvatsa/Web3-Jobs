@@ -351860,6 +351860,34 @@
       "verification": "pending",
       "postId": "6b36a6e62d966fc1e3597233",
       "error": "LinkedIn CVin.Bio receipt 6b36a6e62d966fc1e3597233 remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "djt",
+      "company": "Chainlink Labs",
+      "title": "Default Job Template",
+      "platform": "facebook",
+      "postedAt": "2026-12-31T18:58:05.955Z",
+      "expectedText": "Chainlink Labs is hiring Default Job Template: https://hashtagweb3.com/djt/fb",
+      "snapshot": {
+        "id": "e69920af-1f1c-4694-8c5b-f2ea3a455420",
+        "title": "Default Job Template",
+        "company": "Chainlink Labs",
+        "link": "https://jobs.ashbyhq.com/chainlink-labs/e69920af-1f1c-4694-8c5b-f2ea3a455420",
+        "date": "2026-12-30",
+        "dateVerified": true,
+        "source": "Ashby: Chainlink Labs [chainlink-labs]",
+        "location": "Remote (Brazil)",
+        "workplaceType": "Remote",
+        "department": "People",
+        "active": true,
+        "slug": "djt"
+      },
+      "payload": {
+        "message": "Chainlink Labs is hiring Default Job Template: https://hashtagweb3.com/djt/fb",
+        "link": "https://hashtagweb3.com/djt/fb"
+      },
+      "attemptId": "f2edc5f3-affb-4f27-979c-54ba1f495876",
+      "verification": "creating"
     }
   ]
 }
