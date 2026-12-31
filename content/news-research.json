@@ -339521,7 +339521,27 @@
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 0,
       "expiresAt": "2027-01-02T10:15:47.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "articleSlug": "dunamublock",
+      "draftProgress": {
+        "id": "6a0676e4c8afce20cda5",
+        "day": "2026-12-31",
+        "articleSlug": "dunamublock",
+        "note": "Read Cointelegraph and Bitcoin Magazine reports on the Dec. 30 FTC block of Naver Financial's Dunamu acquisition. Draft, image and final checks remaining.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+            "outcome": "read"
+          },
+          {
+            "url": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-31T00:51:30.938Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "116c91472bd17473be25": {
       "source": "CoinDesk",
