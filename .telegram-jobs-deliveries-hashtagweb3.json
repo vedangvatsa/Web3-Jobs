@@ -15170,7 +15170,7 @@
     "sentAt": "2026-12-31T15:10:27.740Z"
   },
   "5327d4cf-73b0-4b77-a19c-a6f4f5a0e17a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-31T21:20:27.359Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -15285,6 +15285,8 @@
       }
     ],
     "message": "- Chainalysis is hiring <a href=\"https://hashtagweb3.com/mkt205?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Regional Growth Marketing Leader</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/mgr333?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Non-Financial Regulatory Reporting Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm792?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Scientist Product</a>\n- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/eng1600?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solutions Engineer</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/eng1241?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Tech Lead Manager, Card Platform</a>",
-    "slotKey": "2026-12-31:evening"
+    "slotKey": "2026-12-31:evening",
+    "messageId": 156994,
+    "sentAt": "2026-12-31T21:20:30.491Z"
   }
 }
