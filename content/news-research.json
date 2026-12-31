@@ -337260,11 +337260,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "34659353b82c24dc2f55",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T20:30:25.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "reason": "price-chatter",
+      "note": "The piece is a hypothetical scenario calculation from Dec. 30 fund dashboards and index levels about how far bitcoin ETF benchmarks would need to rally, not a concrete launch, filing, vote, ruling or other news event; it is price/market analysis.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/a-bitcoin-etf-promising-full-downside-protection-needs-a-72-5-rebound-before-investors-see-gains/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:11:26.206Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "08a5a23435cb5757fcac": {
       "source": "CryptoSlate",
@@ -663636,6 +663646,18 @@
             }
           ],
           "reviewedAt": "2026-12-31T01:11:15.730Z"
+        },
+        "34659353b82c24dc2f55": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "The piece is a hypothetical scenario calculation from Dec. 30 fund dashboards and index levels about how far bitcoin ETF benchmarks would need to rally, not a concrete launch, filing, vote, ruling or other news event; it is price/market analysis.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/a-bitcoin-etf-promising-full-downside-protection-needs-a-72-5-rebound-before-investors-see-gains/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:11:26.206Z"
         }
       },
       "baselineSlugs": [
