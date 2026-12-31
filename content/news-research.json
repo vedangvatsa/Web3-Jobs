@@ -664256,7 +664256,9 @@
         "total": 129,
         "checkedAt": "2026-12-31T00:50:25.459Z"
       },
-      "validationErrors": []
+      "validationErrors": [
+        "Source link HTTP 429: https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+      ]
     }
   }
 }
