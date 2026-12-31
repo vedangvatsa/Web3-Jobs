@@ -4248,5 +4248,36 @@
     "slotKey": "2026-12-30:evening",
     "messageId": 156980,
     "sentAt": "2026-12-30T21:16:21.036Z"
+  },
+  "96bfca36-a6db-49ee-b5dd-fed3139e1a8c": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T15:12:24.030Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Waystone updates Bitcoin proposal and releases three draft BIPs",
+        "summary": "Developers added a secp256k1 option to resolve objections from supporters of the rival Hashstone proposal.",
+        "link": "https://hashtagweb3.com/waystonek1?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitcoin developers add standalone secp256k1 to Waystone and publish three draft BIPs"
+      },
+      {
+        "index": -1,
+        "headline": "Bittensor co-founder to repay users after $39 million hack",
+        "summary": "The project recovered 91,000 TAO and will distribute compensation to affected users over the next few weeks.",
+        "link": "https://hashtagweb3.com/bittensorhack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bittensor co-founder pledges to repay users after $39M hack"
+      },
+      {
+        "index": -1,
+        "headline": "Federal Reserve officials consider larger interest rate increases",
+        "summary": "Most committee members expect more hikes, and some support raising rates by over 25 basis points.",
+        "link": "https://hashtagweb3.com/fedminutes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Fed minutes show officials open to larger hikes as inflation progress stalls"
+      }
+    ],
+    "slotKey": "2026-12-31:afternoon"
   }
 }
