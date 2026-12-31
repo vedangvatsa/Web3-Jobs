@@ -350228,9 +350228,10 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "ced5223d-d1a8-4d08-9f94-9d89d4e85ceb",
-      "verification": "pending",
+      "verification": "verified",
       "postId": "6b35ca05bb0f54f22da5cac8",
-      "error": "LinkedIn CVin.Bio receipt 6b35ca05bb0f54f22da5cac8 remains pending: provider status=sending; read-only reconciliation required"
+      "error": "LinkedIn CVin.Bio receipt 6b35ca05bb0f54f22da5cac8 remains pending: provider status=sending; read-only reconciliation required",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544241162614792192"
     },
     {
       "slug": "sls1030",
