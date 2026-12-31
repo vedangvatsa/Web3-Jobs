@@ -348820,7 +348820,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "cba2f8d3-cfac-4fd7-8a78-056f51d6d3c7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa93857024647aaa9665ac5536ebb233c8fbd4171"
     }
   ]
 }
