@@ -350356,7 +350356,8 @@
         "description": "Join Figure as Servicing Administrator. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "343e4317-fb99-4110-82fd-cf6e43b4f42f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n5xxsyxvar27"
     }
   ]
 }
