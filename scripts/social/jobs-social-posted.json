@@ -350187,8 +350187,9 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "1a58dabf-703b-4179-9a34-a573fd54a38e",
-      "verification": "pending",
-      "postId": "6b35c9df5871fb99d5a59bc6"
+      "verification": "verified",
+      "postId": "6b35c9df5871fb99d5a59bc6",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544241002795106305"
     }
   ]
 }
