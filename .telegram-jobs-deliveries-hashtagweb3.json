@@ -14936,5 +14936,120 @@
     "slotKey": "2026-12-30:evening",
     "messageId": 156981,
     "sentAt": "2026-12-31T00:37:16.610Z"
+  },
+  "541ec7d5-3b2e-49f5-8f4e-38e76fed3a53": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T11:29:54.261Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "1d51ef87-51fe-4a32-964d-8c9767e27dc4",
+          "title": "Partnership Valuation",
+          "company": "Kalshi",
+          "link": "https://jobs.ashbyhq.com/kalshi/1d51ef87-51fe-4a32-964d-8c9767e27dc4",
+          "date": "2026-12-07T15:56:21.868+00:00",
+          "source": "Ashby: Kalshi [kalshi]",
+          "location": "New York Office",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Business Development",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pv"
+        },
+        "key": "1d51ef87-51fe-4a32-964d-8c9767e27dc4",
+        "slug": "pv",
+        "url": "https://hashtagweb3.com/pv?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Kalshi",
+        "title": "Partnership Valuation"
+      },
+      {
+        "snapshot": {
+          "id": "4010334201",
+          "title": "Merchant Onboarding & Operations Analyst",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4010334201",
+          "date": "2026-12-08T03:39:29-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Malaysia",
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ob25"
+        },
+        "key": "4010334201",
+        "slug": "ob25",
+        "url": "https://hashtagweb3.com/ob25?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Merchant Onboarding & Operations Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "5515364008",
+          "title": "Staff Software Engineer, Platform Hardening",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5515364008?gh_jid=5515364008",
+          "date": "2026-12-22T15:14:23-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Bay Area, CA, United States of America",
+          "department": "10402 Engineering  - Product Platform Engineering",
+          "active": true,
+          "salary": "$263.6k – $395.4k/yr",
+          "dateVerified": true,
+          "slug": "eng1639"
+        },
+        "key": "5515364008",
+        "slug": "eng1639",
+        "url": "https://hashtagweb3.com/eng1639?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Staff Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "159ebfda-4a4f-46fb-93d2-ec42863fc7cd",
+          "title": "VP, US Public Sector & Strategic Partnerships (Remote)",
+          "company": "Crystal Intelligence",
+          "link": "https://crystalintelligence.teamtailor.com/jobs/8833354-vp-us-public-sector-strategic-partnerships-remote",
+          "date": "2026-12-02T17:17:07.000Z",
+          "source": "Teamtailor: Crystal Intelligence [crystalintelligence]",
+          "location": "Miami, United States (Remote)",
+          "department": "Sales & Business Development",
+          "active": true,
+          "dateVerified": true,
+          "slug": "vpss5"
+        },
+        "key": "159ebfda-4a4f-46fb-93d2-ec42863fc7cd",
+        "slug": "vpss5",
+        "url": "https://hashtagweb3.com/vpss5?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crystal Intelligence",
+        "title": "VP, US Public Sector & Strategic Partnerships"
+      },
+      {
+        "snapshot": {
+          "id": "8242868003",
+          "title": "Kazakh Language Manager - Localisation & Growth Marketing",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8242868003",
+          "date": "2026-12-24T05:59:12-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "Kazakhstan (Remote)",
+          "department": "Global Commercial Center",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt376"
+        },
+        "key": "8242868003",
+        "slug": "mkt376",
+        "url": "https://hashtagweb3.com/mkt376?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Kazakh Language Manager"
+      }
+    ],
+    "message": "- Kalshi is hiring <a href=\"https://hashtagweb3.com/pv?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Partnership Valuation</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/ob25?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Merchant Onboarding &amp; Operations Analyst</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/eng1639?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer, Platform Hardening</a>\n- Crystal Intelligence is hiring <a href=\"https://hashtagweb3.com/vpss5?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VP, US Public Sector &amp; Strategic Partnerships</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mkt376?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Kazakh Language Manager</a>",
+    "slotKey": "2026-12-31:morning"
   }
 }
