@@ -337816,7 +337816,31 @@
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 0,
       "expiresAt": "2027-01-02T18:25:50.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "articleSlug": "bittensorhack",
+      "draftProgress": {
+        "id": "934b4ebe1c048edfe1f3",
+        "day": "2026-12-31",
+        "articleSlug": "bittensorhack",
+        "note": "Read Cointelegraph, Unchained and crypto.news reports; reading RISC Zero advisory and Bittensor recovery PR before drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/suspected-exploit-prompts-bittensor-to-halt-its-blockchain/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://crypto.news/bittensor-hack-sees-91000-tao-recovered-as-co-founder-pledges-compensation/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-31T01:24:20.841Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "369c3a363d73f7c3157f": {
       "source": "The Defiant",
