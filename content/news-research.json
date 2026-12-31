@@ -339404,9 +339404,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "3e16f0e3bd5f550b35e1",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T13:08:39.000Z",
       "lastSeenAt": "2026-12-31T00:50:25.459Z",
       "articleSlug": "donie",
@@ -339432,7 +339432,25 @@
         "updatedAt": "2026-12-31T01:08:12.285Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified NRG's Dec. 30 SEC exhibit and press release against Converge Digest and World Energy News (Reuters) reports; drafted 640-word article with self-hosted Wikimedia photo.",
+      "sourceChecks": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://convergedigest.com/nrg-texas-donie-1gw-data-center-power",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.worldenergynews.com/news/nrg-energy-build-billion-texas-plant-under-780869",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:10:53.904Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "54541c1d00b2085fb999": {
       "source": "Chainwire",
@@ -663553,6 +663571,27 @@
           "retrySearches": [
             "Find independent reporting or a primary Pharos technical post confirming the Dec. 30 PQC devnet launch, ML-DSA and leanSPHINCS scope, ZAN advisory role, and whether benchmarks or a mainnet date exist"
           ]
+        },
+        "3e16f0e3bd5f550b35e1": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified NRG's Dec. 30 SEC exhibit and press release against Converge Digest and World Energy News (Reuters) reports; drafted 640-word article with self-hosted Wikimedia photo.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://convergedigest.com/nrg-texas-donie-1gw-data-center-power",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.worldenergynews.com/news/nrg-energy-build-billion-texas-plant-under-780869",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:10:53.904Z",
+          "articleSlug": "donie"
         }
       },
       "baselineSlugs": [
