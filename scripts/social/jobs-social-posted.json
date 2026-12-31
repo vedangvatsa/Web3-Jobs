@@ -351120,6 +351120,34 @@
       "verification": "verified",
       "postId": "6b36a5c31ce30ac4b7a1b406",
       "permalink": "https://twitter.com/hashtag_web3/status/2138711332127916438"
+    },
+    {
+      "slug": "djt",
+      "company": "Chainlink Labs",
+      "title": "Default Job Template",
+      "platform": "threads",
+      "postedAt": "2026-12-31T18:58:05.955Z",
+      "expectedText": "Chainlink Labs is hiring Default Job Template: https://hashtagweb3.com/djt/th",
+      "snapshot": {
+        "id": "e69920af-1f1c-4694-8c5b-f2ea3a455420",
+        "title": "Default Job Template",
+        "company": "Chainlink Labs",
+        "link": "https://jobs.ashbyhq.com/chainlink-labs/e69920af-1f1c-4694-8c5b-f2ea3a455420",
+        "date": "2026-12-30",
+        "dateVerified": true,
+        "source": "Ashby: Chainlink Labs [chainlink-labs]",
+        "location": "Remote (Brazil)",
+        "workplaceType": "Remote",
+        "department": "People",
+        "active": true,
+        "slug": "djt"
+      },
+      "payload": {
+        "text": "Chainlink Labs is hiring Default Job Template: https://hashtagweb3.com/djt/th",
+        "link_attachment": "https://hashtagweb3.com/djt/th"
+      },
+      "attemptId": "f7d1aa8c-f8d4-48af-ad96-064857a15e50",
+      "verification": "creating"
     }
   ]
 }
