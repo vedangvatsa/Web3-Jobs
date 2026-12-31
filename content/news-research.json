@@ -337312,7 +337312,27 @@
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 0,
       "expiresAt": "2027-01-02T21:43:03.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "articleSlug": "waystonek1",
+      "draftProgress": {
+        "id": "b074918498826d5e0d5c",
+        "day": "2026-12-31",
+        "articleSlug": "waystonek1",
+        "note": "Read the Dec. 30 Delving Bitcoin Waystone Updates post and Bitcoin Magazine report. Confirmed this is a new update to the Dec. 17 proposal (adds standalone secp256k1 and publishes three BIPs). Image and draft remaining.",
+        "sourceChecks": [
+          {
+            "url": "https://delvingbitcoin.org/t/waystone-updates/4108",
+            "outcome": "read"
+          },
+          {
+            "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-31T00:58:06.622Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "1f7685bc306470e36e05": {
       "source": "BeInCrypto",
