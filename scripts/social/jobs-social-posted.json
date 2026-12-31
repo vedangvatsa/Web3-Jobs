@@ -352642,7 +352642,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "63daced3-95b8-4a08-9d2f-2cf3236fc9e5",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b36c88d392b2fb2d35ca47e"
     }
   ]
 }
