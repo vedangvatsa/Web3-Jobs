@@ -351147,7 +351147,8 @@
         "link_attachment": "https://hashtagweb3.com/djt/th"
       },
       "attemptId": "f7d1aa8c-f8d4-48af-ad96-064857a15e50",
-      "verification": "creating"
+      "verification": "creating",
+      "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 31-Dec-26 10:58:30 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A28KSSyYpkVF47kB56OuQdT\"}"
     }
   ]
 }
