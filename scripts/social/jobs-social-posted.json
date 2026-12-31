@@ -349146,6 +349146,41 @@
       "attemptId": "b454cbbe-d94f-43ac-9ae4-0f6c2cffb22e",
       "verification": "verified",
       "postId": "0x2f0530c03e495b663a36f535da9e78fee868f97c"
+    },
+    {
+      "slug": "aso1125",
+      "company": "Kraken",
+      "title": "Sr. Executive Assistant",
+      "platform": "farcaster",
+      "postedAt": "2026-12-31T00:37:59.408Z",
+      "expectedText": "Kraken is hiring Sr. Executive Assistant\n\nhttps://hashtagweb3.com/aso1125/fc",
+      "snapshot": {
+        "id": "18e177ce-40e6-4a43-99d2-35d96f12c8a9",
+        "title": "Sr. Executive Assistant",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/18e177ce-40e6-4a43-99d2-35d96f12c8a9",
+        "date": "2026-12-28T22:54:21.912+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United Kingdom)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Business Expansion",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aso1125"
+      },
+      "payload": {
+        "text": "Kraken is hiring Sr. Executive Assistant\n\nhttps://hashtagweb3.com/aso1125/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/aso1125/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "c97a1b55-8224-4c48-9e56-5b36060310a2",
+      "verification": "creating"
     }
   ]
 }
