@@ -337963,11 +337963,27 @@
       ],
       "alsoCoveredBy": [],
       "id": "771178c1db5944d86a50",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T13:01:01.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "reason": "duplicate",
+      "note": "CoinDesk report on Jacob Steeves' repayment pledge covers the Dec. 30 Bittensor exploit already reported in bittensorhack, including the 91,000 TAO recovery and 159,000 TAO off-chain figure. CoinDesk returned HTTP 429; the Cointelegraph follow-up stating the same pledge was read and matches.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:26:00.315Z",
+      "duplicateOf": "bittensorhack",
+      "mergedInto": "934b4ebe1c048edfe1f3",
+      "lastReviewedDay": "2026-12-31"
     },
     "73db617e0d686a479a05": {
       "source": "The Defiant",
@@ -663856,6 +663872,24 @@
           ],
           "reviewedAt": "2026-12-31T01:25:08.596Z",
           "articleSlug": "bittensorhack"
+        },
+        "771178c1db5944d86a50": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "CoinDesk report on Jacob Steeves' repayment pledge covers the Dec. 30 Bittensor exploit already reported in bittensorhack, including the 91,000 TAO recovery and 159,000 TAO off-chain figure. CoinDesk returned HTTP 429; the Cointelegraph follow-up stating the same pledge was read and matches.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:26:00.315Z",
+          "duplicateOf": "bittensorhack",
+          "mergedInto": "934b4ebe1c048edfe1f3"
         }
       },
       "baselineSlugs": [
