@@ -350465,6 +350465,41 @@
       "attemptId": "91a7bae9-1ec5-4b96-955c-71f9b3f6bf68",
       "verification": "verified",
       "postId": "0xf2afc06533805273d478a7c0c11f3fe12c9059b0"
+    },
+    {
+      "slug": "sa2",
+      "company": "Figure",
+      "title": "Servicing Administrator",
+      "platform": "farcaster",
+      "postedAt": "2026-12-31T15:11:20.478Z",
+      "expectedText": "Figure is hiring Servicing Administrator\n\nhttps://hashtagweb3.com/sa2/fc",
+      "snapshot": {
+        "id": "8992828002",
+        "title": "Servicing Administrator",
+        "company": "Figure",
+        "link": "https://job-boards.greenhouse.io/figure/jobs/8992828002",
+        "date": "2026-12-29T19:37:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Figure [figure]",
+        "location": "Remote",
+        "department": "Servicing",
+        "active": true,
+        "salary": "$22 – $27/hr",
+        "dateVerified": true,
+        "slug": "sa2"
+      },
+      "payload": {
+        "text": "Figure is hiring Servicing Administrator\n\nhttps://hashtagweb3.com/sa2/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sa2/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "6947bec8-2bfa-4733-9992-2a8057f790fa",
+      "verification": "creating"
     }
   ]
 }
