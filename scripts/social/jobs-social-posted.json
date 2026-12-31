@@ -348576,9 +348576,10 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "e4a1d273-9c1d-44f4-a92e-dfd883640442",
-      "verification": "pending",
+      "verification": "verified",
       "postId": "6b3575f92d966fc1e3d5afa1",
-      "error": "LinkedIn #Web3 receipt 6b3575f92d966fc1e3d5afa1 remains pending: provider status=sending; read-only reconciliation required"
+      "error": "LinkedIn #Web3 receipt 6b3575f92d966fc1e3d5afa1 remains pending: provider status=sending; read-only reconciliation required",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544150919647596544"
     },
     {
       "slug": "sls592",
