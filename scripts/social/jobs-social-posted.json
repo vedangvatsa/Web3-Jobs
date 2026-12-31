@@ -350897,6 +350897,41 @@
       "attemptId": "71d03f6e-aa25-4328-9976-2174b97a9522",
       "verification": "verified",
       "postId": "0x892f8823336f122f01e8b64b004d3f6ac10ec96b"
+    },
+    {
+      "slug": "sa2",
+      "company": "Figure",
+      "title": "Servicing Administrator",
+      "platform": "farcaster",
+      "postedAt": "2026-12-31T15:11:20.478Z",
+      "expectedText": "Figure is hiring Servicing Administrator\n\nhttps://hashtagweb3.com/sa2/fc",
+      "snapshot": {
+        "id": "8992828002",
+        "title": "Servicing Administrator",
+        "company": "Figure",
+        "link": "https://job-boards.greenhouse.io/figure/jobs/8992828002",
+        "date": "2026-12-29T19:37:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Figure [figure]",
+        "location": "Remote",
+        "department": "Servicing",
+        "active": true,
+        "salary": "$22 – $27/hr",
+        "dateVerified": true,
+        "slug": "sa2"
+      },
+      "payload": {
+        "text": "Figure is hiring Servicing Administrator\n\nhttps://hashtagweb3.com/sa2/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sa2/fc"
+          }
+        ],
+        "channel_id": "design"
+      },
+      "account": "channel:design",
+      "attemptId": "290df0b3-c949-4e45-88ea-ff411d80ac11",
+      "verification": "creating"
     }
   ]
 }
