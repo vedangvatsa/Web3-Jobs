@@ -349405,6 +349405,47 @@
       "verification": "pending",
       "postId": "6b35a4da5871fb99d5977f8b",
       "error": "LinkedIn #Web3 receipt 6b35a4da5871fb99d5977f8b remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "aso1125",
+      "company": "Kraken",
+      "title": "Sr. Executive Assistant",
+      "platform": "linkedin",
+      "postedAt": "2026-12-31T00:37:59.408Z",
+      "expectedText": "Kraken is hiring Sr. Executive Assistant: https://hashtagweb3.com/aso1125/li",
+      "snapshot": {
+        "id": "18e177ce-40e6-4a43-99d2-35d96f12c8a9",
+        "title": "Sr. Executive Assistant",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/18e177ce-40e6-4a43-99d2-35d96f12c8a9",
+        "date": "2026-12-28T22:54:21.912+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United Kingdom)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Business Expansion",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aso1125"
+      },
+      "payload": {
+        "text": "Kraken is hiring Sr. Executive Assistant: https://hashtagweb3.com/aso1125/li",
+        "link": {
+          "url": "https://hashtagweb3.com/aso1125/li",
+          "title": "Sr. Executive Assistant at Kraken | Hashtag Web3",
+          "description": "Join Kraken as Sr. Executive Assistant. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/aso1125.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "316c300d-4456-44b6-ad23-110cbce69935",
+      "verification": "creating"
     }
   ]
 }
