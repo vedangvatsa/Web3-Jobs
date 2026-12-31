@@ -3617,5 +3617,36 @@
     "slotKey": "2026-12-30:evening",
     "messageId": 65936,
     "sentAt": "2026-12-30T21:17:44.256Z"
+  },
+  "39ad449f-bf92-43d7-803c-fa6f8d0bacbf": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T15:13:05.971Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Bittensor co-founder to repay users after $39 million theft",
+        "summary": "Jacob Steeves recovered 91,000 TAO and will compensate affected accounts with the remaining tokens over coming weeks.",
+        "link": "https://hashtagweb3.com/bittensorhack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bittensor co-founder pledges to repay users after $39M hack"
+      },
+      {
+        "index": -1,
+        "headline": "Meta AI chief apologizes for leaked remarks about humans",
+        "summary": "Alexandr Wang expressed regret for calling people stupid and criticizing tech industry economic impacts in recorded comments.",
+        "link": "https://hashtagweb3.com/wangapology?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Meta AI chief Alexandr Wang apologizes for retreat remarks about humans and AI"
+      },
+      {
+        "index": -1,
+        "headline": "South Korea blocks Naver Financial's acquisition of Dunamu",
+        "summary": "The Korea Fair Trade Commission cited competition risks in crypto trading and payments for blocking the share swap.",
+        "link": "https://hashtagweb3.com/dunamublock?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "South Korea's FTC blocks Naver Financial's acquisition of Upbit operator Dunamu"
+      }
+    ],
+    "slotKey": "2026-12-31:afternoon"
   }
 }
