@@ -337229,11 +337229,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "36457110cda83f0faebb",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T22:50:11.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate's own calculation from Farside daily flow data is a monthly flow recap/analysis rather than a discrete launch, filing, vote, ruling or other event, and the only linked source is its own calculation.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:11:15.730Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "34659353b82c24dc2f55": {
       "source": "CryptoSlate",
@@ -663614,6 +663624,18 @@
             }
           ],
           "reviewedAt": "2026-12-31T01:11:04.502Z"
+        },
+        "36457110cda83f0faebb": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate's own calculation from Farside daily flow data is a monthly flow recap/analysis rather than a discrete launch, filing, vote, ruling or other event, and the only linked source is its own calculation.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:11:15.730Z"
         }
       },
       "baselineSlugs": [
