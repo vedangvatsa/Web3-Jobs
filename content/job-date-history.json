@@ -74659,5 +74659,131 @@
     "date": "2026-12-29T06:44:08+00:00",
     "dateVerified": true,
     "dateSource": "Oracle Recruiting"
+  },
+  "https://jobs.solana.com/companies/ergonia/jobs/103951770-sr-human-resource-operations-specialist": {
+    "date": "2026-12-30T12:18:43.000Z",
+    "dateVerified": true
+  },
+  "ashby:1c086324-64fa-4714-83d3-b6a0bfded6f4": {
+    "date": "2026-12-30T11:15:38.000Z",
+    "dateVerified": true
+  },
+  "greenhouse:5090362101": {
+    "date": "2026-12-30T06:24:12-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8522739": {
+    "date": "2026-12-30T18:26:48-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:4729555006": {
+    "date": "2026-12-30T09:22:44-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5090437101": {
+    "date": "2026-12-30T06:13:18-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5514110008": {
+    "date": "2026-12-30T09:59:28-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5521727008": {
+    "date": "2026-12-30T09:46:16-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5521714008": {
+    "date": "2026-12-30T09:39:34-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5088470101": {
+    "date": "2026-12-30T09:16:51-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5090361101": {
+    "date": "2026-12-30T12:23:30-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5085260101": {
+    "date": "2026-12-30T10:22:59-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:4572324009": {
+    "date": "2026-12-30T09:28:24-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8522138": {
+    "date": "2026-12-30T10:43:45-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5090618101": {
+    "date": "2026-12-30T09:48:45-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5090617101": {
+    "date": "2026-12-30T09:48:02-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "ashby:6a4fe699-c8f2-46e6-bb7a-269bcf012913": {
+    "date": "2026-12-30T18:35:16.847+00:00",
+    "dateVerified": true
+  },
+  "ashby:9ef06339-8e6e-4f67-9d43-1e24e44e1c5a": {
+    "date": "2026-12-30T21:21:33.034+00:00",
+    "dateVerified": true
+  },
+  "ashby:09009028-1f83-4e0a-9976-d1f7a5864db8": {
+    "date": "2026-12-30T20:56:03.255+00:00",
+    "dateVerified": true
+  },
+  "ashby:3df838f4-f5f8-4686-b73e-bf486757aea4": {
+    "date": "2026-12-30T17:51:57.565+00:00",
+    "dateVerified": true
+  },
+  "ashby:e69920af-1f1c-4694-8c5b-f2ea3a455420": {
+    "date": "2026-12-30",
+    "dateVerified": true
+  },
+  "https://jobs.smartrecruiters.com/MicroStrategy1/744000169451854-account-executive": {
+    "date": "2026-12-30T23:03:29.471Z",
+    "dateVerified": true
+  },
+  "breezy:bitdeer.breezy.hr:1789a75e3334": {
+    "date": "2026-12-30",
+    "dateVerified": true,
+    "dateSource": "Breezy.JobPosting.datePosted",
+    "dateEvidence": {
+      "url": "https://bitdeer.breezy.hr/p/1789a75e3334-business-operations-specialist",
+      "checkedAt": "2026-12-31T00:40:25.982Z",
+      "bodySha256": "4ae468503ed6ebfc719797ac3aa9417df2e7dc513f87786fba6ac19b96da6c05",
+      "provider": "breezy",
+      "datePosted": "2026-12-30"
+    }
+  },
+  "breezy:bitdeer.breezy.hr:fe80504c86c5": {
+    "date": "2026-12-29",
+    "dateVerified": true,
+    "dateSource": "Breezy.JobPosting.datePosted",
+    "dateEvidence": {
+      "url": "https://bitdeer.breezy.hr/p/fe80504c86c5-payroll-manager",
+      "checkedAt": "2026-12-31T00:40:26.288Z",
+      "bodySha256": "d13ef42c69dae7037ee852cee7bbaa2cf95658c2aa642772376af334ba4b2d04",
+      "provider": "breezy",
+      "datePosted": "2026-12-29"
+    }
   }
 }
