@@ -3082,5 +3082,42 @@
     "slotKey": "2026-12-30:evening",
     "messageId": 193732,
     "sentAt": "2026-12-30T21:14:40.549Z"
+  },
+  "78a80517-aac8-4592-a456-b4df73d1e5c9": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T11:29:59.042Z",
+    "stories": [
+      {
+        "index": 7,
+        "original_title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+        "headline": "Alibaba releases Qwen-Audio-4 speech AI models",
+        "summary": "Alibaba launched three speech models designed for real-time conversation, automated speech recognition, and text-to-speech generation.",
+        "event_rationale": "Covers the official release of Alibaba's Qwen-Audio-4 speech suite, which is distinct from previous image model releases.",
+        "link": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+        "source": "MarkTechPost",
+        "originalTitle": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models"
+      },
+      {
+        "index": 27,
+        "original_title": "Robbyant raises $890M to build a general-purpose robot ‘brain’",
+        "headline": "Robbyant raises 890 million dollars for robotics AI",
+        "summary": "Chinese robotics startup Robbyant secured Series A funding to develop artificial intelligence models for general-purpose robots.",
+        "event_rationale": "Covers a major 890 million dollar funding round for AI robotics development, distinct from all recently posted stories.",
+        "link": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+        "source": "SiliconANGLE",
+        "originalTitle": "Robbyant raises $890M to build a general-purpose robot ‘brain’"
+      },
+      {
+        "index": 1,
+        "original_title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+        "headline": "Anthropic shifts engineering talent to focus on AI security",
+        "summary": "CEO Dario Amodei pledged to make cybersecurity the top priority after defending the company against cyber attacks.",
+        "event_rationale": "Covers Anthropic's strategic shift in developer allocation to cybersecurity, distinct from prior safety oversight or data retention stories.",
+        "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+        "source": "The Decoder",
+        "originalTitle": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\""
+      }
+    ],
+    "slotKey": "2026-12-31:morning"
   }
 }
