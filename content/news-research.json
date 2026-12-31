@@ -339314,11 +339314,33 @@
         "Chainwire"
       ],
       "id": "fa394ab5b4e6e516901d",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T14:03:16.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "reason": "source-blocked",
+      "note": "The BeInCrypto report on Pharos's post-quantum devnet returned HTTP 403, GlobeNewswire's copy returned HTTP 403, and the queued Chainwire URL is an unrelated Synergy Networks presale story with no Pharos content. Only syndicated press-release copies surfaced, with no readable independent reporting yet.",
+      "sourceChecks": [
+        {
+          "url": "https://beincrypto.com/pharos-post-quantum-devnet-zan-rwa-security/",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://www.globenewswire.com/news-release/2026/12/30/3428643/0/en/pharos-launches-post-quantum-devnet-spanning-transactions-consensus-and-networking.html",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://chainwire.org/2026/12/30/synergy-networks-quantum-safe-coin-launches-stage-2-presale-following-a-158-price-increase/",
+          "outcome": "unavailable"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:06:41.691Z",
+      "retrySearches": [
+        "Find independent reporting or a primary Pharos technical post confirming the Dec. 30 PQC devnet launch, ML-DSA and leanSPHINCS scope, ZAN advisory role, and whether benchmarks or a mainnet date exist"
+      ],
+      "lastReviewedDay": "2026-12-31",
+      "nextReviewDate": "2027-01-01"
     },
     "0347264e6c276e618990": {
       "source": "The Defiant",
@@ -663484,6 +663506,29 @@
           ],
           "reviewedAt": "2026-12-31T01:06:25.920Z",
           "articleSlug": "spxgrok"
+        },
+        "fa394ab5b4e6e516901d": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "The BeInCrypto report on Pharos's post-quantum devnet returned HTTP 403, GlobeNewswire's copy returned HTTP 403, and the queued Chainwire URL is an unrelated Synergy Networks presale story with no Pharos content. Only syndicated press-release copies surfaced, with no readable independent reporting yet.",
+          "sourceChecks": [
+            {
+              "url": "https://beincrypto.com/pharos-post-quantum-devnet-zan-rwa-security/",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.globenewswire.com/news-release/2026/12/30/3428643/0/en/pharos-launches-post-quantum-devnet-spanning-transactions-consensus-and-networking.html",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://chainwire.org/2026/12/30/synergy-networks-quantum-safe-coin-launches-stage-2-presale-following-a-158-price-increase/",
+              "outcome": "unavailable"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:06:41.691Z",
+          "retrySearches": [
+            "Find independent reporting or a primary Pharos technical post confirming the Dec. 30 PQC devnet launch, ML-DSA and leanSPHINCS scope, ZAN advisory role, and whether benchmarks or a mainnet date exist"
+          ]
         }
       },
       "baselineSlugs": [
