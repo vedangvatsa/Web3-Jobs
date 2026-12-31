@@ -351149,6 +351149,38 @@
       "attemptId": "f7d1aa8c-f8d4-48af-ad96-064857a15e50",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 31-Dec-26 10:58:30 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A28KSSyYpkVF47kB56OuQdT\"}"
+    },
+    {
+      "slug": "djt",
+      "company": "Chainlink Labs",
+      "title": "Default Job Template",
+      "platform": "bluesky",
+      "postedAt": "2026-12-31T18:58:05.955Z",
+      "expectedText": "Chainlink Labs is hiring Default Job Template: https://hashtagweb3.com/djt/bsky",
+      "snapshot": {
+        "id": "e69920af-1f1c-4694-8c5b-f2ea3a455420",
+        "title": "Default Job Template",
+        "company": "Chainlink Labs",
+        "link": "https://jobs.ashbyhq.com/chainlink-labs/e69920af-1f1c-4694-8c5b-f2ea3a455420",
+        "date": "2026-12-30",
+        "dateVerified": true,
+        "source": "Ashby: Chainlink Labs [chainlink-labs]",
+        "location": "Remote (Brazil)",
+        "workplaceType": "Remote",
+        "department": "People",
+        "active": true,
+        "slug": "djt"
+      },
+      "payload": {
+        "text": "Chainlink Labs is hiring Default Job Template: https://hashtagweb3.com/djt/bsky",
+        "linkUrl": "https://hashtagweb3.com/djt/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/djt.png?v=8",
+        "company": "Chainlink Labs",
+        "title": "Default Job Template",
+        "description": "Join Chainlink Labs as Default Job Template. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "32d8c72e-bd2f-464d-9302-8853bce7740c",
+      "verification": "creating"
     }
   ]
 }
