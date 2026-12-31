@@ -352187,7 +352187,8 @@
       },
       "account": "channel:dev",
       "attemptId": "8e714b0b-b307-4583-9aab-ccb26859526a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf56dd662f20404efdb653b4b9350b321b68ab0da"
     }
   ]
 }
