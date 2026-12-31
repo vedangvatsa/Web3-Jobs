@@ -338512,9 +338512,9 @@
         "The Defiant"
       ],
       "id": "6bf62d0c0d8510b23786",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T22:11:27.000Z",
       "lastSeenAt": "2026-12-31T00:50:25.459Z",
       "articleSlug": "deathsign",
@@ -338540,7 +338540,29 @@
         "updatedAt": "2026-12-31T01:00:39.249Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 28 signing and bill scope against the Schiff Senate press release, The Block and Cointelegraph; checked the Polymarket Cuba details as reported from the AP analysis and the sports-contract exemptions. 653-word draft passes quality, formatting, image and typecheck gates.",
+      "sourceChecks": [
+        {
+          "url": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/regulation/trump-signs-law-requiring-faa-supersonic-noise-rules",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:03:48.544Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "c61e4720028a0498a739": {
       "source": "The Defiant",
@@ -663299,6 +663321,31 @@
           ],
           "reviewedAt": "2026-12-31T00:59:39.140Z",
           "duplicateOf": "perphalt"
+        },
+        "6bf62d0c0d8510b23786": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 28 signing and bill scope against the Schiff Senate press release, The Block and Cointelegraph; checked the Polymarket Cuba details as reported from the AP analysis and the sports-contract exemptions. 653-word draft passes quality, formatting, image and typecheck gates.",
+          "sourceChecks": [
+            {
+              "url": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/regulation/trump-signs-law-requiring-faa-supersonic-noise-rules",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:03:48.544Z",
+          "articleSlug": "deathsign"
         }
       },
       "baselineSlugs": [
