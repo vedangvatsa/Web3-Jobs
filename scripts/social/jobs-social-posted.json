@@ -350607,7 +350607,8 @@
       },
       "account": "channel:developers",
       "attemptId": "8ce011b0-3663-4da4-bf18-dec4600f2a32",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xda16850552952616a85e3cfff6231d22566921d1"
     }
   ]
 }
