@@ -348894,6 +348894,41 @@
       "attemptId": "842ea79e-a956-4469-b2b0-0bfa15fcdae5",
       "verification": "verified",
       "postId": "0x118edd7840cee72169db8aac484c6815c3f6aab6"
+    },
+    {
+      "slug": "aso1125",
+      "company": "Kraken",
+      "title": "Sr. Executive Assistant",
+      "platform": "farcaster",
+      "postedAt": "2026-12-31T00:37:59.408Z",
+      "expectedText": "Kraken is hiring Sr. Executive Assistant\n\nhttps://hashtagweb3.com/aso1125/fc",
+      "snapshot": {
+        "id": "18e177ce-40e6-4a43-99d2-35d96f12c8a9",
+        "title": "Sr. Executive Assistant",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/18e177ce-40e6-4a43-99d2-35d96f12c8a9",
+        "date": "2026-12-28T22:54:21.912+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United Kingdom)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Business Expansion",
+        "active": true,
+        "dateVerified": true,
+        "slug": "aso1125"
+      },
+      "payload": {
+        "text": "Kraken is hiring Sr. Executive Assistant\n\nhttps://hashtagweb3.com/aso1125/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/aso1125/fc"
+          }
+        ],
+        "channel_id": "crypto"
+      },
+      "account": "channel:crypto",
+      "attemptId": "f7cb8f44-68b3-4466-a620-e6eadab92994",
+      "verification": "creating"
     }
   ]
 }
