@@ -349000,7 +349000,8 @@
       },
       "account": "channel:developers",
       "attemptId": "02060176-b438-429b-b944-08d9334c06e1",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x69a1de4b4b1e5465ce06db97de9aa48fe1e9188d"
     }
   ]
 }
