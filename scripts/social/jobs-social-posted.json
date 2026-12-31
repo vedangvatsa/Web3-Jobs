@@ -349446,9 +349446,10 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "316c300d-4456-44b6-ad23-110cbce69935",
-      "verification": "pending",
+      "verification": "verified",
       "postId": "6b35a4f8897ea29066cc85e4",
-      "error": "LinkedIn CVin.Bio receipt 6b35a4f8897ea29066cc85e4 remains pending: provider status=sending; read-only reconciliation required"
+      "error": "LinkedIn CVin.Bio receipt 6b35a4f8897ea29066cc85e4 remains pending: provider status=sending; read-only reconciliation required",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544201382153879552"
     },
     {
       "slug": "aso1125",
