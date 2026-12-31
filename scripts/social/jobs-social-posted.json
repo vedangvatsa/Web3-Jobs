@@ -351815,7 +351815,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "6d8272f0-c5e5-4c05-9074-805c6f163d5d",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b36a6c65871fb99d5065dbd"
     }
   ]
 }
