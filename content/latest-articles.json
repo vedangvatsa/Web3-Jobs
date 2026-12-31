@@ -1,42 +1,42 @@
 [
   {
-    "slug": "brasilbreach",
-    "title": "Brasil Bitcoin halts platform access after suspected $6.7M wallet breach",
-    "description": "Brasil Bitcoin suspended platform access on Dec. 29 after security researchers flagged roughly $6.7 million in suspicious outflows from its hot wallets across 15 blockchains.",
+    "slug": "bittensorhack",
+    "title": "Bittensor co-founder pledges to repay users after $39M hack",
+    "description": "Jacob Steeves said about 230,000 TAO was moved from large Bittensor accounts, 91,000 TAO has been recovered and affected users would be compensated in TAO over the coming weeks.",
     "category": "News",
-    "publishedDate": "2026-12-30",
-    "image": "/images/news/brasilbreach.jpg"
+    "publishedDate": "2026-12-31",
+    "image": "/images/news/bittensorhack.jpg"
   },
   {
-    "slug": "kazminereserve",
-    "title": "Kazakhstan adds locally mined Bitcoin to state crypto reserve",
-    "description": "Deputy Prime Minister Zhaslan Madiyev said Kazakhstan has launched its first strategic mining project and is sending part of the Bitcoin it mines into the state crypto reserve.",
+    "slug": "dunamublock",
+    "title": "South Korea's FTC blocks Naver Financial's acquisition of Upbit operator Dunamu",
+    "description": "The Korea Fair Trade Commission prohibited Naver Financial's 15.1 trillion won share swap for Dunamu, citing competition risks in crypto trading, payments and won stablecoins.",
     "category": "News",
-    "publishedDate": "2026-12-30",
-    "image": "/images/news/kazminereserve.jpg"
+    "publishedDate": "2026-12-31",
+    "image": "/images/news/dunamublock.jpg"
   },
   {
-    "slug": "metaplanetnudge",
-    "title": "Metaplanet invests in Nudge and opens waitlist for Bitcoin rewards card",
-    "description": "Metaplanet agreed to buy an undisclosed stake in Japanese card issuer Nudge and opened pre-registration for the Visa-branded Metaplanet Card, which will pay rewards in bitcoin.",
+    "slug": "fedminutes",
+    "title": "Fed minutes show officials open to larger hikes as inflation progress stalls",
+    "description": "Minutes of the Dec. 8-9 FOMC meeting released Wednesday showed almost all officials expected further rate increases and a couple were open to moves larger than 25 basis points.",
     "category": "News",
-    "publishedDate": "2026-12-30",
-    "image": "/images/news/metaplanetnudge.jpg"
+    "publishedDate": "2026-12-31",
+    "image": "/images/news/fedminutes.jpg"
   },
   {
-    "slug": "perphalt",
-    "title": "Judge stays CFTC approval of single-stock perpetual futures",
-    "description": "A Manhattan federal judge paused the CFTC's Nov. 3 approval of single-stock perpetual contracts at Kalshi, Coinbase and Bitnomial, finding the agency likely overstepped.",
+    "slug": "spxgrok",
+    "title": "SpaceX stock falls after report it used Claude to train Grok",
+    "description": "SpaceX shares fell more than 3% after a New York Times report said the company shut down projects that used Anthropic's Claude to train its Grok chatbot.",
     "category": "News",
-    "publishedDate": "2026-12-30",
-    "image": "/images/news/perphalt.jpg"
+    "publishedDate": "2026-12-31",
+    "image": "/images/news/spxgrok.jpg"
   },
   {
-    "slug": "savewinddown",
-    "title": "Solana lender Save to shut down after $10,000 exploit",
-    "description": "Save, the Solana lending protocol formerly known as Solend, will wind down operations and close outstanding borrow positions on Jan. 12 after a $10,000 exploit.",
+    "slug": "wangapology",
+    "title": "Meta AI chief Alexandr Wang apologizes for retreat remarks about humans and AI",
+    "description": "Meta chief AI officer Alexandr Wang apologized after leaked audio from a summer retreat showed him calling humans stupid and describing tech giants draining the economy.",
     "category": "News",
-    "publishedDate": "2026-12-30",
-    "image": "/images/news/savewinddown.jpg"
+    "publishedDate": "2026-12-31",
+    "image": "/images/news/wangapology.jpg"
   }
 ]

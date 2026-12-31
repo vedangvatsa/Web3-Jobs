@@ -337353,7 +337353,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "fa3d7be3e4360427082c",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 1,
       "expiresAt": "2027-01-02T21:46:13.000Z",
@@ -337407,7 +337407,8 @@
         }
       ],
       "reviewedAt": "2026-12-31T01:23:34.856Z",
-      "lastReviewedDay": "2026-12-31"
+      "lastReviewedDay": "2026-12-31",
+      "publishedAt": "2026-12-31T02:43:21.753Z"
     },
     "b074918498826d5e0d5c": {
       "source": "CoinDesk",
@@ -337431,7 +337432,7 @@
         "Bitcoin Magazine"
       ],
       "id": "b074918498826d5e0d5c",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 1,
       "expiresAt": "2027-01-02T21:43:03.000Z",
@@ -337473,7 +337474,8 @@
         }
       ],
       "reviewedAt": "2026-12-31T00:58:44.211Z",
-      "lastReviewedDay": "2026-12-31"
+      "lastReviewedDay": "2026-12-31",
+      "publishedAt": "2026-12-31T02:43:21.753Z"
     },
     "1f7685bc306470e36e05": {
       "source": "BeInCrypto",
@@ -337812,7 +337814,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "934b4ebe1c048edfe1f3",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 1,
       "expiresAt": "2027-01-02T18:25:50.000Z",
@@ -337866,7 +337868,8 @@
         }
       ],
       "reviewedAt": "2026-12-31T01:25:08.596Z",
-      "lastReviewedDay": "2026-12-31"
+      "lastReviewedDay": "2026-12-31",
+      "publishedAt": "2026-12-31T02:43:21.753Z"
     },
     "369c3a363d73f7c3157f": {
       "source": "The Defiant",
@@ -338678,7 +338681,7 @@
         "The Defiant"
       ],
       "id": "6bf62d0c0d8510b23786",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 1,
       "expiresAt": "2027-01-02T22:11:27.000Z",
@@ -338707,8 +338710,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified the Dec. 28 signing and bill scope against the Schiff Senate press release, The Block and Cointelegraph; checked the Polymarket Cuba details as reported from the AP analysis and the sports-contract exemptions. 653-word draft passes quality, formatting, image and typecheck gates.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 429: https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
@@ -338727,8 +338730,43 @@
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2026-12-31T01:03:48.544Z",
-      "lastReviewedDay": "2026-12-31"
+      "reviewedAt": "2026-12-31T02:43:07.774Z",
+      "lastReviewedDay": "2026-12-31",
+      "retrySearches": [
+        "Repair and revalidate the preserved deathsign draft against its original sources: Source link HTTP 429: https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+      ],
+      "nextReviewDate": "2027-01-01",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 28 signing and bill scope against the Schiff Senate press release, The Block and Cointelegraph; checked the Polymarket Cuba details as reported from the AP analysis and the sports-contract exemptions. 653-word draft passes quality, formatting, image and typecheck gates.",
+          "sourceChecks": [
+            {
+              "url": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/regulation/trump-signs-law-requiring-faa-supersonic-noise-rules",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:03:48.544Z",
+          "articleSlug": "deathsign"
+        },
+        "validationErrors": [
+          "Source link HTTP 429: https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+        ],
+        "isolatedAt": "2026-12-31T02:43:07.774Z"
+      }
     },
     "c61e4720028a0498a739": {
       "source": "The Defiant",
@@ -338855,7 +338893,7 @@
         "The Defiant"
       ],
       "id": "2b82eebbabcb702278d7",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 1,
       "expiresAt": "2027-01-02T20:56:52.000Z",
@@ -338905,7 +338943,8 @@
         }
       ],
       "reviewedAt": "2026-12-31T01:05:02.762Z",
-      "lastReviewedDay": "2026-12-31"
+      "lastReviewedDay": "2026-12-31",
+      "publishedAt": "2026-12-31T02:43:21.753Z"
     },
     "1d569286d4213b740117": {
       "source": "The Defiant",
@@ -339097,7 +339136,7 @@
         "BeInCrypto"
       ],
       "id": "d8459840e375bdf171c8",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 1,
       "expiresAt": "2027-01-02T17:46:32.000Z",
@@ -339143,7 +339182,8 @@
         }
       ],
       "reviewedAt": "2026-12-31T01:06:25.920Z",
-      "lastReviewedDay": "2026-12-31"
+      "lastReviewedDay": "2026-12-31",
+      "publishedAt": "2026-12-31T02:43:21.753Z"
     },
     "54422cb00aab327b88ea": {
       "source": "The Defiant",
@@ -339570,7 +339610,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "3e16f0e3bd5f550b35e1",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 1,
       "expiresAt": "2027-01-02T13:08:39.000Z",
@@ -339599,8 +339639,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified NRG's Dec. 30 SEC exhibit and press release against Converge Digest and World Energy News (Reuters) reports; drafted 640-word article with self-hosted Wikimedia photo.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://convergedigest.com/nrg-texas-donie-1gw-data-center-power. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
@@ -339615,8 +339655,39 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2026-12-31T01:10:53.904Z",
-      "lastReviewedDay": "2026-12-31"
+      "reviewedAt": "2026-12-31T02:43:07.774Z",
+      "lastReviewedDay": "2026-12-31",
+      "retrySearches": [
+        "Repair and revalidate the preserved donie draft against its original sources: Source link HTTP 403: https://convergedigest.com/nrg-texas-donie-1gw-data-center-power"
+      ],
+      "nextReviewDate": "2027-01-01",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified NRG's Dec. 30 SEC exhibit and press release against Converge Digest and World Energy News (Reuters) reports; drafted 640-word article with self-hosted Wikimedia photo.",
+          "sourceChecks": [
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://convergedigest.com/nrg-texas-donie-1gw-data-center-power",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.worldenergynews.com/news/nrg-energy-build-billion-texas-plant-under-780869",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:10:53.904Z",
+          "articleSlug": "donie"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://convergedigest.com/nrg-texas-donie-1gw-data-center-power"
+        ],
+        "isolatedAt": "2026-12-31T02:43:07.774Z"
+      }
     },
     "54541c1d00b2085fb999": {
       "source": "Chainwire",
@@ -339957,7 +340028,7 @@
         "Bitcoin Magazine"
       ],
       "id": "6a0676e4c8afce20cda5",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 1,
       "expiresAt": "2027-01-02T10:15:47.000Z",
@@ -339999,7 +340070,8 @@
         }
       ],
       "reviewedAt": "2026-12-31T00:57:32.073Z",
-      "lastReviewedDay": "2026-12-31"
+      "lastReviewedDay": "2026-12-31",
+      "publishedAt": "2026-12-31T02:43:21.753Z"
     },
     "116c91472bd17473be25": {
       "source": "CoinDesk",
@@ -662238,7 +662310,7 @@
     "2026-12-31": {
       "day": "2026-12-31",
       "startedAt": "2026-12-31T00:50:25.459Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "01b00ddc9e5f79cae466",
         "f086f516f41b1e65bec9",
@@ -663558,7 +663630,7 @@
           ]
         },
         "6a0676e4c8afce20cda5": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec. 30 FTC prohibition and terms across Cointelegraph and Bitcoin Magazine; drafted 651-word report; quality, formatting, image compression and source links pass.",
           "sourceChecks": [
@@ -663576,10 +663648,11 @@
             }
           ],
           "reviewedAt": "2026-12-31T00:57:32.073Z",
-          "articleSlug": "dunamublock"
+          "articleSlug": "dunamublock",
+          "publishedAt": "2026-12-31T02:43:21.753Z"
         },
         "b074918498826d5e0d5c": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Dec. 30 Waystone Updates post and Bitcoin Magazine report; confirmed new development adds standalone secp256k1 and publishes three BIPs; 655-word draft passes quality, formatting, image and link checks.",
           "sourceChecks": [
@@ -663597,7 +663670,8 @@
             }
           ],
           "reviewedAt": "2026-12-31T00:58:44.211Z",
-          "articleSlug": "waystonek1"
+          "articleSlug": "waystonek1",
+          "publishedAt": "2026-12-31T02:43:21.753Z"
         },
         "0cc864259e859e51df0f": {
           "status": "deferred",
@@ -663641,9 +663715,9 @@
           "duplicateOf": "perphalt"
         },
         "6bf62d0c0d8510b23786": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified the Dec. 28 signing and bill scope against the Schiff Senate press release, The Block and Cointelegraph; checked the Polymarket Cuba details as reported from the AP analysis and the sports-contract exemptions. 653-word draft passes quality, formatting, image and typecheck gates.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 429: https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
@@ -663662,11 +663736,45 @@
               "outcome": "blocked"
             }
           ],
-          "reviewedAt": "2026-12-31T01:03:48.544Z",
-          "articleSlug": "deathsign"
+          "reviewedAt": "2026-12-31T02:43:07.774Z",
+          "articleSlug": "deathsign",
+          "retrySearches": [
+            "Repair and revalidate the preserved deathsign draft against its original sources: Source link HTTP 429: https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified the Dec. 28 signing and bill scope against the Schiff Senate press release, The Block and Cointelegraph; checked the Polymarket Cuba details as reported from the AP analysis and the sports-contract exemptions. 653-word draft passes quality, formatting, image and typecheck gates.",
+              "sourceChecks": [
+                {
+                  "url": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://thedefiant.io/frontier/regulation/trump-signs-law-requiring-faa-supersonic-noise-rules",
+                  "outcome": "blocked"
+                }
+              ],
+              "reviewedAt": "2026-12-31T01:03:48.544Z",
+              "articleSlug": "deathsign"
+            },
+            "validationErrors": [
+              "Source link HTTP 429: https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+            ],
+            "isolatedAt": "2026-12-31T02:43:07.774Z"
+          }
         },
         "2b82eebbabcb702278d7": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Wang's apology post, the leaked retreat audio details and Meta's response across Decrypt, TheWrap and Business Insider; 650-word draft passes quality, formatting and image gates.",
           "sourceChecks": [
@@ -663688,10 +663796,11 @@
             }
           ],
           "reviewedAt": "2026-12-31T01:05:02.762Z",
-          "articleSlug": "wangapology"
+          "articleSlug": "wangapology",
+          "publishedAt": "2026-12-31T02:43:21.753Z"
         },
         "d8459840e375bdf171c8": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the report that SpaceX used Claude to train Grok and cut employee access against Decrypt and Electrek, including stock move, Tesla access cutoff and Anthropic compute deal; 610-word draft passes quality, formatting and image gates.",
           "sourceChecks": [
@@ -663713,7 +663822,8 @@
             }
           ],
           "reviewedAt": "2026-12-31T01:06:25.920Z",
-          "articleSlug": "spxgrok"
+          "articleSlug": "spxgrok",
+          "publishedAt": "2026-12-31T02:43:21.753Z"
         },
         "fa394ab5b4e6e516901d": {
           "status": "deferred",
@@ -663739,9 +663849,9 @@
           ]
         },
         "3e16f0e3bd5f550b35e1": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified NRG's Dec. 30 SEC exhibit and press release against Converge Digest and World Energy News (Reuters) reports; drafted 640-word article with self-hosted Wikimedia photo.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://convergedigest.com/nrg-texas-donie-1gw-data-center-power. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
@@ -663756,8 +663866,38 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2026-12-31T01:10:53.904Z",
-          "articleSlug": "donie"
+          "reviewedAt": "2026-12-31T02:43:07.774Z",
+          "articleSlug": "donie",
+          "retrySearches": [
+            "Repair and revalidate the preserved donie draft against its original sources: Source link HTTP 403: https://convergedigest.com/nrg-texas-donie-1gw-data-center-power"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified NRG's Dec. 30 SEC exhibit and press release against Converge Digest and World Energy News (Reuters) reports; drafted 640-word article with self-hosted Wikimedia photo.",
+              "sourceChecks": [
+                {
+                  "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://convergedigest.com/nrg-texas-donie-1gw-data-center-power",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.worldenergynews.com/news/nrg-energy-build-billion-texas-plant-under-780869",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2026-12-31T01:10:53.904Z",
+              "articleSlug": "donie"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://convergedigest.com/nrg-texas-donie-1gw-data-center-power"
+            ],
+            "isolatedAt": "2026-12-31T02:43:07.774Z"
+          }
         },
         "5c15694a830685bc9ef5": {
           "status": "rejected",
@@ -663820,7 +663960,7 @@
           "reviewedAt": "2026-12-31T01:12:16.563Z"
         },
         "fa3d7be3e4360427082c": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read the FOMC Dec 8-9 minutes, December SEP projections, Cointelegraph and Bitcoin Magazine reports. Draft eyes-verified: 712 words, links return 200, quality and formatting audits clean.",
           "sourceChecks": [
@@ -663842,10 +663982,11 @@
             }
           ],
           "reviewedAt": "2026-12-31T01:23:34.856Z",
-          "articleSlug": "fedminutes"
+          "articleSlug": "fedminutes",
+          "publishedAt": "2026-12-31T02:43:21.753Z"
         },
         "934b4ebe1c048edfe1f3": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph, Unchained and crypto.news reports plus the RISC Zero advisory and merged Subtensor pull request. Draft 653 words, all five outbound links return 200, quality and formatting audits clean.",
           "sourceChecks": [
@@ -663871,7 +664012,8 @@
             }
           ],
           "reviewedAt": "2026-12-31T01:25:08.596Z",
-          "articleSlug": "bittensorhack"
+          "articleSlug": "bittensorhack",
+          "publishedAt": "2026-12-31T02:43:21.753Z"
         },
         "771178c1db5944d86a50": {
           "status": "rejected",
@@ -664617,10 +664759,316 @@
         "total": 129,
         "checkedAt": "2026-12-31T00:50:25.459Z"
       },
-      "validationErrors": [
-        "Source link HTTP 429: https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
-        "Source link HTTP 403: https://convergedigest.com/nrg-texas-donie-1gw-data-center-power"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2026-12-31T02:43:21.753Z",
+        "publishedIds": [
+          "fa3d7be3e4360427082c",
+          "b074918498826d5e0d5c",
+          "934b4ebe1c048edfe1f3",
+          "2b82eebbabcb702278d7",
+          "d8459840e375bdf171c8",
+          "6a0676e4c8afce20cda5"
+        ],
+        "articleSlugs": [
+          "fedminutes",
+          "waystonek1",
+          "bittensorhack",
+          "wangapology",
+          "spxgrok",
+          "dunamublock"
+        ],
+        "pendingIds": [
+          "01b00ddc9e5f79cae466",
+          "f086f516f41b1e65bec9",
+          "3c7ab8d09497af5fff9c",
+          "4bb6b453184c5d89743e",
+          "701d887c708dff46228d",
+          "30e075842d93e2849eb8",
+          "0ed30081a3103ff919b9",
+          "a04fa31a57eca1ce1c26",
+          "232003e4b3b3c2a5b310",
+          "1a2f88cebd821a27ac23",
+          "0cc864259e859e51df0f",
+          "1f7685bc306470e36e05",
+          "103df00c6acbb9f5b11f",
+          "6998e8e3971bd925e604",
+          "f9f3f93900b162483b7f",
+          "13bae7b764ce33eba1ae",
+          "64fceef0461d720b2488",
+          "6ef7be9e1e82872aa5c0",
+          "369c3a363d73f7c3157f",
+          "287b8914086cb949c633",
+          "73db617e0d686a479a05",
+          "216d7abed718ded54f33",
+          "3623a8c44f07dd8ad739",
+          "1b47ffd3dd66b6b53107",
+          "92621a1ec3a4cad72bc2",
+          "3c7b1baa7b0459a3bb44",
+          "667554743516b18fc734",
+          "58bfa3c55b2db1063103",
+          "8b286b6e05f4f8ed6b4b",
+          "42e14aac528f469a053d",
+          "9e832b6955a914d291e7",
+          "62e711fbcd19b588915f",
+          "058383403e4cdcaf4a0e",
+          "312bae1ee7f73dcd55f6",
+          "2ae61b444b37ef9d37a8",
+          "4213e49e3f64420af30e",
+          "90f11d197f198bab1a90",
+          "78fd1f489e29b1d0eb1a",
+          "2b93adde46e51b2f07b4",
+          "39020b14adef5e6f9306",
+          "69ecc1b2609a34251df7",
+          "b3d1ff517ebe7b60d3fa",
+          "d547073573bba764327e",
+          "b31a617e59f2750cc5ac",
+          "7092a5c61f0e8b90a0fa",
+          "49e160c8a85ba994492d",
+          "6bf62d0c0d8510b23786",
+          "c61e4720028a0498a739",
+          "06597948f38ef238411c",
+          "521230ccb0b72d588ba5",
+          "34ea901a1ef047d8d55f",
+          "1d569286d4213b740117",
+          "a2f1cd3c9c9536c85097",
+          "f7b7a8ca8421ed8cc92b",
+          "10d4ccbfddc9e7f5536c",
+          "5ba9b0555ba1618b4858",
+          "6800fb13544e344696a2",
+          "8f5ba943683ce2dd4f28",
+          "24137588f0eac18e0b38",
+          "54422cb00aab327b88ea",
+          "94ca2fb63b3c414c3715",
+          "288be1598be03ce40422",
+          "0b113365e484e8617b7e",
+          "2905655d5c20fd953d4b",
+          "ecc93f4a0968b7e720a5",
+          "b8b2ecdc5dcacfec4018",
+          "33d210b34406eb5b07bd",
+          "5e0e8999cfe6e5172bff",
+          "613fabafeed03b55f019",
+          "4e11a230a03fcf3d6efb",
+          "da67e584d6c7867aeb06",
+          "e28ee2d2c27f0baa331e",
+          "7f6d7273f343a93b2109",
+          "fa394ab5b4e6e516901d",
+          "0347264e6c276e618990",
+          "b2a3fcc338c2edf45599",
+          "3e16f0e3bd5f550b35e1",
+          "54541c1d00b2085fb999",
+          "1e747013d20ad2e1f8ef",
+          "db76b5e8bac78fea3742",
+          "f65b1c7589c369cb8f92",
+          "37744c99c72386df8d3d",
+          "7c76624523a4c55ceed9",
+          "c39295d4e777620980c0",
+          "05fab35dc46850a2875a",
+          "1f519ebdf4ea51ee5c15",
+          "aa8037ca0cc5cc13f878",
+          "55d815325010923002f8",
+          "a5c73d2013b19a5022af",
+          "05f483e3987955282b3a",
+          "116c91472bd17473be25",
+          "036f285c0bbbb6929c69",
+          "6c620ab8132ccf12e627",
+          "9942d213ced73416acdb",
+          "2b6229ec8c14514a70b4",
+          "3ede4c29e269c06525c1",
+          "60fd058b5bb282fee6fd",
+          "4627cbfd1fb5abc08ff6",
+          "de67a5b6cac795a1d792",
+          "debc667c3dac9018cbd2",
+          "293c59bb511318547416",
+          "9eeab8fa033c8d8792aa",
+          "740ee9648941e0535471",
+          "715d3d6f369969b9ea68",
+          "dab50895cf721ec60042",
+          "26751bdbc74297792b6b",
+          "bbd72de802b43cb2c7a7",
+          "25df7145cdb42383f24e",
+          "7472b5d430312854ebfa",
+          "232698bac702c0738f46",
+          "0451e68ee0fb97cf38e3",
+          "47a4d53606afece06d9e",
+          "6103434233723bf83c3c",
+          "39f247309f798a260e5b",
+          "0cde6a859d39a14c9a65",
+          "14eee0afb0e809416b1d",
+          "b1ded79db40553283ed4",
+          "7db652e3e916cebf20a9",
+          "1be9c5b5f68171fb0021",
+          "1b5c116e20eea2b99ebb",
+          "e445bd80856784dd8260",
+          "8ba30a04d9f4cda32637",
+          "13f128d72e0588251676",
+          "4b3440d8f7197c1bbf41",
+          "d0e412140b2e4155a1e1",
+          "d7ab2a7cabe6180143ad",
+          "168a0bdaf1922eaf5575",
+          "f919a1f2fd0de6088d4c",
+          "4c5bf2d991af18163d95",
+          "fd221a5927af5bc48141",
+          "fa569c1000fb5aa108f7",
+          "db04f90093aa2c60944a",
+          "59e1af647217621f937a",
+          "74eed46f3959be5386c8",
+          "732f633e698bd7364559",
+          "38496d28f7e309beb117",
+          "5267dabeaa699f23f951",
+          "ccfe839a8f4b4c8898a5",
+          "64cbbd62f6043e2b65fa",
+          "2df836cec7a3d984944c",
+          "5a032f95522238ca5121",
+          "dafad71eb83126767a85",
+          "2f800a869ede0dbf6886",
+          "9ed0db8120ebe12fe80a",
+          "54b8525c12befbbad67f",
+          "5a6b8b8c47330a52c8f0",
+          "8ec92babb129442ffef6",
+          "bd770522ff5e556381cf",
+          "710b903840fa7e0cb288",
+          "bfcb5d6ae87e845406fd",
+          "a5edf84968799f549527",
+          "604fbee441f670cc62cd",
+          "ba73e76a32c86f40a787",
+          "66789435f301bf9475a7",
+          "1ae0c7802fc4281ebd3e",
+          "1b52a2642a819a29122f",
+          "a607b06c64178d34e4a3",
+          "56ca16bd35ef6ecf663b",
+          "21f99f1f20106bd2be76",
+          "d29c97e8d2c2697d91f8",
+          "de110b3916219820ac5d",
+          "4de065ea9cacafec6dd5",
+          "9594fa65e6fdd90a8dcd",
+          "5cccb78aba61a034ee39",
+          "93530dfa506b37726244",
+          "66c4ebfddcdea5da21e1",
+          "3ec27d09125741061ea8",
+          "25f98a082f64190357d8",
+          "4f097a7b464f9388fcd5",
+          "a3f043c6d22979fb6bf8",
+          "fd8161b8b0b42526642f",
+          "462a1f3b38f299fc405e",
+          "f79088dd936ec9f6d51f",
+          "80785fdfea488b1abe31",
+          "b7bffc265fba549d72a1",
+          "ad6af24f1d5b655e37e8",
+          "6b9a2bc1071541d9947b",
+          "18ae1f7dfbb1f97b65eb",
+          "b7eca7f18a5186905dfd",
+          "b31222e9bf77d0adab8a",
+          "c11dec72252ae8298c2c",
+          "5166aff33c10aec08392",
+          "24748f232ac782be58ef",
+          "f57c6ba779b5906a0060",
+          "ab14a0db5da14bfc86c9",
+          "3079482e463fef9a9a24",
+          "818ec40bbcd2877d9b8a",
+          "35760848bcd6f5c1c5cc",
+          "2c9ee002f5ff9bd34b48",
+          "9848013e44ce27b291e3",
+          "1b359b6998e24694cacd",
+          "767697ded8f4974d54e9",
+          "b4bf611e7c868e7bf583",
+          "8e0e5be313cdd76ab796",
+          "626cc9abc7bd92f63a57",
+          "43e7c9a4d863c6573ea1",
+          "a89de3bc7cae983d310c",
+          "de69985d06fde8967224",
+          "3733d523b5fb7c70464d",
+          "80ae28f49abfc0124ef6",
+          "9b6559900570021d9472",
+          "42f7c73fe658f372fc39",
+          "c07b26d9efee12b5a169",
+          "fc8ddb204918b36d1500",
+          "99108d26c3796850398d",
+          "5519f17eca998d972fdd",
+          "df2f528b39683e8d6ecc",
+          "ad8a6b8bbedc3d2ea7e4",
+          "396190781e43bcc2c11c",
+          "d48efa4123bd761cf787",
+          "c4fbfaf0b8bc930e68cf",
+          "3136a0a757b13f0e8f9d",
+          "25610d9e42e393e8625b",
+          "1d5d7fafe9a657e3700d",
+          "10e49a63e484db533f4f",
+          "272e648018a41fa1ee55",
+          "c64857b0625c9e8401d1",
+          "662b7712c8d47c9deaca",
+          "27e15dd75aaba19617d3",
+          "d11c50bea5d714bdd79f",
+          "47301f63d3e1a1e7416a",
+          "ea4aa7a97663b555db30",
+          "cc0aed6837eab6a4dffd",
+          "92d5c3bd27dd51cf83df",
+          "16c3f8f6c9b2339224b1",
+          "2e23b78a91ecdd30e717",
+          "69caaaafeceddaa40cfd",
+          "dddf54c84c6917b65b32",
+          "c4c2590f7c62682cd7ed",
+          "604d1a38e7cbc9d8a134",
+          "285114fb0a9f7726485e",
+          "694f572e14ee9f448ddb",
+          "963dcac50cbba833ff6b",
+          "fdf17917fadec87ffc92",
+          "43c45e91818a01303424",
+          "5eec09a6ad9879aba975",
+          "cc3e51e27acb046080ed",
+          "3d575fd497468190b38e",
+          "8dc64ceef0f12b95ff49",
+          "1e7aab8aed7375e8f053",
+          "b849a26af9fea0ff6dee",
+          "9407da39918081712cf6",
+          "f2f9488164e1b9ea6f39",
+          "f381692788f6f4292ae8",
+          "b5c0a0f578f0359aa32e",
+          "ba2b0e2616c0e806eacf",
+          "34ba4b11830d8f8e62ae",
+          "ae2e8a70e08b2f30e2c3",
+          "89ed0d2a02ca8db3c00c",
+          "b39aef64583378c07703",
+          "6604e1b8d0330355f754",
+          "363ca6130e8b482ad784",
+          "9e8c7eab4f29bebe3a5d",
+          "bd28315664513868db41",
+          "fbbeb0838161d54797fa",
+          "19144f360e40a62c6975",
+          "1e6697697fb214ab8cfe",
+          "0d87283a1ace8537cfa9",
+          "409b09b0e237dd3eb499",
+          "f353bebfd81267bf6375",
+          "e1e1b083243bc1fc0411",
+          "80878388b38947b1a542",
+          "6ecead56d52701f165c5",
+          "b935839862338ddd26ee",
+          "59a682f866b9c47b083e",
+          "24aaef3d21f3e4ee1e80",
+          "54259daa831c868e3cd8",
+          "2593ed301ab3dcb5ac33",
+          "0ac7861106f7b1c4ca0c",
+          "3c968127e882b7d1dce7",
+          "4576a3e7dc5ca648d465",
+          "a32ce5514a2f0c768a94",
+          "3cfd73335bf990d8b059",
+          "c6a5463b936c86d014be",
+          "a775029ab31505986010",
+          "c8fd02337999e5f60f31",
+          "1f47db8aa7f797cc19d2",
+          "e6e24380271582a446ce",
+          "b6332e23770069e97da7",
+          "feaf0864b36f6bdfa1f9",
+          "f40f2a825c7d4d30c5ee",
+          "829ef08ebb4333214b41",
+          "945cb971541fd1ae590c",
+          "edc3693f465ac7d7cfc5",
+          "9bf3401ae661a6115116",
+          "e5ed9126a8c51610d845",
+          "a421b58d2b379a31bd50"
+        ]
+      }
     }
   }
 }
