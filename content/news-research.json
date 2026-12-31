@@ -338689,9 +338689,9 @@
         "The Defiant"
       ],
       "id": "2b82eebbabcb702278d7",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T20:56:52.000Z",
       "lastSeenAt": "2026-12-31T00:50:25.459Z",
       "articleSlug": "wangapology",
@@ -338717,7 +338717,29 @@
         "updatedAt": "2026-12-31T01:04:07.495Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Wang's apology post, the leaked retreat audio details and Meta's response across Decrypt, TheWrap and Business Insider; 650-word draft passes quality, formatting and image gates.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.businessinsider.com/alexandr-wang-meta-apology-slur-ai-impact-on-humanity-2026-12",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/ai/meta-s-ai-chief-apologizes-for-language-at-founder-retreat",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:05:02.762Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "1d569286d4213b740117": {
       "source": "The Defiant",
@@ -663370,6 +663392,31 @@
           ],
           "reviewedAt": "2026-12-31T01:03:48.544Z",
           "articleSlug": "deathsign"
+        },
+        "2b82eebbabcb702278d7": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Wang's apology post, the leaked retreat audio details and Meta's response across Decrypt, TheWrap and Business Insider; 650-word draft passes quality, formatting and image gates.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.businessinsider.com/alexandr-wang-meta-apology-slur-ai-impact-on-humanity-2026-12",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/ai/meta-s-ai-chief-apologizes-for-language-at-founder-retreat",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:05:02.762Z",
+          "articleSlug": "wangapology"
         }
       },
       "baselineSlugs": [
