@@ -351214,7 +351214,8 @@
       },
       "account": "profile",
       "attemptId": "30dbb9c5-8534-408e-b9eb-9975753e98fd",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5016ff2c279f560b0837338bf4758f91587eca64"
     }
   ]
 }
