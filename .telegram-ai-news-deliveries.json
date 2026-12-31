@@ -3162,7 +3162,7 @@
     "sentAt": "2026-12-31T15:13:39.811Z"
   },
   "b74ba37a-235b-4050-bd4f-1df05e40ff37": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-31T21:21:38.719Z",
     "stories": [
       {
@@ -3196,6 +3196,8 @@
         "originalTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging"
       }
     ],
-    "slotKey": "2026-12-31:evening"
+    "slotKey": "2026-12-31:evening",
+    "messageId": 193738,
+    "sentAt": "2026-12-31T21:21:43.491Z"
   }
 }

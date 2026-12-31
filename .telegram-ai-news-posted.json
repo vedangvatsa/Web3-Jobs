@@ -239,6 +239,9 @@
   "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
   "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
   "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+  "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+  "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+  "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -719,6 +722,12 @@
   "Washington's latest encryption warning names the algorithms companies should replace first",
   "NEJM AI integrates automated checks into peer review process",
   "Medical journal NEJM AI makes AI checks a standard part of peer review",
+  "New York implements AI safety legislation with significant financial penalties",
+  "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+  "Carnegie Mellon researchers introduce Latent Space Programming for LLMs",
+  "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+  "Nvidia investment strategy faces uncertainty for AI infrastructure providers",
+  "Nvidia funded an explosion of AI companies — now it might leave them hanging",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -958,5 +967,8 @@
   "fp:against|amodei|anthropic|attack|ceo|cyber|cybersecurity|dario|defend|engineer",
   "fp:27b|biggest|center|city|construct|demand|electricity|exceed|facility|louisiana2026",
   "fp:256|against|agency|algorithm|cryptographic|encryption|futur|identifi|lik|mandat",
-  "fp:automat|check|error|flag|integrat|journal|manag|medical|nejm|paper"
+  "fp:automat|check|error|flag|integrat|journal|manag|medical|nejm|paper",
+  "fp:complianc|effect|fin|financial|implement|impos|jan1|law|legislation|now",
+  "fp:allow|benchmark|carnegi|cmu|edit|fre|frozen|generativ|improv|introduc",
+  "fp:chip|cloud|comput|due|explosion|fac|hang|in2027|infrastructur|instability"
 ]
