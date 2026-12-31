@@ -338516,7 +338516,31 @@
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 0,
       "expiresAt": "2027-01-02T22:11:27.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "articleSlug": "deathsign",
+      "draftProgress": {
+        "id": "6bf62d0c0d8510b23786",
+        "day": "2026-12-31",
+        "articleSlug": "deathsign",
+        "note": "Read Cointelegraph, Schiff Senate press release and The Block on the DEATH BETS Act signing; need image and final draft.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-31T01:00:39.249Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "c61e4720028a0498a739": {
       "source": "The Defiant",
@@ -664001,7 +664025,8 @@
         ],
         "total": 129,
         "checkedAt": "2026-12-31T00:50:25.459Z"
-      }
+      },
+      "validationErrors": []
     }
   }
 }
