@@ -352604,6 +352604,45 @@
       "verification": "pending",
       "postId": "6b36c86e1ce30ac4b7b1f60e",
       "error": "LinkedIn #Web3 receipt 6b36c86e1ce30ac4b7b1f60e remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "sls1048",
+      "company": "Strategy",
+      "title": "Account Executive",
+      "platform": "linkedin",
+      "postedAt": "2026-12-31T21:21:05.768Z",
+      "expectedText": "Strategy is hiring Account Executive: https://hashtagweb3.com/sls1048/li",
+      "snapshot": {
+        "id": "744000169451854",
+        "title": "Account Executive",
+        "company": "Strategy",
+        "link": "https://jobs.smartrecruiters.com/MicroStrategy1/744000169451854-account-executive",
+        "date": "2026-12-30T23:03:29.471Z",
+        "source": "SmartRecruiters: Strategy [MicroStrategy1]",
+        "location": "Chicago, IL",
+        "department": "Sales",
+        "active": true,
+        "slug": "sls1048",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Strategy is hiring Account Executive: https://hashtagweb3.com/sls1048/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sls1048/li",
+          "title": "Account Executive at Strategy | Hashtag Web3",
+          "description": "Join Strategy as Account Executive. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sls1048.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "63daced3-95b8-4a08-9d2f-2cf3236fc9e5",
+      "verification": "creating"
     }
   ]
 }
