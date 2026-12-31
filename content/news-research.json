@@ -337308,9 +337308,9 @@
         "Bitcoin Magazine"
       ],
       "id": "b074918498826d5e0d5c",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T21:43:03.000Z",
       "lastSeenAt": "2026-12-31T00:50:25.459Z",
       "articleSlug": "waystonek1",
@@ -337332,7 +337332,25 @@
         "updatedAt": "2026-12-31T00:58:06.622Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 30 Waystone Updates post and Bitcoin Magazine report; confirmed new development adds standalone secp256k1 and publishes three BIPs; 655-word draft passes quality, formatting, image and link checks.",
+      "sourceChecks": [
+        {
+          "url": "https://delvingbitcoin.org/t/waystone-updates/4108",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-31T00:58:44.211Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "1f7685bc306470e36e05": {
       "source": "BeInCrypto",
@@ -663157,6 +663175,27 @@
           ],
           "reviewedAt": "2026-12-31T00:57:32.073Z",
           "articleSlug": "dunamublock"
+        },
+        "b074918498826d5e0d5c": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 30 Waystone Updates post and Bitcoin Magazine report; confirmed new development adds standalone secp256k1 and publishes three BIPs; 655-word draft passes quality, formatting, image and link checks.",
+          "sourceChecks": [
+            {
+              "url": "https://delvingbitcoin.org/t/waystone-updates/4108",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-31T00:58:44.211Z",
+          "articleSlug": "waystonek1"
         }
       },
       "baselineSlugs": [
