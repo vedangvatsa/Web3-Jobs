@@ -349402,7 +349402,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "a55d015e-e8a6-49bf-8124-453e3fc1e383",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b35a4da5871fb99d5977f8b"
     }
   ]
 }
