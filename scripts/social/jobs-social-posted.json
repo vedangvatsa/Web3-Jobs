@@ -351776,6 +351776,46 @@
       "attemptId": "1ff8cf3e-a457-4285-8f96-d29423296baa",
       "verification": "verified",
       "postId": "0x366b2d1da6e08b29aa8d7d2ca5678ae5042166af"
+    },
+    {
+      "slug": "djt",
+      "company": "Chainlink Labs",
+      "title": "Default Job Template",
+      "platform": "linkedin",
+      "postedAt": "2026-12-31T18:58:05.955Z",
+      "expectedText": "Chainlink Labs is hiring Default Job Template: https://hashtagweb3.com/djt/li",
+      "snapshot": {
+        "id": "e69920af-1f1c-4694-8c5b-f2ea3a455420",
+        "title": "Default Job Template",
+        "company": "Chainlink Labs",
+        "link": "https://jobs.ashbyhq.com/chainlink-labs/e69920af-1f1c-4694-8c5b-f2ea3a455420",
+        "date": "2026-12-30",
+        "dateVerified": true,
+        "source": "Ashby: Chainlink Labs [chainlink-labs]",
+        "location": "Remote (Brazil)",
+        "workplaceType": "Remote",
+        "department": "People",
+        "active": true,
+        "slug": "djt"
+      },
+      "payload": {
+        "text": "Chainlink Labs is hiring Default Job Template: https://hashtagweb3.com/djt/li",
+        "link": {
+          "url": "https://hashtagweb3.com/djt/li",
+          "title": "Default Job Template at Chainlink Labs | Hashtag Web3",
+          "description": "Join Chainlink Labs as Default Job Template. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/djt.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "6d8272f0-c5e5-4c05-9074-805c6f163d5d",
+      "verification": "creating"
     }
   ]
 }
