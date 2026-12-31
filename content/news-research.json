@@ -337154,11 +337154,34 @@
         "The Defiant"
       ],
       "id": "0cc864259e859e51df0f",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T19:32:04.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "reason": "source-blocked",
+      "note": "All three known URLs were denied access: CoinDesk returned HTTP 429 and both The Defiant URLs returned HTTP 403. No article text could be opened to verify the Fed minutes or crypto market details.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/markets/fed-minutes-show-broad-support-for-further-rate-hikes",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/markets/fed-officials-see-case-for-more-hikes-minutes-show",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-31T00:58:57.766Z",
+      "retrySearches": [
+        "Find the Federal Reserve's Dec. 30 FOMC minutes release and independent reporting from another accessible outlet on the rate outlook and the crypto market reaction",
+        "Find accessible coverage of the Dec. 30 FOMC minutes and Nasdaq decline from a second independent site"
+      ],
+      "lastReviewedDay": "2026-12-31",
+      "nextReviewDate": "2027-01-01"
     },
     "5c15694a830685bc9ef5": {
       "source": "Cointelegraph",
@@ -663196,6 +663219,30 @@
           ],
           "reviewedAt": "2026-12-31T00:58:44.211Z",
           "articleSlug": "waystonek1"
+        },
+        "0cc864259e859e51df0f": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "All three known URLs were denied access: CoinDesk returned HTTP 429 and both The Defiant URLs returned HTTP 403. No article text could be opened to verify the Fed minutes or crypto market details.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/markets/fed-minutes-show-broad-support-for-further-rate-hikes",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/markets/fed-officials-see-case-for-more-hikes-minutes-show",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-31T00:58:57.766Z",
+          "retrySearches": [
+            "Find the Federal Reserve's Dec. 30 FOMC minutes release and independent reporting from another accessible outlet on the rate outlook and the crypto market reaction",
+            "Find accessible coverage of the Dec. 30 FOMC minutes and Nasdaq decline from a second independent site"
+          ]
         }
       },
       "baselineSlugs": [
