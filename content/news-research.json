@@ -337291,11 +337291,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "08a5a23435cb5757fcac",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T16:00:51.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "reason": "price-chatter",
+      "note": "Read the full CryptoSlate piece. It is a historical range analysis of Bitcoin price moves around 2026 Fed minutes releases, explicitly framed as what a trader with a resting order might watch, not a concrete news event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:12:06.191Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "411551713f7fd1ad76e3": {
       "source": "Cointelegraph",
@@ -663658,6 +663668,18 @@
             }
           ],
           "reviewedAt": "2026-12-31T01:11:26.206Z"
+        },
+        "08a5a23435cb5757fcac": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the full CryptoSlate piece. It is a historical range analysis of Bitcoin price moves around 2026 Fed minutes releases, explicitly framed as what a trader with a resting order might watch, not a concrete news event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:12:06.191Z"
         }
       },
       "baselineSlugs": [
@@ -664386,7 +664408,8 @@
         "checkedAt": "2026-12-31T00:50:25.459Z"
       },
       "validationErrors": [
-        "Source link HTTP 429: https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+        "Source link HTTP 429: https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+        "Source link HTTP 403: https://convergedigest.com/nrg-texas-donie-1gw-data-center-power"
       ]
     }
   }
