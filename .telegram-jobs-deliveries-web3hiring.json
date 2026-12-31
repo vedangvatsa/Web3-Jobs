@@ -26905,5 +26905,124 @@
     "slotKey": "2026-12-31:evening",
     "messageId": 16805,
     "sentAt": "2026-12-31T21:20:18.039Z"
+  },
+  "2434ab6b-270f-4aba-a7cf-2770f7a9dfac": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T21:20:20.302Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "704491d3-728f-4592-84f3-3ab9d9d9d9da",
+          "title": "Compliance Operations & Strategy Lead",
+          "company": "Coinflow",
+          "link": "https://jobs.ashbyhq.com/Coinflow/704491d3-728f-4592-84f3-3ab9d9d9d9da",
+          "date": "2026-12-10T17:34:39.898+00:00",
+          "source": "Ashby: Coinflow [Coinflow]",
+          "location": "Chicago",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp332"
+        },
+        "key": "704491d3-728f-4592-84f3-3ab9d9d9d9da",
+        "slug": "cmp332",
+        "url": "https://hashtagweb3.com/cmp332?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Coinflow",
+        "title": "Compliance Operations & Strategy Lead"
+      },
+      {
+        "snapshot": {
+          "id": "b7dcb3a9-5226-4bfd-bd9c-a186beb66c0c",
+          "title": "Staff Software Engineer",
+          "company": "Nium",
+          "link": "https://jobs.lever.co/nium/b7dcb3a9-5226-4bfd-bd9c-a186beb66c0c",
+          "date": "2026-12-14",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Nium [nium]",
+          "location": "Hybrid (Malta)",
+          "workplaceType": "hybrid",
+          "department": "Technology",
+          "active": true,
+          "slug": "eng1946"
+        },
+        "key": "b7dcb3a9-5226-4bfd-bd9c-a186beb66c0c",
+        "slug": "eng1946",
+        "url": "https://hashtagweb3.com/eng1946?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Nium",
+        "title": "Staff Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "41a15aff-7024-4c65-ab87-519f9e4dfa65",
+          "title": "Enterprise Sales Director",
+          "company": "Elliptic",
+          "link": "https://jobs.ashbyhq.com/elliptic/41a15aff-7024-4c65-ab87-519f9e4dfa65",
+          "date": "2026-12-07T13:39:45.298+00:00",
+          "source": "Ashby: Elliptic [Elliptic]",
+          "location": "Hybrid (Singapore)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls586"
+        },
+        "key": "41a15aff-7024-4c65-ab87-519f9e4dfa65",
+        "slug": "sls586",
+        "url": "https://hashtagweb3.com/sls586?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Elliptic",
+        "title": "Enterprise Sales Director"
+      },
+      {
+        "snapshot": {
+          "id": "11dc57c2-0c84-4645-a9e8-4fb5923f9308",
+          "title": "Senior Risk Strategy Analyst",
+          "company": "Coins.ph",
+          "link": "https://jobs.lever.co/coins/11dc57c2-0c84-4645-a9e8-4fb5923f9308",
+          "date": "2026-12-08",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Coins.ph [coins]",
+          "location": "Hybrid (Shanghai)",
+          "workplaceType": "hybrid",
+          "department": "Data & AI & Risk",
+          "active": true,
+          "slug": "an204"
+        },
+        "key": "11dc57c2-0c84-4645-a9e8-4fb5923f9308",
+        "slug": "an204",
+        "url": "https://hashtagweb3.com/an204?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Coins.ph",
+        "title": "Senior Risk Strategy Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "4735162006",
+          "title": "Sales Engineer",
+          "company": "Fireblocks",
+          "link": "https://www.fireblocks.com/careers/position?gh_jid=4735162006",
+          "date": "2026-12-14T11:47:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Fireblocks [fireblocks]",
+          "location": "Toronto, Ontario, Canada",
+          "department": "Sales",
+          "active": true,
+          "salary": "$141k – $194.5k/yr",
+          "dateVerified": true,
+          "slug": "eng1237"
+        },
+        "key": "4735162006",
+        "slug": "eng1237",
+        "url": "https://hashtagweb3.com/eng1237?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Fireblocks",
+        "title": "Sales Engineer"
+      }
+    ],
+    "message": "- Coinflow is hiring <a href=\"https://hashtagweb3.com/cmp332?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Operations &amp; Strategy Lead</a>\n- Nium is hiring <a href=\"https://hashtagweb3.com/eng1946?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer</a>\n- Elliptic is hiring <a href=\"https://hashtagweb3.com/sls586?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Enterprise Sales Director</a>\n- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/an204?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Risk Strategy Analyst</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/eng1237?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Engineer</a>",
+    "slotKey": "2026-12-31:evening"
   }
 }
