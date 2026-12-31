@@ -14818,5 +14818,121 @@
     "slotKey": "2026-12-30:afternoon",
     "messageId": 156978,
     "sentAt": "2026-12-30T14:57:54.436Z"
+  },
+  "19d2d7eb-3b49-4ab3-b962-7e1166be5868": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T00:37:13.804Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8963524002",
+          "title": "Pega Business Analyst",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8963524002",
+          "date": "2026-12-16T05:38:56-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "IN - Jaipur",
+          "department": "Core Operations Technology",
+          "active": true,
+          "dateVerified": true,
+          "slug": "qa135"
+        },
+        "key": "8963524002",
+        "slug": "qa135",
+        "url": "https://hashtagweb3.com/qa135?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Pega Business Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "8508139",
+          "title": "Customer Experience Team Lead, Money",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8508139?t=gh_src=&gh_jid=8508139",
+          "date": "2026-12-22T16:48:17-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Denver, CO",
+          "department": "Customer Care",
+          "active": true,
+          "salary": "$34 – $40/hr",
+          "dateVerified": true,
+          "slug": "cetm2"
+        },
+        "key": "8508139",
+        "slug": "cetm2",
+        "url": "https://hashtagweb3.com/cetm2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Customer Experience Team Lead"
+      },
+      {
+        "snapshot": {
+          "id": "744000169179099",
+          "title": "Account Executive",
+          "company": "Strategy",
+          "link": "https://jobs.smartrecruiters.com/MicroStrategy1/744000169179099-account-executive",
+          "date": "2026-12-28T23:03:29.043Z",
+          "source": "SmartRecruiters: Strategy [MicroStrategy1]",
+          "location": "Chicago, IL",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls987"
+        },
+        "key": "744000169179099",
+        "slug": "sls987",
+        "url": "https://hashtagweb3.com/sls987?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Strategy",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "d97dec31-ea30-49f9-8459-ac595705a7a6",
+          "title": "Head of Growth, ARQ Business",
+          "company": "ARQ",
+          "link": "https://jobs.ashbyhq.com/ARQ/d97dec31-ea30-49f9-8459-ac595705a7a6",
+          "date": "2026-12-18T15:09:58.311+00:00",
+          "source": "Ashby: ARQ [ARQ]",
+          "location": "Hybrid (Buenos Aires)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Growth",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt190"
+        },
+        "key": "d97dec31-ea30-49f9-8459-ac595705a7a6",
+        "slug": "mkt190",
+        "url": "https://hashtagweb3.com/mkt190?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "ARQ",
+        "title": "Head of Growth"
+      },
+      {
+        "snapshot": {
+          "id": "b2055f5d-c9a9-44aa-b7e4-82c80ccc47b4",
+          "title": "Growth Product Manager, Solana Mobile",
+          "company": "Solana Labs",
+          "link": "https://jobs.ashbyhq.com/solanalabs/b2055f5d-c9a9-44aa-b7e4-82c80ccc47b4",
+          "date": "2026-12-22T18:39:47.160+00:00",
+          "source": "Ashby: Solana Labs [solanalabs]",
+          "location": "Remote (New York)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Solana Mobile",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm957"
+        },
+        "key": "b2055f5d-c9a9-44aa-b7e4-82c80ccc47b4",
+        "slug": "pm957",
+        "url": "https://hashtagweb3.com/pm957?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Solana Labs",
+        "title": "Growth Product Manager"
+      }
+    ],
+    "message": "- iCapital is hiring <a href=\"https://hashtagweb3.com/qa135?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Pega Business Analyst</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/cetm2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Experience Team Lead</a>\n- Strategy is hiring <a href=\"https://hashtagweb3.com/sls987?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive</a>\n- ARQ is hiring <a href=\"https://hashtagweb3.com/mkt190?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Growth</a>\n- Solana Labs is hiring <a href=\"https://hashtagweb3.com/pm957?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Growth Product Manager, Solana Mobile</a>",
+    "slotKey": "2026-12-30:evening"
   }
 }
