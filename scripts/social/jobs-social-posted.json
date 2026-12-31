@@ -349603,7 +349603,8 @@
       },
       "account": "profile",
       "attemptId": "4603c645-67c5-4905-9e49-8f9801624a3c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd9f26038564257b601f4b49b1ffe36cd8e6134cd"
     }
   ]
 }
