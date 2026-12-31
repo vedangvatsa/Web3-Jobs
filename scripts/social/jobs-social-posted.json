@@ -350324,6 +350324,39 @@
       "attemptId": "4c9ea5b9-997d-48db-ade5-16699c999d1a",
       "verification": "creating",
       "error": "Threads account lookup failed: {\"message\":\"Error validating access token: Session has expired on Sunday, 01-Nov-26 12:47:46 PST. The current time is Thursday, 31-Dec-26 07:11:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AEzTRkdITvN2teYTqJKikL9\"}"
+    },
+    {
+      "slug": "sa2",
+      "company": "Figure",
+      "title": "Servicing Administrator",
+      "platform": "bluesky",
+      "postedAt": "2026-12-31T15:11:20.478Z",
+      "expectedText": "Figure is hiring Servicing Administrator: https://hashtagweb3.com/sa2/bsky",
+      "snapshot": {
+        "id": "8992828002",
+        "title": "Servicing Administrator",
+        "company": "Figure",
+        "link": "https://job-boards.greenhouse.io/figure/jobs/8992828002",
+        "date": "2026-12-29T19:37:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Figure [figure]",
+        "location": "Remote",
+        "department": "Servicing",
+        "active": true,
+        "salary": "$22 – $27/hr",
+        "dateVerified": true,
+        "slug": "sa2"
+      },
+      "payload": {
+        "text": "Figure is hiring Servicing Administrator: https://hashtagweb3.com/sa2/bsky",
+        "linkUrl": "https://hashtagweb3.com/sa2/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/sa2.png?v=8",
+        "company": "Figure",
+        "title": "Servicing Administrator",
+        "description": "Join Figure as Servicing Administrator. View responsibilities, requirements, and apply directly."
+      },
+      "attemptId": "343e4317-fb99-4110-82fd-cf6e43b4f42f",
+      "verification": "creating"
     }
   ]
 }
