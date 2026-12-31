@@ -348856,7 +348856,8 @@
       },
       "account": "channel:web3",
       "attemptId": "8d2ee689-5e7a-4018-adf4-85a28b63604a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x86d145835a9bd6e873bb908715d90e023c9604ed"
     }
   ]
 }
