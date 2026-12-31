@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-31T11:29:20.212Z",
+  "generatedAt": "2026-12-31T15:09:31.610Z",
   "items": [
+    {
+      "title": "Crypto's center of gravity moves to New York",
+      "link": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+      "pubDate": "Thu, 31 Dec 2026 15:00:00 +0000",
+      "creator": "Krisztian Sandor",
+      "contentSnippet": "As retail demand wanes and Wall Street embraces tokenization, crypto firms are moving closer to their next crop of customers: financial institutions.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+      "pubDate": "Thu, 31 Dec 2026 14:54:45 +0000",
+      "creator": "Brian Danga",
+      "contentSnippet": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+      "pubDate": "Thu, 31 Dec 2026 14:37:52 +0000",
+      "creator": "Brian Danga",
+      "contentSnippet": "Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO.",
+      "source": "The Block"
+    },
+    {
+      "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+      "link": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+      "pubDate": "Thu, 31 Dec 2026 14:01:02 +0000",
+      "creator": "Ryan Gladwin",
+      "contentSnippet": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+      "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 31 Dec 2026 12:40:29 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 31 Dec 2026 12:30:00 +0000",
+      "creator": "Helen Partz",
+      "contentSnippet": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
       "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -346,22 +394,6 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 29 Dec 2026 21:59:45 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-      "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 29 Dec 2026 21:25:13 +0000",
-      "creator": "Isabelle Castro",
-      "contentSnippet": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
       "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
       "pubDate": "Tue, 29 Dec 2026 19:16:03 +0000",
@@ -482,14 +514,6 @@
       "source": "Daily Hodl"
     },
     {
-      "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
-      "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
-      "pubDate": "Mon, 28 Dec 2026 09:45:58 +0000",
-      "creator": "Danny Park",
-      "contentSnippet": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
-      "source": "The Block"
-    },
-    {
       "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
       "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
       "pubDate": "Sat, 26 Dec 2026 17:01:03 +0000",
@@ -511,14 +535,6 @@
       "pubDate": "Thu, 24 Dec 2026 16:01:02 +0000",
       "creator": "Jose Antonio Lanz",
       "contentSnippet": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a ...",
-      "source": "Decrypt"
-    },
-    {
-      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-      "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-      "pubDate": "Thu, 24 Dec 2026 14:01:03 +0000",
-      "creator": "Staff",
-      "contentSnippet": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
       "source": "Decrypt"
     },
     {
