@@ -15168,5 +15168,123 @@
     "slotKey": "2026-12-31:afternoon",
     "messageId": 156986,
     "sentAt": "2026-12-31T15:10:27.740Z"
+  },
+  "5327d4cf-73b0-4b77-a19c-a6f4f5a0e17a": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T21:20:27.359Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "68201a84-36f8-4ac8-94fa-62d2677978a7",
+          "title": "Regional Growth Marketing Leader, EMEA",
+          "company": "Chainalysis",
+          "link": "https://jobs.ashbyhq.com/chainalysis-careers/68201a84-36f8-4ac8-94fa-62d2677978a7",
+          "date": "2026-12-04T11:50:53.753+00:00",
+          "source": "Ashby: Chainalysis [chainalysis-careers]",
+          "location": "Remote (London)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt205"
+        },
+        "key": "68201a84-36f8-4ac8-94fa-62d2677978a7",
+        "slug": "mkt205",
+        "url": "https://hashtagweb3.com/mkt205?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainalysis",
+        "title": "Regional Growth Marketing Leader"
+      },
+      {
+        "snapshot": {
+          "id": "6278317004",
+          "title": "Non-Financial Regulatory Reporting Manager",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6278317004",
+          "date": "2026-12-07T21:40:19-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Global - Remote North America",
+          "department": "Brokerage",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr333"
+        },
+        "key": "6278317004",
+        "slug": "mgr333",
+        "url": "https://hashtagweb3.com/mgr333?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Non-Financial Regulatory Reporting Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8477149",
+          "title": "Data Scientist Product, Corporate Strategy",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149",
+          "date": "2026-12-14T15:33:05-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Menlo Park, CA",
+          "department": "[INACTIVE] Talent Acquisition",
+          "active": true,
+          "salary": "$79.3k – $91.2k/yr",
+          "dateVerified": true,
+          "slug": "pm792"
+        },
+        "key": "8477149",
+        "slug": "pm792",
+        "url": "https://hashtagweb3.com/pm792?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Data Scientist Product"
+      },
+      {
+        "snapshot": {
+          "id": "91a09b32-7d48-4dc0-b932-5770e3f201ee",
+          "title": "Solutions Engineer",
+          "company": "Hyperbolic",
+          "link": "https://jobs.ashbyhq.com/hyperbolic/91a09b32-7d48-4dc0-b932-5770e3f201ee",
+          "date": "2026-12-10T08:16:38.636+00:00",
+          "source": "Ashby: Hyperbolic [hyperbolic]",
+          "location": "Hybrid (San Francisco, CA)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1600"
+        },
+        "key": "91a09b32-7d48-4dc0-b932-5770e3f201ee",
+        "slug": "eng1600",
+        "url": "https://hashtagweb3.com/eng1600?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hyperbolic",
+        "title": "Solutions Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "fd7189e2-dd3d-49af-a98a-7869a91f0bb1",
+          "title": "Software Engineer, Tech Lead Manager, Card Platform",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/fd7189e2-dd3d-49af-a98a-7869a91f0bb1",
+          "date": "2026-12-14T19:48:52.214+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1241"
+        },
+        "key": "fd7189e2-dd3d-49af-a98a-7869a91f0bb1",
+        "slug": "eng1241",
+        "url": "https://hashtagweb3.com/eng1241?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Software Engineer"
+      }
+    ],
+    "message": "- Chainalysis is hiring <a href=\"https://hashtagweb3.com/mkt205?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Regional Growth Marketing Leader</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/mgr333?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Non-Financial Regulatory Reporting Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm792?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Data Scientist Product</a>\n- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/eng1600?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Solutions Engineer</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/eng1241?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Tech Lead Manager, Card Platform</a>",
+    "slotKey": "2026-12-31:evening"
   }
 }
