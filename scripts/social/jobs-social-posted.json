@@ -350013,6 +350013,39 @@
       "attemptId": "0a7203e0-df1d-490f-b1d9-fe46518b1f2d",
       "verification": "verified",
       "postId": "0x3489643ced531ac46f3f54198f22ba2950a7ade8"
+    },
+    {
+      "slug": "sls1030",
+      "company": "Coingeko",
+      "title": "Senior Sales Associate, API (L3)",
+      "platform": "farcaster",
+      "postedAt": "2026-12-31T03:15:44.035Z",
+      "expectedText": "Coingeko is hiring Senior Sales Associate, API\n\nhttps://hashtagweb3.com/sls1030/fc",
+      "snapshot": {
+        "id": "f75a6ea3-7dc8-4473-b5ff-7f75714bbcae",
+        "title": "Senior Sales Associate, API (L3)",
+        "company": "Coingeko",
+        "link": "https://talent.superteam.fun/jobs/senior-sales-associate-api-l3-at-coingeko-f75a6ea3-7dc8-4473-b5ff-7f75714bbcae",
+        "date": "2026-12-30T10:47:37.207369+00:00",
+        "source": "Superteam: Coingeko [superteam]",
+        "location": "Remote · Singapore, Malaysia",
+        "department": "Full-Time",
+        "active": true,
+        "dateVerified": true,
+        "slug": "sls1030"
+      },
+      "payload": {
+        "text": "Coingeko is hiring Senior Sales Associate, API\n\nhttps://hashtagweb3.com/sls1030/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls1030/fc"
+          }
+        ],
+        "channel_id": "ai"
+      },
+      "account": "channel:ai",
+      "attemptId": "c676a679-b26b-4416-9a66-44e56fbc58d1",
+      "verification": "creating"
     }
   ]
 }
