@@ -26302,7 +26302,7 @@
     "sentAt": "2026-12-31T00:37:09.195Z"
   },
   "78dddac6-350d-43f6-863e-c506be6db5bb": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-31T11:29:40.900Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -26415,6 +26415,8 @@
       }
     ],
     "message": "- ARQ is hiring <a href=\"https://hashtagweb3.com/tr154?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Quantitative Trader</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/mkt370?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Marketing AI &amp; Automation</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/an387?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Market Risk Senior Analyst</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/infra123?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">HPC Solutions Engineer</a>\n- CoinPoker is hiring <a href=\"https://hashtagweb3.com/des88?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Midweight Creative Designer</a>",
-    "slotKey": "2026-12-31:morning"
+    "slotKey": "2026-12-31:morning",
+    "messageId": 16802,
+    "sentAt": "2026-12-31T11:29:45.496Z"
   }
 }
