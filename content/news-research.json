@@ -337357,7 +337357,35 @@
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 0,
       "expiresAt": "2027-01-02T21:46:13.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "articleSlug": "fedminutes",
+      "draftProgress": {
+        "id": "fa3d7be3e4360427082c",
+        "day": "2026-12-31",
+        "articleSlug": "fedminutes",
+        "note": "Read FOMC Dec 8-9 minutes, SEP projections, CNBC and Cointelegraph reports. Drafting article on the Dec 30 minutes release.",
+        "sourceChecks": [
+          {
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-31T01:12:36.835Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "b074918498826d5e0d5c": {
       "source": "CoinDesk",
