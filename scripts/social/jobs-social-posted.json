@@ -352017,7 +352017,8 @@
       },
       "account": "profile",
       "attemptId": "4c6936e3-70b4-4d6d-9710-de24d7320f09",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x99e399ff1b2a426fe67620f2fc07d8d3e3b1f546"
     }
   ]
 }
