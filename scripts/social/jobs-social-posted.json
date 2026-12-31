@@ -349288,7 +349288,8 @@
       },
       "account": "channel:product",
       "attemptId": "4a47a75b-9c72-4206-8ce4-00ab557f7594",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x76aa676ba062da2184ab3eb342aeacce6ec2eb4f"
     }
   ]
 }
