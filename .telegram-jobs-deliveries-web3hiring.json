@@ -26300,5 +26300,121 @@
     "slotKey": "2026-12-30:evening",
     "messageId": 299,
     "sentAt": "2026-12-31T00:37:09.195Z"
+  },
+  "78dddac6-350d-43f6-863e-c506be6db5bb": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T11:29:40.900Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "16d61b15-6b21-4382-bf24-28bf626d56df",
+          "title": "Quantitative Trader",
+          "company": "ARQ",
+          "link": "https://jobs.ashbyhq.com/ARQ/16d61b15-6b21-4382-bf24-28bf626d56df",
+          "date": "2026-12-18T13:18:58.483+00:00",
+          "source": "Ashby: ARQ [ARQ]",
+          "location": "Hybrid (New York)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Finance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tr154"
+        },
+        "key": "16d61b15-6b21-4382-bf24-28bf626d56df",
+        "slug": "tr154",
+        "url": "https://hashtagweb3.com/tr154?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "ARQ",
+        "title": "Quantitative Trader"
+      },
+      {
+        "snapshot": {
+          "id": "36bc605d-12d6-4cb7-a4a9-afd23644a701",
+          "title": "Software Engineer, Marketing AI & Automation",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/36bc605d-12d6-4cb7-a4a9-afd23644a701",
+          "date": "2026-12-22T18:28:01.062+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "R&D",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt370"
+        },
+        "key": "36bc605d-12d6-4cb7-a4a9-afd23644a701",
+        "slug": "mkt370",
+        "url": "https://hashtagweb3.com/mkt370?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8442877",
+          "title": "Market Risk Senior Analyst",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8442877?t=gh_src=&gh_jid=8442877",
+          "date": "2026-12-23T17:51:34-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Chicago, IL; Denver, CO; Lake Mary, FL; New York, NY; Westlake, TX",
+          "department": "Brokerage Operations - RHS",
+          "active": true,
+          "salary": "$115k – $135k/yr",
+          "dateVerified": true,
+          "slug": "an387"
+        },
+        "key": "8442877",
+        "slug": "an387",
+        "url": "https://hashtagweb3.com/an387?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Market Risk Senior Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "8488767",
+          "title": "HPC Solutions Engineer - Enterprise Infrastructure",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8488767",
+          "date": "2026-12-15T16:25:20-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "London",
+          "department": "IO - Linux Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "infra123"
+        },
+        "key": "8488767",
+        "slug": "infra123",
+        "url": "https://hashtagweb3.com/infra123?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "HPC Solutions Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "16636a88-c0c5-4bee-b81b-01895606e313",
+          "title": "Midweight Creative Designer",
+          "company": "CoinPoker",
+          "link": "https://coinpoker.teamtailor.com/jobs/8879760-midweight-creative-designer",
+          "date": "2026-12-14T09:25:25.000Z",
+          "source": "Teamtailor: CoinPoker [coinpoker]",
+          "location": "Belgium, Belgium (Remote)",
+          "department": "Growth",
+          "active": true,
+          "dateVerified": true,
+          "slug": "des88"
+        },
+        "key": "16636a88-c0c5-4bee-b81b-01895606e313",
+        "slug": "des88",
+        "url": "https://hashtagweb3.com/des88?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "CoinPoker",
+        "title": "Midweight Creative Designer"
+      }
+    ],
+    "message": "- ARQ is hiring <a href=\"https://hashtagweb3.com/tr154?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Quantitative Trader</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/mkt370?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Marketing AI &amp; Automation</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/an387?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Market Risk Senior Analyst</a>\n- DRW is hiring <a href=\"https://hashtagweb3.com/infra123?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">HPC Solutions Engineer</a>\n- CoinPoker is hiring <a href=\"https://hashtagweb3.com/des88?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Midweight Creative Designer</a>",
+    "slotKey": "2026-12-31:morning"
   }
 }
