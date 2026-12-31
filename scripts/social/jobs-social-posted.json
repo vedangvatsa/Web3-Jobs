@@ -350969,6 +350969,47 @@
       "attemptId": "494360ce-2f60-4b27-beea-95d593d0a83e",
       "verification": "verified",
       "postId": "0x2e97c6ba3d7a837ae3ff931fbddc24e6e2849b16"
+    },
+    {
+      "slug": "sa2",
+      "company": "Figure",
+      "title": "Servicing Administrator",
+      "platform": "linkedin",
+      "postedAt": "2026-12-31T15:11:20.478Z",
+      "expectedText": "Figure is hiring Servicing Administrator: https://hashtagweb3.com/sa2/li",
+      "snapshot": {
+        "id": "8992828002",
+        "title": "Servicing Administrator",
+        "company": "Figure",
+        "link": "https://job-boards.greenhouse.io/figure/jobs/8992828002",
+        "date": "2026-12-29T19:37:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Figure [figure]",
+        "location": "Remote",
+        "department": "Servicing",
+        "active": true,
+        "salary": "$22 – $27/hr",
+        "dateVerified": true,
+        "slug": "sa2"
+      },
+      "payload": {
+        "text": "Figure is hiring Servicing Administrator: https://hashtagweb3.com/sa2/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sa2/li",
+          "title": "Servicing Administrator at Figure | Hashtag Web3",
+          "description": "Join Figure as Servicing Administrator. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sa2.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "731870cb-75c0-49e6-9c16-66eeaf7a3a17",
+      "verification": "creating"
     }
   ]
 }
