@@ -3652,7 +3652,7 @@
     "sentAt": "2026-12-31T15:13:19.029Z"
   },
   "2e59c463-b4fb-4ffb-bfd0-6fa52a162c38": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-31T21:23:38.658Z",
     "stories": [
       {
@@ -3680,6 +3680,8 @@
         "originalTitle": "Dogecoin Foundation ends exclusive House of Doge trademark license"
       }
     ],
-    "slotKey": "2026-12-31:evening"
+    "slotKey": "2026-12-31:evening",
+    "messageId": 65938,
+    "sentAt": "2026-12-31T21:23:47.275Z"
   }
 }

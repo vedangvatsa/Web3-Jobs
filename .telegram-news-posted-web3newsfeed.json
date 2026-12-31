@@ -324,6 +324,9 @@
   "https://hashtagweb3.com/bittensorhack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/wangapology?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/dunamublock?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/spxgrok?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/ethbench?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/dogebrandlicense?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -971,6 +974,12 @@
   "Meta AI chief Alexandr Wang apologizes for retreat remarks about humans and AI",
   "South Korea blocks Naver Financial's acquisition of Dunamu",
   "South Korea's FTC blocks Naver Financial's acquisition of Upbit operator Dunamu",
+  "SpaceX stock falls after report on Grok training methods",
+  "SpaceX stock falls after report it used Claude to train Grok",
+  "Ethereum Foundation releases EthBench for testing AI coding agents",
+  "Ethereum Foundation releases EthBench benchmark for AI coding agents",
+  "Dogecoin Foundation ends trademark license with House of Doge",
+  "Dogecoin Foundation ends exclusive House of Doge trademark license",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1295,5 +1304,8 @@
   "fp:add|bitgo|can|client|custody|institutional|jupiter|now|option|sol",
   "fp:000|39m|account|affect|bittensor|com|compensat|founder|hack|jacob",
   "fp:alexandr|apologiz|call|chief|comment|criticiz|economic|express|human|impact",
-  "fp:acquisition|block|cit|commission|competition|dunamu|fair|financial|ftc|korea"
+  "fp:acquisition|block|cit|commission|competition|dunamu|fair|financial|ftc|korea",
+  "fp:anthropic|chatbot|end|fall|follow|method|project|spacex|stock|tim",
+  "fp:benchmark|client|cod|consensus|ethbench|evaluat|execution|foundation|handl|how",
+  "fp:agreement|both|chang|december31|dog|dogecoin|end|entity|exclusiv|follow"
 ]
