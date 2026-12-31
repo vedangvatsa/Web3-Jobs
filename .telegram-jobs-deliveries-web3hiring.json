@@ -26660,5 +26660,127 @@
     "slotKey": "2026-12-31:afternoon",
     "messageId": 16803,
     "sentAt": "2026-12-31T15:10:13.855Z"
+  },
+  "9b72c51a-163e-4ccd-8795-8de7a85bebfe": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T15:10:15.824Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "d5ed72b801f7",
+          "title": "Director, Corporate Finance",
+          "company": "Zero Hash",
+          "link": "https://zero-hash.breezy.hr/p/d5ed72b801f7-director-corporate-finance",
+          "date": "2026-12-02",
+          "dateVerified": true,
+          "dateSource": "Breezy.JobPosting.datePosted",
+          "source": "Breezy: Zero Hash [zero-hash]",
+          "location": "Remote (New York, NY)",
+          "isRemote": true,
+          "department": "Finance",
+          "active": true,
+          "dateEvidence": {
+            "url": "https://zero-hash.breezy.hr/p/d5ed72b801f7-director-corporate-finance",
+            "checkedAt": "2026-12-03T09:32:10.036Z",
+            "bodySha256": "55145d0da391e2e876c68a454cfc3cba3e978a779ef70a746a9d60db1d5b961d",
+            "provider": "breezy",
+            "datePosted": "2026-12-02"
+          },
+          "slug": "dcf2"
+        },
+        "key": "d5ed72b801f7",
+        "slug": "dcf2",
+        "url": "https://hashtagweb3.com/dcf2?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Zero Hash",
+        "title": "Director, Corporate Finance"
+      },
+      {
+        "snapshot": {
+          "id": "8447883",
+          "title": "Investor Relations, Senior Manager",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8447883?t=gh_src=&gh_jid=8447883",
+          "date": "2026-12-04T16:28:09-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Menlo Park, CA",
+          "department": "Investor Relations and Financial Planning",
+          "active": true,
+          "salary": "$191k – $225k/yr",
+          "dateVerified": true,
+          "slug": "mgr324"
+        },
+        "key": "8447883",
+        "slug": "mgr324",
+        "url": "https://hashtagweb3.com/mgr324?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Investor Relations"
+      },
+      {
+        "snapshot": {
+          "id": "sygnum-VN302",
+          "title": "Business Developer, External Asset Managers (EAM) (APAC)",
+          "company": "Sygnum Bank",
+          "link": "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN302",
+          "date": "2026-12-21T00:14:57.514Z",
+          "source": "Salesforce: Sygnum Bank [sygnum]",
+          "location": "Singapore",
+          "active": true,
+          "dateVerified": true,
+          "slug": "dev165"
+        },
+        "key": "sygnum-VN302",
+        "slug": "dev165",
+        "url": "https://hashtagweb3.com/dev165?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Sygnum Bank",
+        "title": "Business Developer"
+      },
+      {
+        "snapshot": {
+          "id": "8506123",
+          "title": "Anti-Financial Crime - Governance Lead",
+          "company": "Luno",
+          "link": "https://job-boards.greenhouse.io/luno/jobs/8506123",
+          "date": "2026-12-21T08:44:09-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Luno [luno]",
+          "location": "South Africa",
+          "department": "Compliance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "afcg"
+        },
+        "key": "8506123",
+        "slug": "afcg",
+        "url": "https://hashtagweb3.com/afcg?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Luno",
+        "title": "Anti-Financial Crime"
+      },
+      {
+        "snapshot": {
+          "id": "95532750-c381-4a7b-8878-8c05757ef4d5",
+          "title": "Head of Security, APAC",
+          "company": "Reap",
+          "link": "https://jobs.ashbyhq.com/reap/95532750-c381-4a7b-8878-8c05757ef4d5",
+          "date": "2026-12-14T14:51:06.926+00:00",
+          "source": "Ashby: Reap [reap]",
+          "location": "Remote (Hong Kong)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Security & IT",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec283"
+        },
+        "key": "95532750-c381-4a7b-8878-8c05757ef4d5",
+        "slug": "sec283",
+        "url": "https://hashtagweb3.com/sec283?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Reap",
+        "title": "Head of Security"
+      }
+    ],
+    "message": "- Zero Hash is hiring <a href=\"https://hashtagweb3.com/dcf2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Corporate Finance</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mgr324?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Investor Relations, Senior Manager</a>\n- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/dev165?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Developer, External Asset Managers</a>\n- Luno is hiring <a href=\"https://hashtagweb3.com/afcg?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Governance Lead</a>\n- Reap is hiring <a href=\"https://hashtagweb3.com/sec283?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Security</a>",
+    "slotKey": "2026-12-31:afternoon"
   }
 }
