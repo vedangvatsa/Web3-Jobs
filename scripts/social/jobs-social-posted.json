@@ -351920,7 +351920,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "91bf7821-7ef6-44d9-99b6-f622613c4882",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b36c74c5871fb99d5159c82"
     }
   ]
 }
