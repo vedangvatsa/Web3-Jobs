@@ -15053,5 +15053,118 @@
     "slotKey": "2026-12-31:morning",
     "messageId": 156983,
     "sentAt": "2026-12-31T11:29:56.899Z"
+  },
+  "14b9d1b8-13e1-4169-be55-79aa8e10b996": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T15:10:24.659Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "sygnum-VN308",
+          "title": "Front Risk Manager",
+          "company": "Sygnum Bank",
+          "link": "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN308",
+          "date": "2026-12-21T00:15:02.487Z",
+          "source": "Salesforce: Sygnum Bank [sygnum]",
+          "location": "Singapore",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr587"
+        },
+        "key": "sygnum-VN308",
+        "slug": "mgr587",
+        "url": "https://hashtagweb3.com/mgr587?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Sygnum Bank",
+        "title": "Front Risk Manager"
+      },
+      {
+        "snapshot": {
+          "id": "4010233201",
+          "title": "Senior/Product Designer - Visual Focus",
+          "company": "dtcpay",
+          "link": "https://job-boards.anz.greenhouse.io/dtcpay/jobs/4010233201",
+          "date": "2026-12-05T16:22:51-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: dtcpay [dtcpay]",
+          "location": "Singapore",
+          "department": "Design Studio",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm371"
+        },
+        "key": "4010233201",
+        "slug": "pm371",
+        "url": "https://hashtagweb3.com/pm371?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "dtcpay",
+        "title": "Senior/Product Designer"
+      },
+      {
+        "snapshot": {
+          "id": "e1b131f3-adfc-4027-9efc-b23dfa913b76",
+          "title": "Transaction Monitoring Rules Tuning Manager, Bulgaria",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/e1b131f3-adfc-4027-9efc-b23dfa913b76",
+          "date": "2026-12-19",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Sofia)",
+          "workplaceType": "hybrid",
+          "department": "Compliance",
+          "active": true,
+          "slug": "mgr570"
+        },
+        "key": "e1b131f3-adfc-4027-9efc-b23dfa913b76",
+        "slug": "mgr570",
+        "url": "https://hashtagweb3.com/mgr570?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Transaction Monitoring Rules Tuning Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8421107",
+          "title": "Sales Manager, Northern Europe, SMB - New Business",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8421107",
+          "date": "2026-12-02T09:41:36-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Dublin",
+          "department": "1180 GEO Sales HQ (EMEA)",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls441"
+        },
+        "key": "8421107",
+        "slug": "sls441",
+        "url": "https://hashtagweb3.com/sls441?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Sales Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5508143008",
+          "title": "Strategic Account Manager",
+          "company": "Block",
+          "link": "http://block.xyz/careers/jobs/5508143008?gh_jid=5508143008",
+          "date": "2026-12-10T15:11:20-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Block [block]",
+          "location": "Melbourne, Australia",
+          "department": "20405 S&M - Sales - Square Account Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls681"
+        },
+        "key": "5508143008",
+        "slug": "sls681",
+        "url": "https://hashtagweb3.com/sls681?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Block",
+        "title": "Strategic Account Manager"
+      }
+    ],
+    "message": "- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/mgr587?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Front Risk Manager</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/pm371?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Product Designer - Visual Focus</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/mgr570?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Transaction Monitoring Rules Tuning Manager, Bulgaria</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sls441?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Manager, Northern Europe, SMB</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/sls681?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Strategic Account Manager</a>",
+    "slotKey": "2026-12-31:afternoon"
   }
 }
