@@ -1,6 +1,7 @@
 import { getAllArticles } from '@/lib/articles';
 import { buildArticlePageMeta } from '@/lib/article-og-meta';
 import { buildUniqueJobMetaDescription, resolveJobSlug, getAllJobsWithSlugs, getLegacyJobSlugs, getRemediatedJobSlugs, isRetiredJobSlug } from '@/lib/job-guides';
+import { ensureDescriptionShardLoaded } from '@/lib/job-description-shard-loader';
 import { getTerm, getAllTerms, getAllCategorySlugs, getCategory as getGlossaryCategory } from '@/lib/glossary';
 import { getResourceByCanonicalSlug, getAllResourcePages } from '@/lib/pseo';
 import {
@@ -115,6 +116,7 @@ async function resolveJobMetadata(slug: string): Promise<OgPreviewMeta | null> {
   const resolution = await resolveJobSlug(slug);
   const job = resolution.job;
   if (!job || !resolution.canonicalSlug) return null;
+  await ensureDescriptionShardLoaded(job);
 
   return {
     title: normalizePreviewTitle(`${job.title} at ${job.company}`),

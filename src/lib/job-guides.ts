@@ -784,7 +784,8 @@ export function buildUniqueJobMetaDescription(job: Job): string {
       );
     };
 
-    // Scan first 8 sentences for an ideal, complete sentence between 50 and 125 characters
+    let longFallback: string | null = null;
+    // Scan first 8 sentences for an ideal, complete sentence between 50 and 155 characters
     for (const s of sentences.slice(0, 8)) {
       let clean = s
         .replace(/^(Role Overview|Responsibilities|About the role|Position Overview|Job Description):?\s*/i, '')
@@ -799,23 +800,42 @@ export function buildUniqueJobMetaDescription(job: Job): string {
 
       if (isJunk(clean)) continue;
 
-      if (clean.length >= 50 && clean.length <= 125) {
+      if (clean.length >= 50 && clean.length <= 155) {
         if (!/[.!?]$/.test(clean)) clean += '.';
         return clean;
       }
+
+      if (!longFallback && clean.length > 155) {
+        const trimmed = clean.slice(0, 152).replace(/\s+\S*$/, '').replace(/[,;:\s-]+$/, '');
+        if (trimmed.length >= 60) {
+          longFallback = `${trimmed}...`;
+        }
+      }
     }
+
+    if (longFallback) return longFallback;
   }
 
-  // Graceful, informative, un-truncated fallback strictly under 115 characters
-  const cleanTitle = (job.title || 'Role').replace(/\s*[\(\[].*?[\)\]]/g, '').trim();
-  const shortTitle = cleanTitle.length > 36 ? cleanTitle.slice(0, 34).trim() : cleanTitle;
+  // Graceful, informative, word-boundary-safe fallback under 155 characters
+  const trimAtWord = (text: string, maxLen: number): string => {
+    if (text.length <= maxLen) return text;
+    const cut = text.slice(0, maxLen).replace(/\s+\S*$/, '').replace(/[,;:\-\/&]+$/, '').trim();
+    return cut || text.slice(0, maxLen).trim();
+  };
+  const cleanTitle = (job.title || 'Role').replace(/\s*[\(\[].*?[\)\]]/g, '').trim() || (job.title || 'Role').trim();
+  const shortTitle = trimAtWord(cleanTitle, 52);
   const company = job.company?.trim() || 'the team';
+  const loc = cleanJobLocation(job.location || (job.isRemote ? 'Remote' : ''));
+  const locSuffix = loc && !shortTitle.toLowerCase().includes(loc.toLowerCase()) ? ` (${trimAtWord(loc, 28)})` : '';
 
-  const opt1 = `Join ${company} as ${shortTitle}. View responsibilities, requirements, and apply directly.`;
-  if (opt1.length <= 120) return opt1;
+  const opt1 = `${shortTitle} at ${company}${locSuffix}. View role details, requirements, and apply directly on Hashtag Web3.`;
+  if (opt1.length <= 155) return opt1;
 
-  const opt2 = `Explore the ${shortTitle} role at ${company} on Hashtag Web3.`;
-  if (opt2.length <= 120) return opt2;
+  const opt2 = `Join ${company} as ${shortTitle}${locSuffix}. View responsibilities, requirements, and apply directly.`;
+  if (opt2.length <= 155) return opt2;
+
+  const opt3 = `Explore the ${trimAtWord(cleanTitle, 40)} role at ${company} on Hashtag Web3.`;
+  if (opt3.length <= 155) return opt3;
 
   return `Explore this ${company} opening on Hashtag Web3.`;
 }

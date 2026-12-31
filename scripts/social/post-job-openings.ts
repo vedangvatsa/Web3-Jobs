@@ -48,6 +48,7 @@ import { verifyLinkedInBuffer } from './job-linkedin-verification';
 export { verifyLinkedInBuffer } from './job-linkedin-verification';
 import { PersonalLinkedInClient, personalLinkedInConfig } from './linkedin-personal';
 import { buildUniqueJobMetaDescription } from '../../src/lib/job-guides';
+import { ensureDescriptionShardLoaded } from '../../src/lib/job-description-shard-loader';
 import { sanitizeCompanyForSocial, shortenJobTitleForSocial } from '../../src/lib/social-share-constants.mjs';
 import { buildJobOgImageUrl, SITE_URL } from '../../src/lib/job-og';
 import { isJobAgeEligible } from '../../src/lib/job-age-policy.mjs';
@@ -1518,6 +1519,7 @@ export async function main(options: {store?: ReturnType<typeof createSocialState
     attemptedPlatforms.add('bluesky');
     try {
       console.log('Publishing to Bluesky...');
+      await ensureDescriptionShardLoaded(currentJob as any).catch(() => {});
       const metaDesc = buildUniqueJobMetaDescription(currentJob as any);
       const entry = await deliver('bluesky', blueskyPostText, {text: blueskyPostText, linkUrl: blueskyUrl, ogImageUrl, company, title, description: metaDesc},
         () => postToBluesky(blueskyPostText, blueskyUrl, ogImageUrl, company, title, metaDesc, beforeSend));
