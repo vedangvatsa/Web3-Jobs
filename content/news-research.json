@@ -337322,11 +337322,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "411551713f7fd1ad76e3",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T15:59:01.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "reason": "price-chatter",
+      "note": "Read the full Cointelegraph markets article. It is a Bitcoin price update (testing 9K ahead of the Fed minutes) with analyst commentary on Cuba strikes, not a concrete news event; the referenced Dec. 9 rate decision is already past.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:12:16.563Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "fa3d7be3e4360427082c": {
       "source": "Cointelegraph",
@@ -663680,6 +663690,18 @@
             }
           ],
           "reviewedAt": "2026-12-31T01:12:06.191Z"
+        },
+        "411551713f7fd1ad76e3": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Read the full Cointelegraph markets article. It is a Bitcoin price update (testing 9K ahead of the Fed minutes) with analyst commentary on Cuba strikes, not a concrete news event; the referenced Dec. 9 rate decision is already past.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:12:16.563Z"
         }
       },
       "baselineSlugs": [
