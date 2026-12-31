@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-31T03:14:04.320Z",
+  "generatedAt": "2026-12-31T11:29:20.212Z",
   "items": [
+    {
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 31 Dec 2026 10:25:50 +0000",
+      "creator": "William Suberg",
+      "contentSnippet": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+      "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+      "pubDate": "Thu, 31 Dec 2026 09:13:35 +0000",
+      "creator": "Danny Park",
+      "contentSnippet": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 31 Dec 2026 08:38:29 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 31 Dec 2026 05:09:07 +0000",
+      "creator": "Felix Ng",
+      "contentSnippet": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option...",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "pubDate": "Thu, 31 Dec 2026 04:39:51 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.",
+      "source": "Coindesk"
+    },
     {
       "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
       "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -10,7 +50,7 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
       "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 30 Dec 2026 23:26:58 +0000",
       "creator": "Felix Ng",
@@ -56,14 +96,6 @@
       "creator": "Stephen Alpher",
       "contentSnippet": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.",
       "source": "Coindesk"
-    },
-    {
-      "title": "Tezos Proposes Vienna A and B for 22nd Protocol Upgrade",
-      "link": "https://blockchain.news/news/tezos-vienna-a-b-22nd-protocol-upgrade",
-      "pubDate": "Wed, 30 Dec 2026 21:20:24 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "Tezos unveils Vienna A and B proposals, introducing stateful accounts and post-quantum cryptography to enhance security and governance. (Read More)",
-      "source": "Blockchain.News"
     },
     {
       "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
@@ -162,14 +194,6 @@
       "source": "The Block"
     },
     {
-      "title": "BSC-Reth Nearly Doubles Throughput in Latest Performance Tests",
-      "link": "https://blockchain.news/news/bsc-reth-doubles-throughput-performance-tests",
-      "pubDate": "Wed, 30 Dec 2026 14:31:28 GMT",
-      "creator": "Blockchain.News",
-      "contentSnippet": "BSC-Reth achieved nearly twice the throughput of prior configurations, with optimizations in transaction prewarming, block propagation, and validator ...",
-      "source": "Blockchain.News"
-    },
-    {
       "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
       "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 30 Dec 2026 13:07:52 +0000",
@@ -218,7 +242,7 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
       "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 30 Dec 2026 10:25:56 +0000",
       "creator": "William Suberg",
@@ -282,14 +306,6 @@
       "source": "Coindesk"
     },
     {
-      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-      "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-      "pubDate": "Wed, 30 Dec 2026 04:50:01 +0000",
-      "creator": "Shaurya Malwa",
-      "contentSnippet": "Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury y...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
       "link": "https://dailyhodl.com/2026/12/29/changer-stablecoin-wallet-launches-industry-first-wallet-score-for-all-users-after-1-5m-global-installations/",
       "pubDate": "Wed, 30 Dec 2026 02:05:22 +0000",
@@ -346,36 +362,12 @@
       "source": "Cointelegraph"
     },
     {
-      "title": "Ethereum to pause attester slashing amid AI security concerns",
-      "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 29 Dec 2026 20:35:54 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
-      "source": "Cointelegraph"
-    },
-    {
       "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
       "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
       "pubDate": "Tue, 29 Dec 2026 19:16:03 +0000",
       "creator": "Staff",
       "contentSnippet": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepen...",
       "source": "Decrypt"
-    },
-    {
-      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 29 Dec 2026 19:07:10 +0000",
-      "creator": "Isabelle Castro",
-      "contentSnippet": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 29 Dec 2026 17:41:49 +0000",
-      "creator": "Nate Kostar",
-      "contentSnippet": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
-      "source": "Cointelegraph"
     },
     {
       "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
@@ -495,14 +487,6 @@
       "pubDate": "Mon, 28 Dec 2026 09:45:58 +0000",
       "creator": "Danny Park",
       "contentSnippet": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
-      "source": "The Block"
-    },
-    {
-      "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
-      "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
-      "pubDate": "Mon, 28 Dec 2026 02:09:09 +0000",
-      "creator": "Zack Abrams",
-      "contentSnippet": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
       "source": "The Block"
     },
     {
