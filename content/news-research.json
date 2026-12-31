@@ -338935,7 +338935,27 @@
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 0,
       "expiresAt": "2027-01-02T17:46:32.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "articleSlug": "spxgrok",
+      "draftProgress": {
+        "id": "d8459840e375bdf171c8",
+        "day": "2026-12-31",
+        "articleSlug": "spxgrok",
+        "note": "Read Decrypt and Electrek on the NYT report that SpaceX used Claude to train Grok and cut access; drafting with image.",
+        "sourceChecks": [
+          {
+            "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+            "outcome": "read"
+          },
+          {
+            "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-31T01:05:38.790Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "54422cb00aab327b88ea": {
       "source": "The Defiant",
