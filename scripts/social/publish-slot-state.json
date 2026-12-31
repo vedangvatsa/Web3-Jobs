@@ -2505,10 +2505,12 @@
           "spxgrok",
           "dunamublock"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2026-12-31T02:44:44.259Z",
         "buildId": "daily-20261231-52871523293-1",
-        "rolloutId": "daily-20261231-52871523293-1"
+        "rolloutId": "daily-20261231-52871523293-1",
+        "buildState": "READY",
+        "observedAt": "2026-12-31T03:03:06.782Z"
       }
     ]
   }
