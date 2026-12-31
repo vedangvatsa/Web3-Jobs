@@ -337353,9 +337353,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "fa3d7be3e4360427082c",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T21:46:13.000Z",
       "lastSeenAt": "2026-12-31T00:50:25.459Z",
       "articleSlug": "fedminutes",
@@ -337385,7 +337385,29 @@
         "updatedAt": "2026-12-31T01:12:36.835Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the FOMC Dec 8-9 minutes, December SEP projections, Cointelegraph and Bitcoin Magazine reports. Draft eyes-verified: 712 words, links return 200, quality and formatting audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:23:34.856Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "b074918498826d5e0d5c": {
       "source": "CoinDesk",
@@ -663730,6 +663752,31 @@
             }
           ],
           "reviewedAt": "2026-12-31T01:12:16.563Z"
+        },
+        "fa3d7be3e4360427082c": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the FOMC Dec 8-9 minutes, December SEP projections, Cointelegraph and Bitcoin Magazine reports. Draft eyes-verified: 712 words, links return 200, quality and formatting audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:23:34.856Z",
+          "articleSlug": "fedminutes"
         }
       },
       "baselineSlugs": [
