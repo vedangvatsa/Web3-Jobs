@@ -351461,6 +351461,40 @@
       "attemptId": "30916e5b-fb0a-42a1-a34d-79c1c5f78658",
       "verification": "verified",
       "postId": "0xc0242123f48681a49f7d6cfb9740bbb9a1924f98"
+    },
+    {
+      "slug": "djt",
+      "company": "Chainlink Labs",
+      "title": "Default Job Template",
+      "platform": "farcaster",
+      "postedAt": "2026-12-31T18:58:05.955Z",
+      "expectedText": "Chainlink Labs is hiring Default Job Template\n\nhttps://hashtagweb3.com/djt/fc",
+      "snapshot": {
+        "id": "e69920af-1f1c-4694-8c5b-f2ea3a455420",
+        "title": "Default Job Template",
+        "company": "Chainlink Labs",
+        "link": "https://jobs.ashbyhq.com/chainlink-labs/e69920af-1f1c-4694-8c5b-f2ea3a455420",
+        "date": "2026-12-30",
+        "dateVerified": true,
+        "source": "Ashby: Chainlink Labs [chainlink-labs]",
+        "location": "Remote (Brazil)",
+        "workplaceType": "Remote",
+        "department": "People",
+        "active": true,
+        "slug": "djt"
+      },
+      "payload": {
+        "text": "Chainlink Labs is hiring Default Job Template\n\nhttps://hashtagweb3.com/djt/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/djt/fc"
+          }
+        ],
+        "channel_id": "founders"
+      },
+      "account": "channel:founders",
+      "attemptId": "f5f94255-a892-4e16-b463-5c402a849751",
+      "verification": "creating"
     }
   ]
 }
