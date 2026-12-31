@@ -338931,9 +338931,9 @@
         "BeInCrypto"
       ],
       "id": "d8459840e375bdf171c8",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T17:46:32.000Z",
       "lastSeenAt": "2026-12-31T00:50:25.459Z",
       "articleSlug": "spxgrok",
@@ -338955,7 +338955,29 @@
         "updatedAt": "2026-12-31T01:05:38.790Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the report that SpaceX used Claude to train Grok and cut employee access against Decrypt and Electrek, including stock move, Tesla access cutoff and Anthropic compute deal; 610-word draft passes quality, formatting and image gates.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+          "outcome": "read"
+        },
+        {
+          "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/spacex-stock-falls-grok-scandal-anthropic-ai/",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:06:25.920Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "54422cb00aab327b88ea": {
       "source": "The Defiant",
@@ -663437,6 +663459,31 @@
           ],
           "reviewedAt": "2026-12-31T01:05:02.762Z",
           "articleSlug": "wangapology"
+        },
+        "d8459840e375bdf171c8": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the report that SpaceX used Claude to train Grok and cut employee access against Decrypt and Electrek, including stock move, Tesla access cutoff and Anthropic compute deal; 610-word draft passes quality, formatting and image gates.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+              "outcome": "read"
+            },
+            {
+              "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/spacex-stock-falls-grok-scandal-anthropic-ai/",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:06:25.920Z",
+          "articleSlug": "spxgrok"
         }
       },
       "baselineSlugs": [
