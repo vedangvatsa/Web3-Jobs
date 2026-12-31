@@ -233,6 +233,9 @@
   "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
   "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
   "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
+  "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+  "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+  "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -701,6 +704,12 @@
   "When AI agents call, South Korea says it's OK to hang up",
   "OpenAI launches Skydive real-time AI agent",
   "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
+  "Alibaba releases Qwen-Audio-4 speech AI models",
+  "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+  "Robbyant raises 890 million dollars for robotics AI",
+  "Robbyant raises $890M to build a general-purpose robot ‘brain’",
+  "Anthropic shifts engineering talent to focus on AI security",
+  "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -934,5 +943,8 @@
   "fp:devic|lightweight|megabyt|open|packag|process|recognition|sourc|speech|supports75",
   "fp:access|answer|anthropic|complaint|elon|engineer|follow|musk|output|party",
   "fp:automat|call|caller|disconnect|discretion|emergency|employe|end|follow|giv",
-  "fp:assist|autopilot|computer|copilot|desktop|not|observ|openai|real|screen"
+  "fp:assist|autopilot|computer|copilot|desktop|not|observ|openai|real|screen",
+  "fp:alibaba|asr|audio4|automat|conversation|design|generation|liv|qwen|real",
+  "fp:890m|brain|chines|develop|dollar|general|purpos|robbyant|robot|robotic",
+  "fp:against|amodei|anthropic|attack|ceo|cyber|cybersecurity|dario|defend|engineer"
 ]
