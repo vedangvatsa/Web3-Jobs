@@ -817,43 +817,6 @@
       }
     },
     {
-      "id": "curated-bitcoin-altcoins-cryptocurrency-enthusiast-night-crypto-gathering-2026-11-30",
-      "name": "Bitcoin/Altcoins & Cryptocurrency Enthusiast Night - Crypto Gathering",
-      "startDate": "2026-11-30T18:30:00-05:00",
-      "endDate": "2026-11-30T21:30:00-05:00",
-      "disposition": "added",
-      "sourceFile": "verified-discovery.json",
-      "url": "https://www.eventbrite.com/e/bitcoinaltcoins-cryptocurrency-enthusiast-night-crypto-gathering-tickets-1981206450827",
-      "lane": "americas",
-      "reason": "No inventory match. Public dated local crypto discussion; no promotional giveaway claim retained.",
-      "evidence": [
-        {
-          "url": "https://www.eventbrite.com/e/bitcoinaltcoins-cryptocurrency-enthusiast-night-crypto-gathering-tickets-1981206450827",
-          "fetchedAt": "2026-10-20T08:05:46.263Z",
-          "excerpt": "Crypto Gathering - Discuss Everything Crypto. 2026-11-30T18:30:00-05:00 to 21:30:00-05:00. Dawson 39 Restaurant & Bar, 54 West 39th Street, New York, NY 10018. Organizer Crypto Gatherings. EventScheduled; tickets InStock.",
-          "sha256": "6275ed8ccd0c6513aa1e97eec54e65c05ab3601efc372179c0a0310e87257e27",
-          "representation": "html; JSON-LD and visible event summary"
-        }
-      ],
-      "primaryCheck": {
-        "fetchedAt": "2026-10-20T09:30:11.300Z",
-        "status": 200
-      },
-      "coverEvidence": {
-        "sourceUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F915313803%2F240086305688%2F1%2Foriginal.20241211-003921?w=940&auto=format%2Ccompress&q=75&sharp=10&s=3089d89fa0deffa8045747374ac896b1",
-        "fetchedAt": "2026-10-20T09:49:23.131Z",
-        "status": 200,
-        "local": "/events/curated-bitcoin-altcoins-cryptocurrency-enthusiast-00a7e407.webp",
-        "sourceSha256": "87a82c39fece8351ec56717267fc1af67bafb48dcf45e38bc73b51a592b1d9b0",
-        "sha256": "439e3558974705c55dc6e487513fd38e7e6839f90773ba52ba2c5023303a7e1e",
-        "originalWidth": 940,
-        "originalHeight": 541,
-        "width": 940,
-        "height": 541,
-        "bytes": 130174
-      }
-    },
-    {
       "id": "curated-blockchain-tech-summit-4th-annual-2027-09-28",
       "name": "Blockchain Tech Summit (4th Annual)",
       "startDate": "2027-09-28T11:00:00-04:00",

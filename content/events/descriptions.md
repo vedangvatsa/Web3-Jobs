@@ -34,84 +34,6 @@ Find new opportunities in analytics, compliance, fraud protection, and AI automa
 - 10:30-17:00 - Conference & Expo
 - 16:30-18:00 - Farewell Drinks Don't miss the AI in iGaming Summit 2026 offers an exciting opportunity to interact, learn, and shape the future of AI-powered iGaming, from responsible innovation to intelligent automation.
 
-<a id="event-b3f42b7f040846fb"></a>
-
-## RFC Official Launch 2026
-
-- Record: `connect-rfc-official-launch-2026`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-30T07:00:00.000Z
-- Description: Source-backed
-- Original page: <https://connectingthedot.xyz/events/rfc-official-launch-2026-20261118111130>
-
-### About the event
-
-RFC Official Launch 2026 is the inaugural unveiling event for the RFC Club on Monday, November 30, 2026, at The Livehouse by ATLAS in Bangkok. The afternoon gathers Web3 builders, digital community leads, and creators for the formal presentation of RFC's roadmap, governance model, and partnership ecosystem.
-
-### Event Program
-
-- **Keynote Unveiling:** Formal introduction to the RFC Club philosophy, digital membership structure, and collaborative platform utilities.
-- **Partner Showcase:** Presentations from key ecosystem collaborators detailing technical integrations, creator grants, and community initiatives.
-- **Live Entertainment & Networking:** Musical performances, interactive creator booths, refreshments, and evening community celebration.
-
-### Venue Location
-
-The Livehouse by ATLAS, Ratchadaphisek Soi 4, Huai Khwang, Bangkok 10310, Thailand. Modern soundstage and auditorium facilities.
-
-### Registration
-
-Free admission open to community members, builders, and media partners. Prior registration is recommended to guarantee badge collection.
-
-<a id="event-010b6dd7fa3e2aec"></a>
-
-## Web3 FOMO Fest — After Party
-
-- Record: `curated-web3-fomo-fest-after-party`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-30T10:00:00.000Z
-- Description: Source-backed
-- Original page: <https://docsend.com/view/qvk97ef8pcmk8esc>
-
-### About the event
-
-Web3 FOMO Fest is the official high-energy wrap celebration for Binance Blockchain Week Bangkok 2026, hosted by DTC Group and Phill Club Collective. Gathering more than 300 founders, venture capitalists, digital creators, and community ambassadors, the event blends world-class electronic music with immersive brand activations and relaxed rooftop networking.
-
-### Experience & Entertainment
-
-The celebration kicks off on the evening of November 30 at 17:00 and continues through the night until 02:00 on December 1. The night features live performances from international and local resident DJs, interactive tech showcase booths, bespoke cocktail bars, and dedicated VIP lounges for participating ecosystem sponsors.
-
-### Venue & Access
-
-Hosted at Muin Bangkok Club, one of the city's premier entertainment nightlife destinations. Entry requires advance RSVP verification or VIP partner guest accreditation.
-
-<a id="event-6bc54251a7056387"></a>
-
-## Watch Fun Creators Meetup
-
-- Record: `luma-superteam-s8zl`
-- Source: [curated-events.json](sources/curated-events.json)
-- Starts: 2026-11-30T10:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/superteam-s8zl>
-
-### About the event
-
-Watch Fun Creators Meetup is a dedicated creator-economy networking evening hosted by Superteam Thailand, Watchfun, and OnlyFounders on Monday, November 30, 2026. Taking place at Superteam Thailand HQ in Bangkok, the event connects Web3 video creators, streamers, artists, and growth marketers.
-
-### Evening Activities
-
-- **Interactive Rip Gacha:** Live gaming and digital collectibles unboxing activity with real-time community participation.
-- **Monetization & Sponsorship Panels:** Practical discussion on building sustainable creator revenues, negotiating protocol sponsorships, and expanding audience reach across Southeast Asia.
-- **Creator Social:** Open networking with content producers, video editors, and project founders. No minimum subscriber or follower count required to attend.
-
-### Venue
-
-Superteam Thailand HQ, Bangkok, Thailand. The hub provides a dedicated creative environment tailored for Web3 builders.
-
-### Admission & RSVP
-
-Free admission with host registration approval. Targeted at active creators, community storytellers, and streaming hosts.
-
 <a id="event-fc0b40e17642c508"></a>
 
 ## CLO Summit 2026
@@ -3183,36 +3105,6 @@ Discover the latest fintech innovations and new financial technology trends Find
 
 Participants practice sending Bitcoin on testnet, using test funds rather than real money. The organizer asks attendees to install the Blockstream wallet on an Android phone or iPhone before the workshop.
 
-<a id="event-e6faa311df7e71c8"></a>
-
-## Bitcoin/Altcoins & Cryptocurrency Enthusiast Night - Crypto Gathering
-
-- Record: `curated-bitcoin-altcoins-cryptocurrency-enthusiast-night-crypto-gathering-2026-11-30`
-- Source: [verified-discovery.json](sources/verified-discovery.json)
-- Starts: 2026-11-30T18:30:00-05:00
-- Description: Source-backed
-- Original page: <https://www.eventbrite.com/e/bitcoinaltcoins-cryptocurrency-enthusiast-night-crypto-gathering-tickets-1981206450827>
-
-### About the event
-
-Bitcoin/Altcoins & Cryptocurrency Enthusiast Night is a community meetup bringing together Bitcoiners, DeFi developers, and digital asset enthusiasts in New York City.
-
-### Event Overview
-
-Join builders, traders, and crypto newcomers at Dawson 39 Restaurant & Bar for open discussions on Bitcoin adoption, altcoin ecosystems, decentralized protocols, and digital property rights. Attendees can connect directly with other local operators and community members in a relaxed setting.
-
-### What to Expect
-
-- Informal roundtables on Bitcoin macro trends, Layer 2 networks, and crypto regulation.
-- Peer-to-peer networking with local Web3 engineers, founders, and investors.
-- Discussions on self-custody best practices and hardware wallet security.
-
-### Venue & Logistics
-
-- **Date & Time:** Monday, November 30, 2026 at 6:30 PM EST
-- **Location:** Dawson 39 Restaurant & Bar, 54 West 39th Street, New York, NY 10018
-- **Admission:** Free community meetup
-
 <a id="event-5188b6ca60e107ce"></a>
 
 ## Austin Bitcoin Club
@@ -3457,592 +3349,6 @@ When? November 30th
 - Original page: <https://luma.com/76s0u4sl>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-6a940ddbe1e71e5b"></a>
-
-## ASTER COMMUNITY COURT
-
-- Record: `luma-crypto-Bnxnu2332UNyBSP`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T08:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/jhefhuf1>
-
-### ASTER COMMUNITY COURT
-
-Bringing onchain conversations into real life
-
-Making new connections on the court
-
-ASTER COMMUNITY COURT will take place in Thailand on November 30 2026
-
-We welcome ASTER community members Web3 professionals and new friends to come together
-
-Through pickleball volleyball and other interactive games
-
-We hope to turn familiar online profiles into people we know in person
-
-- Whether you are new to pickleball
-- Or already enjoy the game
-- You are welcome to join
-
-Activities are planned to include pickleball volleyball interactive games and time to connect
-
-Meet new people share ideas and enjoy a relaxed time with the community
-
-More details about the schedule and participation will be announced later
-
-Venue and Facilities
-
-- Four indoor pickleball courts
-- Two outdoor pickleball courts
-- Three beach volleyball courts
-- Seating area
-- Free sports equipment
-- Please note the venue hours
-- Indoor areas are open from 3：30 PM to 5：40 PM
-- From 5：40 PM to 7：30 PM only outdoor areas will be open
-
-Entry Information
-
-- The venue has access control
-- Entry is limited to approved registrants
-- You may not bring anyone who is not registered or approved
-
-If your registration is not approved
-
-Please contact Telegram @PAH4399 to discuss your options
-
-Event Information
-
-Date November 30 2026
-
-Location Thailand
-
-See you on the court
-
-把链上的交流带到线下
-
-在球场上认识彼此
-
-ASTER COMMUNITY COURT 将于 2026 年 11 月 30 日在泰国举行
-
-我们邀请 ASTER 社区成员 Web3 从业者和对社区感兴趣的新朋友相聚球场
-
-通过匹克球 排球和其他互动游戏
-
-把线上熟悉的头像变成线下认识的伙伴
-
-无论你是第一次接触匹克球
-
-还是已经喜欢这项运动
-
-都欢迎加入
-
-活动计划包括匹克球 排球 互动游戏和自由交流
-
-让大家在运动与交谈中分享想法 认识新朋友
-
-享受轻松愉快的社区时光
-
-活动流程和参与方式将于后续公布
-
-场地与设施
-
-4 片室内匹克球场
-
-2 片室外匹克球场
-
-3 片沙滩排球场
-
-休息座位区
-
-免费运动器材
-
-请留意场地开放时间
-
-室内区域仅开放 15时30分至17时40分
-
-17时40分至19时30分期间仅开放户外区域
-
-入场须知
-
-场地实行人员管控
-
-请按报名审核结果入场
-
-不可携带未注册或未经批准的他人入场
-
-注册未通过的用户
-
-可通过 Telegram @PAH4399 联系协商
-
-活动信息
-
-日期 2026年11月30日
-
-地点 泰国
-
-球场见
-
-### About Aster
-
-Aster is a privacy-first onchain trading platform backed by YZi Labs, with unique features like Hidden Orders to protect user trading activity.
-
-It pioneers the frontier of on-chain trading through perpetual futures, spots, and earn products for top-trending assets, including RWAs, memes, and core crypto markets.
-
-### Connect with Aster & Aster Daily
-
-中文：
-
-<a id="event-3493a8554fda3c68"></a>
-
-## Daos Week - Institutional & Stablecoins Summit
-
-- Record: `luma-crypto-gN8DMyMWBNlfeQi`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T09:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/daosweek-day1>
-
-### About the event
-
-One day, one room, the people deciding how digital money works. Banks, stablecoin issuers, custodians, asset managers and regulators, with every speaker within reach
-
-### FIRST NAMES REVEALED
-
-2027: What's next for institutional digital assets? - Leaders from Franklin Templeton, Coinbase, Fireblocks, Laser Digital, Crypto.com, OKX, Ledger, Grant Thornton, and more share their perspectives on the future
-
-AGENDA ∙ Opening Fireside: Who really controls digital money? ∙ Private Roundtable: Who impacts the Institutional Client? Banks, Asset Managers or Crypto Platforms? ∙ Filmed Debate: Will banks capture the stablecoin business? Guests become part of the show
-
-> No main stage, no backstage: every speaker is in the room with you
-
-Every request is reviewed by the Daos team, so everyone around you is worth meeting
-
-1. Request your place below 2. We review your profile 3. Approved guests get the address and full details
-
-Request your place to hear first
-
-Daos Hub, Dubai Become a Partner - daos.co
-
-<a id="event-e331772156d76464"></a>
-
-## UniTour#3 - Garanti BBVA Kripto x Team1 Türkiye - Piri Reis Üniversitesi
-
-- Record: `luma-crypto-VSYTGPFFtTimdQC`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T10:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/unitour3-piri-reis-university>
-
-### About the event
-
-Garanti BBVA Kripto ve Team1 Türkiye iş birliğiyle düzenlenen UniTour#3, blockchain teknolojisini üniversite kampüslerine taşıyarak öğrencilere Web3 ekosistemini tanıtan eğitim ve kariyer zirvesidir.
-
-### Etkinlik Hakkında
-
-UniTour#3'ün 4. etkinliği, PRÜ Blockchain Kulübü'nün desteğiyle Piri Reis Üniversitesi'nde gerçekleşiyor. Etkinlik, öğrencilere blokzincir teknolojisinin temellerini, merkeziyetsiz finansı (DeFi) ve Web3 alanındaki kariyer fırsatlarını alanında uzman liderlerle doğrudan öğrenme imkanı sunar.
-
-### Program Akışı
-
-- **Blokzincir 101 & Kripto Varlıklar:** Dijital varlıkların evrimi ve geleceğin finansal altyapısı.
-- **Web3 Kariyer Paneli:** Girişimcilik, akıllı sözleşme geliştiriciliği ve ekosistem rollerinde kariyer fırsatları.
-- **Networking & Soru-Cevap:** Garanti BBVA Kripto ve Team1 yöneticileri ile doğrudan tanışma.
-
-<a id="event-3763d4823aab7beb"></a>
-
-## Padel Tournament - BingX Dubai Week 5.0
-
-- Record: `luma-crypto-NL5lKanjA2HDsPe`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T10:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ihbwqleq>
-
-### About the Tournament
-
-Join BingX for a competitive yet friendly padel tournament during BingX Dubai Week 5.0, taking place in parallel with Blockchain Life and AI Future Week 2026. Designed for crypto traders, partners, founders, and community builders, the tournament offers an energetic setting to build relationships outside the conference hall.
-
-Padel has rapidly emerged as the preferred sport for the global crypto community in Dubai. Whether you are an experienced player or picking up a racket for a fun afternoon, this round-robin tournament matches participants into dynamic doubles pairings with prizes, refreshments, and informal networking throughout the afternoon.
-
-### Tournament Schedule & Activities
-
-- 02:30 PM. Check-in, Warm-Up & Bracket Announcement
-- 03:00 PM. Round-Robin Group Matches
-- 05:00 PM. Semifinals & Championship Match
-- 06:00 PM. Trophy Presentation, Refreshments & Builder Social
-
-### Participation & Venue Information
-
-- Format: Friendly doubles tournament with rolling brackets
-- Equipment: Padel rackets and balls provided on-site
-- Location: Private padel club in Dubai (exact address sent to approved participants upon RSVP confirmation)
-- Host Contact: Connect with the BingX community team on Telegram (@eugenebingx) for bracket and team queries.
-
-<a id="event-05e7a3053c3b29ae"></a>
-
-## Crypto Banya Dubai — Conclave Premium Club
-
-- Record: `luma-crypto-qafoDafWDdBPxvY`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T11:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/uuufy824>
-
-### About the event
-
-Register on our website
-
-Unwind.
-
-Connect.
-
-Make room for a different kind of conversation.
-
-Step out of the conference mindset and join Conclave Premium Club at Banya Forrest in Dubai.
-
-This traditional banya gathering brings entrepreneurs and investors together in an informal, friendly setting ahead of Blockchain Life 2026.
-
-Share perspectives on crypto, investment trends and new projects, exchange experience and get to know potential collaborators beyond a quick introduction.
-
-### Event details
-
-- Date: Monday, November 30, 2026
-- Venue: Banya Forrest, Dubai
-- Participation fee: 1990 AED
-- Exact time and arrival instructions will be shared via Telegram after registration.
-
-How to register
-
-Please complete the registration form on our website and select Crypto Banya.
-
-Leave your name and Telegram username so our team can contact you with the details.
-
-You can also select Crypto Brunch and Conclave Yacht in the same form.
-
-Registration is handled on the Conclave Premium Club website.
-
-No payment is collected through the registration form; our team will share payment details via Telegram.
-
-### About your host
-
-Conclave Premium Club is an international business club for entrepreneurs and investors.
-
-Investment is one of our focus areas, and our gatherings bring people together to exchange ideas and explore potential collaborations.
-
-Register for Crypto Banya
-
-<a id="event-b797c9b8ed5004d6"></a>
-
-## Mining Discovery: Your First Bittensor Mining Competition
-
-- Record: `luma-crypto-auJs8zJ4OJyeqHk`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T13:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/t90n9jon>
-
-### About the event
-
-Join us for the begining of a series of 3 live workshops at 42 Paris to discover the Bittensor ecosystem and prepare for the Opentensor Foundation hackathon.
-
-This first workshop is a step into the shoes of a miner who forecasts a time series.
-
-You will discover how a subnet works, and how its incentive mechanism scores and rewards your work. Work in teams, compete on the live leaderboard and meet the main actors of the Bittensor ecosystem in 42 Paris campus.
-
-1 TAO to win!
-
-Workshop from 2 pm to 7 pm, then stay for the afterwork until midnight: networking with the Bittensor ecosystem, offered to all participants.
-
-Who is this for? This session is designed for builders in Paris. It is free and open to everyone.
-
-Who should join? Beginners as well as experienced builders. Come with your curiosity and your laptop, and we'll help you get started.
-
-In between the 3 workshops, you might want to check our Bittensor course on 42Blockchain e-learning platform ▶
-
-Join us on November 30th!
-
-Start where you are, find your people, find your idea, and find your way.
-
-<a id="event-052d3f468dbb9336"></a>
-
-## Liquidity Whales Hookah Night by CoinW & ArbitrageScanner.io
-
-- Record: `luma-crypto-qJLIzlJ1zqvwoHF`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T15:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/ulssvqko>
-
-### About the event
-
-Liquidity Whales Hookah Night by CoinW x ArbitrageScanner.io - a private gathering in Dubai with crypto whales, founders, and investors.
-
-Date & Time: November 30, 2026 | 7:00 PM.
-
-- 1:00 AM
-- DUBAI (The exact address will be shared after granting access)
-- > venue photos
-
-Welcome to the CoinW x ArbitrageScanner VIP Side Event, held one day before Blockchain Life Dubai 2026.
-
-On November 30th, we're bringing together all partners and crypto legends in a unique format:
-
-Get closer to the whales moving the market.
-
-Liquidity Whales Night by CoinW x ArbitrageScanner brings crypto investors, founders, and traders into one room to exchange market insights, explore deals, and connect with the people behind the capital.
-
-Your chance to get on their radar before the conference begins.
-
-We're hosting this event one day before Blockchain Life to help you ease into the conference rhythm and networking vibe in a relaxed atmosphere.
-
-Our goal is to unite the entire crypto community in one place. to unwind before the forum and create the right mood for informal communication and valuable connections.
-
-What awaits you at the event:
-
-- A live performance by a top rapper, exclusively for guests of the Liquidity Whales Hookah Night.
-- Signature cocktails and custom canapés for all attendees.
-- Networking with industry leaders
-- A private premium venue with futuristic design for relaxation, private talks, and the most important insights.
-
-Who will be among the guests:
-
-- VIP traders with over $5M in capital
-- KOLs, media representatives, and major platform delegates
-- Owners of Tier-1 crypto funds and private investors
-- Crypto projects funded by top-tier investors
-- ArbitrageScanner clients and leading crypto arbitrage traders
-
-How to join. choose your ticket on Lu.ma:
-
-1.
-
-Standard Pass.
-
-Free entry for Blockchain Life guests.
-
-Limited spots available - registration required.
-
-2.
-
-VIP Pass (MEDIA Partners + Assets/VC/Projects also qualify as VIP).
-
-By personal invitation only.
-
-If you'd like to join the VIP list, message the organizers and tell us why you should receive VIP access.
-
-This is a private event for crypto market leaders.
-
-Participants are carefully selected based on their profiles to ensure the event brings maximum value.
-
-Here you'll meet top players in the industry, network personally, and gain exclusive insights.
-
-Entry Policy: Be civilized.
-
-It's just a party.
-
-No entry without ticket.
-
-We reserve the right to refuse entry.
-
-Dress Code: Futuristic Elegance. dress like it's in the future.
-
-Futuristic, blue, and neon vibes.
-
-### About organizers
-
-CoinW is a global crypto exchange with 20 million+ registered users, bringing spot, futures, and automated copy trading into one platform.
-
-Trade your own strategy or choose from five copy-trading modes to follow traders and on-chain wallets - without placing every order yourself.
-
-With Smart Money copy trading, you can follow publicly verifiable wallet activity with zero profit-sharing charges, paying only standard trading and applicable funding fees.
-
-ArbitrageScanner.io - the best tools for crypto analysis and crypto arbitrage.
-
-The service covers more than 40 CEX and DEX, allowing users to find spreads between spot and futures, and operates without requiring API requests, making it safe for long-term use.
-
-The ecosystem includes:
-
-- Ascn.ai is a platform where you can hire a ready-made AI employee from $1 a day and hand over the work you do every week.
-
-Your AI employee answers common questions and pulls data from the tools you already use, giving your team more time to talk to customers and close deals.
-
-Ready-made AI employees are available for sales, lead generation, customer support, social media marketing, email marketing, SEO, GEO, advertising, and business analytics.
-
-- For other tasks, there are 300+ ready-made agents.
-
-Pick a template, connect your tools, and launch in a few minutes, or build your own agent without code.
-
-- For businesses, ASCN.
-
-AI offers turnkey automation, where the team builds a solution tailored to you and your needs.
-
-You can also launch your own AI agent service under your brand for $2,999.
-
-The WhiteLabel package includes a ready-made agent, a landing page, and payment setup.
-
-You set the price and sell subscriptions on your own domain.
-
-- QuickShock is a crypto advertising agency, providing turnkey token marketing, whitepapers, GEO promotion, bloggers, and media outreach.
-
-Any type of turnkey marketing.
-
-Contact @anonbusinessman on Telegram.
-
-<a id="event-93e744ff23fa746b"></a>
-
-## BingX Banya - BingX Dubai Week 5.0
-
-- Record: `luma-crypto-lfeZgxp3F7SO5xP`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T15:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/qnvpx8yp>
-
-### About the Experience
-
-Experience a restorative Russian-style banya and wellness retreat hosted by BingX as part of BingX Dubai Week 5.0. Designed as an exclusive retreat during the high-paced Blockchain Life and AI Future Week, this private gathering combines traditional steam rituals with high-level networking among crypto founders, exchange partners, and institutional traders.
-
-Participants can recharge through curated thermal cycles, cold plunge pools, and herbal steam aromatherapy in one of Dubai's premier luxury wellness retreats. The relaxed, tech-free environment fosters genuine conversations and strategic partnerships away from crowded expo floors.
-
-### Experience Highlights
-
-- Master-led thermal steam sessions and traditional banya venik rituals
-- Private contrast therapy: Finnish saunas, herbal steam rooms, and cold plunge baths
-- Gourmet herbal teas, fresh juices, and light organic refreshments
-- Curated networking in a quiet, private lounge with BingX executives and key partners
-
-### Access & Attendance Guidelines
-
-- Format: Private, capacity-limited wellness session
-- Location: Exclusive private wellness retreat in Dubai (location shared directly with approved guests)
-- Attire: Appropriate swimwear required; bathrobes, towels, and slippers provided on-site
-- Approval: Registration is subject to host approval via Luma.
-
-<a id="event-3995ee85c90591df"></a>
-
-## Avalanche Builder Series: Solidity Fundamentals
-
-- Record: `luma-crypto-LxPZNsa70snnqMa`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T15:30:00.000Z
-- Description: Listing stub
-- Original page: <https://luma.com/9u2wrtp7>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-5becf09343909020"></a>
-
-## INVEST YACHT BY CONNECT & CIFRA MARKETS
-
-- Record: `luma-crypto-ABp1YO3iMfyQVJr`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T16:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/n7sfnu2p>
-
-### INVEST YACHT BY CONNECT & CIFRA MARKETS - DUBAI
-
-150 investors and entrepreneurs will meet aboard one of Dubai's most luxurious yachts.
-
-An evening of investors for investors: sharing experience, discussing promising projects, investment opportunities and future partnerships.
-
-### SPECIAL GUEST: OLEG TORBOSOV
-
-Founder of Whitewill, an international luxury real estate agency and entrepreneur.
-
-### FEATURED GUESTS
-
-Alexey Korolenko - Executive Director of Cifra Markets, with 8+ years of experience in crypto and expertise in crypto regulation and crypto-fiat exchange.
-
-Nikita Anufriev - Creator of the leading Russian-language crypto podcast Headliners and Hash Hedge ambassador.
-
-Thomas Kralov - Chairman of Evedex and crypto expert with 2.5M+ social media followers.
-
-Discover more on our website
-
-### Who should attend
-
-The evening targets investors and entrepreneurs interested in crypto regulation, cross-asset opportunities, and partnership discussions during the Dubai yacht session.
-
-### Registration
-
-Standard registration is open on the organizer Luma page. Confirm schedule updates and venue details there before travel.
-
-<a id="event-7f2832b08d96ca71"></a>
-
-## Stripe Breakfast @ re:Invent
-
-- Record: `luma-crypto-l8VGld9SS7CNOEm`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T16:00:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/5d5kb5cd>
-
-### About the event
-
-Kick off AWS re:Invent with Stripe!
-
-Join Stripe at Mon Ami Gabi for breakfast, giveaways, and hands-on building on the first day of AWS re:Invent. Drop in to meet other developers, chat with the Stripe team, and try two interactive payment demos:
-
-- Build with Machine Payments Protocol (MPP): Run an agent that buys an article and returns a unique code you can redeem for a ticket to a show at The Sphere. Only 200 available, so show up early!
-- Pick the soundtrack: Use Stripe Terminal and stablecoin to add a song to the jukebox - or pay more to move it to the front of the queue.
-
-### Hosts StripeDevelopers. We host Stripe Developer Meetups in Stripe offices all over the world!
-
-About the organiser: Stripe Developer Meetups are community-driven events for anyone interested in building web, mobile, and Internet-of-Things applications using Stripe's payment solutions and APIs.
-
-<a id="event-ac03ee258b092213"></a>
-
-## Web3MD \| Baltimore Tech Community Meetup
-
-- Record: `luma-crypto-HbAu6WTE23hMupz`
-- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
-- Starts: 2026-11-30T22:30:00.000Z
-- Description: Source-backed
-- Original page: <https://luma.com/j0o3r453>
-
-### Web3MD | Baltimore Tech Community Meetup
-
-Connect. Collaborate. Build Maryland's Future.
-
-Web3MD hosts a Tech Community Meetup on Monday, November 30, 2026, bringing together Maryland's crypto, AI, Web3, blockchain, and emerging technology community.
-
-The purpose is simple: bring builders, founders, entrepreneurs, investors, operators, and curious newcomers together to network, exchange ideas, and explore what's being built across Maryland.
-
-The format is intentionally open: no panels, no slide decks, no formal program. Just meaningful conversations, new connections, and opportunities to collaborate.
-
-Whether you're building the next startup, exploring blockchain and AI, looking for partnerships, or simply curious about emerging technologies, you're welcome.
-
-Topics on the Table
-
-- What Maryland's crypto, blockchain, and emerging tech communities are building
-- The state of the Baltimore and statewide Web3 ecosystem
-- Startup opportunities, funding, hiring, and strategic partnerships
-- Connecting founders, investors, developers, and community leaders
-- What's ahead for Maryland's innovation ecosystem in 2027
-
-### Event Details
-
-When: Monday, November 30, 2026
-
-Time: 6:00. 9:00 PM EST
-
-Where: Leinie Lodge & Beer Garden Power Plant Live!, Baltimore, Maryland
-
-Cost: Free, registration required
-
-Hosted by: Web3MD (Web3 Maryland)
-
-Who Should Attend: Founders, builders, developers, investors, entrepreneurs, students, and anyone interested in Web3 and emerging technologies.
-
-Let's Build Maryland's Tech Ecosystem Together.
-
-Great ecosystems are built through real connections. Join us for an evening of conversation, collaboration, and community.
-
-RSVP today. Space is limited.
-
-Includes: Light food and refreshments Hosted by: Web3 Maryland Supported by: Stand With Crypto
 
 <a id="event-db96f323eb523712"></a>
 
@@ -15049,6 +14355,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-a06751480c59938d"></a>
+
+## LOCALHOST NYC: Sovereign AI Hackathon 2.0 🗽
+
+- Record: `luma-crypto-E6chcOD1l7AoZBX`
+- Source: [luma-crypto-events.json](sources/luma-crypto-events.json)
+- Starts: 2027-01-23T14:00:00.000Z
+- Description: Listing stub
+- Original page: <https://luma.com/5mm5p1co>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-83c2cdc2b0e29c6c"></a>
 
 ## Mastering Bitcoin’s Market State - Day 1 \| Reading Bitcoin’s Market State
@@ -18151,102 +17469,6 @@ An organizer description has not been verified for this record. Any previous cop
 
 Join the Global Blockchain Show Abu Dhabi 2026 - the premier crypto event uniting top Web3 leaders, innovators & investors across the UAE.
 
-<a id="event-ec468f9f3f7c6a75"></a>
-
-## The Future of Real Estate Is Here: Discover E-Estate & Tokenized Investing
-
-- Record: `eb-1994249888099`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/the-future-of-real-estate-is-here-discover-e-estate-tokenized-investing-tickets-1994249888099>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-ad91220b44fd279e"></a>
-
-## Bitcoin Beginner Workshops - Entdecke Bitcoin
-
-- Record: `eb-1996438308724`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.de/e/bitcoin-beginner-workshops-entdecke-bitcoin-tickets-1996438308724>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-337a9d8e83034ec4"></a>
-
-## Decoding Bitcoin study cohort
-
-- Record: `eb-2003273752721`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/decoding-bitcoin-study-cohort-tickets-2003273752721>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-a54ec6bf288e3417"></a>
-
-## 20 Jahre Unternehmeredition
-
-- Record: `eb-2003335431203`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.de/e/20-jahre-unternehmeredition-tickets-2003335431203>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-feebba3e9d895cfd"></a>
-
-## Tech Startups Networking Event: Founders, CTOs & Technical Partners
-
-- Record: `eb-2003772540609`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.co.uk/e/tech-startups-networking-event-founders-ctos-technical-partners-tickets-2003772540609>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-7fa51ca368276c53"></a>
-
-## National Consumer Credit Summit
-
-- Record: `eb-2004013417077`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.com/e/national-consumer-credit-summit-tickets-2004013417077>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-82b3be1c7034c355"></a>
-
-## BITCOIN DÉBRIEF À MONTMARTRE !
-
-- Record: `eb-2005121683933`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.fr/e/billets-bitcoin-debrief-a-montmartre-2005121683933>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-5fc078e996c0f07c"></a>
-
-## Bitcoin Meetup a Paris
-
-- Record: `eb-2005122449222`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30
-- Description: Unverified stored copy
-- Original page: <https://www.eventbrite.fr/e/billets-bitcoin-meetup-a-paris-2005122449222>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
 <a id="event-b233634f4dcd707c"></a>
 
 ## Sky Dive Dubai - BingX Dubai Week 5.0
@@ -18268,102 +17490,6 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2026-11-30T05:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://daos.co/>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-28f426f0ac116d6d"></a>
-
-## Founders Fight Club Berlin by Unicorn Bakery x fertig.ai x SDRs of Germany
-
-- Record: `luma-evt-IC4o7iTLCv10WuA`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30T09:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/fight-club-nov-ber>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-0a1dc482a69b2fb1"></a>
-
-## Daos Week - Institutional & Stablecoins Summit
-
-- Record: `w3v-daos-week-institutional-stablecoins-summit-26-11-30`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30T09:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/daosweek-day1>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-4ce541ef9b57555c"></a>
-
-## Padel Tournament - BingX Dubai Week 5.0
-
-- Record: `w3v-padel-tournament-bingx-dubai-week-5-26-11-30`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30T10:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/ihbwqleq>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-40147af65c9ea0b8"></a>
-
-## EcoX Network - Blockchain Week 2026 - MeetUp
-
-- Record: `luma-evt-LIUIaRbnVLDhyrX`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30T15:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/ecox-zcsv>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-4daffc384b46db66"></a>
-
-## Liquidity Whales Hookah Night by CoinW & ArbitrageScanner.io
-
-- Record: `w3v-liquidity-whales-hookah-night-coinw-arbitragescanner-26-11-30`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30T15:00:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/ulssvqko>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-8294a4b1e9e6ae46"></a>
-
-## CryptoMondays MENA x Minds by Animoca Brands – AI & Robotics Edition
-
-- Record: `w3v-cryptomondays-mena-x-minds-animoca-brands-26-11-30`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30T15:30:00.000Z
-- Description: Unverified stored copy
-- Original page: <https://luma.com/pags26s3>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-5681ea77846a9d9a"></a>
-
-## CHROMATIC DIALOGUES
-
-- Record: `luma-evt-HTsLDg5t7F8BEHw`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30T17:00:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/58ujn1wc>
-
-An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
-
-<a id="event-c21388b6cbbdc15e"></a>
-
-## CAD & Cure: 3D Design & Silicone Molding Workshop
-
-- Record: `luma-evt-f5dyVMHqx3GmqUT`
-- Source: [events-cache.json](sources/events-cache.json)
-- Starts: 2026-11-30T17:30:00.000Z
-- Description: Missing
-- Original page: <https://lu.ma/6im7wujt>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -26547,6 +25673,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-65c4b573426d6a31"></a>
+
+## Forward Deployed Engineers: Build Your Portfolio — In-Person Job Hunt Working Session to Start 2027 (NYC)
+
+- Record: `luma-evt-PxrzTMjg5Tw0kVM`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-02T19:00:00.000Z
+- Description: Missing
+- Original page: <https://lu.ma/mjez16nb>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-24de360fab445726"></a>
 
 ## Blockchain & Cryptocurrency Training Series for Beginners
@@ -26895,6 +26033,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-a6035b4a76b59bce"></a>
+
+## Bienvenidos a charla en Español.
+
+- Record: `mu-317855558`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-05T18:30:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/des-moines-spanish-conversation-group/events/317855558/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-30981af07c5e9c16"></a>
 
 ## Portland Underwater Hockey
@@ -27101,7 +26251,7 @@ An organizer description has not been verified for this record. Any previous cop
 
 <a id="event-1167e75c8ea275f4"></a>
 
-## Forward Deployed Engineers: Automate Your Job Hunt with Grok Bot (+ Meet Hiring Managers) — NYC
+## Forward Deployed Engineers: Meet a Cresta FDE Recruiter + Automate Your Job Hunt with Grok Bot — NYC
 
 - Record: `luma-evt-iPU9gxyxgowmsPp`
 - Source: [events-cache.json](sources/events-cache.json)
@@ -29661,6 +28811,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-b2943bf18533578b"></a>
+
+## Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano
+
+- Record: `mu-317415632`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-01-26T10:00:00-06:00
+- Description: Unverified stored copy
+- Original page: <https://www.meetup.com/lfdt-chicago/events/317415632/>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-830a6aa18afefefa"></a>
 
 ## Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano
@@ -30318,6 +29480,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-b9757d8bef7a7e3d"></a>
+
+## Agentic Finance Hong Kong 2027
+
+- Record: `w3v-agentic-finance-hong-2027-02-01`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-01T08:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/afhk27>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-81cc71f7f9aae810"></a>
 
 ## Consensus 2027: Web3 Global Counsel Roundtable & Networking
@@ -30327,6 +29501,30 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-02-01T09:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/gj6oggm9>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-7bfbdb922a9c9ad2"></a>
+
+## Move With Money - The Opening Night Gathering
+
+- Record: `w3v-move-with-money-2027-02-01`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-01T09:45:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/9osozwia>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-70b341b1d91fb15d"></a>
+
+## Happy Hour: An Evening with Codex
+
+- Record: `w3v-happy-hour-an-2027-02-01`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-01T11:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/codexfx-rdam>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
@@ -30390,6 +29588,18 @@ An organizer description has not been verified for this record. Any previous cop
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
+<a id="event-933197d40a57f66d"></a>
+
+## Solana Accelerate Hong Kong
+
+- Record: `w3v-solana-accelerate-hong-kong`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-02T01:30:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/acc-hk>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
 <a id="event-8b892465b86225cc"></a>
 
 ## Executive Lunch with Codex
@@ -30399,6 +29609,18 @@ An organizer description has not been verified for this record. Any previous cop
 - Starts: 2027-02-02T04:00:00.000Z
 - Description: Unverified stored copy
 - Original page: <https://luma.com/codexfx-mxlu>
+
+An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
+
+<a id="event-678c5f84e639d66d"></a>
+
+## Finality Forum HK
+
+- Record: `w3v-finality-forum-hk-2027-02-02`
+- Source: [events-cache.json](sources/events-cache.json)
+- Starts: 2027-02-02T04:00:00.000Z
+- Description: Unverified stored copy
+- Original page: <https://luma.com/9r07ih0f>
 
 An organizer description has not been verified for this record. Any previous copy is retained in the source JSON for review.
 
