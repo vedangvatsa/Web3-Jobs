@@ -337198,11 +337198,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "5c15694a830685bc9ef5",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T01:54:18.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "reason": "not-a-concrete-event",
+      "note": "Suleyman's essay is a set of 2027 predictions and a policy opinion calling for a ban, not a launch, filing, vote, ruling or other concrete event; no proposal or enforcement step was announced.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:11:04.502Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "36457110cda83f0faebb": {
       "source": "CryptoSlate",
@@ -663592,6 +663602,18 @@
           ],
           "reviewedAt": "2026-12-31T01:10:53.904Z",
           "articleSlug": "donie"
+        },
+        "5c15694a830685bc9ef5": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Suleyman's essay is a set of 2027 predictions and a policy opinion calling for a ban, not a launch, filing, vote, ruling or other concrete event; no proposal or enforcement step was announced.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:11:04.502Z"
         }
       },
       "baselineSlugs": [
