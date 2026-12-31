@@ -384,6 +384,9 @@
   "https://hashtagweb3.com/polymarketohio?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/kalshibitgo?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/shinhanstable?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/waystonek1?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bittensorhack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/fedminutes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1150,6 +1153,12 @@
   "Kalshi lets Prime clients borrow against bitcoin and ether for perpetual futures margin",
   "Shinhan and SBI test yen stablecoin for Japan-Korea travel",
   "Shinhan Card and SBI test yen stablecoin payments for Japan-Korea travel",
+  "Waystone updates Bitcoin proposal and releases three draft BIPs",
+  "Bitcoin developers add standalone secp256k1 to Waystone and publish three draft BIPs",
+  "Bittensor co-founder to repay users after $39 million hack",
+  "Bittensor co-founder pledges to repay users after $39M hack",
+  "Federal Reserve officials consider larger interest rate increases",
+  "Fed minutes show officials open to larger hikes as inflation progress stalls",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1534,5 +1543,8 @@
   "fp:128|account|address|aip137|allow|approv|apto|chang|current|dsa",
   "fp:claim|claus|commerc|constitution|contract|court|event|federal|law|licens",
   "fp:against|allow|bank|bitgo|borrow|client|collateral|ether|futur|kalshi",
-  "fp:asset|border|card|cover|cross|digital|japan|korea|payment|pegg"
+  "fp:asset|border|card|cover|cross|digital|japan|korea|payment|pegg",
+  "fp:add|bip|draft|hashston|objection|option|proposal|publish|resolv|rival",
+  "fp:000|39m|affect|bittensor|compensation|distribut|few|founder|hack|next",
+  "fp:basis|committe|consider|expect|federal|hik|increas|inflation|interest|larger"
 ]
