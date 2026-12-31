@@ -351117,8 +351117,9 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "852eeb25-2154-4334-af50-a8d0febb6df3",
-      "verification": "pending",
-      "postId": "6b36a5c31ce30ac4b7a1b406"
+      "verification": "verified",
+      "postId": "6b36a5c31ce30ac4b7a1b406",
+      "permalink": "https://twitter.com/hashtag_web3/status/2138711332127916438"
     }
   ]
 }
