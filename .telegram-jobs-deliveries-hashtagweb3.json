@@ -14938,7 +14938,7 @@
     "sentAt": "2026-12-31T00:37:16.610Z"
   },
   "541ec7d5-3b2e-49f5-8f4e-38e76fed3a53": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-31T11:29:54.261Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -15050,6 +15050,8 @@
       }
     ],
     "message": "- Kalshi is hiring <a href=\"https://hashtagweb3.com/pv?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Partnership Valuation</a>\n- dtcpay is hiring <a href=\"https://hashtagweb3.com/ob25?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Merchant Onboarding &amp; Operations Analyst</a>\n- Block is hiring <a href=\"https://hashtagweb3.com/eng1639?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer, Platform Hardening</a>\n- Crystal Intelligence is hiring <a href=\"https://hashtagweb3.com/vpss5?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">VP, US Public Sector &amp; Strategic Partnerships</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mkt376?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Kazakh Language Manager</a>",
-    "slotKey": "2026-12-31:morning"
+    "slotKey": "2026-12-31:morning",
+    "messageId": 156983,
+    "sentAt": "2026-12-31T11:29:56.899Z"
   }
 }
