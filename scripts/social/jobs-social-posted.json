@@ -349036,7 +349036,8 @@
       },
       "account": "channel:build",
       "attemptId": "af23a421-b943-43fe-b610-3f2a995db888",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x78f7251f09595e42a208a091197ed4399443f509"
     }
   ]
 }
