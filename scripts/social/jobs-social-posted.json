@@ -350294,6 +350294,35 @@
       "verification": "verified",
       "postId": "6b3670a06fcef7f14c9868de",
       "permalink": "https://twitter.com/hashtag_web3/status/2138654276138246636"
+    },
+    {
+      "slug": "sa2",
+      "company": "Figure",
+      "title": "Servicing Administrator",
+      "platform": "threads",
+      "postedAt": "2026-12-31T15:11:20.478Z",
+      "expectedText": "Figure is hiring Servicing Administrator: https://hashtagweb3.com/sa2/th",
+      "snapshot": {
+        "id": "8992828002",
+        "title": "Servicing Administrator",
+        "company": "Figure",
+        "link": "https://job-boards.greenhouse.io/figure/jobs/8992828002",
+        "date": "2026-12-29T19:37:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Figure [figure]",
+        "location": "Remote",
+        "department": "Servicing",
+        "active": true,
+        "salary": "$22 – $27/hr",
+        "dateVerified": true,
+        "slug": "sa2"
+      },
+      "payload": {
+        "text": "Figure is hiring Servicing Administrator: https://hashtagweb3.com/sa2/th",
+        "link_attachment": "https://hashtagweb3.com/sa2/th"
+      },
+      "attemptId": "4c9ea5b9-997d-48db-ade5-16699c999d1a",
+      "verification": "creating"
     }
   ]
 }
