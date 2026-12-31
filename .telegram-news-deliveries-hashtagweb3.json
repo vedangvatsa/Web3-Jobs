@@ -4281,5 +4281,36 @@
     "slotKey": "2026-12-31:afternoon",
     "messageId": 156987,
     "sentAt": "2026-12-31T15:12:32.996Z"
+  },
+  "7fa80b65-9558-4576-89b5-5427a4c01206": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T21:22:07.304Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Meta AI Chief Apologizes for Leaked Comments About Humans",
+        "summary": "Wang apologized for leaked audio calling humans stupid and describing tech giants as draining the economy.",
+        "link": "https://hashtagweb3.com/wangapology?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Meta AI chief Alexandr Wang apologizes for retreat remarks about humans and AI"
+      },
+      {
+        "index": -1,
+        "headline": "SpaceX stock drops following report on Grok training methods",
+        "summary": "Shares declined after reports stated SpaceX stopped using Anthropic's Claude to train its AI chatbot.",
+        "link": "https://hashtagweb3.com/spxgrok?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SpaceX stock falls after report it used Claude to train Grok"
+      },
+      {
+        "index": -1,
+        "headline": "Ethena adds USAT token to back USDe stablecoin",
+        "summary": "Users can now mint and redeem USDe using USAT, with a proposed initial cap of $100 million.",
+        "link": "https://hashtagweb3.com/usat?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethena Adds Tether's USAT as USDe Backing and Redemption Asset"
+      }
+    ],
+    "slotKey": "2026-12-31:evening"
   }
 }
