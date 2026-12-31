@@ -26662,7 +26662,7 @@
     "sentAt": "2026-12-31T15:10:13.855Z"
   },
   "9b72c51a-163e-4ccd-8795-8de7a85bebfe": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-31T15:10:15.824Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -26781,6 +26781,8 @@
       }
     ],
     "message": "- Zero Hash is hiring <a href=\"https://hashtagweb3.com/dcf2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Director, Corporate Finance</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mgr324?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Investor Relations, Senior Manager</a>\n- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/dev165?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Developer, External Asset Managers</a>\n- Luno is hiring <a href=\"https://hashtagweb3.com/afcg?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Governance Lead</a>\n- Reap is hiring <a href=\"https://hashtagweb3.com/sec283?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Security</a>",
-    "slotKey": "2026-12-31:afternoon"
+    "slotKey": "2026-12-31:afternoon",
+    "messageId": 301,
+    "sentAt": "2026-12-31T15:10:18.502Z"
   }
 }
