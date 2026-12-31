@@ -351055,6 +351055,35 @@
       "verification": "pending",
       "postId": "6b3671bc5871fb99d5ebdc36",
       "error": "LinkedIn CVin.Bio receipt 6b3671bc5871fb99d5ebdc36 remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "sa2",
+      "company": "Figure",
+      "title": "Servicing Administrator",
+      "platform": "facebook",
+      "postedAt": "2026-12-31T15:11:20.478Z",
+      "expectedText": "Figure is hiring Servicing Administrator: https://hashtagweb3.com/sa2/fb",
+      "snapshot": {
+        "id": "8992828002",
+        "title": "Servicing Administrator",
+        "company": "Figure",
+        "link": "https://job-boards.greenhouse.io/figure/jobs/8992828002",
+        "date": "2026-12-29T19:37:41-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Figure [figure]",
+        "location": "Remote",
+        "department": "Servicing",
+        "active": true,
+        "salary": "$22 – $27/hr",
+        "dateVerified": true,
+        "slug": "sa2"
+      },
+      "payload": {
+        "message": "Figure is hiring Servicing Administrator: https://hashtagweb3.com/sa2/fb",
+        "link": "https://hashtagweb3.com/sa2/fb"
+      },
+      "attemptId": "ab3f2cb3-a04f-452c-bec9-3f1c6eec308d",
+      "verification": "creating"
     }
   ]
 }
