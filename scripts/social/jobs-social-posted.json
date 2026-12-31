@@ -349252,7 +349252,8 @@
       },
       "account": "channel:ai",
       "attemptId": "ce3474e2-337e-467d-a890-f60486b68b10",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xbc6c68c846cc764e8a7bb35cf46ed6dabe0aa18f"
     }
   ]
 }
