@@ -26786,7 +26786,7 @@
     "sentAt": "2026-12-31T15:10:18.502Z"
   },
   "e064e62c-5883-4ebd-9d9d-67dc273d710d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-31T21:20:15.273Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -26902,6 +26902,8 @@
       }
     ],
     "message": "- Coinflow is hiring <a href=\"https://hashtagweb3.com/cmp332?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Operations &amp; Strategy Lead</a>\n- Nium is hiring <a href=\"https://hashtagweb3.com/eng1946?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer</a>\n- Elliptic is hiring <a href=\"https://hashtagweb3.com/sls586?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Enterprise Sales Director</a>\n- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/an204?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Risk Strategy Analyst</a>\n- Fireblocks is hiring <a href=\"https://hashtagweb3.com/eng1237?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sales Engineer</a>",
-    "slotKey": "2026-12-31:evening"
+    "slotKey": "2026-12-31:evening",
+    "messageId": 16805,
+    "sentAt": "2026-12-31T21:20:18.039Z"
   }
 }
