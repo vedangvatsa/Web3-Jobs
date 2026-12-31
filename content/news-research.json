@@ -337812,9 +337812,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "934b4ebe1c048edfe1f3",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T18:25:50.000Z",
       "lastSeenAt": "2026-12-31T00:50:25.459Z",
       "articleSlug": "bittensorhack",
@@ -337840,7 +337840,33 @@
         "updatedAt": "2026-12-31T01:24:20.841Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph, Unchained and crypto.news reports plus the RISC Zero advisory and merged Subtensor pull request. Draft 653 words, all five outbound links return 200, quality and formatting audits clean.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/suspected-exploit-prompts-bittensor-to-halt-its-blockchain/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/bittensor-hack-sees-91000-tao-recovered-as-co-founder-pledges-compensation/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/risc0/risc0/security/advisories/GHSA-2hwm-f3w3-mqh4",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/RaoFoundation/subtensor/pull/3606",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2026-12-31T01:25:08.596Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "369c3a363d73f7c3157f": {
       "source": "The Defiant",
@@ -663801,6 +663827,35 @@
           ],
           "reviewedAt": "2026-12-31T01:23:34.856Z",
           "articleSlug": "fedminutes"
+        },
+        "934b4ebe1c048edfe1f3": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph, Unchained and crypto.news reports plus the RISC Zero advisory and merged Subtensor pull request. Draft 653 words, all five outbound links return 200, quality and formatting audits clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/suspected-exploit-prompts-bittensor-to-halt-its-blockchain/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/bittensor-hack-sees-91000-tao-recovered-as-co-founder-pledges-compensation/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/risc0/risc0/security/advisories/GHSA-2hwm-f3w3-mqh4",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/RaoFoundation/subtensor/pull/3606",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2026-12-31T01:25:08.596Z",
+          "articleSlug": "bittensorhack"
         }
       },
       "baselineSlugs": [
