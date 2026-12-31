@@ -349402,9 +349402,10 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "a55d015e-e8a6-49bf-8124-453e3fc1e383",
-      "verification": "pending",
+      "verification": "verified",
       "postId": "6b35a4da5871fb99d5977f8b",
-      "error": "LinkedIn #Web3 receipt 6b35a4da5871fb99d5977f8b remains pending: provider status=sending; read-only reconciliation required"
+      "error": "LinkedIn #Web3 receipt 6b35a4da5871fb99d5977f8b remains pending: provider status=sending; read-only reconciliation required",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544201254307291137"
     },
     {
       "slug": "aso1125",
