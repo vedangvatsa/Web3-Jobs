@@ -236,6 +236,9 @@
   "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
   "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
   "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+  "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+  "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -710,6 +713,12 @@
   "Robbyant raises $890M to build a general-purpose robot ‘brain’",
   "Anthropic shifts engineering talent to focus on AI security",
   "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+  "Meta constructs massive AI data center in Louisiana",
+  "2026’s biggest power play",
+  "US agencies mandate transition to post-quantum cryptographic standards",
+  "Washington's latest encryption warning names the algorithms companies should replace first",
+  "NEJM AI integrates automated checks into peer review process",
+  "Medical journal NEJM AI makes AI checks a standard part of peer review",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -946,5 +955,8 @@
   "fp:assist|autopilot|computer|copilot|desktop|not|observ|openai|real|screen",
   "fp:alibaba|asr|audio4|automat|conversation|design|generation|liv|qwen|real",
   "fp:890m|brain|chines|develop|dollar|general|purpos|robbyant|robot|robotic",
-  "fp:against|amodei|anthropic|attack|ceo|cyber|cybersecurity|dario|defend|engineer"
+  "fp:against|amodei|anthropic|attack|ceo|cyber|cybersecurity|dario|defend|engineer",
+  "fp:27b|biggest|center|city|construct|demand|electricity|exceed|facility|louisiana2026",
+  "fp:256|against|agency|algorithm|cryptographic|encryption|futur|identifi|lik|mandat",
+  "fp:automat|check|error|flag|integrat|journal|manag|medical|nejm|paper"
 ]

@@ -3123,7 +3123,7 @@
     "sentAt": "2026-12-31T11:30:03.910Z"
   },
   "4d906b9f-7a0c-444a-a4ae-69191e39cf6b": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-31T15:13:29.449Z",
     "stories": [
       {
@@ -3157,6 +3157,8 @@
         "originalTitle": "Medical journal NEJM AI makes AI checks a standard part of peer review"
       }
     ],
-    "slotKey": "2026-12-31:afternoon"
+    "slotKey": "2026-12-31:afternoon",
+    "messageId": 193736,
+    "sentAt": "2026-12-31T15:13:39.811Z"
   }
 }
