@@ -349445,7 +349445,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "316c300d-4456-44b6-ad23-110cbce69935",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b35a4f8897ea29066cc85e4"
     }
   ]
 }
