@@ -351180,7 +351180,8 @@
         "description": "Join Chainlink Labs as Default Job Template. View responsibilities, requirements, and apply directly."
       },
       "attemptId": "32d8c72e-bd2f-464d-9302-8853bce7740c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n5yeifcbhy2x"
     }
   ]
 }
