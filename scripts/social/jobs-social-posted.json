@@ -352359,6 +352359,39 @@
       "attemptId": "b7a4a5aa-b9f2-4169-aa0f-d8ee716f5d6d",
       "verification": "verified",
       "postId": "0x1ee7d4896ef8a5da73fe79a74ada21515f962e8b"
+    },
+    {
+      "slug": "sls1048",
+      "company": "Strategy",
+      "title": "Account Executive",
+      "platform": "farcaster",
+      "postedAt": "2026-12-31T21:21:05.768Z",
+      "expectedText": "Strategy is hiring Account Executive\n\nhttps://hashtagweb3.com/sls1048/fc",
+      "snapshot": {
+        "id": "744000169451854",
+        "title": "Account Executive",
+        "company": "Strategy",
+        "link": "https://jobs.smartrecruiters.com/MicroStrategy1/744000169451854-account-executive",
+        "date": "2026-12-30T23:03:29.471Z",
+        "source": "SmartRecruiters: Strategy [MicroStrategy1]",
+        "location": "Chicago, IL",
+        "department": "Sales",
+        "active": true,
+        "slug": "sls1048",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Strategy is hiring Account Executive\n\nhttps://hashtagweb3.com/sls1048/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/sls1048/fc"
+          }
+        ],
+        "channel_id": "solana"
+      },
+      "account": "channel:solana",
+      "attemptId": "b14464af-40e3-4ff8-bddf-706566d0de09",
+      "verification": "creating"
     }
   ]
 }
