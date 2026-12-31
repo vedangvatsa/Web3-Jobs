@@ -349637,7 +349637,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "3869a755-3fa5-4831-8bba-7b9d7cfe07a4",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0f554d5f3f65164c4531eb5a5a45dcd3705f5b4b"
     }
   ]
 }
