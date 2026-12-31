@@ -26184,5 +26184,119 @@
     "slotKey": "2026-12-30:evening",
     "messageId": 16801,
     "sentAt": "2026-12-31T00:37:04.573Z"
+  },
+  "576e7771-049f-4c7d-ae62-7931766cfaa3": {
+    "status": "reserved",
+    "reservedAt": "2026-12-31T00:37:06.621Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8497710",
+          "title": "Risk Analyst - Risk Management",
+          "company": "DRW",
+          "link": "https://job-boards.greenhouse.io/drweng/jobs/8497710",
+          "date": "2026-12-18T10:34:54-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: DRW [drweng]",
+          "location": "London",
+          "department": "Risk Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "an336"
+        },
+        "key": "8497710",
+        "slug": "an336",
+        "url": "https://hashtagweb3.com/an336?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "DRW",
+        "title": "Risk Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "b2cb5346-58eb-4075-b8d7-0230e82bc5d3",
+          "title": "Events Manager (France)",
+          "company": "Spiko",
+          "link": "https://spiko.teamtailor.com/jobs/8832476-events-manager-france",
+          "date": "2026-12-02T15:49:39.000Z",
+          "source": "Teamtailor: Spiko [spiko]",
+          "location": "Paris, France",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr688"
+        },
+        "key": "b2cb5346-58eb-4075-b8d7-0230e82bc5d3",
+        "slug": "mgr688",
+        "url": "https://hashtagweb3.com/mgr688?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Spiko",
+        "title": "Events Manager"
+      },
+      {
+        "snapshot": {
+          "id": "6291725004",
+          "title": "Account Executive - APAC",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6291725004",
+          "date": "2026-12-23T11:25:46-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - APAC",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls894"
+        },
+        "key": "6291725004",
+        "slug": "sls894",
+        "url": "https://hashtagweb3.com/sls894?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Account Executive"
+      },
+      {
+        "snapshot": {
+          "id": "53378888-998f-4e23-9971-ac68a3a78c3e",
+          "title": "Payroll Specialist, USA & EMEA (12 month FTC)",
+          "company": "MoonPay",
+          "link": "https://jobs.lever.co/moonpay/53378888-998f-4e23-9971-ac68a3a78c3e",
+          "date": "2026-12-11",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: MoonPay [moonpay]",
+          "location": "Portugal - Remote",
+          "workplaceType": "remote",
+          "department": "People",
+          "active": true,
+          "slug": "ps1m"
+        },
+        "key": "53378888-998f-4e23-9971-ac68a3a78c3e",
+        "slug": "ps1m",
+        "url": "https://hashtagweb3.com/ps1m?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "MoonPay",
+        "title": "Payroll Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "8447255",
+          "title": "People Support Associate (Core Ops)",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8447255",
+          "date": "2026-12-10T00:55:36-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Bangalore",
+          "department": "6514 People Operations SDC",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops304"
+        },
+        "key": "8447255",
+        "slug": "ops304",
+        "url": "https://hashtagweb3.com/ops304?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "People Support Associate"
+      }
+    ],
+    "message": "- DRW is hiring <a href=\"https://hashtagweb3.com/an336?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Risk Analyst</a>\n- Spiko is hiring <a href=\"https://hashtagweb3.com/mgr688?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Events Manager</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/sls894?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive</a>\n- MoonPay is hiring <a href=\"https://hashtagweb3.com/ps1m?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Payroll Specialist</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/ops304?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">People Support Associate</a>",
+    "slotKey": "2026-12-30:evening"
   }
 }
