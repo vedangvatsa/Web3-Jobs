@@ -349360,7 +349360,8 @@
       },
       "account": "channel:growth",
       "attemptId": "55625eae-e869-4acc-91f1-0b9ca037a434",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7d73e994927c733cc894bed7892a52732df22bcd"
     }
   ]
 }
