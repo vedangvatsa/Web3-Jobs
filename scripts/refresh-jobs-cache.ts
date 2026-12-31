@@ -1764,7 +1764,6 @@ async function refreshJobsCache() {
     { board: 'coinmarketcap', company: 'CoinMarketCap' },
     { board: 'cointelegraph', company: 'Cointelegraph' },
     { board: 'trmlabs', company: 'TRM Labs' },
-    { board: 'lido', company: 'Lido' },
     { board: 'mercuryo', company: 'Mercuryo' },
     { board: 'ambergroup', company: 'Amber Group' },
     // --- Web3 Expansion (Nov 2026) ---
@@ -2681,7 +2680,12 @@ async function refreshJobsCache() {
       const stJobs: any[] = await stRes.json();
       let added = 0;
 
-      const SUPERTEAM_EXCLUDED_COMPANIES = new Set(['coingeko', 'coingecko']);
+      const SUPERTEAM_EXCLUDED_COMPANIES = new Set([
+        'coingeko',
+        'coingecko',
+        'squads',
+        ...Array.from(jobMap.values()).map((j) => normalizeCompany(j.company || '').toLowerCase().trim()).filter(Boolean),
+      ]);
 
       await runInBatches(stJobs, 6, async (job) => {
         const title = cleanTitle(job.title);
