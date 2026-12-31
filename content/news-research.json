@@ -339517,9 +339517,9 @@
         "Bitcoin Magazine"
       ],
       "id": "6a0676e4c8afce20cda5",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-02T10:15:47.000Z",
       "lastSeenAt": "2026-12-31T00:50:25.459Z",
       "articleSlug": "dunamublock",
@@ -339541,7 +339541,25 @@
         "updatedAt": "2026-12-31T00:51:30.938Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Dec. 30 FTC prohibition and terms across Cointelegraph and Bitcoin Magazine; drafted 651-word report; quality, formatting, image compression and source links pass.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+          "outcome": "read"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2026-12-31T00:57:32.073Z",
+      "lastReviewedDay": "2026-12-31"
     },
     "116c91472bd17473be25": {
       "source": "CoinDesk",
@@ -663098,6 +663116,27 @@
             "Find independent reporting confirming the event in: Bitrue Offers 80,000 USDT on Quantum-Resistant Crypto to Watch in 2027",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "6a0676e4c8afce20cda5": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Dec. 30 FTC prohibition and terms across Cointelegraph and Bitcoin Magazine; drafted 651-word report; quality, formatting, image compression and source links pass.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+              "outcome": "read"
+            },
+            {
+              "url": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2026-12-31T00:57:32.073Z",
+          "articleSlug": "dunamublock"
         }
       },
       "baselineSlugs": [
