@@ -338693,7 +338693,31 @@
       "firstSeenAt": "2026-12-31T00:50:25.459Z",
       "attempts": 0,
       "expiresAt": "2027-01-02T20:56:52.000Z",
-      "lastSeenAt": "2026-12-31T00:50:25.459Z"
+      "lastSeenAt": "2026-12-31T00:50:25.459Z",
+      "articleSlug": "wangapology",
+      "draftProgress": {
+        "id": "2b82eebbabcb702278d7",
+        "day": "2026-12-31",
+        "articleSlug": "wangapology",
+        "note": "Read Decrypt, TheWrap and Business Insider on Wang's apology and the leaked retreat audio; need image and draft.",
+        "sourceChecks": [
+          {
+            "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.businessinsider.com/alexandr-wang-meta-apology-slur-ai-impact-on-humanity-2026-12",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2026-12-31T01:04:07.495Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "1d569286d4213b740117": {
       "source": "The Defiant",
