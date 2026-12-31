@@ -4283,7 +4283,7 @@
     "sentAt": "2026-12-31T15:12:32.996Z"
   },
   "7fa80b65-9558-4576-89b5-5427a4c01206": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-31T21:22:07.304Z",
     "stories": [
       {
@@ -4311,6 +4311,8 @@
         "originalTitle": "Ethena Adds Tether's USAT as USDe Backing and Redemption Asset"
       }
     ],
-    "slotKey": "2026-12-31:evening"
+    "slotKey": "2026-12-31:evening",
+    "messageId": 156995,
+    "sentAt": "2026-12-31T21:22:12.201Z"
   }
 }

@@ -387,6 +387,9 @@
   "https://hashtagweb3.com/waystonek1?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bittensorhack?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/fedminutes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/wangapology?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/spxgrok?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/usat?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1159,6 +1162,12 @@
   "Bittensor co-founder pledges to repay users after $39M hack",
   "Federal Reserve officials consider larger interest rate increases",
   "Fed minutes show officials open to larger hikes as inflation progress stalls",
+  "Meta AI Chief Apologizes for Leaked Comments About Humans",
+  "Meta AI chief Alexandr Wang apologizes for retreat remarks about humans and AI",
+  "SpaceX stock drops following report on Grok training methods",
+  "SpaceX stock falls after report it used Claude to train Grok",
+  "Ethena adds USAT token to back USDe stablecoin",
+  "Ethena Adds Tether's USAT as USDe Backing and Redemption Asset",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1546,5 +1555,8 @@
   "fp:asset|border|card|cover|cross|digital|japan|korea|payment|pegg",
   "fp:add|bip|draft|hashston|objection|option|proposal|publish|resolv|rival",
   "fp:000|39m|affect|bittensor|compensation|distribut|few|founder|hack|next",
-  "fp:basis|committe|consider|expect|federal|hik|increas|inflation|interest|larger"
+  "fp:basis|committe|consider|expect|federal|hik|increas|inflation|interest|larger",
+  "fp:alexandr|apologiz|audio|call|chief|comment|describ|drain|economy|giant",
+  "fp:anthropic|chatbot|declin|drop|fall|follow|method|shar|spacex|stat",
+  "fp:100m|add|asset|back|can|cap|ethena|initial|mint|now"
 ]
