@@ -14820,7 +14820,7 @@
     "sentAt": "2026-12-30T14:57:54.436Z"
   },
   "19d2d7eb-3b49-4ab3-b962-7e1166be5868": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2026-12-31T00:37:13.804Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -14933,6 +14933,8 @@
       }
     ],
     "message": "- iCapital is hiring <a href=\"https://hashtagweb3.com/qa135?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Pega Business Analyst</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/cetm2?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Customer Experience Team Lead</a>\n- Strategy is hiring <a href=\"https://hashtagweb3.com/sls987?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Account Executive</a>\n- ARQ is hiring <a href=\"https://hashtagweb3.com/mkt190?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Growth</a>\n- Solana Labs is hiring <a href=\"https://hashtagweb3.com/pm957?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Growth Product Manager, Solana Mobile</a>",
-    "slotKey": "2026-12-30:evening"
+    "slotKey": "2026-12-30:evening",
+    "messageId": 156981,
+    "sentAt": "2026-12-31T00:37:16.610Z"
   }
 }
