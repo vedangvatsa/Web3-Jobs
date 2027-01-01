@@ -354363,7 +354363,8 @@
         "description": "The team is responsible for building and maintaining reusable digital learning that can scale across the full Chainalysis product suite."
       },
       "attemptId": "102bea0c-98eb-40f4-9d2f-b6149dd72b28",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n624u7zwyb2z"
     }
   ]
 }
