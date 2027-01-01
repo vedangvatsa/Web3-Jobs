@@ -341196,9 +341196,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "a2d0fd853f7987c85713",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T19:28:32.000Z",
       "lastSeenAt": "2027-01-01T01:10:26.187Z",
       "articleSlug": "validators0x00",
@@ -341224,7 +341224,25 @@
         "updatedAt": "2027-01-01T01:23:04.004Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Ethereum Foundation blog post, CoinMarketCap report and The Defiant report mirrored on cryptonews.net; verified EIP-8365/Heze and Izar expectations, 8,509 validators and 317,300 ETH. Drafted 761 words, self-hosted datacenter image, individual quality/formatting checks clean.",
+      "sourceChecks": [
+        {
+          "url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
+          "outcome": "read"
+        },
+        {
+          "url": "https://coinmarketcap.com/academy/article/ethereum-retire-0x00-validators-lost-eth",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptonews.net/news/ethereum/33972462/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:23:39.651Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "a114b6bd14504915154d": {
       "source": "The Defiant",
@@ -669134,6 +669152,27 @@
           ],
           "reviewedAt": "2027-01-01T01:21:46.915Z",
           "articleSlug": "polymarketcuba"
+        },
+        "a2d0fd853f7987c85713": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Ethereum Foundation blog post, CoinMarketCap report and The Defiant report mirrored on cryptonews.net; verified EIP-8365/Heze and Izar expectations, 8,509 validators and 317,300 ETH. Drafted 761 words, self-hosted datacenter image, individual quality/formatting checks clean.",
+          "sourceChecks": [
+            {
+              "url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
+              "outcome": "read"
+            },
+            {
+              "url": "https://coinmarketcap.com/academy/article/ethereum-retire-0x00-validators-lost-eth",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptonews.net/news/ethereum/33972462/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:23:39.651Z",
+          "articleSlug": "validators0x00"
         }
       },
       "baselineSlugs": [
