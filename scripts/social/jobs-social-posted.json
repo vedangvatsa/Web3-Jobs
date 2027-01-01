@@ -353692,7 +353692,8 @@
       },
       "account": "channel:web3",
       "attemptId": "3e73e8de-edd0-4f5a-b63b-ad02f0447a53",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xccb4799f237826017c1f4a4f9779f58c4d9a7e51"
     }
   ]
 }
