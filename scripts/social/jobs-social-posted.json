@@ -354295,8 +354295,9 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "35ef746f-2247-4bdf-836f-70680c3e6657",
-      "verification": "pending",
-      "postId": "6b37921c85d68a419c2afc24"
+      "verification": "verified",
+      "postId": "6b37921c85d68a419c2afc24",
+      "permalink": "https://twitter.com/hashtag_web3/status/2138965107157700871"
     }
   ]
 }
