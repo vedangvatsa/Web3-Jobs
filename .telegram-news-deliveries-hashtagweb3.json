@@ -4316,7 +4316,7 @@
     "sentAt": "2026-12-31T21:22:12.201Z"
   },
   "303d0d67-7fab-4001-a675-587ce99f02c7": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T03:35:30.108Z",
     "stories": [
       {
@@ -4344,6 +4344,8 @@
         "originalTitle": "TRON Sets Jan. 25 Deadline for Mandatory Antisthenes Node Upgrade"
       }
     ],
-    "slotKey": "2027-01-01:morning"
+    "slotKey": "2027-01-01:morning",
+    "messageId": 156998,
+    "sentAt": "2027-01-01T03:35:38.025Z"
   }
 }

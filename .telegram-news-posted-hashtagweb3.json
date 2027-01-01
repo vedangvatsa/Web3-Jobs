@@ -390,6 +390,9 @@
   "https://hashtagweb3.com/wangapology?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/spxgrok?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/usat?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/validators0x00?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/flashmall?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/tronantisthenes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1168,6 +1171,12 @@
   "SpaceX stock falls after report it used Claude to train Grok",
   "Ethena adds USAT token to back USDe stablecoin",
   "Ethena Adds Tether's USAT as USDe Backing and Redemption Asset",
+  "Ethereum Foundation to retire legacy 0x00 validators",
+  "Ethereum Foundation sets retirement path for legacy 0x00 validators",
+  "FlashMall Trading Vault Exploited for $143,700 on BNB Chain",
+  "SlowMist Flags $143,700 FlashMall Vault Exploit on BNB Smart Chain",
+  "TRON Mandates Antisthenes Node Upgrade by January 25, 2027",
+  "TRON Sets Jan. 25 Deadline for Mandatory Antisthenes Node Upgrade",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1558,5 +1567,8 @@
   "fp:basis|committe|consider|expect|federal|hik|increas|inflation|interest|larger",
   "fp:alexandr|apologiz|audio|call|chief|comment|describ|drain|economy|giant",
   "fp:anthropic|chatbot|declin|drop|fall|follow|method|shar|spacex|stat",
-  "fp:100m|add|asset|back|can|cap|ethena|initial|mint|now"
+  "fp:100m|add|asset|back|can|cap|ethena|initial|mint|now",
+  "fp:0x00|300|509|deposit|eth|exit|forc|foundation|holding317|legacy",
+  "fp:143|700|asset|attacker|balanc|bnb|chain|drain|exploit|flag",
+  "fp:2027|add|antisthen|bancor|check|deadlin|jan25|january25|mandat|mandatory"
 ]
