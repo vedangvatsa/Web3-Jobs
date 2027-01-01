@@ -3751,7 +3751,7 @@
     "sentAt": "2027-01-01T11:47:09.367Z"
   },
   "a591008e-253e-4285-b59a-67ca2aa305ae": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T21:43:25.388Z",
     "stories": [
       {
@@ -3779,6 +3779,8 @@
         "originalTitle": "Coinbase Files for Brazil Crypto License Before Central Bank Deadline"
       }
     ],
-    "slotKey": "2027-01-01:evening"
+    "slotKey": "2027-01-01:evening",
+    "messageId": 65941,
+    "sentAt": "2027-01-01T21:43:33.460Z"
   }
 }

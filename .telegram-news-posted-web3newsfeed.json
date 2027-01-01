@@ -333,6 +333,9 @@
   "https://hashtagweb3.com/flashmall?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/waystonek1?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/scex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/fedminutes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/spacexstake?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cbbrasil?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -998,6 +1001,12 @@
   "Bitcoin developers add standalone secp256k1 to Waystone and publish three draft BIPs",
   "Vietnam Licenses First Crypto Exchange Under Pilot Program",
   "Vietnam licenses SCEX as its first crypto exchange under pilot program",
+  "Fed Minutes Show Support For Continued Rate Increases",
+  "Fed minutes show officials open to larger hikes as inflation progress stalls",
+  "Binance CEO claims $1 billion SpaceX stake via Twitter deal",
+  "CZ cites billion-dollar SpaceX stake in reply to Musk after Binance hack",
+  "Coinbase applies for crypto license in Brazil",
+  "Coinbase Files for Brazil Crypto License Before Central Bank Deadline",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1331,5 +1340,8 @@
   "fp:2027|antisthen|bancor|begin|deadlin|introduc|jan25|january25|mandatory|network",
   "fp:143|700|allow|artificially|attacker|balanc|bnb|chain|exploit|flag",
   "fp:add|address|bip|december30|draft|hashston|main|objection|option|proposal",
-  "fp:approval|asset|exchang|financ|grant|licens|ministry|operat|pilot|program"
+  "fp:approval|asset|exchang|financ|grant|licens|ministry|operat|pilot|program",
+  "fp:additional|all|almost|anticipat|basis|consider|continu|exceeding25|few|hik",
+  "fp:binanc|ceo|cit|claim|commitment|dollar|elon|fiv|hack|hundr",
+  "fp:alongsid|application|apply|bank|binanc|brazil|central|coinbas|competitor|deadlin"
 ]
