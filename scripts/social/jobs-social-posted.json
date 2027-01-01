@@ -355828,6 +355828,46 @@
       "verification": "pending",
       "postId": "6b37ca73bb0f54f22d7ff006",
       "error": "LinkedIn #Web3 receipt 6b37ca73bb0f54f22d7ff006 remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "pps4",
+      "company": "Alpaca",
+      "title": "People Programs Specialist",
+      "platform": "linkedin",
+      "postedAt": "2027-01-01T15:42:58.832Z",
+      "expectedText": "Alpaca is hiring People Programs Specialist: https://hashtagweb3.com/pps4/li",
+      "snapshot": {
+        "id": "6310279004",
+        "title": "People Programs Specialist",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6310279004",
+        "date": "2026-12-31T11:39:38-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - EMEA",
+        "department": "People",
+        "active": true,
+        "slug": "pps4",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Alpaca is hiring People Programs Specialist: https://hashtagweb3.com/pps4/li",
+        "link": {
+          "url": "https://hashtagweb3.com/pps4/li",
+          "title": "People Programs Specialist at Alpaca | Hashtag Web3",
+          "description": "This includes broker-dealers, investment advisors, wealth managers, hedge funds, and crypto exchanges, totalling over 10 million brokerage accounts.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pps4.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "6f303ded-5055-4282-8884-15ad8c60837e",
+      "verification": "creating"
     }
   ]
 }
