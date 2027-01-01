@@ -356805,7 +356805,8 @@
         "description": "It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients."
       },
       "attemptId": "04d3a22c-2339-4604-b079-f2ee9b228c3d",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n6365y7p4q2t"
     }
   ]
 }
