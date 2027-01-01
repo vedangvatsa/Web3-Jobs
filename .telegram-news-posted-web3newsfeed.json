@@ -327,6 +327,9 @@
   "https://hashtagweb3.com/spxgrok?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/ethbench?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/dogebrandlicense?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/datadogbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/validators0x00?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/tronantisthenes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -980,6 +983,12 @@
   "Ethereum Foundation releases EthBench benchmark for AI coding agents",
   "Dogecoin Foundation ends trademark license with House of Doge",
   "Dogecoin Foundation ends exclusive House of Doge trademark license",
+  "Datadog Partner Accounts Accessed via Leaked Employee Credentials",
+  "Datadog Says Leaked Employee Credentials Led to Partner Account Access",
+  "Ethereum upgrades will phase out legacy 0x00 validators",
+  "Ethereum Foundation sets retirement path for legacy 0x00 validators",
+  "TRON Sets January 25 2027 Deadline for Node Upgrade",
+  "TRON Sets Jan. 25 Deadline for Mandatory Antisthenes Node Upgrade",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1307,5 +1316,8 @@
   "fp:acquisition|block|cit|commission|competition|dunamu|fair|financial|ftc|korea",
   "fp:anthropic|chatbot|end|fall|follow|method|project|spacex|stock|tim",
   "fp:benchmark|client|cod|consensus|ethbench|evaluat|execution|foundation|handl|how",
-  "fp:agreement|both|chang|december31|dog|dogecoin|end|entity|exclusiv|follow"
+  "fp:agreement|both|chang|december31|dog|dogecoin|end|entity|exclusiv|follow",
+  "fp:access|account|api|attacker|contact|credential|datadog|detail|employe|information",
+  "fp:0x00|300|509|automatically|deposit|eth|exit8|foundation|hez|holding317",
+  "fp:2027|antisthen|bancor|begin|deadlin|introduc|jan25|january25|mandatory|network"
 ]
