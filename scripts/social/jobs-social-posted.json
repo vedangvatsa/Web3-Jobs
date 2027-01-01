@@ -356101,7 +356101,8 @@
       },
       "account": "channel:web3",
       "attemptId": "2220195f-c25b-427e-a708-92645232dc17",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0f6f1a133f910dedaa628406bd404cfaff2b4f13"
     }
   ]
 }
