@@ -357416,7 +357416,8 @@
       },
       "account": "channel:growth",
       "attemptId": "f9ef2d35-0d52-47fc-9baa-add3c99d1f91",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf270ecea49013de9613241e2e228322a1891ac0e"
     }
   ]
 }
