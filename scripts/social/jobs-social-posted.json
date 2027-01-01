@@ -352883,6 +352883,41 @@
       "attemptId": "a4650085-c465-48a7-a8ba-60e86b614e51",
       "verification": "verified",
       "postId": "0xc33b26d7a08988a52841fa6f1e5b44774bcba945"
+    },
+    {
+      "slug": "eng1994",
+      "company": "Modern Treasury",
+      "title": "Engineering Manager",
+      "platform": "farcaster",
+      "postedAt": "2027-01-01T00:56:07.635Z",
+      "expectedText": "Modern Treasury is hiring Engineering Manager\n\nhttps://hashtagweb3.com/eng1994/fc",
+      "snapshot": {
+        "id": "9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+        "title": "Engineering Manager",
+        "company": "Modern Treasury",
+        "link": "https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+        "date": "2026-12-30T21:21:33.034+00:00",
+        "source": "Ashby: Modern Treasury [moderntreasury]",
+        "location": "Hybrid (San Francisco)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Engineering",
+        "active": true,
+        "slug": "eng1994",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Modern Treasury is hiring Engineering Manager\n\nhttps://hashtagweb3.com/eng1994/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng1994/fc"
+          }
+        ],
+        "channel_id": "bounties"
+      },
+      "account": "channel:bounties",
+      "attemptId": "917f6c92-7b7e-414f-beea-f65e76b9c4e9",
+      "verification": "creating"
     }
   ]
 }
