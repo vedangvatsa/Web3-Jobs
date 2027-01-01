@@ -355681,6 +355681,40 @@
       "attemptId": "3fd7ac21-3726-46ac-adff-ed09ccb7dbcf",
       "verification": "verified",
       "postId": "0x6dd2ea12ec08bbff28a2634b8476cb30e6ef5450"
+    },
+    {
+      "slug": "pps4",
+      "company": "Alpaca",
+      "title": "People Programs Specialist",
+      "platform": "farcaster",
+      "postedAt": "2027-01-01T15:42:58.832Z",
+      "expectedText": "Alpaca is hiring People Programs Specialist\n\nhttps://hashtagweb3.com/pps4/fc",
+      "snapshot": {
+        "id": "6310279004",
+        "title": "People Programs Specialist",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6310279004",
+        "date": "2026-12-31T11:39:38-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - EMEA",
+        "department": "People",
+        "active": true,
+        "slug": "pps4",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Alpaca is hiring People Programs Specialist\n\nhttps://hashtagweb3.com/pps4/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pps4/fc"
+          }
+        ],
+        "channel_id": "product"
+      },
+      "account": "channel:product",
+      "attemptId": "293df5f5-832c-47b8-8ade-7416e3873c2a",
+      "verification": "creating"
     }
   ]
 }
