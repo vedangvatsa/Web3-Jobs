@@ -353470,7 +353470,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "c341c2b1-586b-482f-b1ad-49cbeb572855",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b36faedd72e614d39f0f82c"
     }
   ]
 }
