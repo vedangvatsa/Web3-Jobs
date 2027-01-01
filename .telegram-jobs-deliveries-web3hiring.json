@@ -27147,7 +27147,7 @@
     "sentAt": "2027-01-01T03:32:57.361Z"
   },
   "76bc045b-ce16-41f5-8528-966abcbce76a": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T03:32:59.100Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -27261,6 +27261,8 @@
       }
     ],
     "message": "- iCapital is hiring <a href=\"https://hashtagweb3.com/dev66?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Pega Developer</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/tcs4?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Consultant</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/mkt375?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">PMO</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/ops309?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Operations Risk &amp; Controls Specialist</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/des38?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sr. Brand Designer</a>",
-    "slotKey": "2027-01-01:morning"
+    "slotKey": "2027-01-01:morning",
+    "messageId": 303,
+    "sentAt": "2027-01-01T03:33:01.376Z"
   }
 }
