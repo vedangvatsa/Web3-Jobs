@@ -352706,8 +352706,9 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "f66c5cc2-2733-4adb-b0e6-cd504514edd7",
-      "verification": "pending",
-      "postId": "6b36f9ad5871fb99d528d505"
+      "verification": "verified",
+      "postId": "6b36f9ad5871fb99d528d505",
+      "permalink": "https://twitter.com/hashtag_web3/status/2138801434904682689"
     }
   ]
 }
