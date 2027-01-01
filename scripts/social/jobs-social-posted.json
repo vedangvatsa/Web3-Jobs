@@ -355997,7 +355997,8 @@
         "description": "This includes broker-dealers, investment advisors, wealth managers, hedge funds, and crypto exchanges, totalling over 10 million brokerage accounts."
       },
       "attemptId": "8de9ad7c-b7d8-4177-9411-1f58154774ca",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n62v4w735j2m"
     }
   ]
 }
