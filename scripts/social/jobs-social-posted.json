@@ -353427,7 +353427,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "67fa627b-cf87-447a-9556-0e8edb36b4a9",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b36facad72e614d39f0edb0"
     }
   ]
 }
