@@ -353890,7 +353890,8 @@
       },
       "account": "channel:founders",
       "attemptId": "5b0561a6-9410-42b2-a199-f8ae6ba6dc6c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4df07e6caa7b89537412df7ef323a3d48404e12a"
     }
   ]
 }
