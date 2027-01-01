@@ -340865,9 +340865,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "e9fe49cde5821de73024",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T19:19:31.000Z",
       "lastSeenAt": "2027-01-01T01:10:26.187Z",
       "articleSlug": "datadogbreach",
@@ -340901,7 +340901,33 @@
         "updatedAt": "2027-01-01T01:31:21.650Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Drafted from read sources: SiliconANGLE, CNA/Reuters syndication, and Datadog 10-Q for prior April 2025 source-code incident. Company statement and notice details cross-checked; quality, formatting and tsc gates clean for datadogbreach.md; hero self-hosted from Wikimedia Commons CC0.",
+      "sourceChecks": [
+        {
+          "url": "https://siliconangle.com/2026/12/31/datadog-confirms-leaked-employee-credentials-gave-hackers-access-to-partner-accounts",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/business/datadog-says-partner-network-issue-resolved-after-leak-employees-credentials-6745171",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026070292/ddog-20260930.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/technology/datadog-breach-exposed-partner-data-report-says",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:38:46.116Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "b8be3e4d9101c010554c": {
       "source": "The Block",
@@ -669514,6 +669540,35 @@
             }
           ],
           "reviewedAt": "2027-01-01T01:30:08.792Z"
+        },
+        "e9fe49cde5821de73024": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Drafted from read sources: SiliconANGLE, CNA/Reuters syndication, and Datadog 10-Q for prior April 2025 source-code incident. Company statement and notice details cross-checked; quality, formatting and tsc gates clean for datadogbreach.md; hero self-hosted from Wikimedia Commons CC0.",
+          "sourceChecks": [
+            {
+              "url": "https://siliconangle.com/2026/12/31/datadog-confirms-leaked-employee-credentials-gave-hackers-access-to-partner-accounts",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.channelnewsasia.com/business/datadog-says-partner-network-issue-resolved-after-leak-employees-credentials-6745171",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026070292/ddog-20260930.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/technology/datadog-breach-exposed-partner-data-report-says",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:38:46.116Z",
+          "articleSlug": "datadogbreach"
         }
       },
       "baselineSlugs": [
