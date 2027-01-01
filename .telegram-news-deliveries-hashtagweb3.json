@@ -4349,7 +4349,7 @@
     "sentAt": "2027-01-01T03:35:38.025Z"
   },
   "015728de-24a2-48f0-a71d-46faf801bf88": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T11:49:39.098Z",
     "stories": [
       {
@@ -4377,6 +4377,8 @@
         "originalTitle": "Bitget plans Thai exchange acquisition after $388 million hack"
       }
     ],
-    "slotKey": "2027-01-01:afternoon"
+    "slotKey": "2027-01-01:afternoon",
+    "messageId": 157002,
+    "sentAt": "2027-01-01T11:49:52.168Z"
   }
 }

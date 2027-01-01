@@ -393,6 +393,9 @@
   "https://hashtagweb3.com/validators0x00?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/flashmall?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/tronantisthenes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cmudap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/safubtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bitgetthai?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1177,6 +1180,12 @@
   "SlowMist Flags $143,700 FlashMall Vault Exploit on BNB Smart Chain",
   "TRON Mandates Antisthenes Node Upgrade by January 25, 2027",
   "TRON Sets Jan. 25 Deadline for Mandatory Antisthenes Node Upgrade",
+  "Hong Kong launches digital platform for tokenized debt settlement",
+  "Hong Kong central bank launches CMU Digital Asset Platform for tokenized debt",
+  "Binance transfers 7,499 BTC from SAFU fund to cover losses",
+  "Binance Moves 7,499 BTC Out of SAFU Reserve After $6.3 Billion Hack",
+  "Bitget plans to acquire GMO Internet's licensed Thai exchange",
+  "Bitget plans Thai exchange acquisition after $388 million hack",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1570,5 +1579,8 @@
   "fp:100m|add|asset|back|can|cap|ethena|initial|mint|now",
   "fp:0x00|300|509|deposit|eth|exit|forc|foundation|holding317|legacy",
   "fp:143|700|asset|attacker|balanc|bnb|chain|drain|exploit|flag",
-  "fp:2027|add|antisthen|bancor|check|deadlin|jan25|january25|mandat|mandatory"
+  "fp:2027|add|antisthen|bancor|check|deadlin|jan25|january25|mandat|mandatory",
+  "fp:asset|bank|central|cmu|currency|debt|digital|for24|hong|hour",
+  "fp:499|63b|address|associat|binanc|breach|btc|cost|cover|dollar",
+  "fp:388m|acquir|acquisition|approval|bitget|exchang|follow|gmo|hack|internet"
 ]
