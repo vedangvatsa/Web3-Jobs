@@ -15405,5 +15405,123 @@
     "slotKey": "2027-01-01:morning",
     "messageId": 156997,
     "sentAt": "2027-01-01T03:33:08.301Z"
+  },
+  "85821525-4b4d-4093-9a4b-875a6d7b36a5": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T11:44:53.458Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "7adb85de-dc27-44f5-a45b-496b4a95a292",
+          "title": "Senior Data Engineer",
+          "company": "Coins.ph",
+          "link": "https://jobs.lever.co/coins/7adb85de-dc27-44f5-a45b-496b4a95a292",
+          "date": "2026-12-22",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Coins.ph [coins]",
+          "location": "Hybrid (Taguig City, Metro Manila, Philippines)",
+          "workplaceType": "hybrid",
+          "department": "Data & AI",
+          "active": true,
+          "slug": "eng1630"
+        },
+        "key": "7adb85de-dc27-44f5-a45b-496b4a95a292",
+        "slug": "eng1630",
+        "url": "https://hashtagweb3.com/eng1630?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Coins.ph",
+        "title": "Senior Data Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8488520",
+          "title": "Talent Acquisition Specialist",
+          "company": "Blockchain.com",
+          "link": "https://job-boards.greenhouse.io/blockchain/jobs/8488520",
+          "date": "2026-12-15T14:56:21-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Blockchain.com [blockchain]",
+          "location": "Buenos Aires",
+          "department": "People Success",
+          "active": true,
+          "dateVerified": true,
+          "slug": "rec110"
+        },
+        "key": "8488520",
+        "slug": "rec110",
+        "url": "https://hashtagweb3.com/rec110?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Blockchain.com",
+        "title": "Talent Acquisition Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "8486131",
+          "title": "Android Engineer II, Government Products",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8486131?t=gh_src=&gh_jid=8486131",
+          "date": "2026-12-14T18:41:52-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "New York, NY",
+          "department": "ENG Infrastructure",
+          "active": true,
+          "salary": "$166k – $195k/yr",
+          "dateVerified": true,
+          "slug": "pm750"
+        },
+        "key": "8486131",
+        "slug": "pm750",
+        "url": "https://hashtagweb3.com/pm750?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Android Engineer II"
+      },
+      {
+        "snapshot": {
+          "id": "8247824003",
+          "title": "Compliance Analyst, Market Surveillance",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8247824003",
+          "date": "2026-12-31T12:14:04-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "New York, NY",
+          "department": "Compliance",
+          "active": true,
+          "salary": "$75k – $113k/yr",
+          "slug": "cmp551",
+          "dateVerified": true
+        },
+        "key": "8247824003",
+        "slug": "cmp551",
+        "url": "https://hashtagweb3.com/cmp551?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Compliance Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "668d9b32-b1f5-41a6-9e8e-5e3978ec555c",
+          "title": "Member of Technical Staff - Full Stack",
+          "company": "Hyperbolic",
+          "link": "https://jobs.ashbyhq.com/hyperbolic/668d9b32-b1f5-41a6-9e8e-5e3978ec555c",
+          "date": "2026-12-17T20:49:32.515+00:00",
+          "source": "Ashby: Hyperbolic [hyperbolic]",
+          "location": "Hybrid (San Francisco, CA)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fs94"
+        },
+        "key": "668d9b32-b1f5-41a6-9e8e-5e3978ec555c",
+        "slug": "fs94",
+        "url": "https://hashtagweb3.com/fs94?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hyperbolic",
+        "title": "Member of Technical Staff"
+      }
+    ],
+    "message": "- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/eng1630?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Data Engineer</a>\n- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/rec110?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Talent Acquisition Specialist</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm750?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Android Engineer II, Government Products</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/cmp551?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Analyst, Market Surveillance</a>\n- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/fs94?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Member of Technical Staff</a>",
+    "slotKey": "2027-01-01:afternoon"
   }
 }
