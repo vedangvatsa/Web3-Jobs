@@ -354866,7 +354866,8 @@
       },
       "account": "channel:ai",
       "attemptId": "e4c8325c-322c-424d-b6aa-2edfc23e5cb9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xd0556a28471aeeaa7eb52c8edc22d180039d594c"
     }
   ]
 }
