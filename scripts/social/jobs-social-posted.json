@@ -352774,7 +352774,8 @@
         "description": "This position is based out of our San Francisco office."
       },
       "attemptId": "f3af5ab3-540e-4904-b25f-252031a8eb14",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "at://did:plc:bqovopfvzkltgp4cmxvq72uh/app.bsky.feed.post/3n5yyjge55526"
     }
   ]
 }
