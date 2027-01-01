@@ -354236,6 +354236,32 @@
       "verification": "pending",
       "postId": "6b372016bb0f54f22d399526",
       "error": "LinkedIn CVin.Bio receipt 6b372016bb0f54f22d399526 remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "pm1157",
+      "company": "Sygnum Bank",
+      "title": "Product Design Lead (80-100%)",
+      "platform": "facebook",
+      "postedAt": "2027-01-01T03:34:45.804Z",
+      "expectedText": "Sygnum Bank is hiring Product Design Lead: https://hashtagweb3.com/pm1157/fb",
+      "snapshot": {
+        "id": "sygnum-VN315",
+        "title": "Product Design Lead (80-100%)",
+        "company": "Sygnum Bank",
+        "link": "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN315",
+        "date": "2027-01-01T01:00:17.666Z",
+        "source": "Salesforce: Sygnum Bank [sygnum]",
+        "location": "Zurich, Switzerland",
+        "active": true,
+        "slug": "pm1157",
+        "dateVerified": true
+      },
+      "payload": {
+        "message": "Sygnum Bank is hiring Product Design Lead: https://hashtagweb3.com/pm1157/fb",
+        "link": "https://hashtagweb3.com/pm1157/fb"
+      },
+      "attemptId": "36f88c2a-577b-4cb8-848b-9b39d688f240",
+      "verification": "creating"
     }
   ]
 }
