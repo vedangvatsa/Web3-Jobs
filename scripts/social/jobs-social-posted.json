@@ -356737,7 +356737,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "311bc341-44d2-49b5-b9e9-6c2808a7cbe6",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b381dce7dc5efb273757320"
     }
   ]
 }
