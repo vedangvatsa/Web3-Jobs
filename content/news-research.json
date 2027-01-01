@@ -341164,9 +341164,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "89424378a44405d30d57",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T07:22:23.000Z",
       "lastSeenAt": "2027-01-01T01:10:26.187Z",
       "articleSlug": "monadcap",
@@ -341188,7 +341188,21 @@
         "updatedAt": "2027-01-01T01:53:23.852Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the LlamaRisk governance recommendation and CryptoSlate report; verified the 75M to 95M cap change, supplier health factors, USDe change, and execution timing. Draft audited clean.",
+      "sourceChecks": [
+        {
+          "url": "https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:53:44.512Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "160b13562e6b896dbbee": {
       "source": "The Defiant",
@@ -669755,6 +669769,23 @@
           ],
           "reviewedAt": "2027-01-01T01:52:29.337Z",
           "articleSlug": "nistphaseout"
+        },
+        "89424378a44405d30d57": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the LlamaRisk governance recommendation and CryptoSlate report; verified the 75M to 95M cap change, supplier health factors, USDe change, and execution timing. Draft audited clean.",
+          "sourceChecks": [
+            {
+              "url": "https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:53:44.512Z",
+          "articleSlug": "monadcap"
         }
       },
       "baselineSlugs": [
