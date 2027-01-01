@@ -3199,5 +3199,42 @@
     "slotKey": "2026-12-31:evening",
     "messageId": 193738,
     "sentAt": "2026-12-31T21:21:43.491Z"
+  },
+  "ac76ba9d-39b1-462f-aeeb-751fa5221d5f": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T03:33:22.995Z",
+    "stories": [
+      {
+        "index": 3,
+        "original_title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+        "headline": "River AI releases open-source model with 2.66 trillion parameters",
+        "summary": "The startup, founded by former xAI researchers, developed the base model within 60 days following a $1.1 billion funding round.",
+        "event_rationale": "This covers the release of a massive open-source model from a heavily funded new market entrant.",
+        "link": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+        "source": "SiliconANGLE",
+        "originalTitle": "River AI releases cutting-edge River-1-Base model developed in 60 days"
+      },
+      {
+        "index": 4,
+        "original_title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+        "headline": "SpaceXSI launches Grok 5 beta for engineering and coding",
+        "summary": "The new model reportedly outperforms existing systems on specialized Tesla and SpaceX internal engineering and technical benchmarks.",
+        "event_rationale": "This is a major update to a frontier-class model focusing on specialized technical performance.",
+        "link": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+        "source": "SiliconANGLE",
+        "originalTitle": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests"
+      },
+      {
+        "index": 1,
+        "original_title": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+        "headline": "FAA acquires warrant for 10% stake in Air Space Intelligence",
+        "summary": "The federal agency secured an option to purchase equity in the startup to integrate AI into national aviation infrastructure.",
+        "event_rationale": "This event involves a federal agency taking a direct financial interest in an AI firm for infrastructure purposes.",
+        "link": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+        "source": "SiliconANGLE",
+        "originalTitle": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence"
+      }
+    ],
+    "slotKey": "2027-01-01:morning"
   }
 }
