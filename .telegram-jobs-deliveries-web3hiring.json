@@ -27026,5 +27026,122 @@
     "slotKey": "2026-12-31:evening",
     "messageId": 302,
     "sentAt": "2026-12-31T21:20:22.758Z"
+  },
+  "894e1868-323f-401f-83d4-30fd49f7ef90": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T03:32:54.468Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8966965002",
+          "title": "Pega Developer - Assistant Vice President",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8966965002",
+          "date": "2026-12-02T11:18:44-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Core Operations Technology",
+          "active": true,
+          "salary": "$120k – $145k/yr",
+          "dateVerified": true,
+          "slug": "dev66"
+        },
+        "key": "8966965002",
+        "slug": "dev66",
+        "url": "https://hashtagweb3.com/dev66?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Pega Developer"
+      },
+      {
+        "snapshot": {
+          "id": "443cfbb4-9fd2-4511-aa80-ae8dcc94a5b6",
+          "title": "Technical Consultant, S/4HANA | Enterprise",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/443cfbb4-9fd2-4511-aa80-ae8dcc94a5b6",
+          "date": "2026-12-03T22:45:52.455+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Remote (US)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "tcs4"
+        },
+        "key": "443cfbb4-9fd2-4511-aa80-ae8dcc94a5b6",
+        "slug": "tcs4",
+        "url": "https://hashtagweb3.com/tcs4?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Technical Consultant"
+      },
+      {
+        "snapshot": {
+          "id": "5088017101",
+          "title": "PMO",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5088017101",
+          "date": "2026-12-24T05:33:32-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Malaysia; Taiwan",
+          "department": "Marketing Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt375"
+        },
+        "key": "5088017101",
+        "slug": "mkt375",
+        "url": "https://hashtagweb3.com/mkt375?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "PMO"
+      },
+      {
+        "snapshot": {
+          "id": "8473446",
+          "title": "Operations Risk & Controls Specialist",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8473446?t=gh_src=&gh_jid=8473446",
+          "date": "2026-12-10T11:21:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "London, UK",
+          "department": "International Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops309"
+        },
+        "key": "8473446",
+        "slug": "ops309",
+        "url": "https://hashtagweb3.com/ops309?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Operations Risk & Controls Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "8231803003",
+          "title": "Sr. Brand Designer",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8231803003",
+          "date": "2026-12-10T17:30:16-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "United States (US)",
+          "department": "Global Marketing and Growth",
+          "active": true,
+          "salary": "$171.7k – $257.6k/yr",
+          "dateVerified": true,
+          "slug": "des38"
+        },
+        "key": "8231803003",
+        "slug": "des38",
+        "url": "https://hashtagweb3.com/des38?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Sr. Brand Designer"
+      }
+    ],
+    "message": "- iCapital is hiring <a href=\"https://hashtagweb3.com/dev66?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Pega Developer</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/tcs4?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Consultant</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/mkt375?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">PMO</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/ops309?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Operations Risk &amp; Controls Specialist</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/des38?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Sr. Brand Designer</a>",
+    "slotKey": "2027-01-01:morning"
   }
 }
