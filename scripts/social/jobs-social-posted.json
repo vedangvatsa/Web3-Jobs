@@ -354578,7 +354578,8 @@
       },
       "account": "channel:dev",
       "attemptId": "ea0c52c0-107e-4db5-adf6-8e4363d100e9",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x5a73bb23123bdac876dde1125433810346ea3aa0"
     }
   ]
 }
