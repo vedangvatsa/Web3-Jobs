@@ -353133,7 +353133,8 @@
       },
       "account": "channel:base",
       "attemptId": "0c418256-323f-4fac-b3da-a51dc0d0c194",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x3b06d34e18da81070a68c57bc9c5e22c1785eec1"
     }
   ]
 }
