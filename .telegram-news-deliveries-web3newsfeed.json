@@ -3716,5 +3716,36 @@
     "slotKey": "2027-01-01:morning",
     "messageId": 65939,
     "sentAt": "2027-01-01T03:36:08.656Z"
+  },
+  "95051850-a25b-41d3-b5ba-6c9d2c3b9c28": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T11:47:02.540Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "FlashMall Vault Exploited for $143,700 on BNB Chain",
+        "summary": "An order-queue vulnerability allowed an attacker to artificially inflate balances and steal MUSD/MAI pool funds.",
+        "link": "https://hashtagweb3.com/flashmall?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SlowMist Flags $143,700 FlashMall Vault Exploit on BNB Smart Chain"
+      },
+      {
+        "index": -1,
+        "headline": "Waystone Proposal Adds Secp256k1 Option and Three Draft BIPs",
+        "summary": "The December 30 update addresses the main objection raised by supporters of the rival Hashstone plan.",
+        "link": "https://hashtagweb3.com/waystonek1?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitcoin developers add standalone secp256k1 to Waystone and publish three draft BIPs"
+      },
+      {
+        "index": -1,
+        "headline": "Vietnam Licenses First Crypto Exchange Under Pilot Program",
+        "summary": "The Ministry of Finance granted Sacom Crypto Asset Exchange approval to operate a trading market.",
+        "link": "https://hashtagweb3.com/scex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Vietnam licenses SCEX as its first crypto exchange under pilot program"
+      }
+    ],
+    "slotKey": "2027-01-01:afternoon"
   }
 }
