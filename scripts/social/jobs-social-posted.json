@@ -356677,6 +356677,34 @@
       "verification": "verified",
       "postId": "6b37f93785d68a419c5cb851",
       "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544841594865303553"
+    },
+    {
+      "slug": "sls1060",
+      "company": "Alpaca",
+      "title": "Account Executive - US",
+      "platform": "facebook",
+      "postedAt": "2027-01-01T19:00:45.928Z",
+      "expectedText": "Alpaca is hiring Account Executive: https://hashtagweb3.com/sls1060/fb",
+      "snapshot": {
+        "id": "6294566004",
+        "title": "Account Executive - US",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6294566004",
+        "date": "2026-12-31T11:09:15-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Sales",
+        "active": true,
+        "slug": "sls1060",
+        "dateVerified": true
+      },
+      "payload": {
+        "message": "Alpaca is hiring Account Executive: https://hashtagweb3.com/sls1060/fb",
+        "link": "https://hashtagweb3.com/sls1060/fb"
+      },
+      "attemptId": "d6e1e35f-3134-473c-8977-9b2993761561",
+      "verification": "creating"
     }
   ]
 }
