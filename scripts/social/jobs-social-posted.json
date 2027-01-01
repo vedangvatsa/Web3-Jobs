@@ -355060,9 +355060,10 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "fb6e218f-4801-4a8c-8168-ad4251091311",
-      "verification": "pending",
+      "verification": "verified",
       "postId": "6b37932e5871fb99d5620e27",
-      "error": "LinkedIn CVin.Bio receipt 6b37932e5871fb99d5620e27 remains pending: provider status=sending; read-only reconciliation required"
+      "error": "LinkedIn CVin.Bio receipt 6b37932e5871fb99d5620e27 remains pending: provider status=sending; read-only reconciliation required",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544732033667842049"
     },
     {
       "slug": "dev253",
