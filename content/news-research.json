@@ -341846,11 +341846,25 @@
         "Unchained"
       ],
       "id": "b2aad67b3e27487ae342",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T04:39:51.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "price-chatter",
+      "note": "Spot Bitcoin price move above 1,000 with liquidation data and ZEC/DASH price action; market price coverage rather than a concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/bitcoin-climbs-back-above-51000-hours-after-fed-minutes-point-to-more-rate-hikes/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:24:51.549Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "367bc74f296ab2abed2b": {
       "source": "The Defiant",
@@ -669233,6 +669247,22 @@
             }
           ],
           "reviewedAt": "2027-01-01T01:24:39.885Z"
+        },
+        "b2aad67b3e27487ae342": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Spot Bitcoin price move above 1,000 with liquidation data and ZEC/DASH price action; market price coverage rather than a concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/bitcoin-climbs-back-above-51000-hours-after-fed-minutes-point-to-more-rate-hikes/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:24:51.549Z"
         }
       },
       "baselineSlugs": [
