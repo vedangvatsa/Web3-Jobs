@@ -355019,6 +355019,47 @@
       "verification": "pending",
       "postId": "6b3793105871fb99d562024d",
       "error": "LinkedIn #Web3 receipt 6b3793105871fb99d562024d remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "dev253",
+      "company": "Chainalysis",
+      "title": "Education Content Developer",
+      "platform": "linkedin",
+      "postedAt": "2027-01-01T11:46:30.813Z",
+      "expectedText": "Chainalysis is hiring Education Content Developer: https://hashtagweb3.com/dev253/li",
+      "snapshot": {
+        "id": "c3ec3253-fe4e-4f28-b6c7-b5ec2b74dd69",
+        "title": "Education Content Developer",
+        "company": "Chainalysis",
+        "link": "https://jobs.ashbyhq.com/chainalysis-careers/c3ec3253-fe4e-4f28-b6c7-b5ec2b74dd69",
+        "date": "2026-12-31T17:58:03.401+00:00",
+        "source": "Ashby: Chainalysis [chainalysis-careers]",
+        "location": "Remote (United Kingdom)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Sales",
+        "active": true,
+        "slug": "dev253",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Chainalysis is hiring Education Content Developer: https://hashtagweb3.com/dev253/li",
+        "link": {
+          "url": "https://hashtagweb3.com/dev253/li",
+          "title": "Education Content Developer at Chainalysis | Hashtag Web3",
+          "description": "The team is responsible for building and maintaining reusable digital learning that can scale across the full Chainalysis product suite.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/dev253.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "fb6e218f-4801-4a8c-8168-ad4251091311",
+      "verification": "creating"
     }
   ]
 }
