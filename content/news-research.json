@@ -341089,7 +341089,39 @@
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 0,
       "expiresAt": "2027-01-03T07:29:15.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "articleSlug": "nistphaseout",
+      "draftProgress": {
+        "id": "e38f8caf26efdf9e9822",
+        "day": "2027-01-01",
+        "articleSlug": "nistphaseout",
+        "note": "Read NIST follow-up joint statement, NIST transition timeline, CISA release, Cointelegraph and The Block coverage; drafting the accelerated PQC phase-out story and sourcing image.",
+        "sourceChecks": [
+          {
+            "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-01T01:41:46.025Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "89424378a44405d30d57": {
       "source": "The Defiant",
