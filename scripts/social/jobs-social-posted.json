@@ -354233,7 +354233,8 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "02a3492c-98b1-450d-bb9c-4a105e3d139e",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b372016bb0f54f22d399526"
     }
   ]
 }
