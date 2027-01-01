@@ -354123,6 +354123,38 @@
       "attemptId": "5a871aee-ca5b-4db6-9006-06cfb078f27e",
       "verification": "verified",
       "postId": "0x94c36ccdf529da082beece28dab6cd5e8b9cf517"
+    },
+    {
+      "slug": "pm1157",
+      "company": "Sygnum Bank",
+      "title": "Product Design Lead (80-100%)",
+      "platform": "farcaster",
+      "postedAt": "2027-01-01T03:34:45.804Z",
+      "expectedText": "Sygnum Bank is hiring Product Design Lead\n\nhttps://hashtagweb3.com/pm1157/fc",
+      "snapshot": {
+        "id": "sygnum-VN315",
+        "title": "Product Design Lead (80-100%)",
+        "company": "Sygnum Bank",
+        "link": "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN315",
+        "date": "2027-01-01T01:00:17.666Z",
+        "source": "Salesforce: Sygnum Bank [sygnum]",
+        "location": "Zurich, Switzerland",
+        "active": true,
+        "slug": "pm1157",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Sygnum Bank is hiring Product Design Lead\n\nhttps://hashtagweb3.com/pm1157/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/pm1157/fc"
+          }
+        ],
+        "channel_id": "growth"
+      },
+      "account": "channel:growth",
+      "attemptId": "04c0f2cd-b157-4b37-afa0-9190a50f7c7c",
+      "verification": "creating"
     }
   ]
 }
