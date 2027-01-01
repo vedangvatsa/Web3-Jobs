@@ -340843,9 +340843,9 @@
         "The Defiant"
       ],
       "id": "b8be3e4d9101c010554c",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T17:41:02.000Z",
       "lastSeenAt": "2027-01-01T01:10:26.187Z",
       "articleSlug": "polymarketcuba",
@@ -340871,7 +340871,25 @@
         "updatedAt": "2027-01-01T01:20:52.398Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read The Block report, Blumenthal press release/letter and BETINT investigation; verified Dec. 30 letter, Jan. 15 deadline, 61 accounts and figures. Drafted 678 words, self-hosted Capitol image, individual quality/formatting checks clean.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-presses-polymarket-on-suspicious-bets-ahead-of-trump-administrations-illegal-strike-on-cuba",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.betint.net/p/61-brand-new-polymarket-wallets-bet",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:21:46.915Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "38af105027289bcff7c0": {
       "source": "The Defiant",
@@ -669071,6 +669089,27 @@
             }
           ],
           "reviewedAt": "2027-01-01T01:20:27.936Z"
+        },
+        "b8be3e4d9101c010554c": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read The Block report, Blumenthal press release/letter and BETINT investigation; verified Dec. 30 letter, Jan. 15 deadline, 61 accounts and figures. Drafted 678 words, self-hosted Capitol image, individual quality/formatting checks clean.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-presses-polymarket-on-suspicious-bets-ahead-of-trump-administrations-illegal-strike-on-cuba",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.betint.net/p/61-brand-new-polymarket-wallets-bet",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:21:46.915Z",
+          "articleSlug": "polymarketcuba"
         }
       },
       "baselineSlugs": [
