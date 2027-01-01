@@ -357200,7 +357200,8 @@
       },
       "account": "channel:ethereum",
       "attemptId": "d5280938-9f08-4dc6-b57b-ccae6d058a25",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcde4965bac7c5d88381485b5b9f5ee816ec189c8"
     }
   ]
 }
