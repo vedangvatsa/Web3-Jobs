@@ -356773,6 +356773,39 @@
       "postId": "18138430501752696",
       "permalink": "https://www.threads.com/@hashtagweb3/post/Dhqy03mAdlJ",
       "account": "hashtagweb3"
+    },
+    {
+      "slug": "mkt367",
+      "company": "Kraken",
+      "title": "Performance Marketing Lead - Krak",
+      "platform": "bluesky",
+      "postedAt": "2027-01-01T21:42:33.190Z",
+      "expectedText": "Kraken is hiring Performance Marketing Lead: https://hashtagweb3.com/mkt367/bsky",
+      "snapshot": {
+        "id": "3ed63fa9-faf0-4d5b-955b-f89e53e25aa3",
+        "title": "Performance Marketing Lead - Krak",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/3ed63fa9-faf0-4d5b-955b-f89e53e25aa3",
+        "date": "2026-12-31T09:15:15.253+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Marketing",
+        "active": true,
+        "slug": "mkt367",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Kraken is hiring Performance Marketing Lead: https://hashtagweb3.com/mkt367/bsky",
+        "linkUrl": "https://hashtagweb3.com/mkt367/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/mkt367.png?v=8",
+        "company": "Kraken",
+        "title": "Performance Marketing Lead - Krak",
+        "description": "It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients."
+      },
+      "attemptId": "04d3a22c-2339-4604-b079-f2ee9b228c3d",
+      "verification": "creating"
     }
   ]
 }
