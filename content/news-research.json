@@ -341085,9 +341085,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "e38f8caf26efdf9e9822",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T07:29:15.000Z",
       "lastSeenAt": "2027-01-01T01:10:26.187Z",
       "articleSlug": "nistphaseout",
@@ -341121,7 +341121,33 @@
         "updatedAt": "2027-01-01T01:41:46.025Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read the Dec 30 joint statement on NIST and CISA, NIST transition timelines, plus Cointelegraph and The Block coverage; verified algorithm list, deadlines, and crypto exposure. Draft audited clean.",
+      "sourceChecks": [
+        {
+          "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458017",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:52:20.314Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "89424378a44405d30d57": {
       "source": "The Defiant",
@@ -669680,6 +669706,35 @@
           ],
           "reviewedAt": "2027-01-01T01:40:41.305Z",
           "articleSlug": "tronantisthenes"
+        },
+        "e38f8caf26efdf9e9822": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the Dec 30 joint statement on NIST and CISA, NIST transition timelines, plus Cointelegraph and The Block coverage; verified algorithm list, deadlines, and crypto exposure. Draft audited clean.",
+          "sourceChecks": [
+            {
+              "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458017",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:52:20.314Z",
+          "articleSlug": "nistphaseout"
         }
       },
       "baselineSlugs": [
