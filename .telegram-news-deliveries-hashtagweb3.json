@@ -4347,5 +4347,36 @@
     "slotKey": "2027-01-01:morning",
     "messageId": 156998,
     "sentAt": "2027-01-01T03:35:38.025Z"
+  },
+  "015728de-24a2-48f0-a71d-46faf801bf88": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T11:49:39.098Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Hong Kong launches digital platform for tokenized debt settlement",
+        "summary": "Ten banks now use the system for 24-hour multi-currency settlement of tokenized debt securities.",
+        "link": "https://hashtagweb3.com/cmudap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Hong Kong central bank launches CMU Digital Asset Platform for tokenized debt"
+      },
+      {
+        "index": -1,
+        "headline": "Binance transfers 7,499 BTC from SAFU fund to cover losses",
+        "summary": "The exchange used the emergency reserve to address costs associated with a recent multi-billion dollar security breach.",
+        "link": "https://hashtagweb3.com/safubtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Binance Moves 7,499 BTC Out of SAFU Reserve After $6.3 Billion Hack"
+      },
+      {
+        "index": -1,
+        "headline": "Bitget plans to acquire GMO Internet's licensed Thai exchange",
+        "summary": "The transaction requires regulatory approval and follows a $388 million hack of the Thai platform's wallets.",
+        "link": "https://hashtagweb3.com/bitgetthai?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Bitget plans Thai exchange acquisition after $388 million hack"
+      }
+    ],
+    "slotKey": "2027-01-01:afternoon"
   }
 }
