@@ -27504,7 +27504,7 @@
     "sentAt": "2027-01-01T11:44:48.141Z"
   },
   "8a69f8e1-32bd-4b10-a9c8-98a027f8c90d": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T21:41:11.502Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -27614,6 +27614,8 @@
       }
     ],
     "message": "- Chainlink Labs is hiring <a href=\"https://hashtagweb3.com/an306?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Workday Analyst: Benefits, Absence &amp; Payroll</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/brca?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Blockchain Risk Control Analyst</a>\n- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/ops463?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Operations Specialist</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/eng1634?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Site Reliability Engineer</a>\n- Figure is hiring <a href=\"https://hashtagweb3.com/an337?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Draw Analyst, Construction</a>",
-    "slotKey": "2027-01-01:evening"
+    "slotKey": "2027-01-01:evening",
+    "messageId": 16810,
+    "sentAt": "2027-01-01T21:41:14.214Z"
   }
 }
