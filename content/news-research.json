@@ -340512,11 +340512,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "11f9ae42202980ba87b9",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T19:01:38.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "price-chatter",
+      "note": "The Block reports CryptoQuant's 2027 bitcoin price scenarios ($74,000 to $99,000) and outlook commentary. This is price prediction and analysis, not a concrete news event, and carries only one source.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:29:05.118Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "0537cb42ac8122d19420": {
       "source": "The Defiant",
@@ -340573,11 +340583,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "6bffbf96082943749aca",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T19:45:52.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "opinion",
+      "note": "CryptoSlate labels this piece Opinion; it is the editor's analysis of what Waystone could mean for existing coins and wallet defaults, with no concrete new event reported and a single outlet.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:29:05.118Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "d4cd20dd7b2a8baa2456": {
       "source": "Decrypt",
@@ -340752,11 +340772,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "0dbf91b71a654102baaa",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T14:01:02.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "opinion",
+      "note": "Decrypt's 'Crypto Crystal Ball 2027' asks experts whether Congress will pass the Clarity Act in 2027. It is a forward-looking predictions/analysis piece, not a concrete event, and cites only one outlet.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:29:05.118Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "8bbaf8a7fc40655be916": {
       "source": "The Defiant",
@@ -342571,11 +342601,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "fd300e4447e58ad3b4bc",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T13:57:08.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "promotional",
+      "note": "This is a Chainwire press release recapping TxFlow's year, promoting its 2026 Wrapped card and Year-End Finale campaign, with no concrete news event beyond marketing. Both queue URLs are the same self-published release on one site.",
+      "sourceChecks": [
+        {
+          "url": "https://chainwire.org/2026/12/31/txflow-l1-unveils-2026-wrapped-following-its-perp-dex-platform-of-the-year-win-2/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:29:05.118Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "6222dbe7ca9433b89c8c": {
       "source": "The Defiant",
@@ -669350,6 +669390,54 @@
           ],
           "reviewedAt": "2027-01-01T01:28:19.764Z",
           "articleSlug": "codexdiff"
+        },
+        "fd300e4447e58ad3b4bc": {
+          "status": "rejected",
+          "reason": "promotional",
+          "note": "This is a Chainwire press release recapping TxFlow's year, promoting its 2026 Wrapped card and Year-End Finale campaign, with no concrete news event beyond marketing. Both queue URLs are the same self-published release on one site.",
+          "sourceChecks": [
+            {
+              "url": "https://chainwire.org/2026/12/31/txflow-l1-unveils-2026-wrapped-following-its-perp-dex-platform-of-the-year-win-2/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:29:05.118Z"
+        },
+        "11f9ae42202980ba87b9": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "The Block reports CryptoQuant's 2027 bitcoin price scenarios ($74,000 to $99,000) and outlook commentary. This is price prediction and analysis, not a concrete news event, and carries only one source.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:29:05.118Z"
+        },
+        "6bffbf96082943749aca": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "CryptoSlate labels this piece Opinion; it is the editor's analysis of what Waystone could mean for existing coins and wallet defaults, with no concrete new event reported and a single outlet.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:29:05.118Z"
+        },
+        "0dbf91b71a654102baaa": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Decrypt's 'Crypto Crystal Ball 2027' asks experts whether Congress will pass the Clarity Act in 2027. It is a forward-looking predictions/analysis piece, not a concrete event, and cites only one outlet.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:29:05.118Z"
         }
       },
       "baselineSlugs": [
@@ -670082,7 +670170,9 @@
         "checkedAt": "2027-01-01T01:10:26.187Z"
       },
       "validationErrors": [
-        "Source link HTTP 403: https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/"
+        "Source link HTTP 403: https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+        "Source link HTTP 403: https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+        "Source link HTTP 403: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
       ]
     }
   }
