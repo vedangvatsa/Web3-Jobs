@@ -245,6 +245,9 @@
   "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
   "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
   "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+  "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+  "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+  "https://techxplore.com/news/2026-12-simulated-ai-prize-global.html",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -737,6 +740,12 @@
   "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
   "FAA acquires warrant for 10% stake in Air Space Intelligence",
   "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+  "OpenAI desktop app sent user code despite privacy settings",
+  "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+  "Anthropic discloses data leak involving third-party vendor",
+  "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+  "KAIST autonomous driving AI wins global competition prize",
+  "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -982,5 +991,8 @@
   "fp:chip|cloud|comput|due|explosion|fac|hang|in2027|infrastructur|instability",
   "fp:11b|bas|cutt|day|develop|edg|follow|former|found|in60",
   "fp:benchmark|beta|claim|cod|engineer|exist|grok5|internal|open|outperform",
-  "fp:acquir|agency|air|aviation|buy|equity|faa|federal|for10|infrastructur"
+  "fp:acquir|agency|air|aviation|buy|equity|faa|federal|for10|infrastructur",
+  "fp:analytic|app|application|cod|desktop|despit|even|fil|kept|local",
+  "fp:anthropic|chat|collect|detection|disclos|expos|fraud|integration|involv|leak",
+  "fp:000|after30|autonomous|challeng|competition|driv|global|human|innovation|kaist"
 ]

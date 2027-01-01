@@ -3240,7 +3240,7 @@
     "sentAt": "2027-01-01T03:33:26.385Z"
   },
   "e86ce0dc-7bd6-4c71-aaaa-54b10650afd4": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T11:46:57.927Z",
     "stories": [
       {
@@ -3274,6 +3274,8 @@
         "originalTitle": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge"
       }
     ],
-    "slotKey": "2027-01-01:afternoon"
+    "slotKey": "2027-01-01:afternoon",
+    "messageId": 193742,
+    "sentAt": "2027-01-01T11:47:03.353Z"
   }
 }
