@@ -2529,10 +2529,12 @@
           "flashmall",
           "validators0x00"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2027-01-01T03:08:48.671Z",
         "buildId": "daily-20270101-53065084577-1",
-        "rolloutId": "daily-20270101-53065084577-1"
+        "rolloutId": "daily-20270101-53065084577-1",
+        "buildState": "READY",
+        "observedAt": "2027-01-01T03:29:15.503Z"
       }
     ]
   }
