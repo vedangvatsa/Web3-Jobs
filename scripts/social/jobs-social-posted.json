@@ -356840,7 +356840,8 @@
       },
       "account": "profile",
       "attemptId": "aa3354cb-5a99-4e5d-8868-8443b62aacf7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xcf14d2aad2c286d269de398d96784440b8ca61b5"
     }
   ]
 }
