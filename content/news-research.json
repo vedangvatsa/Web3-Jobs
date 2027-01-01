@@ -341059,7 +341059,31 @@
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 0,
       "expiresAt": "2027-01-03T20:50:03.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "articleSlug": "basis",
+      "draftProgress": {
+        "id": "076a75cddf703fde3e47",
+        "day": "2027-01-01",
+        "articleSlug": "basis",
+        "note": "Read CryptoSlate report and TokenTax guide plus IRS Form 1099-DA page; drafting now.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://tokentax.co/blog/coinbase-1099-da",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/form-1099-da-broker-reporting",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-01T01:11:48.004Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "1d1776264126ae0dee62": {
       "source": "The Block",
