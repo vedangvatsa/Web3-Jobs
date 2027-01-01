@@ -357272,7 +357272,8 @@
       },
       "account": "channel:defi",
       "attemptId": "2a73c53e-68a3-4ce9-b18f-39afb5f77b32",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x0fd3114e2d351462d4f2038ba645225aba27ebb4"
     }
   ]
 }
