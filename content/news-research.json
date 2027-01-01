@@ -340803,11 +340803,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "8bbaf8a7fc40655be916",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T09:11:34.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "out-of-scope",
+      "note": "The Defiant Frontier item is a semiconductor equity price recap: Broadcom shares rose 15% while Nvidia, a chip ETF, Applied Materials and Lam Research declined over 20 sessions. It covers stock price moves, not a Web3 event or concrete crypto development; syndicated copies repeat the same single market move.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/frontier/markets/broadcom-climbs-15-as-nvidia-and-chip-etf-slide",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:29:50.666Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "815391ae1a69992df03e": {
       "source": "The Block",
@@ -669438,6 +669448,18 @@
             }
           ],
           "reviewedAt": "2027-01-01T01:29:05.118Z"
+        },
+        "8bbaf8a7fc40655be916": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "The Defiant Frontier item is a semiconductor equity price recap: Broadcom shares rose 15% while Nvidia, a chip ETF, Applied Materials and Lam Research declined over 20 sessions. It covers stock price moves, not a Web3 event or concrete crypto development; syndicated copies repeat the same single market move.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/frontier/markets/broadcom-climbs-15-as-nvidia-and-chip-etf-slide",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:29:50.666Z"
         }
       },
       "baselineSlugs": [
