@@ -15525,5 +15525,121 @@
     "slotKey": "2027-01-01:afternoon",
     "messageId": 157001,
     "sentAt": "2027-01-01T11:44:56.425Z"
+  },
+  "1d19d05e-4a5b-4111-b518-5aa50e9266b7": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T21:41:22.514Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "65815087-ad5a-4924-a67a-9e72e2a77e8b",
+          "title": "Senior Manager, Competitive Intelligence",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/65815087-ad5a-4924-a67a-9e72e2a77e8b",
+          "date": "2026-12-11T19:08:55.421+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "Hybrid (New York, NY (HQ))",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr455"
+        },
+        "key": "65815087-ad5a-4924-a67a-9e72e2a77e8b",
+        "slug": "mgr455",
+        "url": "https://hashtagweb3.com/mgr455?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Senior Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8508714",
+          "title": "Head of KYC",
+          "company": "Flow Traders",
+          "link": "https://job-boards.greenhouse.io/flowtraders/jobs/8508714",
+          "date": "2026-12-23T04:00:37-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Flow Traders [flowtraders]",
+          "location": "Amsterdam",
+          "department": "Operations and Middle Office",
+          "active": true,
+          "dateVerified": true,
+          "slug": "kyc3"
+        },
+        "key": "8508714",
+        "slug": "kyc3",
+        "url": "https://hashtagweb3.com/kyc3?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Flow Traders",
+        "title": "Head of KYC"
+      },
+      {
+        "snapshot": {
+          "id": "4bc7db79-7e58-4ece-86d8-062d2a790521",
+          "title": "Senior AI Engineer - Legal",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/4bc7db79-7e58-4ece-86d8-062d2a790521",
+          "date": "2026-12-21T22:18:04.853+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (United States)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "R&D",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cmp470"
+        },
+        "key": "4bc7db79-7e58-4ece-86d8-062d2a790521",
+        "slug": "cmp470",
+        "url": "https://hashtagweb3.com/cmp470?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Senior AI Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8990267002",
+          "title": "Recruiter - APAC",
+          "company": "Virtu Financial",
+          "link": "https://job-boards.greenhouse.io/virtu/jobs/8990267002",
+          "date": "2026-12-18T04:56:03-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Virtu Financial [virtu]",
+          "location": "Singapore",
+          "department": "Human Resources",
+          "active": true,
+          "dateVerified": true,
+          "slug": "rec113"
+        },
+        "key": "8990267002",
+        "slug": "rec113",
+        "url": "https://hashtagweb3.com/rec113?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Virtu Financial",
+        "title": "Recruiter - APAC"
+      },
+      {
+        "snapshot": {
+          "id": "5457209008",
+          "title": "Associate General Counsel, Energy/Power",
+          "company": "Hut 8",
+          "link": "https://job-boards.greenhouse.io/hut8/jobs/5457209008",
+          "date": "2026-12-16T16:39:13-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Hut 8 [hut8]",
+          "location": "Miami, FL",
+          "department": "Legal",
+          "active": true,
+          "dateVerified": true,
+          "slug": "aso544"
+        },
+        "key": "5457209008",
+        "slug": "aso544",
+        "url": "https://hashtagweb3.com/aso544?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hut 8",
+        "title": "Associate General Counsel"
+      }
+    ],
+    "message": "- Ramp is hiring <a href=\"https://hashtagweb3.com/mgr455?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Competitive Intelligence</a>\n- Flow Traders is hiring <a href=\"https://hashtagweb3.com/kyc3?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of KYC</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/cmp470?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior AI Engineer</a>\n- Virtu Financial is hiring <a href=\"https://hashtagweb3.com/rec113?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Recruiter</a>\n- Hut 8 is hiring <a href=\"https://hashtagweb3.com/aso544?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Associate General Counsel, Energy</a>",
+    "slotKey": "2027-01-01:evening"
   }
 }
