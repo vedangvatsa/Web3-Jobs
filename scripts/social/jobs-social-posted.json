@@ -352742,6 +352742,39 @@
       "postId": "18022526519746661",
       "permalink": "https://www.threads.com/@hashtagweb3/post/DhokMNNCe0l",
       "account": "hashtagweb3"
+    },
+    {
+      "slug": "eng1994",
+      "company": "Modern Treasury",
+      "title": "Engineering Manager",
+      "platform": "bluesky",
+      "postedAt": "2027-01-01T00:56:07.635Z",
+      "expectedText": "Modern Treasury is hiring Engineering Manager: https://hashtagweb3.com/eng1994/bsky",
+      "snapshot": {
+        "id": "9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+        "title": "Engineering Manager",
+        "company": "Modern Treasury",
+        "link": "https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+        "date": "2026-12-30T21:21:33.034+00:00",
+        "source": "Ashby: Modern Treasury [moderntreasury]",
+        "location": "Hybrid (San Francisco)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Engineering",
+        "active": true,
+        "slug": "eng1994",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Modern Treasury is hiring Engineering Manager: https://hashtagweb3.com/eng1994/bsky",
+        "linkUrl": "https://hashtagweb3.com/eng1994/bsky",
+        "ogImageUrl": "https://hashtagweb3.com/og/jobs/eng1994.png?v=8",
+        "company": "Modern Treasury",
+        "title": "Engineering Manager",
+        "description": "This position is based out of our San Francisco office."
+      },
+      "attemptId": "f3af5ab3-540e-4904-b25f-252031a8eb14",
+      "verification": "creating"
     }
   ]
 }
