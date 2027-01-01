@@ -27502,5 +27502,118 @@
     "slotKey": "2027-01-01:afternoon",
     "messageId": 304,
     "sentAt": "2027-01-01T11:44:48.141Z"
+  },
+  "8a69f8e1-32bd-4b10-a9c8-98a027f8c90d": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T21:41:11.502Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "28e37550-f644-493f-9ca7-d72aa96b73ff",
+          "title": "Workday Analyst: Benefits, Absence & Payroll",
+          "company": "Chainlink Labs",
+          "link": "https://jobs.ashbyhq.com/chainlink-labs/28e37550-f644-493f-9ca7-d72aa96b73ff",
+          "date": "2026-12-09",
+          "dateVerified": true,
+          "source": "Ashby: Chainlink Labs [chainlink-labs]",
+          "location": "Remote (United States)",
+          "workplaceType": "Remote",
+          "department": "People",
+          "active": true,
+          "slug": "an306"
+        },
+        "key": "28e37550-f644-493f-9ca7-d72aa96b73ff",
+        "slug": "an306",
+        "url": "https://hashtagweb3.com/an306?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainlink Labs",
+        "title": "Workday Analyst: Benefits"
+      },
+      {
+        "snapshot": {
+          "id": "5078872101",
+          "title": "Blockchain Risk Control Analyst",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5078872101",
+          "date": "2026-12-16T01:25:34-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Kuala Lumpur, Malaysia",
+          "department": "Group Risk Control",
+          "active": true,
+          "dateVerified": true,
+          "slug": "brca"
+        },
+        "key": "5078872101",
+        "slug": "brca",
+        "url": "https://hashtagweb3.com/brca?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Blockchain Risk Control Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "sygnum-VN297",
+          "title": "Business Operations Specialist - Sygnum Europe",
+          "company": "Sygnum Bank",
+          "link": "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN297",
+          "date": "2026-12-21T00:14:59.303Z",
+          "source": "Salesforce: Sygnum Bank [sygnum]",
+          "location": "Vaduz, Liechtenstein",
+          "active": true,
+          "dateVerified": true,
+          "slug": "ops463"
+        },
+        "key": "sygnum-VN297",
+        "slug": "ops463",
+        "url": "https://hashtagweb3.com/ops463?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Sygnum Bank",
+        "title": "Business Operations Specialist"
+      },
+      {
+        "snapshot": {
+          "id": "6132132004",
+          "title": "Senior Site Reliability Engineer",
+          "company": "Alpaca",
+          "link": "https://job-boards.greenhouse.io/alpaca/jobs/6132132004",
+          "date": "2026-12-22T08:03:20-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Alpaca [alpaca]",
+          "location": "Remote - EMEA",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1634"
+        },
+        "key": "6132132004",
+        "slug": "eng1634",
+        "url": "https://hashtagweb3.com/eng1634?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Alpaca",
+        "title": "Senior Site Reliability Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8993326002",
+          "title": "Draw Analyst, Construction",
+          "company": "Figure",
+          "link": "https://job-boards.greenhouse.io/figure/jobs/8993326002",
+          "date": "2026-12-18T16:05:40-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Figure [figure]",
+          "location": "Remote",
+          "department": "Customer Operations",
+          "active": true,
+          "salary": "$50.6k – $70k/yr",
+          "dateVerified": true,
+          "slug": "an337"
+        },
+        "key": "8993326002",
+        "slug": "an337",
+        "url": "https://hashtagweb3.com/an337?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Figure",
+        "title": "Draw Analyst"
+      }
+    ],
+    "message": "- Chainlink Labs is hiring <a href=\"https://hashtagweb3.com/an306?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Workday Analyst: Benefits, Absence &amp; Payroll</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/brca?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Blockchain Risk Control Analyst</a>\n- Sygnum Bank is hiring <a href=\"https://hashtagweb3.com/ops463?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Operations Specialist</a>\n- Alpaca is hiring <a href=\"https://hashtagweb3.com/eng1634?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Site Reliability Engineer</a>\n- Figure is hiring <a href=\"https://hashtagweb3.com/an337?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Draw Analyst, Construction</a>",
+    "slotKey": "2027-01-01:evening"
   }
 }
