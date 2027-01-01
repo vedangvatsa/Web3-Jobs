@@ -355294,7 +355294,8 @@
       },
       "account": "channel:web3",
       "attemptId": "6aa13834-ae96-45df-8701-3e650c4cc8ee",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9e1fa65480f5664795fa37d3a932494d10112c15"
     }
   ]
 }
