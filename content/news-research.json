@@ -341219,9 +341219,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "160b13562e6b896dbbee",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T07:08:27.000Z",
       "lastSeenAt": "2027-01-01T01:10:26.187Z",
       "articleSlug": "flashmall",
@@ -341247,7 +341247,29 @@
         "updatedAt": "2027-01-01T01:54:33.288Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified SlowMist Dec 31 alert details across crypto.news, PANews, and ChainCatcher; drafts checked against both audits. SlowMist X post was referenced via PANews link and crypto.news embed because the original X page is not readable directly.",
+      "sourceChecks": [
+        {
+          "url": "https://crypto.news/flashmall-exploit-trading-vault-143700-loss/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.chaincatcher.com/en/article/2316516",
+          "outcome": "read"
+        },
+        {
+          "url": "https://panews.io/articles/01a2cae8-835b-71f8-98e2-0c7fe118406e",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/hacks/slowmist-reports-143-7k-exploit-of-flashmall-trading-vault",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:04:32.046Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "7df8788b3b90812fb0f3": {
       "source": "CryptoSlate",
@@ -669810,6 +669832,31 @@
           ],
           "reviewedAt": "2027-01-01T01:53:44.512Z",
           "articleSlug": "monadcap"
+        },
+        "160b13562e6b896dbbee": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified SlowMist Dec 31 alert details across crypto.news, PANews, and ChainCatcher; drafts checked against both audits. SlowMist X post was referenced via PANews link and crypto.news embed because the original X page is not readable directly.",
+          "sourceChecks": [
+            {
+              "url": "https://crypto.news/flashmall-exploit-trading-vault-143700-loss/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.chaincatcher.com/en/article/2316516",
+              "outcome": "read"
+            },
+            {
+              "url": "https://panews.io/articles/01a2cae8-835b-71f8-98e2-0c7fe118406e",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/hacks/slowmist-reports-143-7k-exploit-of-flashmall-trading-vault",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-01T02:04:32.046Z",
+          "articleSlug": "flashmall"
         }
       },
       "baselineSlugs": [
