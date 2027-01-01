@@ -4314,5 +4314,36 @@
     "slotKey": "2026-12-31:evening",
     "messageId": 156995,
     "sentAt": "2026-12-31T21:22:12.201Z"
+  },
+  "303d0d67-7fab-4001-a675-587ce99f02c7": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T03:35:30.108Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Ethereum Foundation to retire legacy 0x00 validators",
+        "summary": "Upcoming network upgrades will stop deposits and force the exit of 8,509 legacy validators holding 317,300 ETH.",
+        "link": "https://hashtagweb3.com/validators0x00?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum Foundation sets retirement path for legacy 0x00 validators"
+      },
+      {
+        "index": -1,
+        "headline": "FlashMall Trading Vault Exploited for $143,700 on BNB Chain",
+        "summary": "An attacker exploited an order-queue flaw to inflate internal balances and drain assets from the MUSD/MAI trading pool.",
+        "link": "https://hashtagweb3.com/flashmall?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "SlowMist Flags $143,700 FlashMall Vault Exploit on BNB Smart Chain"
+      },
+      {
+        "index": -1,
+        "headline": "TRON Mandates Antisthenes Node Upgrade by January 25, 2027",
+        "summary": "This update adds stricter signature checks and starts the process of phasing out Bancor trading on the network.",
+        "link": "https://hashtagweb3.com/tronantisthenes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "TRON Sets Jan. 25 Deadline for Mandatory Antisthenes Node Upgrade"
+      }
+    ],
+    "slotKey": "2027-01-01:morning"
   }
 }
