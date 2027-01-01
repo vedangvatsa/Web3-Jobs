@@ -353277,7 +353277,8 @@
       },
       "account": "channel:ai",
       "attemptId": "3b8e877f-6d6b-4985-8759-7886558605a7",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x9825e87690fa885df6790be3c6ca480e3645f3e9"
     }
   ]
 }
