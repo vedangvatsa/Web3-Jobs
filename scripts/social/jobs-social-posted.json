@@ -357308,7 +357308,8 @@
       },
       "account": "channel:ai",
       "attemptId": "8f70c3a5-7fe6-4822-8a5c-7d886cf16781",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x7bfbb3a5c13af3a4da020762cce75075466f53b5"
     }
   ]
 }
