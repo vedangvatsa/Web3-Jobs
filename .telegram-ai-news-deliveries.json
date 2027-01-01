@@ -3277,5 +3277,38 @@
     "slotKey": "2027-01-01:afternoon",
     "messageId": 193742,
     "sentAt": "2027-01-01T11:47:03.353Z"
+  },
+  "82bb7f6d-a890-403a-93ef-f8c460d9c064": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T21:46:35.862Z",
+    "stories": [
+      {
+        "index": 29,
+        "original_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "headline": "XPeng projects humanoid robotics to exceed automotive profits",
+        "summary": "The company expects its robotics division to surpass its core vehicle business in profitability within three to four years.",
+        "event_rationale": "This highlights a major industry shift where a large automotive manufacturer is pivoting its primary business model toward AI-driven humanoid robotics.",
+        "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "source": "TechCrunch",
+        "originalTitle": "XPeng CEO says humanoid robots could become more profitable than its cars"
+      },
+      {
+        "index": 2,
+        "headline": "Managing social media feeds without deleting accounts",
+        "summary": "Users can make specific adjustments to tailor their feed content instead of quitting platforms entirely.",
+        "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "source": "TechCrunch",
+        "originalTitle": "How to regain control of your feed if you’re sticking with social media"
+      },
+      {
+        "index": 4,
+        "headline": "Sabi Announces Nimbus-1 Non-Contact EEG Chip",
+        "summary": "This hardware reads brain signals through hair without gel, but the developer has not yet published human recordings.",
+        "link": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+        "source": "MarkTechPost",
+        "originalTitle": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input"
+      }
+    ],
+    "slotKey": "2027-01-01:evening"
   }
 }
