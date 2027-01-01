@@ -341055,9 +341055,9 @@
         "The Defiant"
       ],
       "id": "076a75cddf703fde3e47",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T20:50:03.000Z",
       "lastSeenAt": "2027-01-01T01:10:26.187Z",
       "articleSlug": "basis",
@@ -341083,7 +341083,25 @@
         "updatedAt": "2027-01-01T01:11:48.004Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read CryptoSlate report, TokenTax guide and IRS Form 1099-DA page; verified Dec. 31 cutoff, covered/noncovered split and form details. Drafted 659 words, image self-hosted, individual quality/formatting checks clean.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://tokentax.co/blog/coinbase-1099-da",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/form-1099-da-broker-reporting",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:20:15.484Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "1d1776264126ae0dee62": {
       "source": "The Block",
@@ -668986,6 +669004,27 @@
             "Find independent reporting confirming the event in: Kalshi Traders Lost an Estimated $1.4 Billion on Parlays in 2026",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "076a75cddf703fde3e47": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read CryptoSlate report, TokenTax guide and IRS Form 1099-DA page; verified Dec. 31 cutoff, covered/noncovered split and form details. Drafted 659 words, image self-hosted, individual quality/formatting checks clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://tokentax.co/blog/coinbase-1099-da",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/form-1099-da-broker-reporting",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:20:15.484Z",
+          "articleSlug": "basis"
         }
       },
       "baselineSlugs": [
