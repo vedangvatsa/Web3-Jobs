@@ -355016,7 +355016,8 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "36e1c589-25a7-4b53-8d48-c1a41ea99fef",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b3793105871fb99d562024d"
     }
   ]
 }
