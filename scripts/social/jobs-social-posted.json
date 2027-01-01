@@ -357164,7 +357164,8 @@
       },
       "account": "channel:base",
       "attemptId": "883ad5bc-766b-4f07-8dd8-c43c6acf4285",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xf7d278f91958cc1a5322f2ce639eedbd9dd60dc5"
     }
   ]
 }
