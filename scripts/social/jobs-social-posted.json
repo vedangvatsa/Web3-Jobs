@@ -354398,7 +354398,8 @@
       },
       "account": "profile",
       "attemptId": "c2e87682-d0c4-4879-b19c-6b22d507751e",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x04d527f170b74b7d3eb2265f16b1f38533911832"
     }
   ]
 }
