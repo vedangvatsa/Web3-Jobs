@@ -248,6 +248,9 @@
   "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
   "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
   "https://techxplore.com/news/2026-12-simulated-ai-prize-global.html",
+  "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+  "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -746,6 +749,12 @@
   "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
   "KAIST autonomous driving AI wins global competition prize",
   "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge",
+  "XPeng projects humanoid robotics to exceed automotive profits",
+  "XPeng CEO says humanoid robots could become more profitable than its cars",
+  "Managing social media feeds without deleting accounts",
+  "How to regain control of your feed if you’re sticking with social media",
+  "Sabi Announces Nimbus-1 Non-Contact EEG Chip",
+  "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -994,5 +1003,8 @@
   "fp:acquir|agency|air|aviation|buy|equity|faa|federal|for10|infrastructur",
   "fp:analytic|app|application|cod|desktop|despit|even|fil|kept|local",
   "fp:anthropic|chat|collect|detection|disclos|expos|fraud|integration|involv|leak",
-  "fp:000|after30|autonomous|challeng|competition|driv|global|human|innovation|kaist"
+  "fp:000|after30|autonomous|challeng|competition|driv|global|human|innovation|kaist",
+  "fp:automotiv|becom|business|car|ceo|cor|division|exc|expect|four",
+  "fp:account|adjustment|can|content|control|delet|entirely|how|instead|manag",
+  "fp:announc|brain|but|chip|contact|eeg|gel|hair|hardwar|human"
 ]

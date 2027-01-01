@@ -3279,7 +3279,7 @@
     "sentAt": "2027-01-01T11:47:03.353Z"
   },
   "82bb7f6d-a890-403a-93ef-f8c460d9c064": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T21:46:35.862Z",
     "stories": [
       {
@@ -3309,6 +3309,8 @@
         "originalTitle": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input"
       }
     ],
-    "slotKey": "2027-01-01:evening"
+    "slotKey": "2027-01-01:evening",
+    "messageId": 193744,
+    "sentAt": "2027-01-01T21:46:49.971Z"
   }
 }
