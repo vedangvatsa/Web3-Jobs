@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2027-01-01T11:44:03.839Z",
+  "generatedAt": "2027-01-01T15:41:13.119Z",
   "items": [
+    {
+      "title": "Prediction market mania: Where do they go from here?",
+      "link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+      "pubDate": "Fri, 01 Jan 2027 15:01:02 +0000",
+      "creator": "Brian Danga",
+      "contentSnippet": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.",
+      "source": "The Block"
+    },
+    {
+      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "pubDate": "Fri, 01 Jan 2027 14:01:03 +0000",
+      "creator": "Ryan Gladwin",
+      "contentSnippet": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 01 Jan 2027 13:33:03 +0000",
+      "creator": "Zoltan Vardai",
+      "contentSnippet": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 01 Jan 2027 12:20:41 +0000",
+      "creator": "William Suberg",
+      "contentSnippet": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
       "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
@@ -112,14 +144,6 @@
       "creator": "Brian Danga",
       "contentSnippet": "Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO.",
       "source": "The Block"
-    },
-    {
-      "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-      "link": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
-      "pubDate": "Thu, 31 Dec 2026 14:01:02 +0000",
-      "creator": "Ryan Gladwin",
-      "contentSnippet": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
-      "source": "Decrypt"
     },
     {
       "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
@@ -458,14 +482,6 @@
       "source": "Decrypt"
     },
     {
-      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-      "pubDate": "Tue, 29 Dec 2026 16:17:58 +0000",
-      "creator": "Kyle Baird",
-      "contentSnippet": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
-      "source": "The Block"
-    },
-    {
       "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
       "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
       "pubDate": "Tue, 29 Dec 2026 12:01:46 +0000",
@@ -567,14 +583,6 @@
       "pubDate": "Mon, 21 Dec 2026 13:08:32 +0000",
       "creator": "Chainwire",
       "contentSnippet": "Panama City, Panama, 21st December 2026, Chainwire\nThe post Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypte...",
-      "source": "Daily Hodl"
-    },
-    {
-      "title": "Crypto Fear and Greed Index Registers Extreme Low of 6, Signaling Deep Market Anxiety",
-      "link": "https://dailyhodl.com/2026/12/16/crypto-fear-and-greed-index-registers-extreme-low-of-6-signaling-deep-market-anxiety/",
-      "pubDate": "Wed, 16 Dec 2026 17:07:40 +0000",
-      "creator": "Agent",
-      "contentSnippet": "The Bitcoin-focused Crypto Fear and Greed Index is hitting an extreme low of 6, confirming widespread investor caution amid ongoing volatility.\nThe po...",
       "source": "Daily Hodl"
     }
   ]
