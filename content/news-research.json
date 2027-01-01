@@ -341014,9 +341014,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "38af105027289bcff7c0",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T08:41:56.000Z",
       "lastSeenAt": "2027-01-01T01:10:26.187Z",
       "articleSlug": "tronantisthenes",
@@ -341042,7 +341042,33 @@
         "updatedAt": "2027-01-01T01:39:03.080Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Drafted from TRON developer release announcement, GitHub release notes, upgrade guide and crypto.news report. Verified deadline, TIP-935/TIP-937 details and governance activation threshold; quality, formatting and tsc gates clean; hero self-hosted from Wikimedia Commons CC BY-SA 4.0.",
+      "sourceChecks": [
+        {
+          "url": "https://developers.tron.network/docs/announcements",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/tronprotocol/java-tron/releases/tag/GreatVoyage-v4.8.3",
+          "outcome": "read"
+        },
+        {
+          "url": "https://crypto.news/tron-mandatory-node-upgrade-january-25-2027",
+          "outcome": "read"
+        },
+        {
+          "url": "https://tronprotocol.github.io/documentation-en/releases/upgrade-instruction/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/blockchains/tron-sets-jan-25-deadline-for-mandatory-node-upgrade",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:40:41.305Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "e38f8caf26efdf9e9822": {
       "source": "CoinDesk",
@@ -669593,6 +669619,35 @@
           ],
           "reviewedAt": "2027-01-01T01:38:46.116Z",
           "articleSlug": "datadogbreach"
+        },
+        "38af105027289bcff7c0": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Drafted from TRON developer release announcement, GitHub release notes, upgrade guide and crypto.news report. Verified deadline, TIP-935/TIP-937 details and governance activation threshold; quality, formatting and tsc gates clean; hero self-hosted from Wikimedia Commons CC BY-SA 4.0.",
+          "sourceChecks": [
+            {
+              "url": "https://developers.tron.network/docs/announcements",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/tronprotocol/java-tron/releases/tag/GreatVoyage-v4.8.3",
+              "outcome": "read"
+            },
+            {
+              "url": "https://crypto.news/tron-mandatory-node-upgrade-january-25-2027",
+              "outcome": "read"
+            },
+            {
+              "url": "https://tronprotocol.github.io/documentation-en/releases/upgrade-instruction/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/blockchains/tron-sets-jan-25-deadline-for-mandatory-node-upgrade",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:40:41.305Z",
+          "articleSlug": "tronantisthenes"
         }
       },
       "baselineSlugs": [
