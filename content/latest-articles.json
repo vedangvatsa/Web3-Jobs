@@ -1,42 +1,42 @@
 [
   {
-    "slug": "bittensorhack",
-    "title": "Bittensor co-founder pledges to repay users after $39M hack",
-    "description": "Jacob Steeves said about 230,000 TAO was moved from large Bittensor accounts, 91,000 TAO has been recovered and affected users would be compensated in TAO over the coming weeks.",
+    "slug": "datadogbreach",
+    "title": "Datadog Says Leaked Employee Credentials Led to Partner Account Access",
+    "description": "Datadog said it remediated an issue affecting a small number of partner network accounts after an employee's credentials leaked, with API keys and user contact details accessed.",
     "category": "News",
-    "publishedDate": "2026-12-31",
-    "image": "/images/news/bittensorhack.jpg"
+    "publishedDate": "2027-01-01",
+    "image": "/images/news/datadogbreach.jpg"
   },
   {
-    "slug": "dunamublock",
-    "title": "South Korea's FTC blocks Naver Financial's acquisition of Upbit operator Dunamu",
-    "description": "The Korea Fair Trade Commission prohibited Naver Financial's 15.1 trillion won share swap for Dunamu, citing competition risks in crypto trading, payments and won stablecoins.",
+    "slug": "flashmall",
+    "title": "SlowMist Flags $143,700 FlashMall Vault Exploit on BNB Smart Chain",
+    "description": "SlowMist said an order-queue flaw let an attacker inflate internal balances and drain FlashMall's MUSD/MAI trading vault on BNB Smart Chain for about $143,700.",
     "category": "News",
-    "publishedDate": "2026-12-31",
-    "image": "/images/news/dunamublock.jpg"
+    "publishedDate": "2027-01-01",
+    "image": "/images/news/flashmall.jpg"
   },
   {
-    "slug": "fedminutes",
-    "title": "Fed minutes show officials open to larger hikes as inflation progress stalls",
-    "description": "Minutes of the Dec. 8-9 FOMC meeting released Wednesday showed almost all officials expected further rate increases and a couple were open to moves larger than 25 basis points.",
+    "slug": "polymarketcuba",
+    "title": "Blumenthal presses Polymarket CEO over suspicious Cuba strike bets",
+    "description": "Sen. Richard Blumenthal gave Polymarket CEO Shayne Coplan until Jan. 15 to answer questions about 61 new accounts that bet on a US strike on Cuba before the attack.",
     "category": "News",
-    "publishedDate": "2026-12-31",
-    "image": "/images/news/fedminutes.jpg"
+    "publishedDate": "2027-01-01",
+    "image": "/images/news/polymarketcuba.jpg"
   },
   {
-    "slug": "spxgrok",
-    "title": "SpaceX stock falls after report it used Claude to train Grok",
-    "description": "SpaceX shares fell more than 3% after a New York Times report said the company shut down projects that used Anthropic's Claude to train its Grok chatbot.",
+    "slug": "tronantisthenes",
+    "title": "TRON Sets Jan. 25 Deadline for Mandatory Antisthenes Node Upgrade",
+    "description": "TRON's developer community released GreatVoyage-v4.8.3, a mandatory node upgrade that must be installed by 23:59 Singapore time on Jan. 25, 2027, and includes tighter signature checks and a plan to wind down Bancor trading.",
     "category": "News",
-    "publishedDate": "2026-12-31",
-    "image": "/images/news/spxgrok.jpg"
+    "publishedDate": "2027-01-01",
+    "image": "/images/news/tronantisthenes.jpg"
   },
   {
-    "slug": "wangapology",
-    "title": "Meta AI chief Alexandr Wang apologizes for retreat remarks about humans and AI",
-    "description": "Meta chief AI officer Alexandr Wang apologized after leaked audio from a summer retreat showed him calling humans stupid and describing tech giants draining the economy.",
+    "slug": "validators0x00",
+    "title": "Ethereum Foundation sets retirement path for legacy 0x00 validators",
+    "description": "The Ethereum Foundation said the Heze upgrade will reject new deposits for 0x00 validators and the later Izar fork is expected to exit the remaining 8,509, locking about 317,300 ETH.",
     "category": "News",
-    "publishedDate": "2026-12-31",
-    "image": "/images/news/wangapology.jpg"
+    "publishedDate": "2027-01-01",
+    "image": "/images/news/validators0x00.jpg"
   }
 ]

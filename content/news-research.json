@@ -340865,7 +340865,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "e9fe49cde5821de73024",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 1,
       "expiresAt": "2027-01-03T19:19:31.000Z",
@@ -340927,7 +340927,8 @@
         }
       ],
       "reviewedAt": "2027-01-01T01:38:46.116Z",
-      "lastReviewedDay": "2027-01-01"
+      "lastReviewedDay": "2027-01-01",
+      "publishedAt": "2027-01-01T03:07:35.710Z"
     },
     "b8be3e4d9101c010554c": {
       "source": "The Block",
@@ -340951,7 +340952,7 @@
         "The Defiant"
       ],
       "id": "b8be3e4d9101c010554c",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 1,
       "expiresAt": "2027-01-03T17:41:02.000Z",
@@ -340997,7 +340998,8 @@
         }
       ],
       "reviewedAt": "2027-01-01T01:21:46.915Z",
-      "lastReviewedDay": "2027-01-01"
+      "lastReviewedDay": "2027-01-01",
+      "publishedAt": "2027-01-01T03:07:35.710Z"
     },
     "38af105027289bcff7c0": {
       "source": "The Defiant",
@@ -341014,7 +341016,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "38af105027289bcff7c0",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 1,
       "expiresAt": "2027-01-03T08:41:56.000Z",
@@ -341068,7 +341070,8 @@
         }
       ],
       "reviewedAt": "2027-01-01T01:40:41.305Z",
-      "lastReviewedDay": "2027-01-01"
+      "lastReviewedDay": "2027-01-01",
+      "publishedAt": "2027-01-01T03:07:35.710Z"
     },
     "e38f8caf26efdf9e9822": {
       "source": "CoinDesk",
@@ -341085,7 +341088,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "e38f8caf26efdf9e9822",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 1,
       "expiresAt": "2027-01-03T07:29:15.000Z",
@@ -341122,8 +341125,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Read the Dec 30 joint statement on NIST and CISA, NIST transition timelines, plus Cointelegraph and The Block coverage; verified algorithm list, deadlines, and crypto exposure. Draft audited clean.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 404: https://www.nist.gov/news-events/news/2026/12/usg-follow-up-joint-statement-post-quantum-cryptography; Source link HTTP 404: https://www.cisa.gov/news-events/news/usg-follow-up-joint-statement-post-quantum-cryptography. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
@@ -341146,8 +341149,48 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2027-01-01T01:52:29.337Z",
-      "lastReviewedDay": "2027-01-01"
+      "reviewedAt": "2027-01-01T03:07:18.999Z",
+      "lastReviewedDay": "2027-01-01",
+      "retrySearches": [
+        "Repair and revalidate the preserved nistphaseout draft against its original sources: Source link HTTP 404: https://www.nist.gov/news-events/news/2026/12/usg-follow-up-joint-statement-post-quantum-cryptography; Source link HTTP 404: https://www.cisa.gov/news-events/news/usg-follow-up-joint-statement-post-quantum-cryptography"
+      ],
+      "nextReviewDate": "2027-01-02",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the Dec 30 joint statement on NIST and CISA, NIST transition timelines, plus Cointelegraph and The Block coverage; verified algorithm list, deadlines, and crypto exposure. Draft audited clean.",
+          "sourceChecks": [
+            {
+              "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:52:29.337Z",
+          "articleSlug": "nistphaseout"
+        },
+        "validationErrors": [
+          "Source link HTTP 404: https://www.nist.gov/news-events/news/2026/12/usg-follow-up-joint-statement-post-quantum-cryptography",
+          "Source link HTTP 404: https://www.cisa.gov/news-events/news/usg-follow-up-joint-statement-post-quantum-cryptography"
+        ],
+        "isolatedAt": "2027-01-01T03:07:18.999Z"
+      }
     },
     "89424378a44405d30d57": {
       "source": "The Defiant",
@@ -341164,7 +341207,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "89424378a44405d30d57",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 1,
       "expiresAt": "2027-01-03T07:22:23.000Z",
@@ -341189,8 +341232,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Read the LlamaRisk governance recommendation and CryptoSlate report; verified the 75M to 95M cap change, supplier health factors, USDe change, and execution timing. Draft audited clean.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877; Source link HTTP 403: https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877",
@@ -341201,8 +341244,36 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2027-01-01T01:53:44.512Z",
-      "lastReviewedDay": "2027-01-01"
+      "reviewedAt": "2027-01-01T03:07:18.999Z",
+      "lastReviewedDay": "2027-01-01",
+      "retrySearches": [
+        "Repair and revalidate the preserved monadcap draft against its original sources: Source link HTTP 403: https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877; Source link HTTP 403: https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/"
+      ],
+      "nextReviewDate": "2027-01-02",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read the LlamaRisk governance recommendation and CryptoSlate report; verified the 75M to 95M cap change, supplier health factors, USDe change, and execution timing. Draft audited clean.",
+          "sourceChecks": [
+            {
+              "url": "https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:53:44.512Z",
+          "articleSlug": "monadcap"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877",
+          "Source link HTTP 403: https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/"
+        ],
+        "isolatedAt": "2027-01-01T03:07:18.999Z"
+      }
     },
     "160b13562e6b896dbbee": {
       "source": "The Defiant",
@@ -341219,7 +341290,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "160b13562e6b896dbbee",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 1,
       "expiresAt": "2027-01-03T07:08:27.000Z",
@@ -341269,7 +341340,8 @@
         }
       ],
       "reviewedAt": "2027-01-01T02:04:32.046Z",
-      "lastReviewedDay": "2027-01-01"
+      "lastReviewedDay": "2027-01-01",
+      "publishedAt": "2027-01-01T03:07:35.710Z"
     },
     "7df8788b3b90812fb0f3": {
       "source": "CryptoSlate",
@@ -341441,7 +341513,7 @@
         "The Defiant"
       ],
       "id": "076a75cddf703fde3e47",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 1,
       "expiresAt": "2027-01-03T20:50:03.000Z",
@@ -341470,8 +341542,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Read CryptoSlate report, TokenTax guide and IRS Form 1099-DA page; verified Dec. 31 cutoff, covered/noncovered split and form details. Drafted 659 words, image self-hosted, individual quality/formatting checks clean.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
@@ -341486,8 +341558,39 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2027-01-01T01:20:15.484Z",
-      "lastReviewedDay": "2027-01-01"
+      "reviewedAt": "2027-01-01T03:07:18.999Z",
+      "lastReviewedDay": "2027-01-01",
+      "retrySearches": [
+        "Repair and revalidate the preserved basis draft against its original sources: Source link HTTP 403: https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/"
+      ],
+      "nextReviewDate": "2027-01-02",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read CryptoSlate report, TokenTax guide and IRS Form 1099-DA page; verified Dec. 31 cutoff, covered/noncovered split and form details. Drafted 659 words, image self-hosted, individual quality/formatting checks clean.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://tokentax.co/blog/coinbase-1099-da",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/form-1099-da-broker-reporting",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:20:15.484Z",
+          "articleSlug": "basis"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/"
+        ],
+        "isolatedAt": "2027-01-01T03:07:18.999Z"
+      }
     },
     "1d1776264126ae0dee62": {
       "source": "The Block",
@@ -341530,7 +341633,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "a2d0fd853f7987c85713",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 1,
       "expiresAt": "2027-01-03T19:28:32.000Z",
@@ -341576,7 +341679,8 @@
         }
       ],
       "reviewedAt": "2027-01-01T01:23:39.651Z",
-      "lastReviewedDay": "2027-01-01"
+      "lastReviewedDay": "2027-01-01",
+      "publishedAt": "2027-01-01T03:07:35.710Z"
     },
     "a114b6bd14504915154d": {
       "source": "The Defiant",
@@ -342306,7 +342410,7 @@
         "The Defiant"
       ],
       "id": "dae4a6150076d9f4fe16",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 1,
       "expiresAt": "2027-01-03T23:30:02.000Z",
@@ -342335,8 +342439,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Drafted 656-word News article on OpenAI Codex sending raw local diffs with analytics disabled. Verified against CryptoSlate report, GitHub issue 71902 with four live HTTP 200 captures, Mooth macOS reproduction, and OpenAI config/data-control docs. Quality and formatting audits clean for codexdiff; typecheck passed; all outbound links return 200.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/; Source link HTTP 403: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
@@ -342363,8 +342467,52 @@
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2027-01-01T01:28:19.764Z",
-      "lastReviewedDay": "2027-01-01"
+      "reviewedAt": "2027-01-01T03:07:18.999Z",
+      "lastReviewedDay": "2027-01-01",
+      "retrySearches": [
+        "Repair and revalidate the preserved codexdiff draft against its original sources: Source link HTTP 403: https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/; Source link HTTP 403: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      ],
+      "nextReviewDate": "2027-01-02",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Drafted 656-word News article on OpenAI Codex sending raw local diffs with analytics disabled. Verified against CryptoSlate report, GitHub issue 71902 with four live HTTP 200 captures, Mooth macOS reproduction, and OpenAI config/data-control docs. Quality and formatting audits clean for codexdiff; typecheck passed; all outbound links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/openai/codex/issues/71902",
+              "outcome": "read"
+            },
+            {
+              "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+              "outcome": "read"
+            },
+            {
+              "url": "https://developers.openai.com/codex/config-reference/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:28:19.764Z",
+          "articleSlug": "codexdiff"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+          "Source link HTTP 403: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        ],
+        "isolatedAt": "2027-01-01T03:07:18.999Z"
+      }
     },
     "129ec610d4c35beefa37": {
       "source": "The Defiant",
@@ -667959,7 +668107,7 @@
     "2027-01-01": {
       "day": "2027-01-01",
       "startedAt": "2027-01-01T01:10:26.187Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "0cde6a859d39a14c9a65",
         "2f800a869ede0dbf6886",
@@ -669540,9 +669688,9 @@
           ]
         },
         "076a75cddf703fde3e47": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read CryptoSlate report, TokenTax guide and IRS Form 1099-DA page; verified Dec. 31 cutoff, covered/noncovered split and form details. Drafted 659 words, image self-hosted, individual quality/formatting checks clean.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
@@ -669557,8 +669705,38 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2027-01-01T01:20:15.484Z",
-          "articleSlug": "basis"
+          "reviewedAt": "2027-01-01T03:07:18.999Z",
+          "articleSlug": "basis",
+          "retrySearches": [
+            "Repair and revalidate the preserved basis draft against its original sources: Source link HTTP 403: https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Read CryptoSlate report, TokenTax guide and IRS Form 1099-DA page; verified Dec. 31 cutoff, covered/noncovered split and form details. Drafted 659 words, image self-hosted, individual quality/formatting checks clean.",
+              "sourceChecks": [
+                {
+                  "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://tokentax.co/blog/coinbase-1099-da",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.irs.gov/businesses/small-businesses-self-employed/form-1099-da-broker-reporting",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2027-01-01T01:20:15.484Z",
+              "articleSlug": "basis"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/"
+            ],
+            "isolatedAt": "2027-01-01T03:07:18.999Z"
+          }
         },
         "d4cd20dd7b2a8baa2456": {
           "status": "rejected",
@@ -669573,7 +669751,7 @@
           "reviewedAt": "2027-01-01T01:20:27.936Z"
         },
         "b8be3e4d9101c010554c": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read The Block report, Blumenthal press release/letter and BETINT investigation; verified Dec. 30 letter, Jan. 15 deadline, 61 accounts and figures. Drafted 678 words, self-hosted Capitol image, individual quality/formatting checks clean.",
           "sourceChecks": [
@@ -669591,10 +669769,11 @@
             }
           ],
           "reviewedAt": "2027-01-01T01:21:46.915Z",
-          "articleSlug": "polymarketcuba"
+          "articleSlug": "polymarketcuba",
+          "publishedAt": "2027-01-01T03:07:35.710Z"
         },
         "a2d0fd853f7987c85713": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Ethereum Foundation blog post, CoinMarketCap report and The Defiant report mirrored on cryptonews.net; verified EIP-8365/Heze and Izar expectations, 8,509 validators and 317,300 ETH. Drafted 761 words, self-hosted datacenter image, individual quality/formatting checks clean.",
           "sourceChecks": [
@@ -669612,7 +669791,8 @@
             }
           ],
           "reviewedAt": "2027-01-01T01:23:39.651Z",
-          "articleSlug": "validators0x00"
+          "articleSlug": "validators0x00",
+          "publishedAt": "2027-01-01T03:07:35.710Z"
         },
         "531422e39b10c3ec1180": {
           "status": "rejected",
@@ -669663,9 +669843,9 @@
           "reviewedAt": "2027-01-01T01:24:51.549Z"
         },
         "dae4a6150076d9f4fe16": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Drafted 656-word News article on OpenAI Codex sending raw local diffs with analytics disabled. Verified against CryptoSlate report, GitHub issue 71902 with four live HTTP 200 captures, Mooth macOS reproduction, and OpenAI config/data-control docs. Quality and formatting audits clean for codexdiff; typecheck passed; all outbound links return 200.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/; Source link HTTP 403: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
@@ -669692,8 +669872,51 @@
               "outcome": "blocked"
             }
           ],
-          "reviewedAt": "2027-01-01T01:28:19.764Z",
-          "articleSlug": "codexdiff"
+          "reviewedAt": "2027-01-01T03:07:18.999Z",
+          "articleSlug": "codexdiff",
+          "retrySearches": [
+            "Repair and revalidate the preserved codexdiff draft against its original sources: Source link HTTP 403: https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/; Source link HTTP 403: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Drafted 656-word News article on OpenAI Codex sending raw local diffs with analytics disabled. Verified against CryptoSlate report, GitHub issue 71902 with four live HTTP 200 captures, Mooth macOS reproduction, and OpenAI config/data-control docs. Quality and formatting audits clean for codexdiff; typecheck passed; all outbound links return 200.",
+              "sourceChecks": [
+                {
+                  "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://github.com/openai/codex/issues/71902",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://developers.openai.com/codex/config-reference/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off",
+                  "outcome": "blocked"
+                }
+              ],
+              "reviewedAt": "2027-01-01T01:28:19.764Z",
+              "articleSlug": "codexdiff"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+              "Source link HTTP 403: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+            ],
+            "isolatedAt": "2027-01-01T03:07:18.999Z"
+          }
         },
         "fd300e4447e58ad3b4bc": {
           "status": "rejected",
@@ -669768,7 +669991,7 @@
           "reviewedAt": "2027-01-01T01:30:08.792Z"
         },
         "e9fe49cde5821de73024": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Drafted from read sources: SiliconANGLE, CNA/Reuters syndication, and Datadog 10-Q for prior April 2025 source-code incident. Company statement and notice details cross-checked; quality, formatting and tsc gates clean for datadogbreach.md; hero self-hosted from Wikimedia Commons CC0.",
           "sourceChecks": [
@@ -669794,10 +670017,11 @@
             }
           ],
           "reviewedAt": "2027-01-01T01:38:46.116Z",
-          "articleSlug": "datadogbreach"
+          "articleSlug": "datadogbreach",
+          "publishedAt": "2027-01-01T03:07:35.710Z"
         },
         "38af105027289bcff7c0": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Drafted from TRON developer release announcement, GitHub release notes, upgrade guide and crypto.news report. Verified deadline, TIP-935/TIP-937 details and governance activation threshold; quality, formatting and tsc gates clean; hero self-hosted from Wikimedia Commons CC BY-SA 4.0.",
           "sourceChecks": [
@@ -669823,12 +670047,13 @@
             }
           ],
           "reviewedAt": "2027-01-01T01:40:41.305Z",
-          "articleSlug": "tronantisthenes"
+          "articleSlug": "tronantisthenes",
+          "publishedAt": "2027-01-01T03:07:35.710Z"
         },
         "e38f8caf26efdf9e9822": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read the Dec 30 joint statement on NIST and CISA, NIST transition timelines, plus Cointelegraph and The Block coverage; verified algorithm list, deadlines, and crypto exposure. Draft audited clean.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 404: https://www.nist.gov/news-events/news/2026/12/usg-follow-up-joint-statement-post-quantum-cryptography; Source link HTTP 404: https://www.cisa.gov/news-events/news/usg-follow-up-joint-statement-post-quantum-cryptography. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
@@ -669851,13 +670076,52 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2027-01-01T01:52:29.337Z",
-          "articleSlug": "nistphaseout"
+          "reviewedAt": "2027-01-01T03:07:18.999Z",
+          "articleSlug": "nistphaseout",
+          "retrySearches": [
+            "Repair and revalidate the preserved nistphaseout draft against its original sources: Source link HTTP 404: https://www.nist.gov/news-events/news/2026/12/usg-follow-up-joint-statement-post-quantum-cryptography; Source link HTTP 404: https://www.cisa.gov/news-events/news/usg-follow-up-joint-statement-post-quantum-cryptography"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Read the Dec 30 joint statement on NIST and CISA, NIST transition timelines, plus Cointelegraph and The Block coverage; verified algorithm list, deadlines, and crypto exposure. Draft audited clean.",
+              "sourceChecks": [
+                {
+                  "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2027-01-01T01:52:29.337Z",
+              "articleSlug": "nistphaseout"
+            },
+            "validationErrors": [
+              "Source link HTTP 404: https://www.nist.gov/news-events/news/2026/12/usg-follow-up-joint-statement-post-quantum-cryptography",
+              "Source link HTTP 404: https://www.cisa.gov/news-events/news/usg-follow-up-joint-statement-post-quantum-cryptography"
+            ],
+            "isolatedAt": "2027-01-01T03:07:18.999Z"
+          }
         },
         "89424378a44405d30d57": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read the LlamaRisk governance recommendation and CryptoSlate report; verified the 75M to 95M cap change, supplier health factors, USDe change, and execution timing. Draft audited clean.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877; Source link HTTP 403: https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877",
@@ -669868,11 +670132,38 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2027-01-01T01:53:44.512Z",
-          "articleSlug": "monadcap"
+          "reviewedAt": "2027-01-01T03:07:18.999Z",
+          "articleSlug": "monadcap",
+          "retrySearches": [
+            "Repair and revalidate the preserved monadcap draft against its original sources: Source link HTTP 403: https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877; Source link HTTP 403: https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Read the LlamaRisk governance recommendation and CryptoSlate report; verified the 75M to 95M cap change, supplier health factors, USDe change, and execution timing. Draft audited clean.",
+              "sourceChecks": [
+                {
+                  "url": "https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2027-01-01T01:53:44.512Z",
+              "articleSlug": "monadcap"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877",
+              "Source link HTTP 403: https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/"
+            ],
+            "isolatedAt": "2027-01-01T03:07:18.999Z"
+          }
         },
         "160b13562e6b896dbbee": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified SlowMist Dec 31 alert details across crypto.news, PANews, and ChainCatcher; drafts checked against both audits. SlowMist X post was referenced via PANews link and crypto.news embed because the original X page is not readable directly.",
           "sourceChecks": [
@@ -669894,7 +670185,8 @@
             }
           ],
           "reviewedAt": "2027-01-01T02:04:32.046Z",
-          "articleSlug": "flashmall"
+          "articleSlug": "flashmall",
+          "publishedAt": "2027-01-01T03:07:35.710Z"
         },
         "7df8788b3b90812fb0f3": {
           "status": "rejected",
@@ -670670,15 +670962,333 @@
         "total": 120,
         "checkedAt": "2027-01-01T01:10:26.187Z"
       },
-      "validationErrors": [
-        "Source link HTTP 404: https://www.nist.gov/news-events/news/2026/12/usg-follow-up-joint-statement-post-quantum-cryptography",
-        "Source link HTTP 404: https://www.cisa.gov/news-events/news/usg-follow-up-joint-statement-post-quantum-cryptography",
-        "Source link HTTP 403: https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877",
-        "Source link HTTP 403: https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
-        "Source link HTTP 403: https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
-        "Source link HTTP 403: https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
-        "Source link HTTP 403: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2027-01-01T03:07:35.710Z",
+        "publishedIds": [
+          "e9fe49cde5821de73024",
+          "b8be3e4d9101c010554c",
+          "38af105027289bcff7c0",
+          "160b13562e6b896dbbee",
+          "a2d0fd853f7987c85713"
+        ],
+        "articleSlugs": [
+          "datadogbreach",
+          "polymarketcuba",
+          "tronantisthenes",
+          "flashmall",
+          "validators0x00"
+        ],
+        "pendingIds": [
+          "4bb6b453184c5d89743e",
+          "701d887c708dff46228d",
+          "3079482e463fef9a9a24",
+          "34ba4b11830d8f8e62ae",
+          "4576a3e7dc5ca648d465",
+          "3cfd73335bf990d8b059",
+          "a421b58d2b379a31bd50",
+          "6998e8e3971bd925e604",
+          "667554743516b18fc734",
+          "6bf62d0c0d8510b23786",
+          "c39295d4e777620980c0",
+          "60fd058b5bb282fee6fd",
+          "caa6f09e1868a42dcbc3",
+          "0537cb42ac8122d19420",
+          "3e0e25f2550634693e1a",
+          "95007704d2898d659546",
+          "ce4e477c2849acd2f60d",
+          "e38f8caf26efdf9e9822",
+          "89424378a44405d30d57",
+          "075446ac6053f8e104dc",
+          "b2ab15fb907ab607b76e",
+          "076a75cddf703fde3e47",
+          "1d1776264126ae0dee62",
+          "a114b6bd14504915154d",
+          "9e53a01a2536d369d425",
+          "f9126a1709ae1b23d664",
+          "fa7054d35d860ee0d345",
+          "34a7b7e2d32e8fc329af",
+          "f414cd78dac28bd4379c",
+          "b5e3dfd1e122a77f27de",
+          "19e0452773b28425d325",
+          "f3d1fca963dc38e16166",
+          "b7590cfad42d704d08da",
+          "82f291e8141b201a6f67",
+          "c632939e11459d0e4c06",
+          "a9534c464be2da5b2a2a",
+          "c47925a9386312a0073d",
+          "9750494a90a18965f52a",
+          "238343aa28246ca0333e",
+          "69622962ea7a0d533b29",
+          "9bf227a769680d6f4cfa",
+          "5193aae5407eebf49944",
+          "a7a135cfc30c6768e366",
+          "050c873450dde6f711c6",
+          "367bc74f296ab2abed2b",
+          "84e3a0cd986b626f07d6",
+          "e460884b2e12510d3248",
+          "4167b5f4faaf558f5deb",
+          "dae4a6150076d9f4fe16",
+          "129ec610d4c35beefa37",
+          "ad793c5c0954e6edf659",
+          "5c588b351d48ca03f33d",
+          "8c4ecd94bc93722cf018",
+          "f14038e8ab62fe5aef0a",
+          "8d66d36a9f2ea55f5142",
+          "95f3074990f79085e338",
+          "92e7db9b27782b256491",
+          "90a362ac9131d6b7edd4",
+          "248f7ae1c7174c8fa095",
+          "6c843b084453615cce0b",
+          "8ca155b78e5c93c4d7ab",
+          "bbe76447ed40d75a8081",
+          "c30e22bbb839c9b9e44c",
+          "5a309bc249486063d45f",
+          "6296e076ce1237385452",
+          "882c0ade4fa6ccd00eff",
+          "7c437079afe3dae52942",
+          "926f893a847b9a62d6cc",
+          "d853503fc25aaba9d4fb",
+          "54235d52aabd958cfe08",
+          "3cef268bfb0f55b6b3df",
+          "6222dbe7ca9433b89c8c",
+          "22d5f0673cf1744329b2",
+          "9112ddf4b812a5b138d5",
+          "04b87b725142b4beec59",
+          "2fef05764dc5ed7a59d9",
+          "b31adcbce098a84ea144",
+          "f2f7f56d409631862b21",
+          "b948fd3f8e99b7d63aa2",
+          "0fd89c1cb8149332120c",
+          "902ef953b9d9f1999782",
+          "824053c510e6395ffe37",
+          "783259d8b5a0ea6ca69a",
+          "f3c3b5ff6be85ef217aa",
+          "e6e78ab79cb5d792445f",
+          "59b7b88e44bba641d1d1",
+          "b97a3d53b2f251dfa2a5",
+          "001a3478324fe398ddeb",
+          "576cfca2beb189986ce6",
+          "92062f70ecac1e7ae4f8",
+          "9594fa65e6fdd90a8dcd",
+          "5cccb78aba61a034ee39",
+          "93530dfa506b37726244",
+          "66c4ebfddcdea5da21e1",
+          "3ec27d09125741061ea8",
+          "25f98a082f64190357d8",
+          "4f097a7b464f9388fcd5",
+          "a3f043c6d22979fb6bf8",
+          "fd8161b8b0b42526642f",
+          "462a1f3b38f299fc405e",
+          "f79088dd936ec9f6d51f",
+          "80785fdfea488b1abe31",
+          "b7bffc265fba549d72a1",
+          "ad6af24f1d5b655e37e8",
+          "6b9a2bc1071541d9947b",
+          "18ae1f7dfbb1f97b65eb",
+          "b7eca7f18a5186905dfd",
+          "b31222e9bf77d0adab8a",
+          "c11dec72252ae8298c2c",
+          "5166aff33c10aec08392",
+          "30e075842d93e2849eb8",
+          "24748f232ac782be58ef",
+          "f57c6ba779b5906a0060",
+          "ab14a0db5da14bfc86c9",
+          "0ed30081a3103ff919b9",
+          "818ec40bbcd2877d9b8a",
+          "35760848bcd6f5c1c5cc",
+          "2c9ee002f5ff9bd34b48",
+          "9848013e44ce27b291e3",
+          "1b359b6998e24694cacd",
+          "a04fa31a57eca1ce1c26",
+          "767697ded8f4974d54e9",
+          "b4bf611e7c868e7bf583",
+          "8e0e5be313cdd76ab796",
+          "626cc9abc7bd92f63a57",
+          "43e7c9a4d863c6573ea1",
+          "a89de3bc7cae983d310c",
+          "de69985d06fde8967224",
+          "3733d523b5fb7c70464d",
+          "80ae28f49abfc0124ef6",
+          "9b6559900570021d9472",
+          "42f7c73fe658f372fc39",
+          "c07b26d9efee12b5a169",
+          "fc8ddb204918b36d1500",
+          "99108d26c3796850398d",
+          "5519f17eca998d972fdd",
+          "df2f528b39683e8d6ecc",
+          "ad8a6b8bbedc3d2ea7e4",
+          "396190781e43bcc2c11c",
+          "d48efa4123bd761cf787",
+          "c4fbfaf0b8bc930e68cf",
+          "3136a0a757b13f0e8f9d",
+          "25610d9e42e393e8625b",
+          "1d5d7fafe9a657e3700d",
+          "10e49a63e484db533f4f",
+          "272e648018a41fa1ee55",
+          "c64857b0625c9e8401d1",
+          "662b7712c8d47c9deaca",
+          "27e15dd75aaba19617d3",
+          "d11c50bea5d714bdd79f",
+          "47301f63d3e1a1e7416a",
+          "ea4aa7a97663b555db30",
+          "cc0aed6837eab6a4dffd",
+          "92d5c3bd27dd51cf83df",
+          "16c3f8f6c9b2339224b1",
+          "2e23b78a91ecdd30e717",
+          "69caaaafeceddaa40cfd",
+          "dddf54c84c6917b65b32",
+          "232003e4b3b3c2a5b310",
+          "c4c2590f7c62682cd7ed",
+          "604d1a38e7cbc9d8a134",
+          "285114fb0a9f7726485e",
+          "694f572e14ee9f448ddb",
+          "963dcac50cbba833ff6b",
+          "fdf17917fadec87ffc92",
+          "43c45e91818a01303424",
+          "5eec09a6ad9879aba975",
+          "cc3e51e27acb046080ed",
+          "3d575fd497468190b38e",
+          "8dc64ceef0f12b95ff49",
+          "1e7aab8aed7375e8f053",
+          "b849a26af9fea0ff6dee",
+          "9407da39918081712cf6",
+          "f2f9488164e1b9ea6f39",
+          "f381692788f6f4292ae8",
+          "b5c0a0f578f0359aa32e",
+          "ba2b0e2616c0e806eacf",
+          "ae2e8a70e08b2f30e2c3",
+          "89ed0d2a02ca8db3c00c",
+          "b39aef64583378c07703",
+          "1a2f88cebd821a27ac23",
+          "6604e1b8d0330355f754",
+          "363ca6130e8b482ad784",
+          "9e8c7eab4f29bebe3a5d",
+          "bd28315664513868db41",
+          "fbbeb0838161d54797fa",
+          "19144f360e40a62c6975",
+          "1e6697697fb214ab8cfe",
+          "0d87283a1ace8537cfa9",
+          "409b09b0e237dd3eb499",
+          "f353bebfd81267bf6375",
+          "e1e1b083243bc1fc0411",
+          "80878388b38947b1a542",
+          "6ecead56d52701f165c5",
+          "b935839862338ddd26ee",
+          "59a682f866b9c47b083e",
+          "24aaef3d21f3e4ee1e80",
+          "54259daa831c868e3cd8",
+          "2593ed301ab3dcb5ac33",
+          "0ac7861106f7b1c4ca0c",
+          "3c968127e882b7d1dce7",
+          "a32ce5514a2f0c768a94",
+          "c6a5463b936c86d014be",
+          "a775029ab31505986010",
+          "c8fd02337999e5f60f31",
+          "1f47db8aa7f797cc19d2",
+          "e6e24380271582a446ce",
+          "b6332e23770069e97da7",
+          "feaf0864b36f6bdfa1f9",
+          "f40f2a825c7d4d30c5ee",
+          "829ef08ebb4333214b41",
+          "945cb971541fd1ae590c",
+          "edc3693f465ac7d7cfc5",
+          "9bf3401ae661a6115116",
+          "e5ed9126a8c51610d845",
+          "0cc864259e859e51df0f",
+          "103df00c6acbb9f5b11f",
+          "f9f3f93900b162483b7f",
+          "13bae7b764ce33eba1ae",
+          "64fceef0461d720b2488",
+          "6ef7be9e1e82872aa5c0",
+          "369c3a363d73f7c3157f",
+          "287b8914086cb949c633",
+          "73db617e0d686a479a05",
+          "216d7abed718ded54f33",
+          "3623a8c44f07dd8ad739",
+          "1b47ffd3dd66b6b53107",
+          "92621a1ec3a4cad72bc2",
+          "58bfa3c55b2db1063103",
+          "42e14aac528f469a053d",
+          "9e832b6955a914d291e7",
+          "62e711fbcd19b588915f",
+          "058383403e4cdcaf4a0e",
+          "312bae1ee7f73dcd55f6",
+          "2ae61b444b37ef9d37a8",
+          "4213e49e3f64420af30e",
+          "90f11d197f198bab1a90",
+          "78fd1f489e29b1d0eb1a",
+          "2b93adde46e51b2f07b4",
+          "39020b14adef5e6f9306",
+          "69ecc1b2609a34251df7",
+          "b3d1ff517ebe7b60d3fa",
+          "d547073573bba764327e",
+          "b31a617e59f2750cc5ac",
+          "7092a5c61f0e8b90a0fa",
+          "49e160c8a85ba994492d",
+          "c61e4720028a0498a739",
+          "06597948f38ef238411c",
+          "521230ccb0b72d588ba5",
+          "34ea901a1ef047d8d55f",
+          "1d569286d4213b740117",
+          "a2f1cd3c9c9536c85097",
+          "f7b7a8ca8421ed8cc92b",
+          "10d4ccbfddc9e7f5536c",
+          "5ba9b0555ba1618b4858",
+          "6800fb13544e344696a2",
+          "8f5ba943683ce2dd4f28",
+          "24137588f0eac18e0b38",
+          "54422cb00aab327b88ea",
+          "94ca2fb63b3c414c3715",
+          "288be1598be03ce40422",
+          "0b113365e484e8617b7e",
+          "2905655d5c20fd953d4b",
+          "ecc93f4a0968b7e720a5",
+          "b8b2ecdc5dcacfec4018",
+          "33d210b34406eb5b07bd",
+          "5e0e8999cfe6e5172bff",
+          "613fabafeed03b55f019",
+          "4e11a230a03fcf3d6efb",
+          "da67e584d6c7867aeb06",
+          "e28ee2d2c27f0baa331e",
+          "7f6d7273f343a93b2109",
+          "fa394ab5b4e6e516901d",
+          "0347264e6c276e618990",
+          "b2a3fcc338c2edf45599",
+          "3e16f0e3bd5f550b35e1",
+          "54541c1d00b2085fb999",
+          "1e747013d20ad2e1f8ef",
+          "db76b5e8bac78fea3742",
+          "f65b1c7589c369cb8f92",
+          "37744c99c72386df8d3d",
+          "7c76624523a4c55ceed9",
+          "05fab35dc46850a2875a",
+          "1f519ebdf4ea51ee5c15",
+          "aa8037ca0cc5cc13f878",
+          "55d815325010923002f8",
+          "a5c73d2013b19a5022af",
+          "05f483e3987955282b3a",
+          "116c91472bd17473be25",
+          "036f285c0bbbb6929c69",
+          "6c620ab8132ccf12e627",
+          "9942d213ced73416acdb",
+          "2b6229ec8c14514a70b4",
+          "3ede4c29e269c06525c1",
+          "4627cbfd1fb5abc08ff6",
+          "de67a5b6cac795a1d792",
+          "debc667c3dac9018cbd2",
+          "293c59bb511318547416",
+          "9eeab8fa033c8d8792aa",
+          "740ee9648941e0535471",
+          "715d3d6f369969b9ea68",
+          "dab50895cf721ec60042",
+          "26751bdbc74297792b6b",
+          "bbd72de802b43cb2c7a7",
+          "25df7145cdb42383f24e",
+          "7472b5d430312854ebfa"
+        ]
+      }
     }
   }
 }
