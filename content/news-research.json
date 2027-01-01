@@ -341018,7 +341018,31 @@
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 0,
       "expiresAt": "2027-01-03T08:41:56.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "articleSlug": "tronantisthenes",
+      "draftProgress": {
+        "id": "38af105027289bcff7c0",
+        "day": "2027-01-01",
+        "articleSlug": "tronantisthenes",
+        "note": "Read TRON developer release announcement and crypto.news report; drafting upgrade story, image and audits pending.",
+        "sourceChecks": [
+          {
+            "url": "https://developers.tron.network/docs/announcements",
+            "outcome": "read"
+          },
+          {
+            "url": "https://crypto.news/tron-mandatory-node-upgrade-january-25-2027",
+            "outcome": "read"
+          },
+          {
+            "url": "https://thedefiant.io/news/blockchains/tron-sets-jan-25-deadline-for-mandatory-node-upgrade",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2027-01-01T01:39:03.080Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "e38f8caf26efdf9e9822": {
       "source": "CoinDesk",
