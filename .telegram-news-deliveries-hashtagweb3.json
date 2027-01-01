@@ -4380,5 +4380,36 @@
     "slotKey": "2027-01-01:afternoon",
     "messageId": 157002,
     "sentAt": "2027-01-01T11:49:52.168Z"
+  },
+  "b3373abf-06e7-43f4-93fa-ee22f8e04db8": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T21:43:46.492Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Datadog Partner Accounts Accessed After Employee Credential Leak",
+        "summary": "Unauthorized parties accessed API keys and contact information for a small number of partner network accounts.",
+        "link": "https://hashtagweb3.com/datadogbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Datadog Says Leaked Employee Credentials Led to Partner Account Access"
+      },
+      {
+        "index": -1,
+        "headline": "South Korea blocks Naver Financial's acquisition of Dunamu",
+        "summary": "Regulators rejected the 15.1 trillion won deal due to competition concerns in crypto trading and payment systems.",
+        "link": "https://hashtagweb3.com/dunamublock?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "South Korea's FTC blocks Naver Financial's acquisition of Upbit operator Dunamu"
+      },
+      {
+        "index": -1,
+        "headline": "CFTC claims CME lacks legal standing to block perpetual futures",
+        "summary": "Regulators argue CME's rising crypto volume proves the exchange suffered no injury from the new futures policy.",
+        "link": "https://hashtagweb3.com/cftcperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CFTC tells court CME lacks standing to block US perpetual futures"
+      }
+    ],
+    "slotKey": "2027-01-01:evening"
   }
 }
