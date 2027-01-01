@@ -670673,6 +670673,7 @@
       "validationErrors": [
         "Source link HTTP 404: https://www.nist.gov/news-events/news/2026/12/usg-follow-up-joint-statement-post-quantum-cryptography",
         "Source link HTTP 404: https://www.cisa.gov/news-events/news/usg-follow-up-joint-statement-post-quantum-cryptography",
+        "Source link HTTP 403: https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877",
         "Source link HTTP 403: https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
         "Source link HTTP 403: https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
         "Source link HTTP 403: https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
