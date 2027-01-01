@@ -355825,9 +355825,10 @@
       "account": "69c5b139af47dacb695b5feb",
       "provider": "buffer",
       "attemptId": "aea155c9-390b-47cf-8582-c0848d7bd824",
-      "verification": "pending",
+      "verification": "verified",
       "postId": "6b37ca73bb0f54f22d7ff006",
-      "error": "LinkedIn #Web3 receipt 6b37ca73bb0f54f22d7ff006 remains pending: provider status=sending; read-only reconciliation required"
+      "error": "LinkedIn #Web3 receipt 6b37ca73bb0f54f22d7ff006 remains pending: provider status=sending; read-only reconciliation required",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544791380116721666"
     },
     {
       "slug": "pps4",
