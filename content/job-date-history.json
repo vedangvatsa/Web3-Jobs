@@ -74785,5 +74785,148 @@
       "provider": "breezy",
       "datePosted": "2026-12-29"
     }
+  },
+  "ashby:3ed63fa9-faf0-4d5b-955b-f89e53e25aa3": {
+    "date": "2026-12-31T09:15:15.253+00:00",
+    "dateVerified": true
+  },
+  "ashby:70a3dbfe-1f52-478b-b4c2-394ed6aa5429": {
+    "date": "2026-12-31T09:15:09.079+00:00",
+    "dateVerified": true
+  },
+  "ashby:4a855fbc-aac7-46ff-bffd-0668abf6c339": {
+    "date": "2026-12-31T12:10:50.000Z",
+    "dateVerified": true
+  },
+  "greenhouse:8521435": {
+    "date": "2026-12-31T12:04:49-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:4739364006": {
+    "date": "2026-12-31T09:23:18-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5507709008": {
+    "date": "2026-12-31T09:07:06-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8247824003": {
+    "date": "2026-12-31T12:14:04-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8247105003": {
+    "date": "2026-12-30T23:23:28-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5088468101": {
+    "date": "2026-12-31T08:00:08-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5088469101": {
+    "date": "2026-12-31T08:13:03-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5090264101": {
+    "date": "2026-12-30T21:53:50-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5083906101": {
+    "date": "2026-12-30T21:42:40-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6294566004": {
+    "date": "2026-12-31T11:09:15-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:6310279004": {
+    "date": "2026-12-31T11:39:38-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8633246002": {
+    "date": "2026-12-30T20:50:22-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8523366": {
+    "date": "2026-12-31T11:56:14-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8523294": {
+    "date": "2026-12-31T10:36:32-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:8247420003": {
+    "date": "2026-12-31T07:11:48-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "ashby:c3ec3253-fe4e-4f28-b6c7-b5ec2b74dd69": {
+    "date": "2026-12-31T17:58:03.401+00:00",
+    "dateVerified": true
+  },
+  "ashby:34ab0fb1-b85f-4b58-b9be-dfdcf2278d6c": {
+    "date": "2026-12-31T02:45:19.397+00:00",
+    "dateVerified": true
+  },
+  "ashby:6822d339-d16a-4f2a-9ad6-4920eab4e024": {
+    "date": "2026-12-31T02:50:12.857+00:00",
+    "dateVerified": true
+  },
+  "ashby:62bdd70b-7d42-4e81-ac97-06cc32ed4008": {
+    "date": "2026-12-31T02:58:59.055+00:00",
+    "dateVerified": true
+  },
+  "ashby:0f3d3e30-5264-4732-bcdb-11e69946f216": {
+    "date": "2026-12-31T16:56:09.476+00:00",
+    "dateVerified": true
+  },
+  "ashby:feb81b53-d916-4cb2-b707-7accc85e5e90": {
+    "date": "2026-12-31T15:18:23.221+00:00",
+    "dateVerified": true
+  },
+  "ashby:547014c6-86c0-4e3c-b817-2eb8f3621eae": {
+    "date": "2026-12-31T15:19:24.675+00:00",
+    "dateVerified": true
+  },
+  "https://circle.wd1.myworkdayjobs.com/Circle/job/London---remote-first-in-UK/Senior-Accountant--Regulatory-Reporting_JR101259": {
+    "date": "2026-12-23",
+    "dateVerified": true
+  },
+  "https://circle.wd1.myworkdayjobs.com/Circle/job/London---remote-first-in-UK/Lead-Blockchain-Security-Engineer--Product-Security_JR101230": {
+    "date": "2026-12-09",
+    "dateVerified": true
+  },
+  "https://circle.wd1.myworkdayjobs.com/Circle/job/New-York-City---remote-first-in-US/Senior-Accountant--Regulatory-Reporting_JR101258": {
+    "date": "2026-12-23",
+    "dateVerified": true
+  },
+  "https://circle.wd1.myworkdayjobs.com/Circle/job/San-Francisco---remote-first-in-US/Senior-Counsel--Commercial-Enablement_JR101229": {
+    "date": "2026-12-02",
+    "dateVerified": true
+  },
+  "https://circle.wd1.myworkdayjobs.com/Circle/job/Dublin---remote-first-in-Ireland/Senior-Counsel--Regulatory-Strategy--EMEA_JR101239": {
+    "date": "2026-12-08",
+    "dateVerified": true
+  },
+  "https://jobs.smartrecruiters.com/MicroStrategy1/744000169549729-account-executive": {
+    "date": "2026-12-31T23:03:23.597Z",
+    "dateVerified": true
+  },
+  "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN315": {
+    "date": "2027-01-01T01:00:17.666Z",
+    "dateVerified": true
   }
 }
