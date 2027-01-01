@@ -355062,6 +355062,35 @@
       "verification": "pending",
       "postId": "6b37932e5871fb99d5620e27",
       "error": "LinkedIn CVin.Bio receipt 6b37932e5871fb99d5620e27 remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "dev253",
+      "company": "Chainalysis",
+      "title": "Education Content Developer",
+      "platform": "facebook",
+      "postedAt": "2027-01-01T11:46:30.813Z",
+      "expectedText": "Chainalysis is hiring Education Content Developer: https://hashtagweb3.com/dev253/fb",
+      "snapshot": {
+        "id": "c3ec3253-fe4e-4f28-b6c7-b5ec2b74dd69",
+        "title": "Education Content Developer",
+        "company": "Chainalysis",
+        "link": "https://jobs.ashbyhq.com/chainalysis-careers/c3ec3253-fe4e-4f28-b6c7-b5ec2b74dd69",
+        "date": "2026-12-31T17:58:03.401+00:00",
+        "source": "Ashby: Chainalysis [chainalysis-careers]",
+        "location": "Remote (United Kingdom)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Sales",
+        "active": true,
+        "slug": "dev253",
+        "dateVerified": true
+      },
+      "payload": {
+        "message": "Chainalysis is hiring Education Content Developer: https://hashtagweb3.com/dev253/fb",
+        "link": "https://hashtagweb3.com/dev253/fb"
+      },
+      "attemptId": "b742ec46-6027-473f-b8a2-0d587bd28d1d",
+      "verification": "creating"
     }
   ]
 }
