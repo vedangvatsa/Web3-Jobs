@@ -356737,8 +356737,9 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "311bc341-44d2-49b5-b9e9-6c2808a7cbe6",
-      "verification": "pending",
-      "postId": "6b381dce7dc5efb273757320"
+      "verification": "verified",
+      "postId": "6b381dce7dc5efb273757320",
+      "permalink": "https://twitter.com/hashtag_web3/status/2139115106160070820"
     }
   ]
 }
