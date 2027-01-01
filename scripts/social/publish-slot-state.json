@@ -8,7 +8,7 @@
     "afternoon": "2026-12-06",
     "evening": "2026-10-31"
   },
-  "deployed": "2026-12-31",
+  "deployed": "2027-01-01",
   "ingested": "2026-12-31",
   "dailyDeployments": {
     "2026-10-23": [
@@ -2529,12 +2529,14 @@
           "flashmall",
           "validators0x00"
         ],
-        "phase": "rolling-out",
+        "phase": "succeeded",
         "startedAt": "2027-01-01T03:08:48.671Z",
         "buildId": "daily-20270101-53065084577-1",
         "rolloutId": "daily-20270101-53065084577-1",
         "buildState": "READY",
-        "observedAt": "2027-01-01T03:29:15.503Z"
+        "observedAt": "2027-01-01T03:29:48.865Z",
+        "rolloutState": "SUCCEEDED",
+        "confirmedAt": "2027-01-01T03:29:48.865Z"
       }
     ]
   }
