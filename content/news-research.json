@@ -341976,7 +341976,31 @@
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 0,
       "expiresAt": "2027-01-03T23:30:02.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "articleSlug": "codexdiff",
+      "draftProgress": {
+        "id": "dae4a6150076d9f4fe16",
+        "day": "2027-01-01",
+        "articleSlug": "codexdiff",
+        "note": "Read CryptoSlate, GitHub issue 71902 and Mooth blog; preparing draft on Codex diff analytics bypass.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://github.com/openai/codex/issues/71902",
+            "outcome": "read"
+          },
+          {
+            "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-01T01:25:09.121Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "129ec610d4c35beefa37": {
       "source": "The Defiant",
