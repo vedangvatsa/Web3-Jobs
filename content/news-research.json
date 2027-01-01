@@ -341168,7 +341168,27 @@
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 0,
       "expiresAt": "2027-01-03T07:22:23.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "articleSlug": "monadcap",
+      "draftProgress": {
+        "id": "89424378a44405d30d57",
+        "day": "2027-01-01",
+        "articleSlug": "monadcap",
+        "note": "Read LlamaRisk governance post and CryptoSlate report; verified cap change, health factors, and execution timing. Drafting now.",
+        "sourceChecks": [
+          {
+            "url": "https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-30/26877",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-01T01:53:23.852Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "160b13562e6b896dbbee": {
       "source": "The Defiant",
