@@ -354154,7 +354154,8 @@
       },
       "account": "channel:growth",
       "attemptId": "04c0f2cd-b157-4b37-afa0-9190a50f7c7c",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x81b0615f0bee55db6f69d318bb66447fd415e7c4"
     }
   ]
 }
