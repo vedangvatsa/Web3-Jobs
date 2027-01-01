@@ -3201,7 +3201,7 @@
     "sentAt": "2026-12-31T21:21:43.491Z"
   },
   "ac76ba9d-39b1-462f-aeeb-751fa5221d5f": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T03:33:22.995Z",
     "stories": [
       {
@@ -3235,6 +3235,8 @@
         "originalTitle": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence"
       }
     ],
-    "slotKey": "2027-01-01:morning"
+    "slotKey": "2027-01-01:morning",
+    "messageId": 193740,
+    "sentAt": "2027-01-01T03:33:26.385Z"
   }
 }

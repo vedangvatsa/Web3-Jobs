@@ -242,6 +242,9 @@
   "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
   "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
   "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+  "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+  "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -728,6 +731,12 @@
   "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
   "Nvidia investment strategy faces uncertainty for AI infrastructure providers",
   "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+  "River AI releases open-source model with 2.66 trillion parameters",
+  "River AI releases cutting-edge River-1-Base model developed in 60 days",
+  "SpaceXSI launches Grok 5 beta for engineering and coding",
+  "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+  "FAA acquires warrant for 10% stake in Air Space Intelligence",
+  "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -970,5 +979,8 @@
   "fp:automat|check|error|flag|integrat|journal|manag|medical|nejm|paper",
   "fp:complianc|effect|fin|financial|implement|impos|jan1|law|legislation|now",
   "fp:allow|benchmark|carnegi|cmu|edit|fre|frozen|generativ|improv|introduc",
-  "fp:chip|cloud|comput|due|explosion|fac|hang|in2027|infrastructur|instability"
+  "fp:chip|cloud|comput|due|explosion|fac|hang|in2027|infrastructur|instability",
+  "fp:11b|bas|cutt|day|develop|edg|follow|former|found|in60",
+  "fp:benchmark|beta|claim|cod|engineer|exist|grok5|internal|open|outperform",
+  "fp:acquir|agency|air|aviation|buy|equity|faa|federal|for10|infrastructur"
 ]
