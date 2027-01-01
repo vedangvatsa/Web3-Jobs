@@ -15290,7 +15290,7 @@
     "sentAt": "2026-12-31T21:20:30.491Z"
   },
   "1f4d5e1d-8e2f-49ff-94c5-250d81b4e1d2": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T03:33:05.684Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -15402,6 +15402,8 @@
       }
     ],
     "message": "- Binance is hiring <a href=\"https://hashtagweb3.com/pm955?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Recommendation Strategy PM</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sec292?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security GRC, Staff Program Manager</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/pm538?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Financial Cloud Product</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mkt171?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Institution Growth &amp; Business Management Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mgr456?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Finance &amp; Strategy Manager</a>",
-    "slotKey": "2027-01-01:morning"
+    "slotKey": "2027-01-01:morning",
+    "messageId": 156997,
+    "sentAt": "2027-01-01T03:33:08.301Z"
   }
 }
