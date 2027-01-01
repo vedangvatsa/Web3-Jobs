@@ -3683,5 +3683,36 @@
     "slotKey": "2026-12-31:evening",
     "messageId": 65938,
     "sentAt": "2026-12-31T21:23:47.275Z"
+  },
+  "a6e23828-6a3f-4d7f-a841-28d47731f29f": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T03:36:00.936Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Datadog Partner Accounts Accessed via Leaked Employee Credentials",
+        "summary": "Attackers accessed API keys and contact information for several partner accounts using stolen employee login details.",
+        "link": "https://hashtagweb3.com/datadogbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Datadog Says Leaked Employee Credentials Led to Partner Account Access"
+      },
+      {
+        "index": -1,
+        "headline": "Ethereum upgrades will phase out legacy 0x00 validators",
+        "summary": "The Heze and Izar upgrades will stop deposits and automatically exit 8,509 legacy validators holding 317,300 ETH.",
+        "link": "https://hashtagweb3.com/validators0x00?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Ethereum Foundation sets retirement path for legacy 0x00 validators"
+      },
+      {
+        "index": -1,
+        "headline": "TRON Sets January 25 2027 Deadline for Node Upgrade",
+        "summary": "The update introduces stricter signature verification and begins phasing out Bancor trading on the network.",
+        "link": "https://hashtagweb3.com/tronantisthenes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "TRON Sets Jan. 25 Deadline for Mandatory Antisthenes Node Upgrade"
+      }
+    ],
+    "slotKey": "2027-01-01:morning"
   }
 }
