@@ -353387,6 +353387,47 @@
       "attemptId": "ab3d63b6-90f9-470f-9a2d-5aa47bf9d83b",
       "verification": "verified",
       "postId": "0xd52152ade5c79d9dc5c5ab0bf233399d9a489d4e"
+    },
+    {
+      "slug": "eng1994",
+      "company": "Modern Treasury",
+      "title": "Engineering Manager",
+      "platform": "linkedin",
+      "postedAt": "2027-01-01T00:56:07.635Z",
+      "expectedText": "Modern Treasury is hiring Engineering Manager: https://hashtagweb3.com/eng1994/li",
+      "snapshot": {
+        "id": "9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+        "title": "Engineering Manager",
+        "company": "Modern Treasury",
+        "link": "https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+        "date": "2026-12-30T21:21:33.034+00:00",
+        "source": "Ashby: Modern Treasury [moderntreasury]",
+        "location": "Hybrid (San Francisco)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Engineering",
+        "active": true,
+        "slug": "eng1994",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Modern Treasury is hiring Engineering Manager: https://hashtagweb3.com/eng1994/li",
+        "link": {
+          "url": "https://hashtagweb3.com/eng1994/li",
+          "title": "Engineering Manager at Modern Treasury | Hashtag Web3",
+          "description": "Join Modern Treasury as Engineering Manager. View responsibilities, requirements, and apply directly.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/eng1994.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "67fa627b-cf87-447a-9556-0e8edb36b4a9",
+      "verification": "creating"
     }
   ]
 }
