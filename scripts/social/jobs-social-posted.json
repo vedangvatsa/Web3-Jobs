@@ -355714,7 +355714,8 @@
       },
       "account": "channel:product",
       "attemptId": "293df5f5-832c-47b8-8ade-7416e3873c2a",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xa1ad075e9267c36428c3e3d8bdf9ec2475d4c481"
     }
   ]
 }
