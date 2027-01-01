@@ -341352,11 +341352,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "5f217290edace99e1828",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T00:20:05.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "not-a-concrete-event",
+      "note": "Individual research post presenting a one-week block sample of BN254 precompile use; it reports measurements and method, not a discrete event such as a vote, upgrade, filing, or incident.",
+      "sourceChecks": [
+        {
+          "url": "https://ethresear.ch/t/how-much-of-l1-reaches-the-pairing-precompiles-a-one-week-sample/26586",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:05:09.385Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "075446ac6053f8e104dc": {
       "source": "The Defiant",
@@ -669909,6 +669923,22 @@
             }
           ],
           "reviewedAt": "2027-01-01T02:04:57.890Z"
+        },
+        "5f217290edace99e1828": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Individual research post presenting a one-week block sample of BN254 precompile use; it reports measurements and method, not a discrete event such as a vote, upgrade, filing, or incident.",
+          "sourceChecks": [
+            {
+              "url": "https://ethresear.ch/t/how-much-of-l1-reaches-the-pairing-precompiles-a-one-week-sample/26586",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-01T02:05:09.385Z"
         }
       },
       "baselineSlugs": [
