@@ -341741,11 +341741,25 @@
         "BeInCrypto"
       ],
       "id": "31269f44b671e01f72ae",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T08:38:29.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "price-chatter",
+      "note": "Daily spot Bitcoin ETF flow tally and annual outflow figure, tied to price and yield commentary; market flow data rather than a concrete launch, ruling, filing or other event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "outcome": "read"
+        },
+        {
+          "url": "https://beincrypto.com/wall-street-bitcoin-etf-outflows-2026/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:24:39.885Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "5193aae5407eebf49944": {
       "source": "The Defiant",
@@ -669203,6 +669217,22 @@
             }
           ],
           "reviewedAt": "2027-01-01T01:24:28.669Z"
+        },
+        "31269f44b671e01f72ae": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Daily spot Bitcoin ETF flow tally and annual outflow figure, tied to price and yield commentary; market flow data rather than a concrete launch, ruling, filing or other event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "outcome": "read"
+            },
+            {
+              "url": "https://beincrypto.com/wall-street-bitcoin-etf-outflows-2026/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:24:39.885Z"
         }
       },
       "baselineSlugs": [
