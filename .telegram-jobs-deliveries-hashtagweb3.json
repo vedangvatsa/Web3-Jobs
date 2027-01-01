@@ -15288,5 +15288,120 @@
     "slotKey": "2026-12-31:evening",
     "messageId": 156994,
     "sentAt": "2026-12-31T21:20:30.491Z"
+  },
+  "1f4d5e1d-8e2f-49ff-94c5-250d81b4e1d2": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T03:33:05.684Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5086471101",
+          "title": "Recommendation Strategy PM",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5086471101",
+          "date": "2026-12-22T00:33:20-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Malaysia; Singapore; Taiwan",
+          "department": "Product Management",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm955"
+        },
+        "key": "5086471101",
+        "slug": "pm955",
+        "url": "https://hashtagweb3.com/pm955?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "Recommendation Strategy PM"
+      },
+      {
+        "snapshot": {
+          "id": "8486684",
+          "title": "Security GRC, Staff Program Manager",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8486684",
+          "date": "2026-12-15T07:41:55-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "US - Premium",
+          "department": "8614 Office of the CISO & Partnership",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec292"
+        },
+        "key": "8486684",
+        "slug": "sec292",
+        "url": "https://hashtagweb3.com/sec292?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Security GRC"
+      },
+      {
+        "snapshot": {
+          "id": "5073163101",
+          "title": "Head of Financial Cloud Product",
+          "company": "Bybit",
+          "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5073163101",
+          "date": "2026-12-09T03:40:31-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Bybit [bybit]",
+          "location": "Hong Kong SAR",
+          "department": "Financial Cloud",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm538"
+        },
+        "key": "5073163101",
+        "slug": "pm538",
+        "url": "https://hashtagweb3.com/pm538?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Bybit",
+        "title": "Head of Financial Cloud Product"
+      },
+      {
+        "snapshot": {
+          "id": "8226546003",
+          "title": "Institution Growth & Business Management Manager",
+          "company": "OKX",
+          "link": "https://job-boards.greenhouse.io/okx/jobs/8226546003",
+          "date": "2026-12-07T06:54:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: OKX [okx]",
+          "location": "APAC (Remote)",
+          "department": "Global Institutions",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt171"
+        },
+        "key": "8226546003",
+        "slug": "mkt171",
+        "url": "https://hashtagweb3.com/mkt171?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "OKX",
+        "title": "Institution Growth & Business Management Manager"
+      },
+      {
+        "snapshot": {
+          "id": "8448776",
+          "title": "Finance & Strategy Manager - Government Programs",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8448776?t=gh_src=&gh_jid=8448776",
+          "date": "2026-12-11T16:13:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Chicago, IL; Menlo Park, CA; New York, NY; Washington, DC",
+          "department": "Customer Care",
+          "active": true,
+          "salary": "$136k – $160k/yr",
+          "dateVerified": true,
+          "slug": "mgr456"
+        },
+        "key": "8448776",
+        "slug": "mgr456",
+        "url": "https://hashtagweb3.com/mgr456?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Finance & Strategy Manager"
+      }
+    ],
+    "message": "- Binance is hiring <a href=\"https://hashtagweb3.com/pm955?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Recommendation Strategy PM</a>\n- Stripe is hiring <a href=\"https://hashtagweb3.com/sec292?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Security GRC, Staff Program Manager</a>\n- Bybit is hiring <a href=\"https://hashtagweb3.com/pm538?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of Financial Cloud Product</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/mkt171?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Institution Growth &amp; Business Management Manager</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/mgr456?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Finance &amp; Strategy Manager</a>",
+    "slotKey": "2027-01-01:morning"
   }
 }
