@@ -353532,7 +353532,8 @@
       "provider": "buffer",
       "account": "hashtag_web3",
       "attemptId": "cd83c308-89bc-4629-85eb-89ac1d3ce027",
-      "verification": "creating"
+      "verification": "pending",
+      "postId": "6b371edd85d68a419cff8cf5"
     }
   ]
 }
