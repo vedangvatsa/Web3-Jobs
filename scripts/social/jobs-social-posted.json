@@ -356740,6 +356740,35 @@
       "verification": "verified",
       "postId": "6b381dce7dc5efb273757320",
       "permalink": "https://twitter.com/hashtag_web3/status/2139115106160070820"
+    },
+    {
+      "slug": "mkt367",
+      "company": "Kraken",
+      "title": "Performance Marketing Lead - Krak",
+      "platform": "threads",
+      "postedAt": "2027-01-01T21:42:33.190Z",
+      "expectedText": "Kraken is hiring Performance Marketing Lead: https://hashtagweb3.com/mkt367/th",
+      "snapshot": {
+        "id": "3ed63fa9-faf0-4d5b-955b-f89e53e25aa3",
+        "title": "Performance Marketing Lead - Krak",
+        "company": "Kraken",
+        "link": "https://jobs.ashbyhq.com/kraken.com/3ed63fa9-faf0-4d5b-955b-f89e53e25aa3",
+        "date": "2026-12-31T09:15:15.253+00:00",
+        "source": "Ashby: Kraken [kraken.com]",
+        "location": "Remote (United States)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Marketing",
+        "active": true,
+        "slug": "mkt367",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Kraken is hiring Performance Marketing Lead: https://hashtagweb3.com/mkt367/th",
+        "link_attachment": "https://hashtagweb3.com/mkt367/th"
+      },
+      "attemptId": "4cb5fb12-0cf4-4b3c-8486-02fb0332a80e",
+      "verification": "creating"
     }
   ]
 }
