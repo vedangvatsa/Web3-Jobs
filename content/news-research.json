@@ -341317,11 +341317,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "46023e76c0f66d8e5bb1",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T00:41:25.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "price-chatter",
+      "note": "Price-move item: ZEC's Dec 31 close near 0.0205 BTC and its 2026 percentage gain versus Bitcoin, with no discrete event, product, filing, or upgrade change.",
+      "sourceChecks": [
+        {
+          "url": "https://www.techflowpost.com/en-US/newsletter/151950/zec-btc-highest-daily-close-since-2018",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:04:57.890Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "5f217290edace99e1828": {
       "source": "The Defiant",
@@ -669879,6 +669893,22 @@
             }
           ],
           "reviewedAt": "2027-01-01T02:04:43.216Z"
+        },
+        "46023e76c0f66d8e5bb1": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Price-move item: ZEC's Dec 31 close near 0.0205 BTC and its 2026 percentage gain versus Bitcoin, with no discrete event, product, filing, or upgrade change.",
+          "sourceChecks": [
+            {
+              "url": "https://www.techflowpost.com/en-US/newsletter/151950/zec-btc-highest-daily-close-since-2018",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-01T02:04:57.890Z"
         }
       },
       "baselineSlugs": [
