@@ -357501,8 +357501,9 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "9fc22af5-97ac-4464-9f72-8e69a233e112",
-      "verification": "pending",
-      "postId": "6b381f085491fab3505f2d71"
+      "verification": "verified",
+      "postId": "6b381f085491fab3505f2d71",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544882200010346496"
     }
   ]
 }
