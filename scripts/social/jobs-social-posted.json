@@ -353061,7 +353061,8 @@
       },
       "account": "channel:build",
       "attemptId": "66e0e719-abe1-4553-b1c3-1fde20dc5abc",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4b4ab29fa11ae7d3f3add1965a836aba1303ea4d"
     }
   ]
 }
