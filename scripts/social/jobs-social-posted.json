@@ -354196,6 +354196,44 @@
       "verification": "pending",
       "postId": "6b371ff6bb0f54f22d398a0a",
       "error": "LinkedIn #Web3 receipt 6b371ff6bb0f54f22d398a0a remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "pm1157",
+      "company": "Sygnum Bank",
+      "title": "Product Design Lead (80-100%)",
+      "platform": "linkedin",
+      "postedAt": "2027-01-01T03:34:45.804Z",
+      "expectedText": "Sygnum Bank is hiring Product Design Lead: https://hashtagweb3.com/pm1157/li",
+      "snapshot": {
+        "id": "sygnum-VN315",
+        "title": "Product Design Lead (80-100%)",
+        "company": "Sygnum Bank",
+        "link": "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN315",
+        "date": "2027-01-01T01:00:17.666Z",
+        "source": "Salesforce: Sygnum Bank [sygnum]",
+        "location": "Zurich, Switzerland",
+        "active": true,
+        "slug": "pm1157",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Sygnum Bank is hiring Product Design Lead: https://hashtagweb3.com/pm1157/li",
+        "link": {
+          "url": "https://hashtagweb3.com/pm1157/li",
+          "title": "Product Design Lead (80-100%) at Sygnum Bank | Hashtag Web3",
+          "description": "We empower professional and institutional investors, banks, corporates and DLT foundations to invest in digital assets with complete trust.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/pm1157.png?v=8"
+        },
+        "target": {
+          "channelId": "6a134180c687a22dd420e089",
+          "name": "cvinbio",
+          "label": "CVin.Bio"
+        }
+      },
+      "account": "6a134180c687a22dd420e089",
+      "provider": "buffer",
+      "attemptId": "02a3492c-98b1-450d-bb9c-4a105e3d139e",
+      "verification": "creating"
     }
   ]
 }
