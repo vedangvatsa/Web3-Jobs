@@ -353473,6 +353473,35 @@
       "verification": "pending",
       "postId": "6b36faedd72e614d39f0f82c",
       "error": "LinkedIn CVin.Bio receipt 6b36faedd72e614d39f0f82c remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "eng1994",
+      "company": "Modern Treasury",
+      "title": "Engineering Manager",
+      "platform": "facebook",
+      "postedAt": "2027-01-01T00:56:07.635Z",
+      "expectedText": "Modern Treasury is hiring Engineering Manager: https://hashtagweb3.com/eng1994/fb",
+      "snapshot": {
+        "id": "9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+        "title": "Engineering Manager",
+        "company": "Modern Treasury",
+        "link": "https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+        "date": "2026-12-30T21:21:33.034+00:00",
+        "source": "Ashby: Modern Treasury [moderntreasury]",
+        "location": "Hybrid (San Francisco)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Engineering",
+        "active": true,
+        "slug": "eng1994",
+        "dateVerified": true
+      },
+      "payload": {
+        "message": "Modern Treasury is hiring Engineering Manager: https://hashtagweb3.com/eng1994/fb",
+        "link": "https://hashtagweb3.com/eng1994/fb"
+      },
+      "attemptId": "eade853c-bb2a-4045-a9ff-db48b13c22f0",
+      "verification": "creating"
     }
   ]
 }
