@@ -27383,5 +27383,122 @@
     "slotKey": "2027-01-01:afternoon",
     "messageId": 16808,
     "sentAt": "2027-01-01T11:44:43.239Z"
+  },
+  "de7d6837-c6fe-49e4-b4a4-bef4df3cdecb": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T11:44:45.503Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8468513",
+          "title": "Business Systems Engineer",
+          "company": "Stripe",
+          "link": "https://stripe.com/jobs/search?gh_jid=8468513",
+          "date": "2026-12-16T06:53:19-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Stripe [stripe]",
+          "location": "Dublin",
+          "department": "1550 ProServ StratOps",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1414"
+        },
+        "key": "8468513",
+        "slug": "eng1414",
+        "url": "https://hashtagweb3.com/eng1414?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Stripe",
+        "title": "Business Systems Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8511562",
+          "title": "Organic Growth Marketing Manager/ SEO & AEO Manager",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8511562?gh_jid=8511562",
+          "date": "2026-12-28T13:12:43-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "London, UK",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt419"
+        },
+        "key": "8511562",
+        "slug": "mkt419",
+        "url": "https://hashtagweb3.com/mkt419?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Organic Growth Marketing Manager/ SEO & AEO Manager"
+      },
+      {
+        "snapshot": {
+          "id": "91c293e8-2cb9-4c95-9fce-7b613dd98897",
+          "title": "Financial Controller (Digital Assets)",
+          "company": "Douro Labs",
+          "link": "https://jobs.ashbyhq.com/dourolabs.xyz/91c293e8-2cb9-4c95-9fce-7b613dd98897",
+          "date": "2026-12-18T17:15:14.000Z",
+          "source": "Ashby: Douro Labs [dourolabs.xyz]",
+          "location": "Europe - Remote",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "⚙️ Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "fcda"
+        },
+        "key": "91c293e8-2cb9-4c95-9fce-7b613dd98897",
+        "slug": "fcda",
+        "url": "https://hashtagweb3.com/fcda?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Douro Labs",
+        "title": "Financial Controller"
+      },
+      {
+        "snapshot": {
+          "id": "7509ad25-77a7-4141-b991-cca5e1171448",
+          "title": "Assistant Manager, Financial and Management Reporting",
+          "company": "Crypto.com",
+          "link": "https://jobs.lever.co/crypto/7509ad25-77a7-4141-b991-cca5e1171448",
+          "date": "2026-12-28",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Crypto.com [crypto]",
+          "location": "Hybrid (Hong Kong)",
+          "workplaceType": "hybrid",
+          "department": "Corporate",
+          "active": true,
+          "slug": "aso1054"
+        },
+        "key": "7509ad25-77a7-4141-b991-cca5e1171448",
+        "slug": "aso1054",
+        "url": "https://hashtagweb3.com/aso1054?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Crypto.com",
+        "title": "Assistant Manager"
+      },
+      {
+        "snapshot": {
+          "id": "e3710cbd-806e-4d84-b973-e430dcdade3d",
+          "title": "Technical Account Manager",
+          "company": "Hyperbolic",
+          "link": "https://jobs.ashbyhq.com/hyperbolic/e3710cbd-806e-4d84-b973-e430dcdade3d",
+          "date": "2026-12-17T12:41:18.244+00:00",
+          "source": "Ashby: Hyperbolic [hyperbolic]",
+          "location": "Hybrid (San Francisco, CA)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls876"
+        },
+        "key": "e3710cbd-806e-4d84-b973-e430dcdade3d",
+        "slug": "sls876",
+        "url": "https://hashtagweb3.com/sls876?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hyperbolic",
+        "title": "Technical Account Manager"
+      }
+    ],
+    "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/eng1414?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Systems Engineer</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/mkt419?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Organic Growth Marketing Manager</a>\n- Douro Labs is hiring <a href=\"https://hashtagweb3.com/fcda?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Financial Controller</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/aso1054?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Assistant Manager, Financial and Management Reporting</a>\n- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/sls876?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Account Manager</a>",
+    "slotKey": "2027-01-01:afternoon"
   }
 }
