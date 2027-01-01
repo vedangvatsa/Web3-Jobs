@@ -544,7 +544,8 @@
     "ops194",
     "sls1048",
     "eng1994",
-    "dev253"
+    "dev253",
+    "pps4"
   ],
   "pendingSlugs": [
     "pch",
@@ -698,8 +699,7 @@
     "sls1030",
     "sa2",
     "djt",
-    "pm1157",
-    "pps4"
+    "pm1157"
   ],
   "history": [
     {
