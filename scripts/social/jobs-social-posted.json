@@ -355870,6 +355870,34 @@
       "verification": "pending",
       "postId": "6b37ca91392b2fb2d3c372b0",
       "error": "LinkedIn CVin.Bio receipt 6b37ca91392b2fb2d3c372b0 remains pending: provider status=sending; read-only reconciliation required"
+    },
+    {
+      "slug": "pps4",
+      "company": "Alpaca",
+      "title": "People Programs Specialist",
+      "platform": "facebook",
+      "postedAt": "2027-01-01T15:42:58.832Z",
+      "expectedText": "Alpaca is hiring People Programs Specialist: https://hashtagweb3.com/pps4/fb",
+      "snapshot": {
+        "id": "6310279004",
+        "title": "People Programs Specialist",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6310279004",
+        "date": "2026-12-31T11:39:38-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - EMEA",
+        "department": "People",
+        "active": true,
+        "slug": "pps4",
+        "dateVerified": true
+      },
+      "payload": {
+        "message": "Alpaca is hiring People Programs Specialist: https://hashtagweb3.com/pps4/fb",
+        "link": "https://hashtagweb3.com/pps4/fb"
+      },
+      "attemptId": "3d88e820-1c92-447b-a65c-18b1886d3094",
+      "verification": "creating"
     }
   ]
 }
