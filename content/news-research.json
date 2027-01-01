@@ -341286,11 +341286,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "7df8788b3b90812fb0f3",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T00:50:20.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate analysis column by its editor on a historical M2 correlation statistic for Bitcoin; no discrete news event such as a filing, ruling, launch, or upgrade.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:04:43.216Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "46023e76c0f66d8e5bb1": {
       "source": "The Defiant",
@@ -669857,6 +669867,18 @@
           ],
           "reviewedAt": "2027-01-01T02:04:32.046Z",
           "articleSlug": "flashmall"
+        },
+        "7df8788b3b90812fb0f3": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate analysis column by its editor on a historical M2 correlation statistic for Bitcoin; no discrete news event such as a filing, ruling, launch, or upgrade.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T02:04:43.216Z"
         }
       },
       "baselineSlugs": [
