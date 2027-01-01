@@ -15407,7 +15407,7 @@
     "sentAt": "2027-01-01T03:33:08.301Z"
   },
   "85821525-4b4d-4093-9a4b-875a6d7b36a5": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T11:44:53.458Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -15522,6 +15522,8 @@
       }
     ],
     "message": "- Coins​.ph is hiring <a href=\"https://hashtagweb3.com/eng1630?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Data Engineer</a>\n- Blockchain​.com is hiring <a href=\"https://hashtagweb3.com/rec110?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Talent Acquisition Specialist</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/pm750?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Android Engineer II, Government Products</a>\n- OKX is hiring <a href=\"https://hashtagweb3.com/cmp551?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Compliance Analyst, Market Surveillance</a>\n- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/fs94?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Member of Technical Staff</a>",
-    "slotKey": "2027-01-01:afternoon"
+    "slotKey": "2027-01-01:afternoon",
+    "messageId": 157001,
+    "sentAt": "2027-01-01T11:44:56.425Z"
   }
 }
