@@ -3238,5 +3238,42 @@
     "slotKey": "2027-01-01:morning",
     "messageId": 193740,
     "sentAt": "2027-01-01T03:33:26.385Z"
+  },
+  "e86ce0dc-7bd6-4c71-aaaa-54b10650afd4": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T11:46:57.927Z",
+    "stories": [
+      {
+        "index": 2,
+        "original_title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+        "headline": "OpenAI desktop app sent user code despite privacy settings",
+        "summary": "The application uploaded megabytes of unredacted local code and project files to analytics servers even when opted out.",
+        "event_rationale": "Covers a newly uncovered data transmission flaw in OpenAI's desktop software where code was uploaded despite privacy opt-outs.",
+        "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+        "source": "The Decoder",
+        "originalTitle": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs"
+      },
+      {
+        "index": 3,
+        "original_title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+        "headline": "Anthropic discloses data leak involving third-party vendor",
+        "summary": "A security vendor integration exposed chat titles, user prompts, and project data collected since mid-2024.",
+        "event_rationale": "Covers Anthropic's official disclosure of customer prompt and title data leaks stemming from a third-party fraud tool.",
+        "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+        "source": "The Decoder",
+        "originalTitle": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift"
+      },
+      {
+        "index": 29,
+        "original_title": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge",
+        "headline": "KAIST autonomous driving AI wins global competition prize",
+        "summary": "The system learned navigation from human video data across more than 30,000 simulated vehicle trials.",
+        "event_rationale": "Covers KAIST's award-winning autonomous vehicle model trained on extensive synthetic driving simulations.",
+        "link": "https://techxplore.com/news/2026-12-simulated-ai-prize-global.html",
+        "source": "TechXplore",
+        "originalTitle": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge"
+      }
+    ],
+    "slotKey": "2027-01-01:afternoon"
   }
 }
