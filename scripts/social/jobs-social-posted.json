@@ -355127,6 +355127,34 @@
       "verification": "verified",
       "postId": "6b37c98abb0f54f22d7f93d2",
       "permalink": "https://twitter.com/hashtag_web3/status/2139024624348279097"
+    },
+    {
+      "slug": "pps4",
+      "company": "Alpaca",
+      "title": "People Programs Specialist",
+      "platform": "threads",
+      "postedAt": "2027-01-01T15:42:58.832Z",
+      "expectedText": "Alpaca is hiring People Programs Specialist: https://hashtagweb3.com/pps4/th",
+      "snapshot": {
+        "id": "6310279004",
+        "title": "People Programs Specialist",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6310279004",
+        "date": "2026-12-31T11:39:38-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - EMEA",
+        "department": "People",
+        "active": true,
+        "slug": "pps4",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Alpaca is hiring People Programs Specialist: https://hashtagweb3.com/pps4/th",
+        "link_attachment": "https://hashtagweb3.com/pps4/th"
+      },
+      "attemptId": "18e0f76d-1bb0-4a94-a8bd-889c82542ca7",
+      "verification": "creating"
     }
   ]
 }
