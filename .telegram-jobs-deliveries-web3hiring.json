@@ -27266,7 +27266,7 @@
     "sentAt": "2027-01-01T03:33:01.376Z"
   },
   "c3a278d6-ec95-46bb-8408-13114112eb01": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T11:44:40.253Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -27380,6 +27380,8 @@
       }
     ],
     "message": "- Stripe is hiring <a href=\"https://hashtagweb3.com/eng1414?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Systems Engineer</a>\n- Ripple is hiring <a href=\"https://hashtagweb3.com/mkt419?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Organic Growth Marketing Manager</a>\n- Douro Labs is hiring <a href=\"https://hashtagweb3.com/fcda?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Financial Controller</a>\n- Crypto​.com is hiring <a href=\"https://hashtagweb3.com/aso1054?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Assistant Manager, Financial and Management Reporting</a>\n- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/sls876?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Technical Account Manager</a>",
-    "slotKey": "2027-01-01:afternoon"
+    "slotKey": "2027-01-01:afternoon",
+    "messageId": 16808,
+    "sentAt": "2027-01-01T11:44:43.239Z"
   }
 }
