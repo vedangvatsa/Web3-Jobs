@@ -340834,11 +340834,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "815391ae1a69992df03e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T22:32:13.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the full report: it is a year-end statistics roundup drawn entirely from The Block Pro's own funding dashboard (2026 total just over $12B across 480+ deals vs $20B and 1,264 in 2025). Other coverage found (TokenPost, BlockBeats, PrimeXBT, Business Bearings, Traders Union) all cite The Block's data rather than independent reporting. No discrete launch, filing, rule change, hack or specific funding event beyond the aggregate annual tally.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:30:08.792Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "e9fe49cde5821de73024": {
       "source": "The Defiant",
@@ -669460,6 +669470,18 @@
             }
           ],
           "reviewedAt": "2027-01-01T01:29:50.666Z"
+        },
+        "815391ae1a69992df03e": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the full report: it is a year-end statistics roundup drawn entirely from The Block Pro's own funding dashboard (2026 total just over $12B across 480+ deals vs $20B and 1,264 in 2025). Other coverage found (TokenPost, BlockBeats, PrimeXBT, Business Bearings, Traders Union) all cite The Block's data rather than independent reporting. No discrete launch, filing, rule change, hack or specific funding event beyond the aggregate annual tally.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:30:08.792Z"
         }
       },
       "baselineSlugs": [
