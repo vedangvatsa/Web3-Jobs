@@ -341223,7 +341223,31 @@
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 0,
       "expiresAt": "2027-01-03T07:08:27.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "articleSlug": "flashmall",
+      "draftProgress": {
+        "id": "160b13562e6b896dbbee",
+        "day": "2027-01-01",
+        "articleSlug": "flashmall",
+        "note": "Read crypto.news and ChainCatcher reports on SlowMist's Dec 31 alert; SlowMist X post not directly fetchable. Verifying image and writing draft.",
+        "sourceChecks": [
+          {
+            "url": "https://crypto.news/flashmall-exploit-trading-vault-143700-loss/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.chaincatcher.com/en/article/2316516",
+            "outcome": "read"
+          },
+          {
+            "url": "https://thedefiant.io/news/hacks/slowmist-reports-143-7k-exploit-of-flashmall-trading-vault",
+            "outcome": "blocked"
+          }
+        ],
+        "updatedAt": "2027-01-01T01:54:33.288Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "7df8788b3b90812fb0f3": {
       "source": "CryptoSlate",
@@ -670518,6 +670542,9 @@
         "checkedAt": "2027-01-01T01:10:26.187Z"
       },
       "validationErrors": [
+        "Source link HTTP 404: https://www.nist.gov/news-events/news/2026/12/usg-follow-up-joint-statement-post-quantum-cryptography",
+        "Source link HTTP 404: https://www.cisa.gov/news-events/news/usg-follow-up-joint-statement-post-quantum-cryptography",
+        "Source link HTTP 403: https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
         "Source link HTTP 403: https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
         "Source link HTTP 403: https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
         "Source link HTTP 403: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
