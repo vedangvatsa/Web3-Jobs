@@ -3718,7 +3718,7 @@
     "sentAt": "2027-01-01T03:36:08.656Z"
   },
   "95051850-a25b-41d3-b5ba-6c9d2c3b9c28": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T11:47:02.540Z",
     "stories": [
       {
@@ -3746,6 +3746,8 @@
         "originalTitle": "Vietnam licenses SCEX as its first crypto exchange under pilot program"
       }
     ],
-    "slotKey": "2027-01-01:afternoon"
+    "slotKey": "2027-01-01:afternoon",
+    "messageId": 65940,
+    "sentAt": "2027-01-01T11:47:09.367Z"
   }
 }

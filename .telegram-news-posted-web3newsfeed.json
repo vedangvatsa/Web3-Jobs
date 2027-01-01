@@ -330,6 +330,9 @@
   "https://hashtagweb3.com/datadogbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/validators0x00?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/tronantisthenes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/flashmall?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/waystonek1?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/scex?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -989,6 +992,12 @@
   "Ethereum Foundation sets retirement path for legacy 0x00 validators",
   "TRON Sets January 25 2027 Deadline for Node Upgrade",
   "TRON Sets Jan. 25 Deadline for Mandatory Antisthenes Node Upgrade",
+  "FlashMall Vault Exploited for $143,700 on BNB Chain",
+  "SlowMist Flags $143,700 FlashMall Vault Exploit on BNB Smart Chain",
+  "Waystone Proposal Adds Secp256k1 Option and Three Draft BIPs",
+  "Bitcoin developers add standalone secp256k1 to Waystone and publish three draft BIPs",
+  "Vietnam Licenses First Crypto Exchange Under Pilot Program",
+  "Vietnam licenses SCEX as its first crypto exchange under pilot program",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1319,5 +1328,8 @@
   "fp:agreement|both|chang|december31|dog|dogecoin|end|entity|exclusiv|follow",
   "fp:access|account|api|attacker|contact|credential|datadog|detail|employe|information",
   "fp:0x00|300|509|automatically|deposit|eth|exit8|foundation|hez|holding317",
-  "fp:2027|antisthen|bancor|begin|deadlin|introduc|jan25|january25|mandatory|network"
+  "fp:2027|antisthen|bancor|begin|deadlin|introduc|jan25|january25|mandatory|network",
+  "fp:143|700|allow|artificially|attacker|balanc|bnb|chain|exploit|flag",
+  "fp:add|address|bip|december30|draft|hashston|main|objection|option|proposal",
+  "fp:approval|asset|exchang|financ|grant|licens|ministry|operat|pilot|program"
 ]
