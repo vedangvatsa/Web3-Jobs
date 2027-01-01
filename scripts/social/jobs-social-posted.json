@@ -353470,9 +353470,10 @@
       "account": "6a134180c687a22dd420e089",
       "provider": "buffer",
       "attemptId": "c341c2b1-586b-482f-b1ad-49cbeb572855",
-      "verification": "pending",
+      "verification": "verified",
       "postId": "6b36faedd72e614d39f0f82c",
-      "error": "LinkedIn CVin.Bio receipt 6b36faedd72e614d39f0f82c remains pending: provider status=sending; read-only reconciliation required"
+      "error": "LinkedIn CVin.Bio receipt 6b36faedd72e614d39f0f82c remains pending: provider status=sending; read-only reconciliation required",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7544568553992216576"
     },
     {
       "slug": "eng1994",
