@@ -341678,11 +341678,25 @@
         "The Defiant"
       ],
       "id": "531422e39b10c3ec1180",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T10:25:50.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "price-chatter",
+      "note": "On-chain activity and fee statistics tied to Bitcoin's holiday price recovery; not a concrete event such as a launch, vote, ruling, filing, hack, raise or upgrade.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/blockchains/bitcoin-active-addresses-fall-11-as-transactions-rise",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:24:28.669Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "9bf227a769680d6f4cfa": {
       "source": "The Block",
@@ -669173,6 +669187,22 @@
           ],
           "reviewedAt": "2027-01-01T01:23:39.651Z",
           "articleSlug": "validators0x00"
+        },
+        "531422e39b10c3ec1180": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "On-chain activity and fee statistics tied to Bitcoin's holiday price recovery; not a concrete event such as a launch, vote, ruling, filing, hack, raise or upgrade.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/blockchains/bitcoin-active-addresses-fall-11-as-transactions-rise",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:24:28.669Z"
         }
       },
       "baselineSlugs": [
@@ -669903,7 +669933,10 @@
         ],
         "total": 120,
         "checkedAt": "2027-01-01T01:10:26.187Z"
-      }
+      },
+      "validationErrors": [
+        "Source link HTTP 403: https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/"
+      ]
     }
   }
 }
