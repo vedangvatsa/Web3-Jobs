@@ -341200,7 +341200,31 @@
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
       "attempts": 0,
       "expiresAt": "2027-01-03T19:28:32.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "articleSlug": "validators0x00",
+      "draftProgress": {
+        "id": "a2d0fd853f7987c85713",
+        "day": "2027-01-01",
+        "articleSlug": "validators0x00",
+        "note": "Read EF blog post, CoinMarketCap report and Defiant mirror reprinted on cryptonews.net; image downloaded, drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
+            "outcome": "read"
+          },
+          {
+            "url": "https://coinmarketcap.com/academy/article/ethereum-retire-0x00-validators-lost-eth",
+            "outcome": "read"
+          },
+          {
+            "url": "https://cryptonews.net/news/ethereum/33972462/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-01T01:23:04.004Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "a114b6bd14504915154d": {
       "source": "The Defiant",
