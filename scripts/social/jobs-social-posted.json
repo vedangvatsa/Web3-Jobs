@@ -355259,7 +355259,8 @@
       },
       "account": "channel:jobs",
       "attemptId": "82743d33-d59e-471b-8b42-17d68524516f",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xb2f7cb7ad00fd65d2ef0db11efa4c511dd8044ee"
     }
   ]
 }
