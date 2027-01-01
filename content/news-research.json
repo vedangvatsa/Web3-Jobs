@@ -340601,11 +340601,21 @@
         "The Defiant"
       ],
       "id": "d4cd20dd7b2a8baa2456",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T18:01:03.000Z",
-      "lastSeenAt": "2027-01-01T01:10:26.187Z"
+      "lastSeenAt": "2027-01-01T01:10:26.187Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read the full Decrypt article: it is a year-end Deep Dives analysis of 2026 treasury-firm and miner pivots to AI, rounding up old events from May, July, September and Q3 filings. No new concrete event on Dec. 31. The second listed source is an unrelated Ramp AI-token article.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:20:27.936Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "3e0e25f2550634693e1a": {
       "source": "BeInCrypto",
@@ -669025,6 +669035,18 @@
           ],
           "reviewedAt": "2027-01-01T01:20:15.484Z",
           "articleSlug": "basis"
+        },
+        "d4cd20dd7b2a8baa2456": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read the full Decrypt article: it is a year-end Deep Dives analysis of 2026 treasury-firm and miner pivots to AI, rounding up old events from May, July, September and Q3 filings. No new concrete event on Dec. 31. The second listed source is an unrelated Ramp AI-token article.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:20:27.936Z"
         }
       },
       "baselineSlugs": [
