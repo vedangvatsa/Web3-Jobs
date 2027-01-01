@@ -357380,7 +357380,8 @@
       },
       "account": "channel:design",
       "attemptId": "580acc65-21fa-4eec-a3f1-3ea52d3d4191",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x4097fd987a9bcc8df98b70f3ca3b109c8565bb83"
     }
   ]
 }
