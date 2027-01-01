@@ -4382,7 +4382,7 @@
     "sentAt": "2027-01-01T11:49:52.168Z"
   },
   "b3373abf-06e7-43f4-93fa-ee22f8e04db8": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-01T21:43:46.492Z",
     "stories": [
       {
@@ -4410,6 +4410,8 @@
         "originalTitle": "CFTC tells court CME lacks standing to block US perpetual futures"
       }
     ],
-    "slotKey": "2027-01-01:evening"
+    "slotKey": "2027-01-01:evening",
+    "messageId": 157004,
+    "sentAt": "2027-01-01T21:44:14.308Z"
   }
 }

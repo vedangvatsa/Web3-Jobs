@@ -396,6 +396,9 @@
   "https://hashtagweb3.com/cmudap?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/safubtc?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/bitgetthai?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/datadogbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/dunamublock?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/cftcperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1186,6 +1189,12 @@
   "Binance Moves 7,499 BTC Out of SAFU Reserve After $6.3 Billion Hack",
   "Bitget plans to acquire GMO Internet's licensed Thai exchange",
   "Bitget plans Thai exchange acquisition after $388 million hack",
+  "Datadog Partner Accounts Accessed After Employee Credential Leak",
+  "Datadog Says Leaked Employee Credentials Led to Partner Account Access",
+  "South Korea blocks Naver Financial's acquisition of Dunamu",
+  "South Korea's FTC blocks Naver Financial's acquisition of Upbit operator Dunamu",
+  "CFTC claims CME lacks legal standing to block perpetual futures",
+  "CFTC tells court CME lacks standing to block US perpetual futures",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1582,5 +1591,8 @@
   "fp:2027|add|antisthen|bancor|check|deadlin|jan25|january25|mandat|mandatory",
   "fp:asset|bank|central|cmu|currency|debt|digital|for24|hong|hour",
   "fp:499|63b|address|associat|binanc|breach|btc|cost|cover|dollar",
-  "fp:388m|acquir|acquisition|approval|bitget|exchang|follow|gmo|hack|internet"
+  "fp:388m|acquir|acquisition|approval|bitget|exchang|follow|gmo|hack|internet",
+  "fp:access|account|api|contact|credential|datadog|employe|information|leak|network",
+  "fp:acquisition|block|competition|concern|due|dunamu|financial|ftc|korea|naver",
+  "fp:argu|block|cftc|claim|cme|court|exchang|futur|injury|lack"
 ]
