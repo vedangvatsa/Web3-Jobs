@@ -356206,7 +356206,8 @@
       },
       "account": "channel:dev",
       "attemptId": "fc5052ea-c362-41ec-acc4-887983d77b76",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0xdb2db74cc9fae22c91846453d74f4aec39ead23d"
     }
   ]
 }
