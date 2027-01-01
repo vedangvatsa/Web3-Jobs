@@ -357020,7 +357020,8 @@
       },
       "account": "channel:dev",
       "attemptId": "ae6c075a-593b-4093-8ea8-5accfbf34468",
-      "verification": "creating"
+      "verification": "verified",
+      "postId": "0x1fe9ea2f42e65a80a8f1f447ef6af8382f620c6f"
     }
   ]
 }
