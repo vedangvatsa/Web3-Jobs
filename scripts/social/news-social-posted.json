@@ -579,6 +579,26 @@
       "slot": "morning",
       "date": "2026-12-31",
       "queuedAt": "2026-12-31T11:30:14.135Z"
+    },
+    {
+      "slug": "polymarketcuba",
+      "platform": "x",
+      "channelId": "6ab62682ea19ca0bdee284bd",
+      "postId": "6b371e72392b2fb2d37df0a4",
+      "status": "queued",
+      "slot": "morning",
+      "date": "2027-01-01",
+      "queuedAt": "2027-01-01T03:33:06.438Z"
+    },
+    {
+      "slug": "polymarketcuba",
+      "platform": "linkedin",
+      "channelId": "69c5b139af47dacb695b5feb",
+      "postId": "6b371e7357624d7ef7896518",
+      "status": "queued",
+      "slot": "morning",
+      "date": "2027-01-01",
+      "queuedAt": "2027-01-01T03:33:06.438Z"
     }
   ]
 }
