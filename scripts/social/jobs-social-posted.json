@@ -353207,6 +353207,41 @@
       "attemptId": "cfc40722-4ef7-4b50-b0f2-611553612283",
       "verification": "verified",
       "postId": "0x0a9eb73cca2dfc9264de29fa9f04c4b7cf3418fe"
+    },
+    {
+      "slug": "eng1994",
+      "company": "Modern Treasury",
+      "title": "Engineering Manager",
+      "platform": "farcaster",
+      "postedAt": "2027-01-01T00:56:07.635Z",
+      "expectedText": "Modern Treasury is hiring Engineering Manager\n\nhttps://hashtagweb3.com/eng1994/fc",
+      "snapshot": {
+        "id": "9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+        "title": "Engineering Manager",
+        "company": "Modern Treasury",
+        "link": "https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+        "date": "2026-12-30T21:21:33.034+00:00",
+        "source": "Ashby: Modern Treasury [moderntreasury]",
+        "location": "Hybrid (San Francisco)",
+        "isRemote": true,
+        "workplaceType": "Hybrid",
+        "department": "Engineering",
+        "active": true,
+        "slug": "eng1994",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Modern Treasury is hiring Engineering Manager\n\nhttps://hashtagweb3.com/eng1994/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/eng1994/fc"
+          }
+        ],
+        "channel_id": "defi"
+      },
+      "account": "channel:defi",
+      "attemptId": "b0a98904-330e-403a-b0fb-6c5797fe7f91",
+      "verification": "creating"
     }
   ]
 }
