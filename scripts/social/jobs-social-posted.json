@@ -356593,6 +356593,46 @@
       "attemptId": "6d793eb1-00da-44e0-a46b-36b754dbfb62",
       "verification": "verified",
       "postId": "0xb6567d0ef041000b807405ee161acd89eb47c8e1"
+    },
+    {
+      "slug": "sls1060",
+      "company": "Alpaca",
+      "title": "Account Executive - US",
+      "platform": "linkedin",
+      "postedAt": "2027-01-01T19:00:45.928Z",
+      "expectedText": "Alpaca is hiring Account Executive: https://hashtagweb3.com/sls1060/li",
+      "snapshot": {
+        "id": "6294566004",
+        "title": "Account Executive - US",
+        "company": "Alpaca",
+        "link": "https://job-boards.greenhouse.io/alpaca/jobs/6294566004",
+        "date": "2026-12-31T11:09:15-05:00",
+        "dateSource": "Greenhouse.first_published",
+        "source": "Greenhouse: Alpaca [alpaca]",
+        "location": "Remote - Americas",
+        "department": "Sales",
+        "active": true,
+        "slug": "sls1060",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Alpaca is hiring Account Executive: https://hashtagweb3.com/sls1060/li",
+        "link": {
+          "url": "https://hashtagweb3.com/sls1060/li",
+          "title": "Account Executive - US at Alpaca | Hashtag Web3",
+          "description": "This includes broker-dealers, investment advisors, wealth managers, hedge funds, and crypto exchanges, totalling over 10 million brokerage accounts.",
+          "thumbnail": "https://hashtagweb3.com/og/jobs/sls1060.png?v=8"
+        },
+        "target": {
+          "channelId": "69c5b139af47dacb695b5feb",
+          "name": "hashtagweb3",
+          "label": "#Web3"
+        }
+      },
+      "account": "69c5b139af47dacb695b5feb",
+      "provider": "buffer",
+      "attemptId": "91b757eb-127f-483a-b914-5c6b9cfb1956",
+      "verification": "creating"
     }
   ]
 }
