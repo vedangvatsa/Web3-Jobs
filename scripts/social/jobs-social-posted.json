@@ -354688,6 +354688,41 @@
       "attemptId": "d9df114f-19fe-4ca6-9c68-2d19f0b28de2",
       "verification": "verified",
       "postId": "0x837189299544b815a2fbb64810d5a07f8def25bc"
+    },
+    {
+      "slug": "dev253",
+      "company": "Chainalysis",
+      "title": "Education Content Developer",
+      "platform": "farcaster",
+      "postedAt": "2027-01-01T11:46:30.813Z",
+      "expectedText": "Chainalysis is hiring Education Content Developer\n\nhttps://hashtagweb3.com/dev253/fc",
+      "snapshot": {
+        "id": "c3ec3253-fe4e-4f28-b6c7-b5ec2b74dd69",
+        "title": "Education Content Developer",
+        "company": "Chainalysis",
+        "link": "https://jobs.ashbyhq.com/chainalysis-careers/c3ec3253-fe4e-4f28-b6c7-b5ec2b74dd69",
+        "date": "2026-12-31T17:58:03.401+00:00",
+        "source": "Ashby: Chainalysis [chainalysis-careers]",
+        "location": "Remote (United Kingdom)",
+        "isRemote": true,
+        "workplaceType": "Remote",
+        "department": "Sales",
+        "active": true,
+        "slug": "dev253",
+        "dateVerified": true
+      },
+      "payload": {
+        "text": "Chainalysis is hiring Education Content Developer\n\nhttps://hashtagweb3.com/dev253/fc",
+        "embeds": [
+          {
+            "url": "https://hashtagweb3.com/dev253/fc"
+          }
+        ],
+        "channel_id": "base"
+      },
+      "account": "channel:base",
+      "attemptId": "d45980f5-8669-4313-8f43-27a730bc4683",
+      "verification": "creating"
     }
   ]
 }
