@@ -543,7 +543,8 @@
     "mkt188",
     "ops194",
     "sls1048",
-    "eng1994"
+    "eng1994",
+    "dev253"
   ],
   "pendingSlugs": [
     "pch",
@@ -697,8 +698,7 @@
     "sls1030",
     "sa2",
     "djt",
-    "pm1157",
-    "dev253"
+    "pm1157"
   ],
   "history": [
     {
