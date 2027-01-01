@@ -3749,5 +3749,36 @@
     "slotKey": "2027-01-01:afternoon",
     "messageId": 65940,
     "sentAt": "2027-01-01T11:47:09.367Z"
+  },
+  "a591008e-253e-4285-b59a-67ca2aa305ae": {
+    "status": "reserved",
+    "reservedAt": "2027-01-01T21:43:25.388Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Fed Minutes Show Support For Continued Rate Increases",
+        "summary": "Almost all officials anticipated additional rate hikes, while a few considered raises exceeding 25 basis points.",
+        "link": "https://hashtagweb3.com/fedminutes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Fed minutes show officials open to larger hikes as inflation progress stalls"
+      },
+      {
+        "index": -1,
+        "headline": "Binance CEO claims $1 billion SpaceX stake via Twitter deal",
+        "summary": "Zhao told Elon Musk the investment originated from a five hundred million dollar commitment to the social platform.",
+        "link": "https://hashtagweb3.com/spacexstake?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "CZ cites billion-dollar SpaceX stake in reply to Musk after Binance hack"
+      },
+      {
+        "index": -1,
+        "headline": "Coinbase applies for crypto license in Brazil",
+        "summary": "The exchange submitted its application under new regulations alongside competitors like Binance and Itau Unibanco.",
+        "link": "https://hashtagweb3.com/cbbrasil?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Coinbase Files for Brazil Crypto License Before Central Bank Deadline"
+      }
+    ],
+    "slotKey": "2027-01-01:evening"
   }
 }
