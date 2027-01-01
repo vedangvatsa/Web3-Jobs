@@ -341972,9 +341972,9 @@
         "The Defiant"
       ],
       "id": "dae4a6150076d9f4fe16",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-01T01:10:26.187Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-03T23:30:02.000Z",
       "lastSeenAt": "2027-01-01T01:10:26.187Z",
       "articleSlug": "codexdiff",
@@ -342000,7 +342000,37 @@
         "updatedAt": "2027-01-01T01:25:09.121Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Drafted 656-word News article on OpenAI Codex sending raw local diffs with analytics disabled. Verified against CryptoSlate report, GitHub issue 71902 with four live HTTP 200 captures, Mooth macOS reproduction, and OpenAI config/data-control docs. Quality and formatting audits clean for codexdiff; typecheck passed; all outbound links return 200.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://github.com/openai/codex/issues/71902",
+          "outcome": "read"
+        },
+        {
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "outcome": "read"
+        },
+        {
+          "url": "https://developers.openai.com/codex/config-reference/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-01T01:28:19.764Z",
+      "lastReviewedDay": "2027-01-01"
     },
     "129ec610d4c35beefa37": {
       "source": "The Defiant",
@@ -669287,6 +669317,39 @@
             }
           ],
           "reviewedAt": "2027-01-01T01:24:51.549Z"
+        },
+        "dae4a6150076d9f4fe16": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Drafted 656-word News article on OpenAI Codex sending raw local diffs with analytics disabled. Verified against CryptoSlate report, GitHub issue 71902 with four live HTTP 200 captures, Mooth macOS reproduction, and OpenAI config/data-control docs. Quality and formatting audits clean for codexdiff; typecheck passed; all outbound links return 200.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/openai/codex/issues/71902",
+              "outcome": "read"
+            },
+            {
+              "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+              "outcome": "read"
+            },
+            {
+              "url": "https://developers.openai.com/codex/config-reference/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-01T01:28:19.764Z",
+          "articleSlug": "codexdiff"
         }
       },
       "baselineSlugs": [
