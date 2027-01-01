@@ -341142,11 +341142,11 @@
           "outcome": "read"
         },
         {
-          "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458017",
+          "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2027-01-01T01:52:20.314Z",
+      "reviewedAt": "2027-01-01T01:52:29.337Z",
       "lastReviewedDay": "2027-01-01"
     },
     "89424378a44405d30d57": {
@@ -669729,11 +669729,11 @@
               "outcome": "read"
             },
             {
-              "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458017",
+              "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2027-01-01T01:52:20.314Z",
+          "reviewedAt": "2027-01-01T01:52:29.337Z",
           "articleSlug": "nistphaseout"
         }
       },
