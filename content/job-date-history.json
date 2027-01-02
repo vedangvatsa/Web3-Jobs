@@ -73436,7 +73436,7 @@
     "dateVerified": true
   },
   "https://coindcx.mynexthire.com/employer/jobs/careers": {
-    "date": "2026-12-29T06:42:10.000Z",
+    "date": "2026-12-29T06:42:09.000Z",
     "dateVerified": true
   },
   "https://id.linkedin.com/jobs/view/data-scientist-pricing-and-residual-value-remote-at-cinch-4507353128": {
@@ -74927,6 +74927,61 @@
   },
   "https://sygnumpeopleportal.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN315": {
     "date": "2027-01-01T01:00:17.666Z",
+    "dateVerified": true
+  },
+  "https://wellfound.com/company/pods-finance/jobs/5457218-market-operations-manager-ii-warehouse-transportation": {
+    "date": "2027-01-01T13:35:58.000Z",
+    "dateVerified": true
+  },
+  "https://wellfound.com/company/pods-finance/jobs/5448616-market-operations-manager-ii-warehouse-transportation": {
+    "date": "2027-01-01T13:35:58.000Z",
+    "dateVerified": true
+  },
+  "https://wellfound.com/company/pods-finance/jobs/5446698-assistant-market-manager-transportation-and-warehouse": {
+    "date": "2027-01-01T13:35:58.000Z",
+    "dateVerified": true
+  },
+  "https://wellfound.com/company/pods-finance/jobs/5439451-market-manager-i-transportation-and-warehouse": {
+    "date": "2027-01-01T13:35:58.000Z",
+    "dateVerified": true
+  },
+  "https://jobs.spartangroup.io/companies/the-spartan-group/jobs/66608498-advisory-executive-director": {
+    "date": "2026-02-03T11:19:59.000Z",
+    "dateVerified": true
+  },
+  "https://jobs.spartangroup.io/companies/the-spartan-group/jobs/66607734-advisory-associate": {
+    "date": "2026-02-03T11:15:41.000Z",
+    "dateVerified": true
+  },
+  "greenhouse:5522132008": {
+    "date": "2027-01-01T19:28:26-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5090110101": {
+    "date": "2027-01-01T10:44:14-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "greenhouse:5090106101": {
+    "date": "2027-01-01T10:44:39-05:00",
+    "dateVerified": true,
+    "dateSource": "Greenhouse.first_published"
+  },
+  "ashby:fa5ad4ca-8d32-42a1-9bae-c26c68c98428": {
+    "date": "2027-01-01T16:41:01.804+00:00",
+    "dateVerified": true
+  },
+  "ashby:208a4751-b88b-46ec-bc16-ec97d6df194f": {
+    "date": "2027-01-01T16:44:45.794+00:00",
+    "dateVerified": true
+  },
+  "ashby:3b35aa9c-b3ba-46b2-93a4-970aad81ee09": {
+    "date": "2027-01-01T17:42:17.171+00:00",
+    "dateVerified": true
+  },
+  "https://jobs.smartrecruiters.com/MicroStrategy1/744000169638779-account-executive": {
+    "date": "2027-01-01T23:03:27.520Z",
     "dateVerified": true
   }
 }
