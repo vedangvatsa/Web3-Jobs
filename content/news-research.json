@@ -344290,9 +344290,9 @@
         "The Defiant"
       ],
       "id": "6defed79e2015f2bbb56",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T11:43:13.000Z",
       "lastSeenAt": "2027-01-02T01:07:22.135Z",
       "articleSlug": "relayincident",
@@ -344322,7 +344322,33 @@
         "updatedAt": "2027-01-02T01:17:29.804Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Cointelegraph, Unchained, TokenPost, and Relay's status incident page. Draft covers the halt, the ~2 million loss estimate, and restoration on most chains; passes quality, formatting, link, and tsc gates.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+          "outcome": "read"
+        },
+        {
+          "url": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/technology/85218",
+          "outcome": "read"
+        },
+        {
+          "url": "https://status.relay.link/incidents/01MB841C0G61KF82DE936YAMB6",
+          "outcome": "read"
+        },
+        {
+          "url": "https://status.relay.link/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:18:44.147Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "7ac24a104fb5596b7149": {
       "source": "The Defiant",
@@ -675725,6 +675751,35 @@
           ],
           "reviewedAt": "2027-01-02T01:16:28.310Z",
           "articleSlug": "ageassurance"
+        },
+        "6defed79e2015f2bbb56": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Cointelegraph, Unchained, TokenPost, and Relay's status incident page. Draft covers the halt, the ~2 million loss estimate, and restoration on most chains; passes quality, formatting, link, and tsc gates.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+              "outcome": "read"
+            },
+            {
+              "url": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/technology/85218",
+              "outcome": "read"
+            },
+            {
+              "url": "https://status.relay.link/incidents/01MB841C0G61KF82DE936YAMB6",
+              "outcome": "read"
+            },
+            {
+              "url": "https://status.relay.link/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:18:44.147Z",
+          "articleSlug": "relayincident"
         }
       },
       "baselineSlugs": [
