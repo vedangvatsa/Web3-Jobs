@@ -28093,7 +28093,7 @@
     "sentAt": "2027-01-02T14:20:56.756Z"
   },
   "48ba820a-2b78-4885-bb84-51d0384cb655": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-02T14:20:58.549Z",
     "chatId": "@jobsweb3",
     "jobs": [
@@ -28209,6 +28209,8 @@
       }
     ],
     "message": "- Jeeves is hiring <a href=\"https://hashtagweb3.com/sec411?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Application Security Engineer</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/sls407?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Executive, US Law Enforcement</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/infra119?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Infrastructure Engineer</a>\n- Unlimit is hiring <a href=\"https://hashtagweb3.com/an311?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Transaction Monitoring &amp; Fraud Analyst</a>\n- Talos is hiring <a href=\"https://hashtagweb3.com/sls799?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Sales Operations &amp; Revenue Systems</a>",
-    "slotKey": "2027-01-02:afternoon"
+    "slotKey": "2027-01-02:afternoon",
+    "messageId": 307,
+    "sentAt": "2027-01-02T14:21:00.992Z"
   }
 }
