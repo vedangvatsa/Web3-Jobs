@@ -346001,7 +346001,23 @@
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 0,
       "expiresAt": "2027-01-04T12:49:40.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "articleSlug": "pinkpoker",
+      "draftProgress": {
+        "id": "23b6ee235d04708a5243",
+        "day": "2027-01-02",
+        "articleSlug": "pinkpoker",
+        "note": "Reading Chainwire release; checking for independent coverage or primary documentation.",
+        "sourceChecks": [
+          {
+            "url": "https://chainwire.org/2027/01/01/pinkpoker-introduces-independent-poker-hand-verification-through-sha-256-cryptography/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-02T01:57:45.347Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "6db225f619b4d125bf0b": {
       "source": "The Defiant",
