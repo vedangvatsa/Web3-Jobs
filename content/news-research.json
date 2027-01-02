@@ -344294,7 +344294,35 @@
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 0,
       "expiresAt": "2027-01-04T11:43:13.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "articleSlug": "relayincident",
+      "draftProgress": {
+        "id": "6defed79e2015f2bbb56",
+        "day": "2027-01-02",
+        "articleSlug": "relayincident",
+        "note": "Read Cointelegraph, Unchained, TokenPost, and Relay status incident page. Drafting combined incident and restoration report; candidate 4 covers the same event.",
+        "sourceChecks": [
+          {
+            "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+            "outcome": "read"
+          },
+          {
+            "url": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.tokenpost.com/news/technology/85218",
+            "outcome": "read"
+          },
+          {
+            "url": "https://status.relay.link/incidents/01MB841C0G61KF82DE936YAMB6",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-02T01:17:29.804Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "7ac24a104fb5596b7149": {
       "source": "The Defiant",
