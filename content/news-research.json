@@ -346162,7 +346162,31 @@
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 0,
       "expiresAt": "2027-01-04T09:42:21.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "articleSlug": "claudesift",
+      "draftProgress": {
+        "id": "9b5eb002eb22c38c7259",
+        "day": "2027-01-02",
+        "articleSlug": "claudesift",
+        "note": "Read Anthropic support disclosure, The Verge and Engadget reports. Draft and image pending.",
+        "sourceChecks": [
+          {
+            "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-02T02:04:53.759Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "5209338f06a37cf162de": {
       "source": "The Defiant",
