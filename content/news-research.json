@@ -344993,7 +344993,35 @@
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 0,
       "expiresAt": "2027-01-05T00:54:18.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "articleSlug": "ageassurance",
+      "draftProgress": {
+        "id": "c714f9e7eb04a9b27751",
+        "day": "2027-01-02",
+        "articleSlug": "ageassurance",
+        "note": "Read TNW, App Developer Magazine, Apple developer guidance, Google Android help page. Need image and draft; The Defiant and leginfo returned 403.",
+        "sourceChecks": [
+          {
+            "url": "https://thenextweb.com/news/california-age-law-phones-computers-age-range-apps",
+            "outcome": "read"
+          },
+          {
+            "url": "https://appdevelopermagazine.com/california-age-signals-law-ab-1043",
+            "outcome": "read"
+          },
+          {
+            "url": "https://developer.apple.com/support/age-assurance/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://support.google.com/android/answer/18977275",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-02T01:08:29.626Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "5955cd8784c78c17120e": {
       "source": "The Defiant",
