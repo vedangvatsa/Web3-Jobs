@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2027-01-02T10:45:21.076Z",
+  "generatedAt": "2027-01-02T14:20:08.668Z",
   "items": [
+    {
+      "title": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+      "link": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
+      "pubDate": "Sat, 02 Jan 2027 13:47:43 +0000",
+      "creator": "Omkar Godbole",
+      "contentSnippet": "Fresh strikes on Iran have oil perps surging, equity pers and bitcoin sliding and traders bracing for a risk-off Monday.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+      "link": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sat, 02 Jan 2027 13:38:00 +0000",
+      "creator": "Michael Millard",
+      "contentSnippet": "Washington’s attorney general said the ruling shows that Kalshi must take Washington’s laws seriously.",
+      "source": "Cointelegraph"
+    },
     {
       "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
       "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -455,22 +471,6 @@
       "pubDate": "Wed, 30 Dec 2026 13:03:00 +0000",
       "creator": "Jonathan DeYoung",
       "contentSnippet": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
-      "link": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
-      "pubDate": "Wed, 30 Dec 2026 11:55:26 +0000",
-      "creator": "Francisco Rodrigues",
-      "contentSnippet": "Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details.",
-      "source": "Coindesk"
-    },
-    {
-      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-      "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 30 Dec 2026 11:44:23 +0000",
-      "creator": "Helen Partz",
-      "contentSnippet": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto...",
       "source": "Cointelegraph"
     },
     {
