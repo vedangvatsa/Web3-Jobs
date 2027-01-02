@@ -345756,7 +345756,27 @@
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 0,
       "expiresAt": "2027-01-04T14:59:51.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "articleSlug": "romania",
+      "draftProgress": {
+        "id": "ee993163c51a30c52828",
+        "day": "2027-01-02",
+        "articleSlug": "romania",
+        "note": "Read ASF primary release, Agerpres, TokenPost and Crypto Adventure on emergency ordinance 69/2026; drafting and image still pending.",
+        "sourceChecks": [
+          {
+            "url": "https://www.asfromania.ro/ro/a/3606/asf-isi-extinde-mandatul-de-supraveghere-asupra-pietei-criptoactivelor",
+            "outcome": "read"
+          },
+          {
+            "url": "https://agerpres.ro/economic/2026/12/31/petrescu-asf-va-avea-atributii-in-autorizarea-si-supravegherea-furnizorilor-de-servicii-de-criptoact--1626685",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-02T01:43:45.230Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "645cbe42888431bdb41a": {
       "source": "The Defiant",
