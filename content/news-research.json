@@ -344553,11 +344553,26 @@
       ],
       "alsoCoveredBy": [],
       "id": "77149d05ef20321157db",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T20:30:32.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "duplicate",
+      "note": "Covers the same Dec. 31 Ethereum Foundation blog post by Barnabas Busa and EIP-8365 change already covered by the existing article validators0x00.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:22:33.491Z",
+      "duplicateOf": "validators0x00",
+      "lastReviewedDay": "2027-01-02"
     },
     "eefd3352f7c4abf8eb48": {
       "source": "Unchained",
@@ -676042,6 +676057,23 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:22:10.310Z"
+        },
+        "77149d05ef20321157db": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Covers the same Dec. 31 Ethereum Foundation blog post by Barnabas Busa and EIP-8365 change already covered by the existing article validators0x00.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:22:33.491Z",
+          "duplicateOf": "validators0x00"
         }
       },
       "baselineSlugs": [
