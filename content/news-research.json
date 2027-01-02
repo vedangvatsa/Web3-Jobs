@@ -344700,11 +344700,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "a33dedaa107899216e5a",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T18:01:03.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "stale",
+      "note": "Year-in-review roundup of dormant Bitcoin wallet movements across 2026, including January, summer, September and December events. It is a retrospective digest, not a fresh concrete event within the lookback window.",
+      "sourceChecks": [
+        {
+          "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:22:58.749Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "d62fc76a8c53cb4529b5": {
       "source": "The Defiant",
@@ -676096,6 +676106,18 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:22:46.452Z"
+        },
+        "a33dedaa107899216e5a": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "Year-in-review roundup of dormant Bitcoin wallet movements across 2026, including January, summer, September and December events. It is a retrospective digest, not a fresh concrete event within the lookback window.",
+          "sourceChecks": [
+            {
+              "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:22:58.749Z"
         }
       },
       "baselineSlugs": [
