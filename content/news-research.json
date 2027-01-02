@@ -345655,11 +345655,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "beca760f893122066e77",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T15:46:53.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "opinion",
+      "note": "Opinion forecast column listing 2027 predictions (CoinDesk /opinion/ section and headline '10 outrageous forecasts for 2027'), not a reported news event. Direct GET returned a Vercel Security Checkpoint HTTP 429.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:43:19.448Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "02d7ca087fc4650a5333": {
       "source": "The Defiant",
@@ -676417,6 +676427,18 @@
           "reviewedAt": "2027-01-02T01:41:56.741Z",
           "duplicateOf": "relayincident",
           "mergedInto": "6defed79e2015f2bbb56"
+        },
+        "beca760f893122066e77": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Opinion forecast column listing 2027 predictions (CoinDesk /opinion/ section and headline '10 outrageous forecasts for 2027'), not a reported news event. Direct GET returned a Vercel Security Checkpoint HTTP 429.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:43:19.448Z"
         }
       },
       "baselineSlugs": [
