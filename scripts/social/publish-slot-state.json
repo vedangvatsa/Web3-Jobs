@@ -2538,6 +2538,31 @@
         "rolloutState": "SUCCEEDED",
         "confirmedAt": "2027-01-01T03:29:48.865Z"
       }
+    ],
+    "2027-01-02": [
+      {
+        "date": "2027-01-02",
+        "id": "53225668333-1",
+        "sourceCommit": "e1c6037c8b782c27b86b2ec4135e0708cbcf476c",
+        "jobsCheckedAt": "2027-01-02T01:06:06.359Z",
+        "newsCompletedAt": "2027-01-02T03:10:39.791Z",
+        "articleSlugs": [
+          "relayincident",
+          "ageassurance",
+          "plaudbreach",
+          "gamblingrules",
+          "legacy",
+          "romania",
+          "lecun",
+          "polymarketoutage",
+          "bithumbprobe",
+          "claudesift"
+        ],
+        "phase": "building",
+        "startedAt": "2027-01-02T03:11:56.617Z",
+        "buildId": "daily-20270102-53225668333-1",
+        "rolloutId": "daily-20270102-53225668333-1"
+      }
     ]
   }
 }
