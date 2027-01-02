@@ -345560,11 +345560,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "1dff4401b16049d8a999",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T18:30:09.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "out-of-scope",
+      "note": "Read the CryptoSlate report: it covers Colorado HB26-1263 chatbot privacy controls for minors and OpenAI parental settings, with no blockchain, crypto or Web3 nexus.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:41:31.225Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "bc75a526eadaa3402ebf": {
       "source": "The Block",
@@ -676347,6 +676357,18 @@
           ],
           "reviewedAt": "2027-01-02T01:41:17.345Z",
           "articleSlug": "legacy"
+        },
+        "1dff4401b16049d8a999": {
+          "status": "rejected",
+          "reason": "out-of-scope",
+          "note": "Read the CryptoSlate report: it covers Colorado HB26-1263 chatbot privacy controls for minors and OpenAI parental settings, with no blockchain, crypto or Web3 nexus.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:41:31.225Z"
         }
       },
       "baselineSlugs": [
