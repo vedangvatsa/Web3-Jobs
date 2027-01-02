@@ -345882,9 +345882,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "c86794a8de290d879e9d",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T14:16:20.000Z",
       "lastSeenAt": "2027-01-02T01:07:22.135Z",
       "articleSlug": "wacompanion",
@@ -345902,7 +345902,45 @@
         "updatedAt": "2027-01-02T01:54:40.390Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified chapter 19.440 RCW sections 020-060 directly and corroborated the Jan. 1 effective date and provisions with Washington State Standard; drafted and passed quality, formatting, typecheck and source-link checks.",
+      "sourceChecks": [
+        {
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.020",
+          "outcome": "read"
+        },
+        {
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.030",
+          "outcome": "read"
+        },
+        {
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.040",
+          "outcome": "read"
+        },
+        {
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.050",
+          "outcome": "read"
+        },
+        {
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.060",
+          "outcome": "read"
+        },
+        {
+          "url": "https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/regulation/washington-requires-hourly-ai-companion-notices-for-minors",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://cryptobriefing.com/washington-law-ai-chatbots-kids-not-human/",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:55:55.429Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "49b1492a8db7e99d3bec": {
       "source": "The Defiant",
@@ -676649,6 +676687,47 @@
           ],
           "reviewedAt": "2027-01-02T01:54:27.966Z",
           "articleSlug": "lecun"
+        },
+        "c86794a8de290d879e9d": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified chapter 19.440 RCW sections 020-060 directly and corroborated the Jan. 1 effective date and provisions with Washington State Standard; drafted and passed quality, formatting, typecheck and source-link checks.",
+          "sourceChecks": [
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.020",
+              "outcome": "read"
+            },
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.030",
+              "outcome": "read"
+            },
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.040",
+              "outcome": "read"
+            },
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.050",
+              "outcome": "read"
+            },
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.060",
+              "outcome": "read"
+            },
+            {
+              "url": "https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/regulation/washington-requires-hourly-ai-companion-notices-for-minors",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://cryptobriefing.com/washington-law-ai-chatbots-kids-not-human/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:55:55.429Z",
+          "articleSlug": "wacompanion"
         }
       },
       "baselineSlugs": [
