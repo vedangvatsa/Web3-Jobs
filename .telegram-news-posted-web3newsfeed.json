@@ -339,6 +339,9 @@
   "https://hashtagweb3.com/legacy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/claudesift?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/ageassurance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/relayincident?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/romania?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/bithumbprobe?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -1016,6 +1019,12 @@
   "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
   "California mandates age-verification signals for mobile apps",
   "California age-signal rules take effect for apps and operating systems",
+  "Relay Reports $12 Million Loss From Security Incident",
+  "Relay estimates about $12 million loss after cross-chain outage",
+  "Romania Appoints Regulators for EU MiCA Crypto Compliance",
+  "Romania names ASF to license crypto firms under MiCA",
+  "Seoul Police Investigate Bithumb for Unregistered Crypto Lending",
+  "Seoul Police Probe Bithumb Over Crypto Lending Service",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1355,5 +1364,8 @@
   "fp:alongsid|application|apply|bank|binanc|brazil|central|coinbas|competitor|deadlin",
   "fp:aav|adopt|classify|dao|deny|fork|legacy|limit|older|protocol",
   "fp:anthropic|chat|firm|fraud|information|limit|location|mistakenly|mobil|prevention",
-  "fp:age|app|bracket|california|devic|dur|effect|installation|mandat|mobil"
+  "fp:age|app|bracket|california|devic|dur|effect|installation|mandat|mobil",
+  "fp:12m|blockchain|caus|chain|cross|estimat|incident|loss|lost|most",
+  "fp:2026|appoint|asf|bnr|complianc|emergency|firm|licens|mica|money",
+  "fp:authority|bithumb|exchang|investigat|legality|lend|partner|plus|polic|prob"
 ]

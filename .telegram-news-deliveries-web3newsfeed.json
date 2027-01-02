@@ -3817,7 +3817,7 @@
     "sentAt": "2027-01-02T03:37:36.826Z"
   },
   "7eb5c6de-a4f8-42e7-8823-120c718a2151": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-02T14:24:03.389Z",
     "stories": [
       {
@@ -3845,6 +3845,8 @@
         "originalTitle": "Seoul Police Probe Bithumb Over Crypto Lending Service"
       }
     ],
-    "slotKey": "2027-01-02:afternoon"
+    "slotKey": "2027-01-02:afternoon",
+    "messageId": 65943,
+    "sentAt": "2027-01-02T14:24:05.763Z"
   }
 }
