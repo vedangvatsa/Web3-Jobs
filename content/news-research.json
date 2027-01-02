@@ -345408,7 +345408,23 @@
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 0,
       "expiresAt": "2027-01-04T20:21:24.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "articleSlug": "gamblingrules",
+      "draftProgress": {
+        "id": "450be7117776d9f0c20a",
+        "day": "2027-01-02",
+        "articleSlug": "gamblingrules",
+        "note": "Decreece effective Jan 1, 2027; reading primary text and independent reports. Plaud next.",
+        "sourceChecks": [
+          {
+            "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-02T01:24:02.745Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "14d03554fac5b73f36b3": {
       "source": "The Defiant",
