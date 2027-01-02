@@ -345997,9 +345997,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "23b6ee235d04708a5243",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T12:49:40.000Z",
       "lastSeenAt": "2027-01-02T01:07:22.135Z",
       "articleSlug": "pinkpoker",
@@ -346017,7 +346017,20 @@
         "updatedAt": "2027-01-02T01:57:45.347Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "promotional",
+      "note": "Chainwire item is a company-issued press release promoting PinkPoker's Fairness and Deck Lab; search found only syndicated copies of the same release and no independent reporting or second source.",
+      "sourceChecks": [
+        {
+          "url": "https://chainwire.org/2027/01/01/pinkpoker-introduces-independent-poker-hand-verification-through-sha-256-cryptography/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:57:55.466Z",
+      "retrySearches": [
+        "Look for independent reporting or a second non-syndicated source on PinkPoker's verification launch"
+      ],
+      "lastReviewedDay": "2027-01-02"
     },
     "6db225f619b4d125bf0b": {
       "source": "The Defiant",
@@ -676784,6 +676797,21 @@
           ],
           "reviewedAt": "2027-01-02T01:57:35.985Z",
           "articleSlug": "polymarketoutage"
+        },
+        "23b6ee235d04708a5243": {
+          "status": "rejected",
+          "reason": "promotional",
+          "note": "Chainwire item is a company-issued press release promoting PinkPoker's Fairness and Deck Lab; search found only syndicated copies of the same release and no independent reporting or second source.",
+          "sourceChecks": [
+            {
+              "url": "https://chainwire.org/2027/01/01/pinkpoker-introduces-independent-poker-hand-verification-through-sha-256-cryptography/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:57:55.466Z",
+          "retrySearches": [
+            "Look for independent reporting or a second non-syndicated source on PinkPoker's verification launch"
+          ]
         }
       },
       "baselineSlugs": [
