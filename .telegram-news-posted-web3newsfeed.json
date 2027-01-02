@@ -336,6 +336,9 @@
   "https://hashtagweb3.com/fedminutes?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/spacexstake?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cbbrasil?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/legacy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/claudesift?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/ageassurance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Details Three Fixed Security Flaws",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank launches crypto custody for European institutions",
@@ -1007,6 +1010,12 @@
   "CZ cites billion-dollar SpaceX stake in reply to Musk after Binance hack",
   "Coinbase applies for crypto license in Brazil",
   "Coinbase Files for Brazil Crypto License Before Central Bank Deadline",
+  "Aave DAO restricts support for older versions and forks",
+  "Aave DAO adopts support limits for legacy versions and forks",
+  "Anthropic mistakenly shared user data with fraud prevention firm",
+  "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
+  "California mandates age-verification signals for mobile apps",
+  "California age-signal rules take effect for apps and operating systems",
   "fp:block|bug|cor|detail|disclos|fix|flaw|issu|medium|min",
   "fp:agreement|asset|bank|client|custody|deutsch|establish|ether|european|institution",
   "fp:chang|delet|follow|implement|index|metaplanet|msci|november|november30|provider",
@@ -1343,5 +1352,8 @@
   "fp:approval|asset|exchang|financ|grant|licens|ministry|operat|pilot|program",
   "fp:additional|all|almost|anticipat|basis|consider|continu|exceeding25|few|hik",
   "fp:binanc|ceo|cit|claim|commitment|dollar|elon|fiv|hack|hundr",
-  "fp:alongsid|application|apply|bank|binanc|brazil|central|coinbas|competitor|deadlin"
+  "fp:alongsid|application|apply|bank|binanc|brazil|central|coinbas|competitor|deadlin",
+  "fp:aav|adopt|classify|dao|deny|fork|legacy|limit|older|protocol",
+  "fp:anthropic|chat|firm|fraud|information|limit|location|mistakenly|mobil|prevention",
+  "fp:age|app|bracket|california|devic|dur|effect|installation|mandat|mobil"
 ]
