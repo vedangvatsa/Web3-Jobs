@@ -345497,9 +345497,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "14d03554fac5b73f36b3",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T19:26:14.000Z",
       "lastSeenAt": "2027-01-02T01:07:22.135Z",
       "articleSlug": "legacy",
@@ -345525,7 +345525,25 @@
         "updatedAt": "2027-01-02T01:36:51.717Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Jan 1 Snapshot result and policy terms against the Aave governance proposal, TokenPost and NBTC News; drafted and passed local audits.",
+      "sourceChecks": [
+        {
+          "url": "https://governance.aave.com/t/arfc-legacy-aave-versions-and-fork-support-policy/26823",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/technology/85203",
+          "outcome": "read"
+        },
+        {
+          "url": "https://news.nbtc.finance/aave-dao-sets-support-limits-for-legacy-markets-and-forks",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:41:17.345Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "1dff4401b16049d8a999": {
       "source": "CryptoSlate",
@@ -676308,6 +676326,27 @@
           ],
           "reviewedAt": "2027-01-02T01:36:00.354Z",
           "articleSlug": "plaudbreach"
+        },
+        "14d03554fac5b73f36b3": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Jan 1 Snapshot result and policy terms against the Aave governance proposal, TokenPost and NBTC News; drafted and passed local audits.",
+          "sourceChecks": [
+            {
+              "url": "https://governance.aave.com/t/arfc-legacy-aave-versions-and-fork-support-policy/26823",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/technology/85203",
+              "outcome": "read"
+            },
+            {
+              "url": "https://news.nbtc.finance/aave-dao-sets-support-limits-for-legacy-markets-and-forks",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:41:17.345Z",
+          "articleSlug": "legacy"
         }
       },
       "baselineSlugs": [
