@@ -344306,11 +344306,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "4aaf0d0c4e3038df35f9",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T14:30:06.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "not-a-concrete-event",
+      "note": "This piece analyzes Dec. 6 to Dec. 31 withdrawal flows and immutable contract design; its news hook is Justin Drake's Dec. 31 personal warning, an unproven prediction already covered as the earlier BN254 advisory story. No new launch, filing, ruling, hack or verified upgrade.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:22:10.310Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "6defed79e2015f2bbb56": {
       "source": "Cointelegraph",
@@ -676020,6 +676030,18 @@
           "retrySearches": [
             "Find independent coverage of Senate Banking Committee cryptocurrency jurisdiction and membership changes in January 2027, and a mirror or syndication of this CoinDesk report"
           ]
+        },
+        "4aaf0d0c4e3038df35f9": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "This piece analyzes Dec. 6 to Dec. 31 withdrawal flows and immutable contract design; its news hook is Justin Drake's Dec. 31 personal warning, an unproven prediction already covered as the earlier BN254 advisory story. No new launch, filing, ruling, hack or verified upgrade.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:22:10.310Z"
         }
       },
       "baselineSlugs": [
