@@ -4446,5 +4446,36 @@
     "slotKey": "2027-01-02:morning",
     "messageId": 157006,
     "sentAt": "2027-01-02T03:38:25.704Z"
+  },
+  "7b7ed012-333e-4c7e-8dd3-5d2a6a351a68": {
+    "status": "reserved",
+    "reservedAt": "2027-01-02T14:22:17.036Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Polymarket pauses deposits on Solana, Tron, and HyperEVM",
+        "summary": "An unnamed third-party provider outage caused transaction delays and failures on January 1.",
+        "link": "https://hashtagweb3.com/polymarketoutage?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Polymarket pauses Solana, Tron and HyperEVM deposits after provider disruption"
+      },
+      {
+        "index": -1,
+        "headline": "Relay Estimates $12 Million Loss From Security Incident",
+        "summary": "Most supported networks have resumed operations after the attack drained funds primarily used to process swaps.",
+        "link": "https://hashtagweb3.com/relayincident?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Relay estimates about $12 million loss after cross-chain outage"
+      },
+      {
+        "index": -1,
+        "headline": "Romania Designates Financial Regulators for EU MiCA Crypto Rules",
+        "summary": "Emergency Ordinance 69/2026 tasks the ASF with crypto provider licensing and the BNR with supervising e-money tokens.",
+        "link": "https://hashtagweb3.com/romania?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Romania names ASF to license crypto firms under MiCA"
+      }
+    ],
+    "slotKey": "2027-01-02:afternoon"
   }
 }
