@@ -344989,9 +344989,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "c714f9e7eb04a9b27751",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-05T00:54:18.000Z",
       "lastSeenAt": "2027-01-02T01:07:22.135Z",
       "articleSlug": "ageassurance",
@@ -345021,7 +345021,29 @@
         "updatedAt": "2027-01-02T01:08:29.626Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified the Jan. 1 effective date and age-bracket requirements using TNW, App Developer Magazine, Apple's developer guidance, and Google's Android help page. Draft and local image pass quality, formatting, and tsc gates.",
+      "sourceChecks": [
+        {
+          "url": "https://thenextweb.com/news/california-age-law-phones-computers-age-range-apps",
+          "outcome": "read"
+        },
+        {
+          "url": "https://appdevelopermagazine.com/california-age-signals-law-ab-1043",
+          "outcome": "read"
+        },
+        {
+          "url": "https://developer.apple.com/support/age-assurance/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://support.google.com/android/answer/18977275",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:16:28.310Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "5955cd8784c78c17120e": {
       "source": "The Defiant",
@@ -675650,6 +675672,31 @@
             "Find independent reporting confirming the event in: PopDEX Launches Isolated Margin asTrading Cup Prize Pool Reaches 99,000 USDT",
             "Retry the attempted URLs after any Retry-After time, within the existing verification window."
           ]
+        },
+        "c714f9e7eb04a9b27751": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Jan. 1 effective date and age-bracket requirements using TNW, App Developer Magazine, Apple's developer guidance, and Google's Android help page. Draft and local image pass quality, formatting, and tsc gates.",
+          "sourceChecks": [
+            {
+              "url": "https://thenextweb.com/news/california-age-law-phones-computers-age-range-apps",
+              "outcome": "read"
+            },
+            {
+              "url": "https://appdevelopermagazine.com/california-age-signals-law-ab-1043",
+              "outcome": "read"
+            },
+            {
+              "url": "https://developer.apple.com/support/age-assurance/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://support.google.com/android/answer/18977275",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:16:28.310Z",
+          "articleSlug": "ageassurance"
         }
       },
       "baselineSlugs": [
