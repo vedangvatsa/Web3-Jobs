@@ -1,42 +1,42 @@
 [
   {
-    "slug": "datadogbreach",
-    "title": "Datadog Says Leaked Employee Credentials Led to Partner Account Access",
-    "description": "Datadog said it remediated an issue affecting a small number of partner network accounts after an employee's credentials leaked, with API keys and user contact details accessed.",
+    "slug": "ageassurance",
+    "title": "California age-signal rules take effect for apps and operating systems",
+    "description": "California's Digital Age Assurance Act requires operating systems to send app developers an age bracket when a user sets up a device and launches an app, with transition deadlines set for July.",
     "category": "News",
-    "publishedDate": "2027-01-01",
-    "image": "/images/news/datadogbreach.jpg"
+    "publishedDate": "2027-01-02",
+    "image": "/images/news/ageassurance.jpg"
   },
   {
-    "slug": "flashmall",
-    "title": "SlowMist Flags $143,700 FlashMall Vault Exploit on BNB Smart Chain",
-    "description": "SlowMist said an order-queue flaw let an attacker inflate internal balances and drain FlashMall's MUSD/MAI trading vault on BNB Smart Chain for about $143,700.",
+    "slug": "bithumbprobe",
+    "title": "Seoul Police Probe Bithumb Over Crypto Lending Service",
+    "description": "Seoul police questioned Bithumb and a partner company as suspects over whether the exchange ran an unregistered coin lending business through Lending Plus.",
     "category": "News",
-    "publishedDate": "2027-01-01",
-    "image": "/images/news/flashmall.jpg"
+    "publishedDate": "2027-01-02",
+    "image": "/images/news/bithumbprobe.jpg"
   },
   {
-    "slug": "polymarketcuba",
-    "title": "Blumenthal presses Polymarket CEO over suspicious Cuba strike bets",
-    "description": "Sen. Richard Blumenthal gave Polymarket CEO Shayne Coplan until Jan. 15 to answer questions about 61 new accounts that bet on a US strike on Cuba before the attack.",
+    "slug": "claudesift",
+    "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
+    "description": "Anthropic said it unintentionally sent Claude chat, project and artifact titles, and in limited cases mobile location data, to fraud-prevention vendor Sift.",
     "category": "News",
-    "publishedDate": "2027-01-01",
-    "image": "/images/news/polymarketcuba.jpg"
+    "publishedDate": "2027-01-02",
+    "image": "/images/news/claudesift.jpg"
   },
   {
-    "slug": "tronantisthenes",
-    "title": "TRON Sets Jan. 25 Deadline for Mandatory Antisthenes Node Upgrade",
-    "description": "TRON's developer community released GreatVoyage-v4.8.3, a mandatory node upgrade that must be installed by 23:59 Singapore time on Jan. 25, 2027, and includes tighter signature checks and a plan to wind down Bancor trading.",
+    "slug": "gamblingrules",
+    "title": "China's Cross-Border Gambling Rules Take Effect, Naming Crypto Transfers",
+    "description": "China's State Council decree No. 852 took effect Jan. 1, directing regulators to monitor crypto transfers used to move gambling money and requiring banks to report suspicious activity.",
     "category": "News",
-    "publishedDate": "2027-01-01",
-    "image": "/images/news/tronantisthenes.jpg"
+    "publishedDate": "2027-01-02",
+    "image": "/images/news/gamblingrules.jpg"
   },
   {
-    "slug": "validators0x00",
-    "title": "Ethereum Foundation sets retirement path for legacy 0x00 validators",
-    "description": "The Ethereum Foundation said the Heze upgrade will reject new deposits for 0x00 validators and the later Izar fork is expected to exit the remaining 8,509, locking about 317,300 ETH.",
+    "slug": "lecun",
+    "title": "Yann LeCun says research limits drove his Meta departure",
+    "description": "The former Meta chief AI scientist posted a point-by-point rebuttal saying the FAIR lab disbanded its robotics group and constrained publishing and open source.",
     "category": "News",
-    "publishedDate": "2027-01-01",
-    "image": "/images/news/validators0x00.jpg"
+    "publishedDate": "2027-01-02",
+    "image": "/images/news/lecun.jpg"
   }
 ]

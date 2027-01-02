@@ -344344,7 +344344,7 @@
         "The Defiant"
       ],
       "id": "6defed79e2015f2bbb56",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 1,
       "expiresAt": "2027-01-04T11:43:13.000Z",
@@ -344402,7 +344402,8 @@
         }
       ],
       "reviewedAt": "2027-01-02T01:18:44.147Z",
-      "lastReviewedDay": "2027-01-02"
+      "lastReviewedDay": "2027-01-02",
+      "publishedAt": "2027-01-02T03:10:39.791Z"
     },
     "7ac24a104fb5596b7149": {
       "source": "The Defiant",
@@ -344934,7 +344935,7 @@
         "The Defiant"
       ],
       "id": "39b99503c9831221dd40",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 1,
       "expiresAt": "2027-01-04T13:30:26.000Z",
@@ -344979,8 +344980,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Read CryptoSlate, TokenPost, Bitcoin Core 32.2 and 32.1 release notes, issue 36518, PR 36539, and HWI 2.1.0 release. Draft passes quality, formatting, link, and tsc gates.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
@@ -345011,8 +345012,55 @@
           "outcome": "read"
         }
       ],
-      "reviewedAt": "2027-01-02T01:20:09.674Z",
-      "lastReviewedDay": "2027-01-02"
+      "reviewedAt": "2027-01-02T03:10:08.651Z",
+      "lastReviewedDay": "2027-01-02",
+      "retrySearches": [
+        "Repair and revalidate the preserved psbtfix draft against its original sources: Source link HTTP 403: https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/"
+      ],
+      "nextReviewDate": "2027-01-03",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read CryptoSlate, TokenPost, Bitcoin Core 32.2 and 32.1 release notes, issue 36518, PR 36539, and HWI 2.1.0 release. Draft passes quality, formatting, link, and tsc gates.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/technology/85109",
+              "outcome": "read"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/bitcoin/bitcoin/master/doc/release-notes/release-notes-32.2.md",
+              "outcome": "read"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/bitcoin/bitcoin/master/doc/release-notes/release-notes-32.1.md",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/bitcoin/bitcoin/issues/36518",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/bitcoin/bitcoin/pull/36539",
+              "outcome": "read"
+            },
+            {
+              "url": "https://github.com/bitcoin-core/HWI/releases/tag/2.1.0",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:20:09.674Z",
+          "articleSlug": "psbtfix"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/"
+        ],
+        "isolatedAt": "2027-01-02T03:10:08.651Z"
+      }
     },
     "2bde1514cc347d363482": {
       "source": "Cointelegraph",
@@ -345230,7 +345278,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "c714f9e7eb04a9b27751",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 1,
       "expiresAt": "2027-01-05T00:54:18.000Z",
@@ -345284,7 +345332,8 @@
         }
       ],
       "reviewedAt": "2027-01-02T01:16:28.310Z",
-      "lastReviewedDay": "2027-01-02"
+      "lastReviewedDay": "2027-01-02",
+      "publishedAt": "2027-01-02T03:10:39.791Z"
     },
     "5955cd8784c78c17120e": {
       "source": "The Defiant",
@@ -345383,7 +345432,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "b2af04c720d1f8a53b13",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 1,
       "expiresAt": "2027-01-04T21:21:33.000Z",
@@ -345421,7 +345470,8 @@
         }
       ],
       "reviewedAt": "2027-01-02T01:36:00.354Z",
-      "lastReviewedDay": "2027-01-02"
+      "lastReviewedDay": "2027-01-02",
+      "publishedAt": "2027-01-02T03:10:39.791Z"
     },
     "450be7117776d9f0c20a": {
       "source": "The Defiant",
@@ -345438,7 +345488,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "450be7117776d9f0c20a",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 1,
       "expiresAt": "2027-01-04T20:21:24.000Z",
@@ -345480,7 +345530,8 @@
         }
       ],
       "reviewedAt": "2027-01-02T01:35:50.326Z",
-      "lastReviewedDay": "2027-01-02"
+      "lastReviewedDay": "2027-01-02",
+      "publishedAt": "2027-01-02T03:10:39.791Z"
     },
     "14d03554fac5b73f36b3": {
       "source": "The Defiant",
@@ -345497,7 +345548,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "14d03554fac5b73f36b3",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 1,
       "expiresAt": "2027-01-04T19:26:14.000Z",
@@ -345543,7 +345594,8 @@
         }
       ],
       "reviewedAt": "2027-01-02T01:41:17.345Z",
-      "lastReviewedDay": "2027-01-02"
+      "lastReviewedDay": "2027-01-02",
+      "publishedAt": "2027-01-02T03:10:39.791Z"
     },
     "1dff4401b16049d8a999": {
       "source": "CryptoSlate",
@@ -345752,7 +345804,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "ee993163c51a30c52828",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 1,
       "expiresAt": "2027-01-04T14:59:51.000Z",
@@ -345802,7 +345854,8 @@
         }
       ],
       "reviewedAt": "2027-01-02T01:47:10.212Z",
-      "lastReviewedDay": "2027-01-02"
+      "lastReviewedDay": "2027-01-02",
+      "publishedAt": "2027-01-02T03:10:39.791Z"
     },
     "645cbe42888431bdb41a": {
       "source": "The Defiant",
@@ -345819,7 +345872,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "645cbe42888431bdb41a",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 1,
       "expiresAt": "2027-01-04T14:51:11.000Z",
@@ -345865,7 +345918,8 @@
         }
       ],
       "reviewedAt": "2027-01-02T01:54:27.966Z",
-      "lastReviewedDay": "2027-01-02"
+      "lastReviewedDay": "2027-01-02",
+      "publishedAt": "2027-01-02T03:10:39.791Z"
     },
     "c86794a8de290d879e9d": {
       "source": "The Defiant",
@@ -345882,7 +345936,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "c86794a8de290d879e9d",
-      "status": "ready",
+      "status": "deferred",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 1,
       "expiresAt": "2027-01-04T14:16:20.000Z",
@@ -345903,8 +345957,8 @@
         "approved": false,
         "mustReview": true
       },
-      "reason": "verified-event",
-      "note": "Verified chapter 19.440 RCW sections 020-060 directly and corroborated the Jan. 1 effective date and provisions with Washington State Standard; drafted and passed quality, formatting, typecheck and source-link checks.",
+      "reason": "quality-gate",
+      "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/. Draft and original source checks are retained for repair; this article was not published.",
       "sourceChecks": [
         {
           "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.020",
@@ -345939,8 +345993,59 @@
           "outcome": "blocked"
         }
       ],
-      "reviewedAt": "2027-01-02T01:55:55.429Z",
-      "lastReviewedDay": "2027-01-02"
+      "reviewedAt": "2027-01-02T03:10:08.651Z",
+      "lastReviewedDay": "2027-01-02",
+      "retrySearches": [
+        "Repair and revalidate the preserved wacompanion draft against its original sources: Source link HTTP 403: https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
+      ],
+      "nextReviewDate": "2027-01-03",
+      "qualityIsolation": {
+        "previousReview": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified chapter 19.440 RCW sections 020-060 directly and corroborated the Jan. 1 effective date and provisions with Washington State Standard; drafted and passed quality, formatting, typecheck and source-link checks.",
+          "sourceChecks": [
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.020",
+              "outcome": "read"
+            },
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.030",
+              "outcome": "read"
+            },
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.040",
+              "outcome": "read"
+            },
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.050",
+              "outcome": "read"
+            },
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.060",
+              "outcome": "read"
+            },
+            {
+              "url": "https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/regulation/washington-requires-hourly-ai-companion-notices-for-minors",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://cryptobriefing.com/washington-law-ai-chatbots-kids-not-human/",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:55:55.429Z",
+          "articleSlug": "wacompanion"
+        },
+        "validationErrors": [
+          "Source link HTTP 403: https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
+        ],
+        "isolatedAt": "2027-01-02T03:10:08.651Z"
+      }
     },
     "49b1492a8db7e99d3bec": {
       "source": "The Defiant",
@@ -345957,7 +346062,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "49b1492a8db7e99d3bec",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 1,
       "expiresAt": "2027-01-04T13:57:36.000Z",
@@ -345980,7 +346085,8 @@
       ],
       "reviewedAt": "2027-01-02T01:57:35.985Z",
       "articleSlug": "polymarketoutage",
-      "lastReviewedDay": "2027-01-02"
+      "lastReviewedDay": "2027-01-02",
+      "publishedAt": "2027-01-02T03:10:39.791Z"
     },
     "23b6ee235d04708a5243": {
       "source": "Chainwire",
@@ -346113,7 +346219,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "2065692785bb76304470",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 1,
       "expiresAt": "2027-01-04T10:47:08.000Z",
@@ -346151,7 +346257,8 @@
         }
       ],
       "reviewedAt": "2027-01-02T02:04:39.481Z",
-      "lastReviewedDay": "2027-01-02"
+      "lastReviewedDay": "2027-01-02",
+      "publishedAt": "2027-01-02T03:10:39.791Z"
     },
     "9b5eb002eb22c38c7259": {
       "source": "The Defiant",
@@ -346168,7 +346275,7 @@
       ],
       "alsoCoveredBy": [],
       "id": "9b5eb002eb22c38c7259",
-      "status": "ready",
+      "status": "published",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 1,
       "expiresAt": "2027-01-04T09:42:21.000Z",
@@ -346214,7 +346321,8 @@
         }
       ],
       "reviewedAt": "2027-01-02T02:08:38.123Z",
-      "lastReviewedDay": "2027-01-02"
+      "lastReviewedDay": "2027-01-02",
+      "publishedAt": "2027-01-02T03:10:39.791Z"
     },
     "5209338f06a37cf162de": {
       "source": "The Defiant",
@@ -674169,7 +674277,7 @@
     "2027-01-02": {
       "day": "2027-01-02",
       "startedAt": "2027-01-02T01:07:22.135Z",
-      "status": "prepared",
+      "status": "incomplete",
       "candidateIds": [
         "27e15dd75aaba19617d3",
         "b3d1ff517ebe7b60d3fa",
@@ -676401,7 +676509,7 @@
           ]
         },
         "c714f9e7eb04a9b27751": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Jan. 1 effective date and age-bracket requirements using TNW, App Developer Magazine, Apple's developer guidance, and Google's Android help page. Draft and local image pass quality, formatting, and tsc gates.",
           "sourceChecks": [
@@ -676423,10 +676531,11 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:16:28.310Z",
-          "articleSlug": "ageassurance"
+          "articleSlug": "ageassurance",
+          "publishedAt": "2027-01-02T03:10:39.791Z"
         },
         "6defed79e2015f2bbb56": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Cointelegraph, Unchained, TokenPost, and Relay's status incident page. Draft covers the halt, the ~2 million loss estimate, and restoration on most chains; passes quality, formatting, link, and tsc gates.",
           "sourceChecks": [
@@ -676452,7 +676561,8 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:18:44.147Z",
-          "articleSlug": "relayincident"
+          "articleSlug": "relayincident",
+          "publishedAt": "2027-01-02T03:10:39.791Z"
         },
         "5955cd8784c78c17120e": {
           "status": "rejected",
@@ -676473,9 +676583,9 @@
           "mergedInto": "6defed79e2015f2bbb56"
         },
         "39b99503c9831221dd40": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Read CryptoSlate, TokenPost, Bitcoin Core 32.2 and 32.1 release notes, issue 36518, PR 36539, and HWI 2.1.0 release. Draft passes quality, formatting, link, and tsc gates.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
@@ -676506,8 +676616,54 @@
               "outcome": "read"
             }
           ],
-          "reviewedAt": "2027-01-02T01:20:09.674Z",
-          "articleSlug": "psbtfix"
+          "reviewedAt": "2027-01-02T03:10:08.651Z",
+          "articleSlug": "psbtfix",
+          "retrySearches": [
+            "Repair and revalidate the preserved psbtfix draft against its original sources: Source link HTTP 403: https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Read CryptoSlate, TokenPost, Bitcoin Core 32.2 and 32.1 release notes, issue 36518, PR 36539, and HWI 2.1.0 release. Draft passes quality, formatting, link, and tsc gates.",
+              "sourceChecks": [
+                {
+                  "url": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://www.tokenpost.com/news/technology/85109",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://raw.githubusercontent.com/bitcoin/bitcoin/master/doc/release-notes/release-notes-32.2.md",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://raw.githubusercontent.com/bitcoin/bitcoin/master/doc/release-notes/release-notes-32.1.md",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://github.com/bitcoin/bitcoin/issues/36518",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://github.com/bitcoin/bitcoin/pull/36539",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://github.com/bitcoin-core/HWI/releases/tag/2.1.0",
+                  "outcome": "read"
+                }
+              ],
+              "reviewedAt": "2027-01-02T01:20:09.674Z",
+              "articleSlug": "psbtfix"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/"
+            ],
+            "isolatedAt": "2027-01-02T03:10:08.651Z"
+          }
         },
         "127fba759fee4189f4b6": {
           "status": "rejected",
@@ -676642,7 +676798,7 @@
           "reviewedAt": "2027-01-02T01:23:52.479Z"
         },
         "450be7117776d9f0c20a": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified State Council Decree No. 852 (Articles 2, 12, 18, 19, 24, 26, 31) against the gov.cn text and read OnchainBeat, FinTax and Crypto News Today for context and scope. Both an inline primary source and independent reporting are linked; no duplicate found.",
           "sourceChecks": [
@@ -676664,10 +676820,11 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:35:50.326Z",
-          "articleSlug": "gamblingrules"
+          "articleSlug": "gamblingrules",
+          "publishedAt": "2027-01-02T03:10:39.791Z"
         },
         "b2af04c720d1f8a53b13": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Plaud's Dec. 31 incident notice and The Verge's Jan. 1 report; checked dates, affected data categories, remediation, notification stages, goodwill membership and unresolved questions. Primary notice and independent report are linked; no duplicate found.",
           "sourceChecks": [
@@ -676681,10 +676838,11 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:36:00.354Z",
-          "articleSlug": "plaudbreach"
+          "articleSlug": "plaudbreach",
+          "publishedAt": "2027-01-02T03:10:39.791Z"
         },
         "14d03554fac5b73f36b3": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Jan 1 Snapshot result and policy terms against the Aave governance proposal, TokenPost and NBTC News; drafted and passed local audits.",
           "sourceChecks": [
@@ -676702,7 +676860,8 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:41:17.345Z",
-          "articleSlug": "legacy"
+          "articleSlug": "legacy",
+          "publishedAt": "2027-01-02T03:10:39.791Z"
         },
         "1dff4401b16049d8a999": {
           "status": "rejected",
@@ -676783,7 +676942,7 @@
           "reviewedAt": "2027-01-02T01:43:36.656Z"
         },
         "ee993163c51a30c52828": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Emergency Ordinance 69/2026 and its Dec. 31, 2026 publication against the ASF primary release, Agerpres, TokenPost, Crypto Adventure and a MonitorLegal summary of the ordinance. Drafted 676-word report on ASF/BNR split, Jan. 30 penalties and crypto ATM rules; audits and link checks pass.",
           "sourceChecks": [
@@ -676809,10 +676968,11 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:47:10.212Z",
-          "articleSlug": "romania"
+          "articleSlug": "romania",
+          "publishedAt": "2027-01-02T03:10:39.791Z"
         },
         "645cbe42888431bdb41a": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified LeCun's Jan 1 X statement via full text in Times of India and reports from TokenPost and ChainCatcher; drafted and passed quality, formatting, typecheck and link checks.",
           "sourceChecks": [
@@ -676834,12 +676994,13 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:54:27.966Z",
-          "articleSlug": "lecun"
+          "articleSlug": "lecun",
+          "publishedAt": "2027-01-02T03:10:39.791Z"
         },
         "c86794a8de290d879e9d": {
-          "status": "ready",
-          "reason": "verified-event",
-          "note": "Verified chapter 19.440 RCW sections 020-060 directly and corroborated the Jan. 1 effective date and provisions with Washington State Standard; drafted and passed quality, formatting, typecheck and source-link checks.",
+          "status": "deferred",
+          "reason": "quality-gate",
+          "note": "Actual article audits still failed after bounded repair attempts: Source link HTTP 403: https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/. Draft and original source checks are retained for repair; this article was not published.",
           "sourceChecks": [
             {
               "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.020",
@@ -676874,11 +677035,61 @@
               "outcome": "blocked"
             }
           ],
-          "reviewedAt": "2027-01-02T01:55:55.429Z",
-          "articleSlug": "wacompanion"
+          "reviewedAt": "2027-01-02T03:10:08.651Z",
+          "articleSlug": "wacompanion",
+          "retrySearches": [
+            "Repair and revalidate the preserved wacompanion draft against its original sources: Source link HTTP 403: https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
+          ],
+          "qualityIsolation": {
+            "previousReview": {
+              "status": "ready",
+              "reason": "verified-event",
+              "note": "Verified chapter 19.440 RCW sections 020-060 directly and corroborated the Jan. 1 effective date and provisions with Washington State Standard; drafted and passed quality, formatting, typecheck and source-link checks.",
+              "sourceChecks": [
+                {
+                  "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.020",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.030",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.040",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.050",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.060",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/",
+                  "outcome": "read"
+                },
+                {
+                  "url": "https://thedefiant.io/frontier/regulation/washington-requires-hourly-ai-companion-notices-for-minors",
+                  "outcome": "blocked"
+                },
+                {
+                  "url": "https://cryptobriefing.com/washington-law-ai-chatbots-kids-not-human/",
+                  "outcome": "blocked"
+                }
+              ],
+              "reviewedAt": "2027-01-02T01:55:55.429Z",
+              "articleSlug": "wacompanion"
+            },
+            "validationErrors": [
+              "Source link HTTP 403: https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
+            ],
+            "isolatedAt": "2027-01-02T03:10:08.651Z"
+          }
         },
         "49b1492a8db7e99d3bec": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified the Jan. 1 Polymarket Developers notice, affected deposit routes and prior incidents via crypto.news and TokenPost; drafted and passed quality, formatting and source-link checks.",
           "sourceChecks": [
@@ -676896,7 +677107,8 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:57:35.985Z",
-          "articleSlug": "polymarketoutage"
+          "articleSlug": "polymarketoutage",
+          "publishedAt": "2027-01-02T03:10:39.791Z"
         },
         "23b6ee235d04708a5243": {
           "status": "rejected",
@@ -676930,7 +677142,7 @@
           "reviewedAt": "2027-01-02T01:59:11.620Z"
         },
         "2065692785bb76304470": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Read Chosun Ilbo's English exclusive and Coindaro's detailed account of the Korean reporting; both confirm the Seoul police questioning of Bithumb and partner Company A as suspects, the Lending Plus details, and the regulatory and liquidation figures. Replaced U.Today after its link returned 403 to the CI source checker.",
           "sourceChecks": [
@@ -676944,10 +677156,11 @@
             }
           ],
           "reviewedAt": "2027-01-02T02:04:39.481Z",
-          "articleSlug": "bithumbprobe"
+          "articleSlug": "bithumbprobe",
+          "publishedAt": "2027-01-02T03:10:39.791Z"
         },
         "9b5eb002eb22c38c7259": {
-          "status": "ready",
+          "status": "published",
           "reason": "verified-event",
           "note": "Verified Anthropic's support disclosure against The Verge and Engadget reporting, including the affected surfaces, dates, location data, CTO Rahul Patil's comments and vendor audit. All three outbound links return HTTP 200 to the CI source checker.",
           "sourceChecks": [
@@ -676965,7 +677178,8 @@
             }
           ],
           "reviewedAt": "2027-01-02T02:08:38.123Z",
-          "articleSlug": "claudesift"
+          "articleSlug": "claudesift",
+          "publishedAt": "2027-01-02T03:10:39.791Z"
         },
         "6c8da09683ae83240f71": {
           "status": "rejected",
@@ -677714,10 +677928,239 @@
         "total": 71,
         "checkedAt": "2027-01-02T01:07:22.135Z"
       },
-      "validationErrors": [
-        "Source link HTTP 403: https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
-        "Source link HTTP 403: https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
-      ]
+      "validationErrors": [],
+      "publication": {
+        "status": "completed",
+        "completedAt": "2027-01-02T03:10:39.791Z",
+        "publishedIds": [
+          "6defed79e2015f2bbb56",
+          "c714f9e7eb04a9b27751",
+          "b2af04c720d1f8a53b13",
+          "450be7117776d9f0c20a",
+          "14d03554fac5b73f36b3",
+          "ee993163c51a30c52828",
+          "645cbe42888431bdb41a",
+          "49b1492a8db7e99d3bec",
+          "2065692785bb76304470",
+          "9b5eb002eb22c38c7259"
+        ],
+        "articleSlugs": [
+          "relayincident",
+          "ageassurance",
+          "plaudbreach",
+          "gamblingrules",
+          "legacy",
+          "romania",
+          "lecun",
+          "polymarketoutage",
+          "bithumbprobe",
+          "claudesift"
+        ],
+        "pendingIds": [
+          "b3d1ff517ebe7b60d3fa",
+          "6bf62d0c0d8510b23786",
+          "06597948f38ef238411c",
+          "4e11a230a03fcf3d6efb",
+          "1d1776264126ae0dee62",
+          "5c588b351d48ca03f33d",
+          "5a309bc249486063d45f",
+          "63d88c5cd5091bf02eb6",
+          "25dbcb303b53ea0970dd",
+          "44f9d2eb1edfaebc9ffc",
+          "5de01f6ce3c628fd8579",
+          "ba095b12ffeb0458cb13",
+          "a6f05ccb7130c40dcb18",
+          "7ac24a104fb5596b7149",
+          "cc0f26584659b536a59e",
+          "bbb734d0f519fd2457df",
+          "b0bbef1478c9e74eb0a3",
+          "48a28decaf111246de43",
+          "d62fc76a8c53cb4529b5",
+          "50fb325e3a4956f8b871",
+          "8c5a0358d17dbef6518e",
+          "39b99503c9831221dd40",
+          "971f34dea671d2645799",
+          "97ef42b34ce6efb594e9",
+          "7bc75002934b23b108a4",
+          "1b8a1809b9806498b5d2",
+          "329226ba25cd0e31f6f3",
+          "c86794a8de290d879e9d",
+          "5209338f06a37cf162de",
+          "2292b4725e78e499f5d0",
+          "8776224af1bedd374b4e",
+          "24a7d03336e7b68218f6",
+          "d016de2c48d711867086",
+          "8c8340f8b082f4d0c46c",
+          "50e070db2f50211569e4",
+          "0cc864259e859e51df0f",
+          "103df00c6acbb9f5b11f",
+          "6998e8e3971bd925e604",
+          "f9f3f93900b162483b7f",
+          "13bae7b764ce33eba1ae",
+          "64fceef0461d720b2488",
+          "6ef7be9e1e82872aa5c0",
+          "369c3a363d73f7c3157f",
+          "287b8914086cb949c633",
+          "73db617e0d686a479a05",
+          "216d7abed718ded54f33",
+          "3623a8c44f07dd8ad739",
+          "1b47ffd3dd66b6b53107",
+          "92621a1ec3a4cad72bc2",
+          "667554743516b18fc734",
+          "58bfa3c55b2db1063103",
+          "42e14aac528f469a053d",
+          "9e832b6955a914d291e7",
+          "62e711fbcd19b588915f",
+          "058383403e4cdcaf4a0e",
+          "312bae1ee7f73dcd55f6",
+          "2ae61b444b37ef9d37a8",
+          "4213e49e3f64420af30e",
+          "90f11d197f198bab1a90",
+          "78fd1f489e29b1d0eb1a",
+          "2b93adde46e51b2f07b4",
+          "39020b14adef5e6f9306",
+          "69ecc1b2609a34251df7",
+          "d547073573bba764327e",
+          "b31a617e59f2750cc5ac",
+          "7092a5c61f0e8b90a0fa",
+          "49e160c8a85ba994492d",
+          "c61e4720028a0498a739",
+          "521230ccb0b72d588ba5",
+          "34ea901a1ef047d8d55f",
+          "1d569286d4213b740117",
+          "a2f1cd3c9c9536c85097",
+          "f7b7a8ca8421ed8cc92b",
+          "10d4ccbfddc9e7f5536c",
+          "5ba9b0555ba1618b4858",
+          "6800fb13544e344696a2",
+          "8f5ba943683ce2dd4f28",
+          "24137588f0eac18e0b38",
+          "54422cb00aab327b88ea",
+          "94ca2fb63b3c414c3715",
+          "288be1598be03ce40422",
+          "0b113365e484e8617b7e",
+          "2905655d5c20fd953d4b",
+          "ecc93f4a0968b7e720a5",
+          "b8b2ecdc5dcacfec4018",
+          "33d210b34406eb5b07bd",
+          "5e0e8999cfe6e5172bff",
+          "613fabafeed03b55f019",
+          "da67e584d6c7867aeb06",
+          "e28ee2d2c27f0baa331e",
+          "7f6d7273f343a93b2109",
+          "fa394ab5b4e6e516901d",
+          "0347264e6c276e618990",
+          "b2a3fcc338c2edf45599",
+          "3e16f0e3bd5f550b35e1",
+          "54541c1d00b2085fb999",
+          "1e747013d20ad2e1f8ef",
+          "db76b5e8bac78fea3742",
+          "f65b1c7589c369cb8f92",
+          "37744c99c72386df8d3d",
+          "7c76624523a4c55ceed9",
+          "c39295d4e777620980c0",
+          "05fab35dc46850a2875a",
+          "1f519ebdf4ea51ee5c15",
+          "aa8037ca0cc5cc13f878",
+          "55d815325010923002f8",
+          "a5c73d2013b19a5022af",
+          "05f483e3987955282b3a",
+          "116c91472bd17473be25",
+          "036f285c0bbbb6929c69",
+          "6c620ab8132ccf12e627",
+          "9942d213ced73416acdb",
+          "2b6229ec8c14514a70b4",
+          "3ede4c29e269c06525c1",
+          "60fd058b5bb282fee6fd",
+          "4627cbfd1fb5abc08ff6",
+          "de67a5b6cac795a1d792",
+          "debc667c3dac9018cbd2",
+          "293c59bb511318547416",
+          "9eeab8fa033c8d8792aa",
+          "740ee9648941e0535471",
+          "715d3d6f369969b9ea68",
+          "dab50895cf721ec60042",
+          "26751bdbc74297792b6b",
+          "bbd72de802b43cb2c7a7",
+          "25df7145cdb42383f24e",
+          "7472b5d430312854ebfa",
+          "caa6f09e1868a42dcbc3",
+          "0537cb42ac8122d19420",
+          "3e0e25f2550634693e1a",
+          "95007704d2898d659546",
+          "ce4e477c2849acd2f60d",
+          "e38f8caf26efdf9e9822",
+          "89424378a44405d30d57",
+          "075446ac6053f8e104dc",
+          "b2ab15fb907ab607b76e",
+          "076a75cddf703fde3e47",
+          "a114b6bd14504915154d",
+          "9e53a01a2536d369d425",
+          "f9126a1709ae1b23d664",
+          "fa7054d35d860ee0d345",
+          "34a7b7e2d32e8fc329af",
+          "f414cd78dac28bd4379c",
+          "b5e3dfd1e122a77f27de",
+          "19e0452773b28425d325",
+          "f3d1fca963dc38e16166",
+          "b7590cfad42d704d08da",
+          "82f291e8141b201a6f67",
+          "c632939e11459d0e4c06",
+          "a9534c464be2da5b2a2a",
+          "c47925a9386312a0073d",
+          "9750494a90a18965f52a",
+          "238343aa28246ca0333e",
+          "69622962ea7a0d533b29",
+          "9bf227a769680d6f4cfa",
+          "5193aae5407eebf49944",
+          "a7a135cfc30c6768e366",
+          "050c873450dde6f711c6",
+          "367bc74f296ab2abed2b",
+          "84e3a0cd986b626f07d6",
+          "e460884b2e12510d3248",
+          "4167b5f4faaf558f5deb",
+          "dae4a6150076d9f4fe16",
+          "129ec610d4c35beefa37",
+          "ad793c5c0954e6edf659",
+          "8c4ecd94bc93722cf018",
+          "f14038e8ab62fe5aef0a",
+          "8d66d36a9f2ea55f5142",
+          "95f3074990f79085e338",
+          "92e7db9b27782b256491",
+          "90a362ac9131d6b7edd4",
+          "248f7ae1c7174c8fa095",
+          "6c843b084453615cce0b",
+          "8ca155b78e5c93c4d7ab",
+          "bbe76447ed40d75a8081",
+          "c30e22bbb839c9b9e44c",
+          "6296e076ce1237385452",
+          "882c0ade4fa6ccd00eff",
+          "7c437079afe3dae52942",
+          "926f893a847b9a62d6cc",
+          "d853503fc25aaba9d4fb",
+          "54235d52aabd958cfe08",
+          "3cef268bfb0f55b6b3df",
+          "6222dbe7ca9433b89c8c",
+          "22d5f0673cf1744329b2",
+          "9112ddf4b812a5b138d5",
+          "04b87b725142b4beec59",
+          "2fef05764dc5ed7a59d9",
+          "b31adcbce098a84ea144",
+          "f2f7f56d409631862b21",
+          "b948fd3f8e99b7d63aa2",
+          "0fd89c1cb8149332120c",
+          "902ef953b9d9f1999782",
+          "824053c510e6395ffe37",
+          "783259d8b5a0ea6ca69a",
+          "f3c3b5ff6be85ef217aa",
+          "e6e78ab79cb5d792445f",
+          "59b7b88e44bba641d1d1",
+          "b97a3d53b2f251dfa2a5",
+          "001a3478324fe398ddeb",
+          "576cfca2beb189986ce6",
+          "92062f70ecac1e7ae4f8"
+        ]
+      }
     }
   }
 }
