@@ -2558,10 +2558,12 @@
           "bithumbprobe",
           "claudesift"
         ],
-        "phase": "building",
+        "phase": "rolling-out",
         "startedAt": "2027-01-02T03:11:56.617Z",
         "buildId": "daily-20270102-53225668333-1",
-        "rolloutId": "daily-20270102-53225668333-1"
+        "rolloutId": "daily-20270102-53225668333-1",
+        "buildState": "READY",
+        "observedAt": "2027-01-02T03:33:00.160Z"
       }
     ]
   }
