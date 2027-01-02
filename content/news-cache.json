@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2027-01-02T14:20:08.668Z",
+  "generatedAt": "2027-01-02T17:29:48.055Z",
   "items": [
+    {
+      "title": "French crypto holders can cut tax penalties by disclosing wallets despite privacy fears",
+      "link": "https://www.coindesk.com/business/2027/01/02/french-crypto-holders-can-cut-tax-penalties-by-disclosing-wallets-despite-privacy-fears",
+      "pubDate": "Sat, 02 Jan 2027 16:53:18 +0000",
+      "creator": "Francisco Rodrigues",
+      "contentSnippet": "There are security risk concerns as France has seen a surge in violent wrench attacks and recent tax data breaches.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes",
+      "link": "https://www.coindesk.com/business/2027/01/02/iran-s-largest-crypto-exchange-freezes-withdrawals-just-as-users-may-need-them-most",
+      "pubDate": "Sat, 02 Jan 2027 16:04:43 +0000",
+      "creator": "Francisco Rodrigues",
+      "contentSnippet": "The freeze left Iranians unable to transfer stablecoins into private wallets to hedge against the country's 74.5% annual inflation rate.",
+      "source": "Coindesk"
+    },
+    {
+      "title": "Post-Quantum Crypto 101: What Every Holder Should Know Heading Into 2027",
+      "link": "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027",
+      "pubDate": "Sat, 02 Jan 2027 16:01:04 +0000",
+      "creator": "Staff",
+      "contentSnippet": "Exchanges are migrating wallets, Ethereum is planning a quantum-focused upgrade, and Bitcoin developers owe the community proposals by the end of Janu...",
+      "source": "Decrypt"
+    },
     {
       "title": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
       "link": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
@@ -442,14 +466,6 @@
       "source": "The Block"
     },
     {
-      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
-      "pubDate": "Wed, 30 Dec 2026 15:00:53 +0000",
-      "creator": "Paul Veradittakit",
-      "contentSnippet": "AI agents are starting to pay with stablecoins, and AI models are testing the cryptography that protects blockchains. Paul Veradittakit of Pantera Cap...",
-      "source": "Coindesk"
-    },
-    {
       "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
       "pubDate": "Wed, 30 Dec 2026 14:46:11 +0000",
@@ -560,14 +576,6 @@
       "creator": "Chainwire",
       "contentSnippet": "Dubai, United Arab Emirates, 28th December 2026, Chainwire\nThe post Bybit Reinforces Support for VIP Clients With Extended Tier Protection appeared fi...",
       "source": "Daily Hodl"
-    },
-    {
-      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-      "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-      "pubDate": "Sat, 26 Dec 2026 17:01:03 +0000",
-      "creator": "Staff",
-      "contentSnippet": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
-      "source": "Decrypt"
     },
     {
       "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
