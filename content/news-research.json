@@ -346107,7 +346107,27 @@
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 0,
       "expiresAt": "2027-01-04T10:47:08.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "articleSlug": "bithumbprobe",
+      "draftProgress": {
+        "id": "2065692785bb76304470",
+        "day": "2027-01-02",
+        "articleSlug": "bithumbprobe",
+        "note": "Read Chosun English exclusive and U.Today report; both describe Seoul police questioning Bithumb and partner as suspects over lending. Final draft and image still pending.",
+        "sourceChecks": [
+          {
+            "url": "https://www.chosun.com/english/national-en/2027/01/01/U5D4XOOY45GMPLYS4BMYEO3ZLM/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://u.today/seoul-police-probe-bithumbs-coin-rentals",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-02T01:59:31.552Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "9b5eb002eb22c38c7259": {
       "source": "The Defiant",
