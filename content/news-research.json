@@ -345119,11 +345119,27 @@
       ],
       "alsoCoveredBy": [],
       "id": "5955cd8784c78c17120e",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T23:41:13.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "duplicate",
+      "note": "Same Jan. 1 Relay security incident and roughly 2 million loss estimate covered by the ready relayincident article, drafted from Cointelegraph, Unchained, TokenPost, and Relay's status page.",
+      "sourceChecks": [
+        {
+          "url": "https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident",
+          "outcome": "blocked"
+        },
+        {
+          "url": "https://thedefiant.io/news/hacks/relay-puts-losses-at-about-12-million-after-bridge-incident",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:18:52.903Z",
+      "duplicateOf": "relayincident",
+      "mergedInto": "6defed79e2015f2bbb56",
+      "lastReviewedDay": "2027-01-02"
     },
     "329226ba25cd0e31f6f3": {
       "source": "BeInCrypto",
@@ -675780,6 +675796,24 @@
           ],
           "reviewedAt": "2027-01-02T01:18:44.147Z",
           "articleSlug": "relayincident"
+        },
+        "5955cd8784c78c17120e": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Same Jan. 1 Relay security incident and roughly 2 million loss estimate covered by the ready relayincident article, drafted from Cointelegraph, Unchained, TokenPost, and Relay's status page.",
+          "sourceChecks": [
+            {
+              "url": "https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident",
+              "outcome": "blocked"
+            },
+            {
+              "url": "https://thedefiant.io/news/hacks/relay-puts-losses-at-about-12-million-after-bridge-incident",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:18:52.903Z",
+          "duplicateOf": "relayincident",
+          "mergedInto": "6defed79e2015f2bbb56"
         }
       },
       "baselineSlugs": [
