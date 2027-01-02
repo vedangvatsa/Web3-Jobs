@@ -345501,7 +345501,31 @@
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 0,
       "expiresAt": "2027-01-04T19:26:14.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "articleSlug": "legacy",
+      "draftProgress": {
+        "id": "14d03554fac5b73f36b3",
+        "day": "2027-01-02",
+        "articleSlug": "legacy",
+        "note": "Read Aave governance ARFC, TokenPost and NBTC reports on the Jan 1 Snapshot result; drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://governance.aave.com/t/arfc-legacy-aave-versions-and-fork-support-policy/26823",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.tokenpost.com/news/technology/85203",
+            "outcome": "read"
+          },
+          {
+            "url": "https://news.nbtc.finance/aave-dao-sets-support-limits-for-legacy-markets-and-forks",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-02T01:36:51.717Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "1dff4401b16049d8a999": {
       "source": "CryptoSlate",
