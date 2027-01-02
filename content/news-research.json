@@ -344835,7 +344835,47 @@
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 0,
       "expiresAt": "2027-01-04T13:30:26.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "articleSlug": "psbtfix",
+      "draftProgress": {
+        "id": "39b99503c9831221dd40",
+        "day": "2027-01-02",
+        "articleSlug": "psbtfix",
+        "note": "Read CryptoSlate, TokenPost, Bitcoin Core 32.2 and 32.1 release notes, issue 36518, PR 36539, and HWI 2.1.0 release. Need image and draft; The Defiant blocked.",
+        "sourceChecks": [
+          {
+            "url": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.tokenpost.com/news/technology/85109",
+            "outcome": "read"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/bitcoin/bitcoin/master/doc/release-notes/release-notes-32.2.md",
+            "outcome": "read"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/bitcoin/bitcoin/master/doc/release-notes/release-notes-32.1.md",
+            "outcome": "read"
+          },
+          {
+            "url": "https://github.com/bitcoin/bitcoin/issues/36518",
+            "outcome": "read"
+          },
+          {
+            "url": "https://github.com/bitcoin/bitcoin/pull/36539",
+            "outcome": "read"
+          },
+          {
+            "url": "https://github.com/bitcoin-core/HWI/releases/tag/2.1.0",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-02T01:19:20.656Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "2bde1514cc347d363482": {
       "source": "Cointelegraph",
