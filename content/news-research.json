@@ -345721,11 +345721,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "6bcd36bd4f4888721145",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T15:01:02.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "opinion",
+      "note": "Read the full article: a year-ahead outlook feature interviewing Kalshi, Polymarket and industry executives about where prediction markets go in 2027. It reports no new launch, ruling, filing or other concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:43:36.656Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "ee993163c51a30c52828": {
       "source": "The Defiant",
@@ -676469,6 +676479,18 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:43:28.046Z"
+        },
+        "6bcd36bd4f4888721145": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "Read the full article: a year-ahead outlook feature interviewing Kalshi, Polymarket and industry executives about where prediction markets go in 2027. It reports no new launch, ruling, filing or other concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:43:36.656Z"
         }
       },
       "baselineSlugs": [
