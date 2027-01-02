@@ -4448,7 +4448,7 @@
     "sentAt": "2027-01-02T03:38:25.704Z"
   },
   "7b7ed012-333e-4c7e-8dd3-5d2a6a351a68": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-02T14:22:17.036Z",
     "stories": [
       {
@@ -4476,6 +4476,8 @@
         "originalTitle": "Romania names ASF to license crypto firms under MiCA"
       }
     ],
-    "slotKey": "2027-01-02:afternoon"
+    "slotKey": "2027-01-02:afternoon",
+    "messageId": 157009,
+    "sentAt": "2027-01-02T14:22:19.987Z"
   }
 }

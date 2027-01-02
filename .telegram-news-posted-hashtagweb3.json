@@ -402,6 +402,9 @@
   "https://hashtagweb3.com/legacy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/claudesift?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/ageassurance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/polymarketoutage?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/relayincident?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/romania?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1204,6 +1207,12 @@
   "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
   "California mandates age verification signals for mobile apps",
   "California age-signal rules take effect for apps and operating systems",
+  "Polymarket pauses deposits on Solana, Tron, and HyperEVM",
+  "Polymarket pauses Solana, Tron and HyperEVM deposits after provider disruption",
+  "Relay Estimates $12 Million Loss From Security Incident",
+  "Relay estimates about $12 million loss after cross-chain outage",
+  "Romania Designates Financial Regulators for EU MiCA Crypto Rules",
+  "Romania names ASF to license crypto firms under MiCA",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1606,5 +1615,8 @@
   "fp:argu|block|cftc|claim|cme|court|exchang|futur|injury|lack",
   "fp:aav|adopt|dao|default|fork|legacy|limit|older|protocol|stop",
   "fp:anthropic|chat|fraud|location|mistakenly|mobil|nam|party|project|sent",
-  "fp:age|app|application|bracket|california|devic|dur|effect|mandat|mobil"
+  "fp:age|app|application|bracket|california|devic|dur|effect|mandat|mobil",
+  "fp:caus|delay|deposit|disruption|failur|hyperevm|january1|outag|party|paus",
+  "fp:12m|attack|chain|cross|drain|estimat|incident|loss|most|network",
+  "fp:2026|asf|bnr|designat|emergency|financial|firm|licens|mica|money"
 ]
