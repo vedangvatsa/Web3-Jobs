@@ -345752,9 +345752,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "ee993163c51a30c52828",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T14:59:51.000Z",
       "lastSeenAt": "2027-01-02T01:07:22.135Z",
       "articleSlug": "romania",
@@ -345776,7 +345776,33 @@
         "updatedAt": "2027-01-02T01:43:45.230Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Emergency Ordinance 69/2026 and its Dec. 31, 2026 publication against the ASF primary release, Agerpres, TokenPost, Crypto Adventure and a MonitorLegal summary of the ordinance. Drafted 676-word report on ASF/BNR split, Jan. 30 penalties and crypto ATM rules; audits and link checks pass.",
+      "sourceChecks": [
+        {
+          "url": "https://www.asfromania.ro/ro/a/3606/asf-isi-extinde-mandatul-de-supraveghere-asupra-pietei-criptoactivelor",
+          "outcome": "read"
+        },
+        {
+          "url": "https://agerpres.ro/economic/2026/12/31/petrescu-asf-va-avea-atributii-in-autorizarea-si-supravegherea-furnizorilor-de-servicii-de-criptoact--1626685",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/regulation/84944",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptoadventure.com/romania-names-mica-regulators-and-mandates-crypto-atm-registration/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://monitorlegal.ro/en/finance-banking-insurance/romania-crypto-assets-mica-asf-bnr-authorisation-penalties-emergency-ordinance-69-2026/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:47:10.212Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "645cbe42888431bdb41a": {
       "source": "The Defiant",
@@ -676511,6 +676537,35 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:43:36.656Z"
+        },
+        "ee993163c51a30c52828": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Emergency Ordinance 69/2026 and its Dec. 31, 2026 publication against the ASF primary release, Agerpres, TokenPost, Crypto Adventure and a MonitorLegal summary of the ordinance. Drafted 676-word report on ASF/BNR split, Jan. 30 penalties and crypto ATM rules; audits and link checks pass.",
+          "sourceChecks": [
+            {
+              "url": "https://www.asfromania.ro/ro/a/3606/asf-isi-extinde-mandatul-de-supraveghere-asupra-pietei-criptoactivelor",
+              "outcome": "read"
+            },
+            {
+              "url": "https://agerpres.ro/economic/2026/12/31/petrescu-asf-va-avea-atributii-in-autorizarea-si-supravegherea-furnizorilor-de-servicii-de-criptoact--1626685",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/regulation/84944",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptoadventure.com/romania-names-mica-regulators-and-mandates-crypto-atm-registration/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://monitorlegal.ro/en/finance-banking-insurance/romania-crypto-assets-mica-asf-bnr-authorisation-penalties-emergency-ordinance-69-2026/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:47:10.212Z",
+          "articleSlug": "romania"
         }
       },
       "baselineSlugs": [
