@@ -3815,5 +3815,36 @@
     "slotKey": "2027-01-02:morning",
     "messageId": 65942,
     "sentAt": "2027-01-02T03:37:36.826Z"
+  },
+  "7eb5c6de-a4f8-42e7-8823-120c718a2151": {
+    "status": "reserved",
+    "reservedAt": "2027-01-02T14:24:03.389Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Relay Reports $12 Million Loss From Security Incident",
+        "summary": "The protocol restored service across most supported blockchains after lost swap funds caused a temporary outage.",
+        "link": "https://hashtagweb3.com/relayincident?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Relay estimates about $12 million loss after cross-chain outage"
+      },
+      {
+        "index": -1,
+        "headline": "Romania Appoints Regulators for EU MiCA Crypto Compliance",
+        "summary": "Emergency Ordinance 69/2026 tasks the ASF with crypto licensing and the BNR with e-money token oversight.",
+        "link": "https://hashtagweb3.com/romania?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Romania names ASF to license crypto firms under MiCA"
+      },
+      {
+        "index": -1,
+        "headline": "Seoul Police Investigate Bithumb for Unregistered Crypto Lending",
+        "summary": "Authorities questioned the exchange and a partner regarding the legality of their Lending Plus service.",
+        "link": "https://hashtagweb3.com/bithumbprobe?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Seoul Police Probe Bithumb Over Crypto Lending Service"
+      }
+    ],
+    "slotKey": "2027-01-02:afternoon"
   }
 }
