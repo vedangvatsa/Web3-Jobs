@@ -27851,5 +27851,122 @@
     "slotKey": "2027-01-02:morning",
     "messageId": 16811,
     "sentAt": "2027-01-02T03:36:34.385Z"
+  },
+  "7eb5cdbb-d120-44bf-8c91-b5f270e6de5d": {
+    "status": "reserved",
+    "reservedAt": "2027-01-02T03:36:36.293Z",
+    "chatId": "@jobsweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "5513097008",
+          "title": "Legal Operations and Program Manager",
+          "company": "Mesh",
+          "link": "https://job-boards.greenhouse.io/mesh/jobs/5513097008",
+          "date": "2026-12-17T16:38:16-05:00",
+          "dateVerified": true,
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Mesh [mesh]",
+          "location": "New York, NY, San Francisco, CA",
+          "department": "Legal",
+          "active": true,
+          "salary": "$200k – $225k/yr",
+          "slug": "cmp426"
+        },
+        "key": "5513097008",
+        "slug": "cmp426",
+        "url": "https://hashtagweb3.com/cmp426?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Mesh",
+        "title": "Legal Operations and Program Manager"
+      },
+      {
+        "snapshot": {
+          "id": "36e4f8a4-6c7f-4e8d-94cf-0d390343ad86",
+          "title": "GTM Engineer, Revenue Intelligence",
+          "company": "Chainalysis",
+          "link": "https://jobs.ashbyhq.com/chainalysis-careers/36e4f8a4-6c7f-4e8d-94cf-0d390343ad86",
+          "date": "2026-12-18T09:51:57.581+00:00",
+          "source": "Ashby: Chainalysis [chainalysis-careers]",
+          "location": "Remote - USA",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Sales",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1416"
+        },
+        "key": "36e4f8a4-6c7f-4e8d-94cf-0d390343ad86",
+        "slug": "eng1416",
+        "url": "https://hashtagweb3.com/eng1416?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Chainalysis",
+        "title": "GTM Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "9a350368-3553-4385-b4a3-cbc3c1e6fab8",
+          "title": "Client Operations & Success Manager ( Spanish-speaking)",
+          "company": "Unlimit",
+          "link": "https://jobs.lever.co/unlimit/9a350368-3553-4385-b4a3-cbc3c1e6fab8",
+          "date": "2026-12-23",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Unlimit [unlimit]",
+          "location": "Limassol",
+          "workplaceType": "onsite",
+          "department": "Client Relations and Business Development",
+          "active": true,
+          "slug": "ops509"
+        },
+        "key": "9a350368-3553-4385-b4a3-cbc3c1e6fab8",
+        "slug": "ops509",
+        "url": "https://hashtagweb3.com/ops509?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Unlimit",
+        "title": "Client Operations & Success Manager"
+      },
+      {
+        "snapshot": {
+          "id": "5057910101",
+          "title": "Software Engineer, Trading Desk",
+          "company": "StraitsX",
+          "link": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5057910101",
+          "date": "2026-12-04T00:27:09-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: StraitsX [straitsx]",
+          "location": "Jakarta, Indonesia",
+          "department": "STX - Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng915"
+        },
+        "key": "5057910101",
+        "slug": "eng915",
+        "url": "https://hashtagweb3.com/eng915?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "StraitsX",
+        "title": "Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "6284297004",
+          "title": "Senior MEP Construction Project Manager (Data Centers)",
+          "company": "Galaxy Digital",
+          "link": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6284297004",
+          "date": "2026-12-08T17:18:19-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Galaxy Digital [galaxydigitalservices]",
+          "location": "Afton, TX",
+          "department": "Data Centers",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mgr345"
+        },
+        "key": "6284297004",
+        "slug": "mgr345",
+        "url": "https://hashtagweb3.com/mgr345?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Galaxy Digital",
+        "title": "Senior MEP Construction Project Manager"
+      }
+    ],
+    "message": "- Mesh is hiring <a href=\"https://hashtagweb3.com/cmp426?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Legal Operations and Program Manager</a>\n- Chainalysis is hiring <a href=\"https://hashtagweb3.com/eng1416?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">GTM Engineer, Revenue Intelligence</a>\n- Unlimit is hiring <a href=\"https://hashtagweb3.com/ops509?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Client Operations &amp; Success Manager</a>\n- StraitsX is hiring <a href=\"https://hashtagweb3.com/eng915?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Trading Desk</a>\n- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/mgr345?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior MEP Construction Project Manager</a>",
+    "slotKey": "2027-01-02:morning"
   }
 }
