@@ -399,6 +399,9 @@
   "https://hashtagweb3.com/datadogbreach?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/dunamublock?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "https://hashtagweb3.com/cftcperps?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/legacy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/claudesift?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+  "https://hashtagweb3.com/ageassurance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
   "Bitcoin Core Discloses Details on Three Fixed Vulnerabilities",
   "Bitcoin Core discloses three patched security bugs",
   "Deutsche Bank Begins Crypto Custody for European Institutional Clients",
@@ -1195,6 +1198,12 @@
   "South Korea's FTC blocks Naver Financial's acquisition of Upbit operator Dunamu",
   "CFTC claims CME lacks legal standing to block perpetual futures",
   "CFTC tells court CME lacks standing to block US perpetual futures",
+  "Aave DAO limits support for older protocol versions",
+  "Aave DAO adopts support limits for legacy versions and forks",
+  "Anthropic mistakenly shared user chat titles with fraud vendor",
+  "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
+  "California mandates age verification signals for mobile apps",
+  "California age-signal rules take effect for apps and operating systems",
   "fp:advisory|affect|block|bug|cor|detail|disclos|fix|flaw|high",
   "fp:agreement|alongsid|asset|bank|begin|client|custody|deutsch|ether|european",
   "fp:delet|drop|effect|final|follow|index|metaplanet|msci|november|november30",
@@ -1594,5 +1603,8 @@
   "fp:388m|acquir|acquisition|approval|bitget|exchang|follow|gmo|hack|internet",
   "fp:access|account|api|contact|credential|datadog|employe|information|leak|network",
   "fp:acquisition|block|competition|concern|due|dunamu|financial|ftc|korea|naver",
-  "fp:argu|block|cftc|claim|cme|court|exchang|futur|injury|lack"
+  "fp:argu|block|cftc|claim|cme|court|exchang|futur|injury|lack",
+  "fp:aav|adopt|dao|default|fork|legacy|limit|older|protocol|stop",
+  "fp:anthropic|chat|fraud|location|mistakenly|mobil|nam|party|project|sent",
+  "fp:age|app|application|bracket|california|devic|dur|effect|mandat|mobil"
 ]

@@ -4415,7 +4415,7 @@
     "sentAt": "2027-01-01T21:44:14.308Z"
   },
   "23724954-07f2-476a-97f8-b915d1085dbf": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-02T03:38:22.608Z",
     "stories": [
       {
@@ -4443,6 +4443,8 @@
         "originalTitle": "California age-signal rules take effect for apps and operating systems"
       }
     ],
-    "slotKey": "2027-01-02:morning"
+    "slotKey": "2027-01-02:morning",
+    "messageId": 157006,
+    "sentAt": "2027-01-02T03:38:25.704Z"
   }
 }
