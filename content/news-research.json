@@ -345383,9 +345383,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "b2af04c720d1f8a53b13",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T21:21:33.000Z",
       "lastSeenAt": "2027-01-02T01:07:22.135Z",
       "articleSlug": "plaudbreach",
@@ -345407,7 +345407,21 @@
         "updatedAt": "2027-01-02T01:27:14.821Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Plaud's Dec. 31 incident notice and The Verge's Jan. 1 report; checked dates, affected data categories, remediation, notification stages, goodwill membership and unresolved questions. Primary notice and independent report are linked; no duplicate found.",
+      "sourceChecks": [
+        {
+          "url": "https://security.plaud.ai/notice",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:36:00.354Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "450be7117776d9f0c20a": {
       "source": "The Defiant",
@@ -676253,6 +676267,23 @@
           ],
           "reviewedAt": "2027-01-02T01:35:50.326Z",
           "articleSlug": "gamblingrules"
+        },
+        "b2af04c720d1f8a53b13": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Plaud's Dec. 31 incident notice and The Verge's Jan. 1 report; checked dates, affected data categories, remediation, notification stages, goodwill membership and unresolved questions. Primary notice and independent report are linked; no duplicate found.",
+          "sourceChecks": [
+            {
+              "url": "https://security.plaud.ai/notice",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:36:00.354Z",
+          "articleSlug": "plaudbreach"
         }
       },
       "baselineSlugs": [
