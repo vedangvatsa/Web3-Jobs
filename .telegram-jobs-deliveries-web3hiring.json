@@ -27734,7 +27734,7 @@
     "sentAt": "2027-01-01T21:41:18.630Z"
   },
   "84036f96-86d6-4476-8322-e7f18305f3cb": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-02T03:36:31.972Z",
     "chatId": "@web3hiring",
     "jobs": [
@@ -27848,6 +27848,8 @@
       }
     ],
     "message": "- Mesh is hiring <a href=\"https://hashtagweb3.com/cmp426?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Legal Operations and Program Manager</a>\n- Chainalysis is hiring <a href=\"https://hashtagweb3.com/eng1416?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">GTM Engineer, Revenue Intelligence</a>\n- Unlimit is hiring <a href=\"https://hashtagweb3.com/ops509?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Client Operations &amp; Success Manager</a>\n- StraitsX is hiring <a href=\"https://hashtagweb3.com/eng915?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Software Engineer, Trading Desk</a>\n- Galaxy Digital is hiring <a href=\"https://hashtagweb3.com/mgr345?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior MEP Construction Project Manager</a>",
-    "slotKey": "2027-01-02:morning"
+    "slotKey": "2027-01-02:morning",
+    "messageId": 16811,
+    "sentAt": "2027-01-02T03:36:34.385Z"
   }
 }
