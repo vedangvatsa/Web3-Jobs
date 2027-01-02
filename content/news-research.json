@@ -345591,11 +345591,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "bc75a526eadaa3402ebf",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T18:01:02.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "not-a-concrete-event",
+      "note": "Read The Block report: it is a forward-looking analysis of expected Democratic oversight in the new Congress, built on predictions and interviews rather than a single concrete event or filing.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:41:44.007Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "029d18f501af6cf350ae": {
       "source": "Unchained",
@@ -676369,6 +676379,18 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:41:31.225Z"
+        },
+        "bc75a526eadaa3402ebf": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "Read The Block report: it is a forward-looking analysis of expected Democratic oversight in the new Congress, built on predictions and interviews rather than a single concrete event or filing.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:41:44.007Z"
         }
       },
       "baselineSlugs": [
