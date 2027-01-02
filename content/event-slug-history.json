@@ -88,12 +88,6 @@
       "global-blockchain-show-abu-dhabi"
     ]
   },
-  "premier-blockchain-life-2026": {
-    "slug": "blockchainli",
-    "aliases": [
-      "blockchain-life"
-    ]
-  },
   "premier-africabitcoin": {
     "slug": "africa3",
     "aliases": [
@@ -546,12 +540,6 @@
     "slug": "money-laye",
     "aliases": []
   },
-  "luma-crypto-qLu7rrrTEWVAUBR": {
-    "slug": "ecoxdubai",
-    "aliases": [
-      "ecox-6m8d"
-    ]
-  },
   "luma-crypto-xynHNpzhFQ55syM": {
     "slug": "tellordcdao",
     "aliases": [
@@ -587,12 +575,6 @@
     "slug": "tacnodeapex",
     "aliases": [
       "tacnode-ap"
-    ]
-  },
-  "premier-tokenize-ldn-2026": {
-    "slug": "ldn",
-    "aliases": [
-      "tokenize-ldn-2026"
     ]
   },
   "premier-hk-web3-festival-2027": {
@@ -687,28 +669,10 @@
       "cyberswaraj-nostr-cryptography-basics-how-it-actually-works"
     ]
   },
-  "luma-crypto-EQlii8wBJKCDZbJ": {
-    "slug": "lecosystem",
-    "aliases": [
-      "lecosysteme-fintech-montrealais-lheure-de-la-tokenisation"
-    ]
-  },
   "luma-crypto-Ux4iDupR9suVYCA": {
     "slug": "bitbaselmiami",
     "aliases": [
       "bitbasel-m"
-    ]
-  },
-  "luma-crypto-Q0wu8qX5JQYHcTE": {
-    "slug": "cooperativ",
-    "aliases": [
-      "cooperative-futures-philadelphia"
-    ]
-  },
-  "luma-crypto-jOF1u5vNs21279T": {
-    "slug": "torontotech",
-    "aliases": [
-      "toronto-te"
     ]
   },
   "luma-crypto-AQp6nk3xfWEFdAq": {
@@ -832,52 +796,6 @@
   "token2049-evt-gtIzreCiLVQG3Zo": {
     "slug": "sff-founder",
     "aliases": []
-  },
-  "luma-crypto-G1C4zD50kbNAajK": {
-    "slug": "bitcoinbrews",
-    "aliases": [
-      "bitcoin-br"
-    ]
-  },
-  "luma-crypto-PE2r0DjrvNooWxH": {
-    "slug": "dubaibrunch",
-    "aliases": [
-      "dubai-brun"
-    ]
-  },
-  "luma-crypto-MyZo6eJD3xiEIzW": {
-    "slug": "aspectyacht",
-    "aliases": [
-      "aspect-blo"
-    ]
-  },
-  "luma-crypto-VNBwlxFnJVFgZxw": {
-    "slug": "zurichsoc",
-    "aliases": [
-      "zurich-soc"
-    ]
-  },
-  "luma-crypto-YXa85uH7PkyVuIJ": {
-    "slug": "tokenizar",
-    "aliases": []
-  },
-  "luma-crypto-BcKBTo6VK3EsfiT": {
-    "slug": "antidotenews",
-    "aliases": [
-      "antidote-p"
-    ]
-  },
-  "luma-crypto-LUYQxTOabhTzJnK": {
-    "slug": "futuretrade",
-    "aliases": [
-      "future-tra"
-    ]
-  },
-  "luma-crypto-sQJY2Yidj21RTRD": {
-    "slug": "ccipayward",
-    "aliases": [
-      "cci-x-payw"
-    ]
   },
   "luma-crypto-pNPUYSXtXzsRHT9": {
     "slug": "genevaetf",
@@ -1209,38 +1127,6 @@
     "slug": "padel",
     "aliases": [
       "padel-social-adfw"
-    ]
-  },
-  "luma-crypto-EeanGh0V633peRZ": {
-    "slug": "sdb",
-    "aliases": [
-      "sky-dive-dubai-bingx"
-    ]
-  },
-  "luma-crypto-EkFujEipFJBg8lb": {
-    "slug": "aifuture2",
-    "aliases": [
-      "ai-future-day-2",
-      "ai3"
-    ]
-  },
-  "luma-crypto-Yte2tcrkipkopII": {
-    "slug": "blockcha32",
-    "aliases": [
-      "blockchain-life-day-2"
-    ]
-  },
-  "luma-crypto-3bE2t0WPLWeG41h": {
-    "slug": "aistrategy",
-    "aliases": [
-      "ai-x-strategy-workshop",
-      "ai4"
-    ]
-  },
-  "luma-crypto-CsfAUvJdG1XNGeP": {
-    "slug": "oabl",
-    "aliases": [
-      "official-afterparty"
     ]
   },
   "luma-crypto-n3gLph8LERCQ913": {
@@ -2008,10 +1894,6 @@
     "slug": "education-2-0-conference-singapore-2026",
     "aliases": []
   },
-  "premier-finwell-summit": {
-    "slug": "finwell-summit-berlin",
-    "aliases": []
-  },
   "premier-enterprise-ai-expo": {
     "slug": "enterprise-ai-expo-muscat",
     "aliases": []
@@ -2581,7 +2463,9 @@
   },
   "luma-crypto-zyf0fqS9BVrA0K6": {
     "slug": "antidote-p-london",
-    "aliases": []
+    "aliases": [
+      "antidote-p"
+    ]
   },
   "luma-crypto-HvNn2P9RcTEzCQF": {
     "slug": "presentedlcw",

@@ -24,29 +24,6 @@
       }
     }
   },
-  "premier-blockchain-life-2026": {
-    "expectedStartDate": "2026-12-01T09:00:00+04:00",
-    "checkedAt": "2026-10-19T19:55:30.630Z",
-    "patch": {
-      "venueName": "Festival Arena",
-      "streetAddress": "Al Badia Blvd, Dubai Festival City",
-      "addressLocality": "Dubai",
-      "addressCountry": "AE",
-      "location": "Festival Arena, Al Badia Blvd, Dubai Festival City, Dubai, United Arab Emirates",
-      "venueAddressSource": {
-        "checkedAt": "2026-10-19T19:55:30.630Z",
-        "urls": [
-          "https://blockchain-life.com/",
-          "https://blockchain-life.com/location/"
-        ],
-        "venueName": "Festival Arena",
-        "streetAddress": "Al Badia Blvd, Dubai Festival City",
-        "addressLocality": "Dubai",
-        "addressCountry": "AE",
-        "location": "Festival Arena, Al Badia Blvd, Dubai Festival City, Dubai, United Arab Emirates"
-      }
-    }
-  },
   "premier-africabitcoin": {
     "expectedStartDate": "2026-12-02T09:00:00.000Z",
     "checkedAt": "2026-10-19T19:55:26.260Z",

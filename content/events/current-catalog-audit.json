@@ -66,22 +66,6 @@
       }
     },
     {
-      "id": "premier-blockchain-life-2026",
-      "oldSlug": "blockchain-life",
-      "slug": "blockchain-life",
-      "candidate": true,
-      "outcome": "verified-edited",
-      "descriptionChanged": true,
-      "previousCharacters": 5507,
-      "characters": 801,
-      "source": {
-        "url": "https://blockchain-life.com/",
-        "fetchedAt": "2026-10-12T11:25:32.300Z",
-        "status": 200,
-        "sha256": "cdb98fa00548c6796b3703f9fb89eba141d465cb5d3e2b6551a77cd0d1c250e8"
-      }
-    },
-    {
       "id": "premier-africabitcoin",
       "oldSlug": "africa3",
       "slug": "africa-bitcoin-conference",

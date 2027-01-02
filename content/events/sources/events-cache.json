@@ -1382,19 +1382,6 @@
     "month": "September 2027"
   },
   {
-    "id": "w3v-ai-future-forum-dubai-2026",
-    "name": "AI Future Forum 2026 Dubai",
-    "description": "AI Future Forum 2026: a December 1-2 Dubai conference covering AI, blockchain, cybersecurity, machine learning and emerging technology.",
-    "startDate": "2026-12-01T08:00:00.000Z",
-    "endDate": "2026-12-02T20:00:00.000Z",
-    "city": "Dubai",
-    "country": "AE",
-    "location": "Dubai, AE",
-    "url": "https://ai-future.com/?utm_source=web3voyager.com&utm_medium=referral&utm_campaign=voyager#tickets",
-    "coverImage": "/events/w3v-ai-future-forum-dubai-2026-340d6dcc.webp",
-    "month": "December 2026"
-  },
-  {
     "id": "luma-host-evt-evt-dz0MXGbPcSzCZXS",
     "name": "Solana Arcade Night",
     "description": "",
@@ -1486,7 +1473,7 @@
     "country": "US",
     "location": "Oakland, US",
     "url": "https://www.meetup.com/bay-area-bitcoiners/events/317049329/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317049329-37faed72.webp",
     "source": "meetup",
     "month": "January 2027"
   },
@@ -1550,20 +1537,6 @@
     "month": "April 2027"
   },
   {
-    "id": "luma-evt-DSmVp2B2E7Pwilu",
-    "name": "StrongHER — Women's Strength Training",
-    "description": "",
-    "startDate": "2026-11-16T23:00:00.000Z",
-    "endDate": "2026-12-03T00:30:00.000Z",
-    "city": "North Brunswick Township",
-    "country": "United States",
-    "location": "North Brunswick Township, United States",
-    "url": "https://lu.ma/orrtdrhz",
-    "coverImage": "/events/luma-evt-dsmvp2b2e7pwilu-9f40aa8e.webp",
-    "source": "luma",
-    "month": "November 2026"
-  },
-  {
     "id": "luma-evt-quMMOQrYCmjLUe8",
     "name": "CDT Maker Club - Electronics & Repair Fundamentals",
     "description": "",
@@ -1603,20 +1576,6 @@
     "url": "https://lu.ma/nd5e5m4z",
     "coverImage": "/events/luma-evt-kmiujzjtwbs5jnm-939a1620.webp",
     "source": "luma",
-    "month": "December 2026"
-  },
-  {
-    "id": "mu-317194380",
-    "name": "Bitcoin Builders #12",
-    "description": "**Bitcoin Builders** is a meetup for people exploring Bitcoin from a *product* perspective.\n\nThis event is about the tools, apps, and services that make Bitcoin usable, expressive, and valuable to rea",
-    "startDate": "2026-12-02T18:00:00-05:00",
-    "endDate": "2026-12-02T18:00:00-05:00",
-    "city": "Atlanta",
-    "country": "us",
-    "location": "Atlanta, us",
-    "url": "https://www.meetup.com/atlbitlab/events/317194380/",
-    "coverImage": "/events/mu-317194380-cb86f171.webp",
-    "source": "meetup",
     "month": "December 2026"
   },
   {
@@ -1702,20 +1661,6 @@
     "coverImage": "/events/luma-evt-iddzkye3ehs0bkd-dacca148.webp",
     "source": "luma",
     "month": "November 2026"
-  },
-  {
-    "id": "luma-evt-ZVTwN59cPrpv6d5",
-    "name": "KI-Update x swiss AI Meetup - Thema: KI in der Zukunft: Die Auswirkungen der KI auf Kinder",
-    "description": "",
-    "startDate": "2026-12-02T17:00:00.000Z",
-    "endDate": "2026-12-02T20:00:00.000Z",
-    "city": "Gebenstorf",
-    "country": "Switzerland",
-    "location": "Gebenstorf, Switzerland",
-    "url": "https://lu.ma/nxp3im7r",
-    "coverImage": "/events/luma-evt-zvtwn59cprpv6d5-582a7736.webp",
-    "source": "luma",
-    "month": "December 2026"
   },
   {
     "id": "luma-evt-INMo9cgcfCSi6WP",
@@ -1926,20 +1871,6 @@
     "month": "October 2027"
   },
   {
-    "id": "luma-evt-ByPj9IuvAUH1Ydp",
-    "name": "The Art Angle – Artnet Airwaves Podcast Festival",
-    "description": "",
-    "startDate": "2026-12-02T21:00:00.000Z",
-    "endDate": "2026-12-02T22:00:00.000Z",
-    "city": "Miami Beach",
-    "country": "United States",
-    "location": "Miami Beach, United States",
-    "url": "https://lu.ma/20q27enj",
-    "coverImage": "/events/luma-evt-bypj9iuvauh1ydp-07bd2c61.webp",
-    "source": "luma",
-    "month": "December 2026"
-  },
-  {
     "id": "luma-evt-dY0o69Xn3KxTtUc",
     "name": "NFT Energy Bash | Art Basel Miami 2026",
     "description": "",
@@ -1992,34 +1923,6 @@
     "location": "Barcelona, Spain",
     "url": "https://lu.ma/zkfl5ct0",
     "coverImage": "/events/luma-evt-k3gjthlbkzmif3m-87581916.webp",
-    "source": "luma",
-    "month": "December 2026"
-  },
-  {
-    "id": "luma-evt-AELhK8bREHkgyqH",
-    "name": "Artnet Airwaves VIP Reception",
-    "description": "",
-    "startDate": "2026-12-02T22:00:00.000Z",
-    "endDate": "2026-12-02T23:30:00.000Z",
-    "city": "Miami Beach",
-    "country": "United States",
-    "location": "Miami Beach, United States",
-    "url": "https://lu.ma/x8lqoxsu",
-    "coverImage": "/events/luma-evt-aelhk8brehkgyqh-ed401cc0.webp",
-    "source": "luma",
-    "month": "December 2026"
-  },
-  {
-    "id": "luma-evt-6FnQfX2kRno46s5",
-    "name": "Cinéma Tricot 🎄 When Harry Met Sally",
-    "description": "",
-    "startDate": "2026-12-02T23:00:00.000Z",
-    "endDate": "2026-12-03T01:00:00.000Z",
-    "city": "Montréal",
-    "country": "Canada",
-    "location": "Montréal, Canada",
-    "url": "https://lu.ma/4hb27p7t",
-    "coverImage": "/events/luma-evt-6fnqfx2krno46s5-3df34d25.webp",
     "source": "luma",
     "month": "December 2026"
   },
@@ -2151,48 +2054,6 @@
     "coverImage": "/events/eb-1981206450827-b7cb70a4.webp",
     "source": "eventbrite",
     "month": "March 2027"
-  },
-  {
-    "id": "eb-1878791358529",
-    "name": "Decrypting DeSci (Decentralized Science) | Chicago",
-    "description": "2-hour live online training on how blockchain & Web3 are transforming research with DeSci—open, transparent & collaborative.",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "Chicago",
-    "country": "US",
-    "location": "Chicago, US",
-    "url": "https://www.eventbrite.com/e/decrypting-desci-decentralized-science-chicago-tickets-1878791358529",
-    "coverImage": "/events/eb-1878791358529-b29a9ace.webp",
-    "source": "eventbrite",
-    "month": "December 2026"
-  },
-  {
-    "id": "eb-1647864199179",
-    "name": "Decrypting DeSci (Decentralized Science) | Toronto",
-    "description": "2-hour live online training on how blockchain & Web3 are transforming research with DeSci—open, transparent & collaborative.",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "Toronto",
-    "country": "CA",
-    "location": "Toronto, CA",
-    "url": "https://www.eventbrite.com/e/decrypting-desci-decentralized-science-toronto-tickets-1647864199179",
-    "coverImage": "/events/eb-1647864199179-0f2fbd3b.webp",
-    "source": "eventbrite",
-    "month": "December 2026"
-  },
-  {
-    "id": "eb-1625282897899",
-    "name": "Annecy Bitcoin Workshop",
-    "description": "Annecy Bitcoin Workshop 2026 — Parcours vers la souveraineté",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "Annecy",
-    "country": "FR",
-    "location": "Annecy, FR",
-    "url": "https://www.eventbrite.fr/e/billets-annecy-bitcoin-workshop-1625282897899",
-    "coverImage": "/events/eb-1625282897899-500b3af0.webp",
-    "source": "eventbrite",
-    "month": "December 2026"
   },
   {
     "id": "eb-1999293928961",
@@ -3080,20 +2941,6 @@
     "month": "December 2026"
   },
   {
-    "id": "luma-evt-qLu7rrrTEWVAUBR",
-    "name": "Blockchain Week Dubai - Ecox Network Side Event",
-    "description": "",
-    "startDate": "2026-12-02T14:00:00.000Z",
-    "endDate": "2026-12-02T20:00:00.000Z",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "location": "Dubai, United Arab Emirates",
-    "url": "https://lu.ma/ecox-6m8d",
-    "coverImage": "/events/luma-evt-qlu7rrrtewvaubr-45d6a41a.webp",
-    "source": "luma",
-    "month": "December 2026"
-  },
-  {
     "id": "ma-proof-of-talk-abu-dhabi-2026",
     "name": "Proof of Talk Abu Dhabi 2026",
     "description": "Proof of Talk is an invitation-only summit where capital, digital assets and AI meet. Its first Gulf edition takes place on 3 and 4 December 2026 at the Louvre Abu Dhabi, with attendance capped at 2,0",
@@ -3433,48 +3280,6 @@
     "url": "https://www.meetup.com/phoenix-options-trading-group/events/317454520/",
     "coverImage": "/events/mu-317454520-e6de4e78.webp",
     "source": "meetup",
-    "month": "December 2026"
-  },
-  {
-    "id": "eb-1964579748914",
-    "name": "Tokenization of Real World Assets using Blockchain | Chicago",
-    "description": "2-hours live online training to explain the concept of tokenization of real world assets using blockchain technology!",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "Chicago",
-    "country": "US",
-    "location": "Chicago, US",
-    "url": "https://www.eventbrite.com/e/tokenization-of-real-world-assets-using-blockchain-chicago-tickets-1964579748914",
-    "coverImage": "/events/eb-1964579748914-1b4c5f4b.webp",
-    "source": "eventbrite",
-    "month": "December 2026"
-  },
-  {
-    "id": "eb-1962741463553",
-    "name": "Real-World Asset Tokenization | 2-Hour Online Workshop",
-    "description": "A clear, practical introduction to tokenizing real-world assets using blockchain.",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "San Francisco",
-    "country": "US",
-    "location": "San Francisco, US",
-    "url": "https://www.eventbrite.com/e/real-world-asset-tokenization-2-hour-online-workshop-tickets-1962741463553",
-    "coverImage": "/events/eb-1962741463553-5a6b4651.webp",
-    "source": "eventbrite",
-    "month": "December 2026"
-  },
-  {
-    "id": "eb-1956765130179",
-    "name": "Metaverse 101 | Washington DC",
-    "description": "2-hours live online training to introduce you to Metaverse!",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "Washington",
-    "country": "US",
-    "location": "Washington, US",
-    "url": "https://www.eventbrite.com/e/metaverse-101-washington-dc-tickets-1956765130179",
-    "coverImage": "/events/eb-1956765130179-afa7c62d.webp",
-    "source": "eventbrite",
     "month": "December 2026"
   },
   {
@@ -3940,20 +3745,6 @@
     "month": "December 2026"
   },
   {
-    "id": "mu-317489241",
-    "name": "Bitcoin 101",
-    "description": "AGENDA\n\n* What is bitcoin to you? Let's discuss!\n* Q&A\n\nWhile the meeting is free to all, we ask that you plan on purchasing at least something to drink as a \"thank you\" to the venue for allowing us t",
-    "startDate": "2026-12-02T18:00:00-07:00",
-    "endDate": "2026-12-02T18:00:00-07:00",
-    "city": "Phoenix",
-    "country": "us",
-    "location": "Phoenix, us",
-    "url": "https://www.meetup.com/arizona-bitcoin-meetup/events/317489241/",
-    "coverImage": "/events/mu-317489241-b26fd6b7.webp",
-    "source": "meetup",
-    "month": "December 2026"
-  },
-  {
     "id": "luma-evt-2QbycutunvufE83",
     "name": "Jagaave Saari Raina Session",
     "description": "",
@@ -4021,20 +3812,6 @@
     "url": "https://www.meetup.com/sf-bitcoin-devs/events/317385528/",
     "coverImage": null,
     "source": "meetup",
-    "month": "December 2026"
-  },
-  {
-    "id": "eb-2005023764052",
-    "name": "From Web1 to Web3 - The Evolution of the Web and the Benefits of Blockchain",
-    "description": "The web’s evolution from Web1 to Web3, how blockchain works, why it is crucial to Web3's success, and the keys to everyday user adoption.",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "London",
-    "country": "GB",
-    "location": "London, GB",
-    "url": "https://www.eventbrite.co.uk/e/from-web1-to-web3-the-evolution-of-the-web-and-the-benefits-of-blockchain-registration-2005023764052",
-    "coverImage": "/events/eb-2005023764052-40b07e57.webp",
-    "source": "eventbrite",
     "month": "December 2026"
   },
   {
@@ -4430,20 +4207,6 @@
     "month": "April 2027"
   },
   {
-    "id": "mu-317271205",
-    "name": "NixOS: Functional Programming for Your Operating System",
-    "description": "NixOS: Functional Programming for Your Operating System\n\nWhat if your entire operating system, including every package, configuration file, and service, could be defined as the output of a pure functi",
-    "startDate": "2026-12-02T18:00:00-06:00",
-    "endDate": "2026-12-02T18:00:00-06:00",
-    "city": "Urbandale",
-    "country": "us",
-    "location": "Urbandale, us",
-    "url": "https://www.meetup.com/devopsdsm/events/317271205/",
-    "coverImage": "/events/mu-317271205-cfa9a770.webp",
-    "source": "meetup",
-    "month": "December 2026"
-  },
-  {
     "id": "luma-host-evt-evt-8r1XuPjp1xyA9EO",
     "name": "HKGHH Event 3 : Premier Networking Night @ LKF 🌟 THEME: Hong Kong Web3 Festival 🌟",
     "description": "",
@@ -4456,19 +4219,6 @@
     "coverImage": "/events/luma-host-evt-evt-8r1xupjp1xya9eo-2b3f943e.webp",
     "source": "luma-trusted",
     "month": "December 2026"
-  },
-  {
-    "id": "w3v-daos-digital-assets-week",
-    "name": "DAOS Digital Assets Week",
-    "description": "DAOS Digital Assets Week 2026: a three-day Dubai programme covering institutional digital assets, stablecoins, tokenized markets, RWAs, venture capital and AI founders.",
-    "startDate": "2026-11-30T05:00:00.000Z",
-    "endDate": "2026-12-02T17:00:00.000Z",
-    "city": "دبي",
-    "country": "AE",
-    "location": "دبي, AE",
-    "url": "https://daos.co/",
-    "coverImage": "/events/w3v-daos-digital-assets-week-4e3b8a10.webp",
-    "month": "November 2026"
   },
   {
     "id": "luma-host-evt-evt-zivqBSgP4TrnrOa",
@@ -4634,34 +4384,6 @@
     "url": "https://www.loops.house/agents-open-for-business",
     "coverImage": "/events/w3v-agents-open-for-business-dbd3cda2.webp",
     "month": "November 2026"
-  },
-  {
-    "id": "eb-1964578641602",
-    "name": "Tokenization of Real World Assets using Blockchain | Boston",
-    "description": "2-hours live online training to explain the concept of tokenization of real world assets using blockchain technology!",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "Boston",
-    "country": "US",
-    "location": "Boston, US",
-    "url": "https://www.eventbrite.com/e/tokenization-of-real-world-assets-using-blockchain-boston-tickets-1964578641602",
-    "coverImage": "/events/eb-1964578641602-e5d6b315.webp",
-    "source": "eventbrite",
-    "month": "December 2026"
-  },
-  {
-    "id": "luma-evt-xPo5IBh5usYN92O",
-    "name": "Silicon Valley AI/Tech Investing Summit-Attend or Pitch",
-    "description": "",
-    "startDate": "2026-12-02T21:00:00.000Z",
-    "endDate": "2026-12-03T01:30:00.000Z",
-    "city": "Palo Alto",
-    "country": "United States",
-    "location": "Palo Alto, United States",
-    "url": "https://lu.ma/qscijh41",
-    "coverImage": "/events/luma-evt-xpo5ibh5usyn92o-58a43c10.webp",
-    "source": "luma",
-    "month": "December 2026"
   },
   {
     "id": "eb-1980402884338",
@@ -5183,20 +4905,6 @@
     "month": "December 2026"
   },
   {
-    "id": "luma-evt-jOF1u5vNs21279T",
-    "name": "Toronto Tech Christmas Party 2026: AI • Defence • Crypto | Connect. Celebrate. Build.",
-    "description": "",
-    "startDate": "2026-12-02T23:00:00.000Z",
-    "endDate": "2026-12-03T03:00:00.000Z",
-    "city": "Toronto",
-    "country": "Canada",
-    "location": "Toronto, Canada",
-    "url": "https://lu.ma/sjjctivh",
-    "coverImage": "/events/luma-evt-jof1u5vns21279t-4eb9af4f.webp",
-    "source": "luma",
-    "month": "December 2026"
-  },
-  {
     "id": "luma-evt-7EE56Ms7gCeKG3M",
     "name": "Looking Back to Look Forward: San Francisco",
     "description": "",
@@ -5278,48 +4986,6 @@
     "url": "https://lu.ma/b5x2p7ou",
     "coverImage": "/events/luma-evt-uxb7wavlrijsptz-6312f9a0.webp",
     "source": "luma",
-    "month": "December 2026"
-  },
-  {
-    "id": "eb-1962745992098",
-    "name": "Tokenization of Real World Assets using Blockchain | New York City",
-    "description": "2-hours live online training to explain the concept of tokenization of real world assets using blockchain technology!",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "New York",
-    "country": "US",
-    "location": "New York, US",
-    "url": "https://www.eventbrite.com/e/tokenization-of-real-world-assets-using-blockchain-new-york-city-tickets-1962745992098",
-    "coverImage": "/events/eb-1962745992098-1c9eadf9.webp",
-    "source": "eventbrite",
-    "month": "December 2026"
-  },
-  {
-    "id": "eb-1987855416061",
-    "name": "Blockchain and Business Networking | Elevating Your Potential - Madrid",
-    "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Areia Club! Event is 18+.",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "Madrid",
-    "country": "ES",
-    "location": "Madrid, ES",
-    "url": "https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-madrid-tickets-1987855416061",
-    "coverImage": "/events/eb-1987855416061-475a08d2.webp",
-    "source": "eventbrite",
-    "month": "December 2026"
-  },
-  {
-    "id": "eb-1647867218209",
-    "name": "Decrypting DeSci (Decentralized Science) | Seattle",
-    "description": "2-hour live online training on how blockchain & Web3 are transforming research with DeSci - open, transparent & collaborative.",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "Seattle",
-    "country": "US",
-    "location": "Seattle, US",
-    "url": "https://www.eventbrite.com/e/decrypting-desci-decentralized-science-seattle-tickets-1647867218209",
-    "coverImage": "/events/eb-1647867218209-45c5ccde.webp",
-    "source": "eventbrite",
     "month": "December 2026"
   },
   {
@@ -6177,23 +5843,6 @@
     "month": "December 2026"
   },
   {
-    "id": "eb-1991344838016",
-    "name": "Zukunft.DEFENCE",
-    "description": "Geschäftsmodelle für die zivile Industrie im Sicherheits- & Verteidigungssektor",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "Düsseldorf",
-    "country": "DE",
-    "location": "Düsseldorf, DE",
-    "url": "https://www.eventbrite.de/e/zukunftdefence-tickets-1991344838016",
-    "coverImage": "/events/eb-1991344838016-3c9f68c4.webp",
-    "source": "eventbrite",
-    "month": "December 2026",
-    "speakers": [
-      "Referenten und Redner"
-    ]
-  },
-  {
     "id": "eb-1997140481943",
     "name": "KI? Kann ich! – Wie du als Frau* die KI-Zukunft mitgestaltest",
     "description": "In diesem kompakten, interaktiven Online-Webinar bekommst du einen lebensnahen Einstieg in die Welt der KI: ohne Fachwörter, ohne Vorwissen",
@@ -6518,20 +6167,6 @@
     "month": "December 2026"
   },
   {
-    "id": "luma-evt-8wALcOPI8qXrg1n",
-    "name": "Beyond the Mirror: A Path Forward on Mental Health and Homelessness",
-    "description": "",
-    "startDate": "2026-12-02T13:30:00.000Z",
-    "endDate": "2026-12-02T15:30:00.000Z",
-    "city": "New York",
-    "country": "United States",
-    "location": "New York, United States",
-    "url": "https://lu.ma/ok5ro2l4",
-    "coverImage": "/events/luma-evt-8walcopi8qxrg1n-8b1d69a6.webp",
-    "source": "luma",
-    "month": "December 2026"
-  },
-  {
     "id": "luma-host-evt-evt-XFlGrC1xAitk7AS",
     "name": "Finding Problems Worth Building Onchain",
     "description": "",
@@ -6644,19 +6279,6 @@
     "month": "December 2026"
   },
   {
-    "id": "w3v-sky-dive-dubai-bingx-dubai-week-26-11-30",
-    "name": "Sky Dive Dubai - BingX Dubai Week 5.0",
-    "description": "Web3Voyager: Sky Dive Dubai, a BingX Dubai Week skydive event in Dubai, November 30, 2026.",
-    "startDate": "2026-11-30T04:30:00.000Z",
-    "endDate": "2026-12-02T05:00:00.000Z",
-    "city": "Dubai",
-    "country": "AE",
-    "location": "Dubai, AE",
-    "url": "https://luma.com/yzaz1nd0",
-    "coverImage": "/events/w3v-sky-dive-dubai-bingx-dubai-week-26-11-30-fee9cc01.webp",
-    "month": "November 2026"
-  },
-  {
     "id": "w3v-perps-and-prediction-markets-hackathon",
     "name": "Perps and Prediction Markets Hackathon",
     "description": "Build perpetuals or prediction-market products on Solana. Submissions close December 8 at 21:00 UTC, with $51,000 in listed prizes and bounties.",
@@ -6667,32 +6289,6 @@
     "location": "Global",
     "url": "https://hackathons.solana.com/hackathons/perps-and-prediction-markets",
     "coverImage": "/events/w3v-perps-and-prediction-markets-hackathon-9dd0dc18.webp",
-    "month": "December 2026"
-  },
-  {
-    "id": "w3v-block-wednesday-blockchain-week-dubai-side-26-12-02",
-    "name": "BLOCK WEDNESDAY - BLOCKCHAIN WEEK DUBAI ",
-    "description": "Web3Voyager: BLOCK WEDNESDAY networking on crypto, blockchain, AI and tech in Dubai, December 2–3, 2026.",
-    "startDate": "2026-12-02T14:00:00.000Z",
-    "endDate": "2026-12-02T20:00:00.000Z",
-    "city": "Dubai",
-    "country": "AE",
-    "location": "Dubai, AE",
-    "url": "https://luma.com/ecox-6m8d",
-    "coverImage": "/events/w3v-block-wednesday-blockchain-week-dubai-side-26--fde6945b.webp",
-    "month": "December 2026"
-  },
-  {
-    "id": "w3v-aspect-blockchain-yacht-party-blockchain-life-26-12-02",
-    "name": "Aspect Blockchain Yacht Party · Blockchain Life 2026",
-    "description": "Web3Voyager: Aspect Blockchain Yacht Party in Dubai, December 2, 2026, for Bitcoin mining and infrastructure operators, investors and partners.",
-    "startDate": "2026-12-02T15:15:00.000Z",
-    "endDate": "2026-12-02T19:00:00.000Z",
-    "city": "Dubai",
-    "country": "AE",
-    "location": "Dubai, AE",
-    "url": "https://luma.com/43nj2gmj",
-    "coverImage": "/events/w3v-aspect-blockchain-yacht-party-blockchain-life--e17abeab.webp",
     "month": "December 2026"
   },
   {
@@ -7608,34 +7204,6 @@
     "month": "December 2026"
   },
   {
-    "id": "luma-evt-ri6M45YLF9L189j",
-    "name": "HIFI x TabaPay: Stablecoin Cocktail Hour",
-    "description": "",
-    "startDate": "2026-12-02T23:00:00.000Z",
-    "endDate": "2026-12-03T01:30:00.000Z",
-    "city": "New York",
-    "country": "United States",
-    "location": "New York, United States",
-    "url": "https://lu.ma/3z3yve4f",
-    "coverImage": "/events/luma-evt-ri6m45ylf9l189j-69d3b4c3.webp",
-    "source": "luma",
-    "month": "December 2026"
-  },
-  {
-    "id": "luma-evt-sQELwgoilnog6Bb",
-    "name": "Electronics Craft Night",
-    "description": "",
-    "startDate": "2026-12-02T23:00:00.000Z",
-    "endDate": "2026-12-03T01:00:00.000Z",
-    "city": "Toronto",
-    "country": "Canada",
-    "location": "Toronto, Canada",
-    "url": "https://lu.ma/4oi1vffk",
-    "coverImage": "/events/luma-evt-sqelwgoilnog6bb-43e44eac.webp",
-    "source": "luma",
-    "month": "December 2026"
-  },
-  {
     "id": "luma-evt-gyJF7rawKkyy9Tf",
     "name": "haricot vert chicago pop-up at festive collective",
     "description": "",
@@ -7674,34 +7242,6 @@
     "location": "أبو ظبي, AE",
     "url": "https://luma.com/2iibjkzg",
     "coverImage": null,
-    "month": "December 2026"
-  },
-  {
-    "id": "eb-2002932760805",
-    "name": "Anaplan XL Administrator in Düsseldorf",
-    "description": "Sie verwalten den Anaplan XL-Webserver, stellen Reports geräteübergreifend bereit und steuern Verteilung sowie Zugriffsrechte.",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "Düsseldorf",
-    "country": "DE",
-    "location": "Düsseldorf, DE",
-    "url": "https://www.eventbrite.de/e/anaplan-xl-administrator-in-dusseldorf-tickets-2002932760805",
-    "coverImage": "/events/eb-2002932760805-421215b8.webp",
-    "source": "eventbrite",
-    "month": "December 2026"
-  },
-  {
-    "id": "eb-1999718904073",
-    "name": "Startup Tech & AI Networking in NYC",
-    "description": "Dive into tech with other professionals! Network and build strong relationships with investors, tech experts, and entrepreneurs in NYC.",
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-02",
-    "city": "New York",
-    "country": "US",
-    "location": "New York, US",
-    "url": "https://www.eventbrite.com/e/startup-tech-ai-networking-in-nyc-tickets-1999718904073",
-    "coverImage": "/events/eb-1999718904073-ca9a9aaf.webp",
-    "source": "eventbrite",
     "month": "December 2026"
   },
   {
@@ -7873,20 +7413,6 @@
     "month": "January 2027"
   },
   {
-    "id": "luma-evt-G1C4zD50kbNAajK",
-    "name": "Bitcoin & Brews Port Moody",
-    "description": "",
-    "startDate": "2026-12-02T02:00:00.000Z",
-    "endDate": "2026-12-02T04:00:00.000Z",
-    "city": "Port Moody",
-    "country": "Canada",
-    "location": "Port Moody, Canada",
-    "url": "https://lu.ma/0eezdd6x",
-    "coverImage": "/events/luma-evt-g1c4zd50kbnaajk-41bb401c.webp",
-    "source": "luma",
-    "month": "December 2026"
-  },
-  {
     "id": "luma-evt-QXN0uCxCmq5107A",
     "name": "Hacker House 36 hours",
     "description": "",
@@ -7897,34 +7423,6 @@
     "location": "Berlin, Germany",
     "url": "https://lu.ma/48f5c33r",
     "coverImage": "/events/luma-evt-qxn0ucxcmq5107a-19315203.webp",
-    "source": "luma",
-    "month": "December 2026"
-  },
-  {
-    "id": "luma-evt-cLPymEYDEC2b7vU",
-    "name": "Project Harmonia Madrid: Allfunds x Solana",
-    "description": "",
-    "startDate": "2026-12-02T16:00:00.000Z",
-    "endDate": "2026-12-02T18:30:00.000Z",
-    "city": "Madrid",
-    "country": "Spain",
-    "location": "Madrid, Spain",
-    "url": "https://lu.ma/Harmonia-Madrid",
-    "coverImage": "/events/luma-evt-clpymeydec2b7vu-e9893978.webp",
-    "source": "luma",
-    "month": "December 2026"
-  },
-  {
-    "id": "luma-evt-Y5osLGepYHZ4ecN",
-    "name": "Neuroevolution with Geometric & ETH Zürich ASL",
-    "description": "",
-    "startDate": "2026-12-02T17:30:00.000Z",
-    "endDate": "2026-12-02T20:00:00.000Z",
-    "city": "Zürich",
-    "country": "Switzerland",
-    "location": "Zürich, Switzerland",
-    "url": "https://lu.ma/cas432vp",
-    "coverImage": "/events/luma-evt-y5oslgepyhz4ecn-1a93a8c6.webp",
     "source": "luma",
     "month": "December 2026"
   },
@@ -7982,20 +7480,6 @@
     "url": "https://lu.ma/9oz6f9li",
     "coverImage": "/events/luma-evt-grrqi5mle9t2wfh-4873b2c8.webp",
     "source": "luma",
-    "month": "December 2026"
-  },
-  {
-    "id": "mu-316047410",
-    "name": "Open Bitcoin Q&A chat!",
-    "description": "Open Bitcoin Q&A Chat!\n\nAll are Welcome! This week is \"Intro to Bitcoin with Q&A discussion\". Bring your questions!\n*Link below*\n\nResources:\n\n* Bitcoin.rocks\n* Bitcoin-Only.com\n* Bitcoiner.Guide\n* The",
-    "startDate": "2026-12-02T20:00:00-05:00",
-    "endDate": "2026-12-02T20:00:00-05:00",
-    "city": "",
-    "country": "",
-    "location": "Online",
-    "url": "https://www.meetup.com/philadelphia-bitcoin-club/events/316047410/",
-    "coverImage": "/events/mu-316047410-2ecd8545.webp",
-    "source": "meetup",
     "month": "December 2026"
   },
   {
@@ -15815,7 +15299,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/columbia-bitcoin-meetup-group/events/314396582/",
-    "coverImage": null,
+    "coverImage": "/events/mu-314396582-32ec7494.webp",
     "source": "meetup",
     "month": "January 2027"
   },
@@ -16091,7 +15575,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-chicago/events/317704554/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317704554-49b205a1.webp",
     "source": "meetup",
     "month": "January 2027"
   },
@@ -16311,7 +15795,7 @@
     "country": "us",
     "location": "Berkeley, us",
     "url": "https://www.meetup.com/bay-area-bitcoiners/events/317777047/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317777047-fddc0953.webp",
     "source": "meetup",
     "month": "January 2027"
   },
@@ -17395,7 +16879,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-washington-dc/events/317704593/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317704593-df6fcdb6.webp",
     "source": "meetup",
     "month": "January 2027"
   },
@@ -17409,7 +16893,7 @@
     "country": "",
     "location": "Online",
     "url": "https://www.meetup.com/lfdt-washington-dc/events/317415696/",
-    "coverImage": null,
+    "coverImage": "/events/mu-317415696-d382b316.webp",
     "source": "meetup",
     "month": "January 2027"
   },

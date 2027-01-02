@@ -83,46 +83,6 @@
       "applied": true
     },
     {
-      "id": "premier-blockchain-life-2026",
-      "status": "verified",
-      "patch": {
-        "venueName": "Festival Arena",
-        "streetAddress": "Al Badia Blvd, Dubai Festival City",
-        "addressLocality": "Dubai",
-        "addressCountry": "AE",
-        "location": "Festival Arena, Al Badia Blvd, Dubai Festival City, Dubai, United Arab Emirates",
-        "venueAddressSource": {
-          "checkedAt": "2026-10-19T19:55:30.630Z",
-          "urls": [
-            "https://blockchain-life.com/",
-            "https://blockchain-life.com/location/"
-          ],
-          "venueName": "Festival Arena",
-          "streetAddress": "Al Badia Blvd, Dubai Festival City",
-          "addressLocality": "Dubai",
-          "addressCountry": "AE",
-          "location": "Festival Arena, Al Badia Blvd, Dubai Festival City, Dubai, United Arab Emirates"
-        }
-      },
-      "evidence": [
-        {
-          "url": "https://blockchain-life.com/",
-          "fetchedAt": "2026-10-19T19:55:30.630Z",
-          "claim": "The organizer identifies the current 2026 edition and December 1–2 dates in Dubai, UAE.",
-          "excerpt": "Blockchain Life 2026 | December 1-2, Dubai, UAE | Top Web3 & Crypto Event"
-        },
-        {
-          "url": "https://blockchain-life.com/location/",
-          "fetchedAt": "2026-10-19T19:55:25.105Z",
-          "claim": "The current event's own location page explicitly links Blockchain Life 2026 to Festival Arena and supplies the address.",
-          "excerpt": "The Blockchain Life 2026 will take place at Festival Arena, Dubai’s premier event venue in Dubai Festival City, alongside the AI Future Forum. Al Badia Blvd, Dubai Festival City, Dubai"
-        }
-      ],
-      "note": "Organizer-published unnumbered address, taken from page text rather than the linked map. No building number or postal code is published in that address.",
-      "name": "Blockchain Life 2026",
-      "applied": true
-    },
-    {
       "id": "premier-africabitcoin",
       "status": "verified",
       "patch": {

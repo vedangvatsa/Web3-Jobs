@@ -11,14 +11,6 @@
   },
   "previousCatalog": [
     {
-      "id": "premier-blockchain-life-2026",
-      "slug": "blockchain-life",
-      "aliases": [],
-      "startDate": "2026-12-01T09:00:00+04:00",
-      "endDate": "2026-12-02T18:00:00+04:00",
-      "descriptionSha256": "1c70aaf562d681c8b49150bef9fe84be4b462eb7153d36791502f3f649ddce50"
-    },
-    {
       "id": "premier-africabitcoin",
       "slug": "africa-bitcoin-conference",
       "aliases": [
