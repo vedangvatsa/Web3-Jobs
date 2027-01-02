@@ -346047,11 +346047,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "6db225f619b4d125bf0b",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T12:18:58.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "not-a-concrete-event",
+      "note": "The Defiant returns 403; its syndicated copy on cryptonews.net describes only a tracked TVL move from $303.6M to $217.3M based on DefiLlama data, with no identified cause or discrete event. Market-metric movement does not meet the concrete-event standard.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptonews.net/news/market/33974167/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/defi/polymarket-international-s-tracked-tvl-falls-28-at-year-end",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:59:11.620Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "6c8da09683ae83240f71": {
       "source": "Chainwire",
@@ -676812,6 +676826,22 @@
           "retrySearches": [
             "Look for independent reporting or a second non-syndicated source on PinkPoker's verification launch"
           ]
+        },
+        "6db225f619b4d125bf0b": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "The Defiant returns 403; its syndicated copy on cryptonews.net describes only a tracked TVL move from $303.6M to $217.3M based on DefiLlama data, with no identified cause or discrete event. Market-metric movement does not meet the concrete-event standard.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptonews.net/news/market/33974167/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/defi/polymarket-international-s-tracked-tvl-falls-28-at-year-end",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:59:11.620Z"
         }
       },
       "baselineSlugs": [
@@ -677549,7 +677579,8 @@
         "checkedAt": "2027-01-02T01:07:22.135Z"
       },
       "validationErrors": [
-        "Source link HTTP 403: https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/"
+        "Source link HTTP 403: https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
+        "Source link HTTP 403: https://washingtonstatestandard.com/2026/12/28/these-new-washington-laws-take-effect-friday/"
       ]
     }
   }
