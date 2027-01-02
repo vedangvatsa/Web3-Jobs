@@ -344589,11 +344589,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "eefd3352f7c4abf8eb48",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T20:00:00.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "price-chatter",
+      "note": "Opinion-style market outlook comparing bank price targets and the four-year cycle; forecasts bitcoin could double in 2027. No concrete launch, filing, ruling, hack or upgrade; partially paywalled.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/can-bitcoin-double-in-2027/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:22:46.452Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "b0bbef1478c9e74eb0a3": {
       "source": "BeInCrypto",
@@ -676074,6 +676084,18 @@
           ],
           "reviewedAt": "2027-01-02T01:22:33.491Z",
           "duplicateOf": "validators0x00"
+        },
+        "eefd3352f7c4abf8eb48": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Opinion-style market outlook comparing bank price targets and the four-year cycle; forecasts bitcoin could double in 2027. No concrete launch, filing, ruling, hack or upgrade; partially paywalled.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/can-bitcoin-double-in-2027/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:22:46.452Z"
         }
       },
       "baselineSlugs": [
