@@ -346082,11 +346082,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "6c8da09683ae83240f71",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T12:00:09.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "promotional",
+      "note": "The candidate is a Chainwire press release from Travala announcing a January 2027 hotel discount sale, promo credit and creator contest. It is company marketing material with a single distribution source and no independent reporting on a concrete news event.",
+      "sourceChecks": [
+        {
+          "url": "https://chainwire.org/2027/01/01/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels-creator-challenge/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T02:08:47.351Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "2065692785bb76304470": {
       "source": "The Defiant",
@@ -676956,6 +676966,18 @@
           ],
           "reviewedAt": "2027-01-02T02:08:38.123Z",
           "articleSlug": "claudesift"
+        },
+        "6c8da09683ae83240f71": {
+          "status": "rejected",
+          "reason": "promotional",
+          "note": "The candidate is a Chainwire press release from Travala announcing a January 2027 hotel discount sale, promo credit and creator contest. It is company marketing material with a single distribution source and no independent reporting on a concrete news event.",
+          "sourceChecks": [
+            {
+              "url": "https://chainwire.org/2027/01/01/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels-creator-challenge/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T02:08:47.351Z"
         }
       },
       "baselineSlugs": [
