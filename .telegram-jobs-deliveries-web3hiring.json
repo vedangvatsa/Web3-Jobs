@@ -27970,5 +27970,124 @@
     "slotKey": "2027-01-02:morning",
     "messageId": 306,
     "sentAt": "2027-01-02T03:36:38.652Z"
+  },
+  "9a90fe3a-35bc-4550-a359-4178f2cc5d65": {
+    "status": "reserved",
+    "reservedAt": "2027-01-02T14:20:53.771Z",
+    "chatId": "@web3hiring",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "650736f8-85d2-4da8-adab-a5f59d4e8300",
+          "title": "Application Security Engineer",
+          "company": "Jeeves",
+          "link": "https://jobs.lever.co/tryjeeves/650736f8-85d2-4da8-adab-a5f59d4e8300",
+          "date": "2026-12-09",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Jeeves [tryjeeves]",
+          "location": "Remote (Brazil)",
+          "workplaceType": "remote",
+          "department": "Engineering",
+          "active": true,
+          "slug": "sec411"
+        },
+        "key": "650736f8-85d2-4da8-adab-a5f59d4e8300",
+        "slug": "sec411",
+        "url": "https://hashtagweb3.com/sec411?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Jeeves",
+        "title": "Application Security Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "3c4ca467-1f38-4dae-870c-3afdae2336a7",
+          "title": "Business Development Executive, US Law Enforcement",
+          "company": "TRM Labs",
+          "link": "https://jobs.ashbyhq.com/trm-labs/3c4ca467-1f38-4dae-870c-3afdae2336a7",
+          "date": "2026-12-04T19:59:32.784+00:00",
+          "source": "Ashby: TRM Labs [trm-labs]",
+          "location": "Remote (Washington D.C.)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Go-To-Market",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls407"
+        },
+        "key": "3c4ca467-1f38-4dae-870c-3afdae2336a7",
+        "slug": "sls407",
+        "url": "https://hashtagweb3.com/sls407?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "TRM Labs",
+        "title": "Business Development Executive"
+      },
+      {
+        "snapshot": {
+          "id": "5509946008",
+          "title": "Infrastructure Engineer",
+          "company": "Mesh",
+          "link": "https://job-boards.greenhouse.io/mesh/jobs/5509946008",
+          "date": "2026-12-14T14:59:45-05:00",
+          "dateVerified": true,
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Mesh [mesh]",
+          "location": "New York",
+          "department": "IT/Security",
+          "active": true,
+          "salary": "$150k – $180k/yr",
+          "slug": "infra119"
+        },
+        "key": "5509946008",
+        "slug": "infra119",
+        "url": "https://hashtagweb3.com/infra119?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Mesh",
+        "title": "Infrastructure Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "78bc495e-d13e-4c48-bebd-247b6ff8a90c",
+          "title": "Transaction Monitoring & Fraud Analyst",
+          "company": "Unlimit",
+          "link": "https://jobs.lever.co/unlimit/78bc495e-d13e-4c48-bebd-247b6ff8a90c",
+          "date": "2026-12-16",
+          "dateVerified": true,
+          "dateSource": "Lever.JobPosting.datePosted",
+          "source": "Lever: Unlimit [unlimit]",
+          "location": "Belgrade",
+          "workplaceType": "onsite",
+          "department": "Card Schemes",
+          "active": true,
+          "slug": "an311"
+        },
+        "key": "78bc495e-d13e-4c48-bebd-247b6ff8a90c",
+        "slug": "an311",
+        "url": "https://hashtagweb3.com/an311?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Unlimit",
+        "title": "Transaction Monitoring & Fraud Analyst"
+      },
+      {
+        "snapshot": {
+          "id": "ce2272b7-ee33-4550-ab45-4ae62bdfc426",
+          "title": "Senior Manager, Sales Operations & Revenue Systems",
+          "company": "Talos",
+          "link": "https://jobs.ashbyhq.com/Talos-Trading/ce2272b7-ee33-4550-ab45-4ae62bdfc426",
+          "date": "2026-12-18T15:47:40.819+00:00",
+          "source": "Ashby: Talos [Talos-Trading]",
+          "location": "New York",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Operations",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sls799"
+        },
+        "key": "ce2272b7-ee33-4550-ab45-4ae62bdfc426",
+        "slug": "sls799",
+        "url": "https://hashtagweb3.com/sls799?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Talos",
+        "title": "Senior Manager"
+      }
+    ],
+    "message": "- Jeeves is hiring <a href=\"https://hashtagweb3.com/sec411?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Application Security Engineer</a>\n- TRM Labs is hiring <a href=\"https://hashtagweb3.com/sls407?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Business Development Executive, US Law Enforcement</a>\n- Mesh is hiring <a href=\"https://hashtagweb3.com/infra119?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Infrastructure Engineer</a>\n- Unlimit is hiring <a href=\"https://hashtagweb3.com/an311?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Transaction Monitoring &amp; Fraud Analyst</a>\n- Talos is hiring <a href=\"https://hashtagweb3.com/sls799?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Manager, Sales Operations &amp; Revenue Systems</a>",
+    "slotKey": "2027-01-02:afternoon"
   }
 }
