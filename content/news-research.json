@@ -346103,9 +346103,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "2065692785bb76304470",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T10:47:08.000Z",
       "lastSeenAt": "2027-01-02T01:07:22.135Z",
       "articleSlug": "bithumbprobe",
@@ -346127,7 +346127,21 @@
         "updatedAt": "2027-01-02T01:59:31.552Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Read Chosun Ilbo's English exclusive and Coindaro's detailed account of the Korean reporting; both confirm the Seoul police questioning of Bithumb and partner Company A as suspects, the Lending Plus details, and the regulatory and liquidation figures. Replaced U.Today after its link returned 403 to the CI source checker.",
+      "sourceChecks": [
+        {
+          "url": "https://www.chosun.com/english/national-en/2027/01/01/U5D4XOOY45GMPLYS4BMYEO3ZLM/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.coindaro.com/bithumb-crypto-lending-police-probe/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T02:04:39.481Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "9b5eb002eb22c38c7259": {
       "source": "The Defiant",
@@ -676862,6 +676876,23 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:59:11.620Z"
+        },
+        "2065692785bb76304470": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Read Chosun Ilbo's English exclusive and Coindaro's detailed account of the Korean reporting; both confirm the Seoul police questioning of Bithumb and partner Company A as suspects, the Lending Plus details, and the regulatory and liquidation figures. Replaced U.Today after its link returned 403 to the CI source checker.",
+          "sourceChecks": [
+            {
+              "url": "https://www.chosun.com/english/national-en/2027/01/01/U5D4XOOY45GMPLYS4BMYEO3ZLM/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.coindaro.com/bithumb-crypto-lending-police-probe/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T02:04:39.481Z",
+          "articleSlug": "bithumbprobe"
         }
       },
       "baselineSlugs": [
