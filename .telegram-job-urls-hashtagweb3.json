@@ -1055,6 +1055,14 @@
     "lastUrl": "https://hashtagweb3.com/kyc3",
     "updatedAt": "2027-01-01T21:41:27.671Z"
   },
+  "8511562": {
+    "slugs": [
+      "mkt419"
+    ],
+    "lastSlug": "mkt419",
+    "lastUrl": "https://hashtagweb3.com/mkt419",
+    "updatedAt": "2027-01-02T03:36:45.323Z"
+  },
   "97930174": {
     "slugs": [
       "peo2"
@@ -5238,5 +5246,37 @@
     "lastSlug": "aso544",
     "lastUrl": "https://hashtagweb3.com/aso544",
     "updatedAt": "2027-01-01T21:41:27.671Z"
+  },
+  "eb1c8bd4-4de6-4ae8-bb92-139512ad762b": {
+    "slugs": [
+      "it18"
+    ],
+    "lastSlug": "it18",
+    "lastUrl": "https://hashtagweb3.com/it18",
+    "updatedAt": "2027-01-02T03:36:45.323Z"
+  },
+  "ddceca80-3bf8-42c0-84ca-39d5ad09f736": {
+    "slugs": [
+      "cl"
+    ],
+    "lastSlug": "cl",
+    "lastUrl": "https://hashtagweb3.com/cl",
+    "updatedAt": "2027-01-02T03:36:45.323Z"
+  },
+  "8982732002": {
+    "slugs": [
+      "ec7"
+    ],
+    "lastSlug": "ec7",
+    "lastUrl": "https://hashtagweb3.com/ec7",
+    "updatedAt": "2027-01-02T03:36:45.323Z"
+  },
+  "5088015101": {
+    "slugs": [
+      "eng1810"
+    ],
+    "lastSlug": "eng1810",
+    "lastUrl": "https://hashtagweb3.com/eng1810",
+    "updatedAt": "2027-01-02T03:36:45.323Z"
   }
 }
