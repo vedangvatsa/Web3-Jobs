@@ -3349,7 +3349,7 @@
     "sentAt": "2027-01-02T03:39:18.118Z"
   },
   "a226fc7e-c455-424d-abfe-b252a83f3a3f": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-02T14:24:21.984Z",
     "stories": [
       {
@@ -3381,6 +3381,8 @@
         "originalTitle": "Until breathing feels good"
       }
     ],
-    "slotKey": "2027-01-02:afternoon"
+    "slotKey": "2027-01-02:afternoon",
+    "messageId": 193748,
+    "sentAt": "2027-01-02T14:24:24.605Z"
   }
 }

@@ -254,6 +254,9 @@
   "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
   "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
   "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+  "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+  "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+  "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -764,6 +767,12 @@
   "What Is a Distillation Attack? How It Works and Defenses",
   "Physical AI expanded recently despite indicators of slowing growth.",
   "Physical AI’s big year came with warning signs of a possible slowdown",
+  "OpenAI grants AI agents autonomous research goals",
+  "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+  "China proposes AI draft law protecting open-source developers",
+  "China's proposed AI law would protect open-source developers from liability",
+  "Huxley reports suspected homicide at farm with three suspects",
+  "Until breathing feels good",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -1018,5 +1027,8 @@
   "fp:announc|brain|but|chip|contact|eeg|gel|hair|hardwar|human",
   "fp:advanc|algorithmic|content|disclos|effectiv|in2027|law|mandat|meet|minor",
   "fp:attack|attacker|capability|copy|defens|distillation|exist|how|larg|permission",
-  "fp:alter|big|cam|despit|growth|indicator|labor|lin|manufactur|military"
+  "fp:alter|big|cam|despit|growth|indicator|labor|lin|manufactur|military",
+  "fp:allow|autonomous|computer|fix|goal|grant|let|math|openai|own",
+  "fp:authority|china|draft|emergency|grant|law|legislation|liability|open|power",
+  "fp:ask|breath|farm|feel|good|homicid|huxley|investigat|messag|murder"
 ]
