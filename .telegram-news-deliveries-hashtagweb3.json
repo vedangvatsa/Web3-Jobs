@@ -4413,5 +4413,36 @@
     "slotKey": "2027-01-01:evening",
     "messageId": 157004,
     "sentAt": "2027-01-01T21:44:14.308Z"
+  },
+  "23724954-07f2-476a-97f8-b915d1085dbf": {
+    "status": "reserved",
+    "reservedAt": "2027-01-02T03:38:22.608Z",
+    "stories": [
+      {
+        "index": -1,
+        "headline": "Aave DAO limits support for older protocol versions",
+        "summary": "The DAO will stop providing default security updates to legacy releases and unauthorized forks of the Aave protocol.",
+        "link": "https://hashtagweb3.com/legacy?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Aave DAO adopts support limits for legacy versions and forks"
+      },
+      {
+        "index": -1,
+        "headline": "Anthropic mistakenly shared user chat titles with fraud vendor",
+        "summary": "The company unintentionally provided project names and some mobile location data to the third-party vendor Sift.",
+        "link": "https://hashtagweb3.com/claudesift?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift"
+      },
+      {
+        "index": -1,
+        "headline": "California mandates age verification signals for mobile apps",
+        "summary": "Operating systems must now provide user age brackets to app developers during device setup and application launch.",
+        "link": "https://hashtagweb3.com/ageassurance?utm_source=telegram&utm_medium=social&utm_campaign=web3newsfeed",
+        "source": "Hashtag Web3",
+        "originalTitle": "California age-signal rules take effect for apps and operating systems"
+      }
+    ],
+    "slotKey": "2027-01-02:morning"
   }
 }
