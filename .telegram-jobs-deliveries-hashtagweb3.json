@@ -15762,5 +15762,124 @@
     "slotKey": "2027-01-02:morning",
     "messageId": 157005,
     "sentAt": "2027-01-02T03:36:45.323Z"
+  },
+  "3ba45ad4-c4f7-4139-a1eb-a86de7384d8c": {
+    "status": "reserved",
+    "reservedAt": "2027-01-02T14:21:05.040Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "74771410-ec66-4236-9919-3d7308519a9b",
+          "title": "Structured Products Lead",
+          "company": "Hyperbolic",
+          "link": "https://jobs.ashbyhq.com/hyperbolic/74771410-ec66-4236-9919-3d7308519a9b",
+          "date": "2026-12-21T22:40:26.603+00:00",
+          "source": "Ashby: Hyperbolic [hyperbolic]",
+          "location": "Hybrid (San Francisco, CA)",
+          "isRemote": true,
+          "workplaceType": "Hybrid",
+          "department": "Finance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "pm954"
+        },
+        "key": "74771410-ec66-4236-9919-3d7308519a9b",
+        "slug": "pm954",
+        "url": "https://hashtagweb3.com/pm954?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Hyperbolic",
+        "title": "Structured Products Lead"
+      },
+      {
+        "snapshot": {
+          "id": "79acae6f-7af8-400a-a662-258f739a9d0c",
+          "title": "Head of IT",
+          "company": "Whop",
+          "link": "https://jobs.ashbyhq.com/whop/79acae6f-7af8-400a-a662-258f739a9d0c",
+          "date": "2026-12-07T20:01:42.795+00:00",
+          "source": "Ashby: Whop [whop]",
+          "location": "Palo Alto, CA",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "it17"
+        },
+        "key": "79acae6f-7af8-400a-a662-258f739a9d0c",
+        "slug": "it17",
+        "url": "https://hashtagweb3.com/it17?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Whop",
+        "title": "Head of IT"
+      },
+      {
+        "snapshot": {
+          "id": "ac598516-2fa3-4a5b-a8f5-b2be07cd2663",
+          "title": "GTM Engineer",
+          "company": "Meow",
+          "link": "https://jobs.ashbyhq.com/meow/ac598516-2fa3-4a5b-a8f5-b2be07cd2663",
+          "date": "2026-12-07T23:08:34.889+00:00",
+          "source": "Ashby: Meow [meow]",
+          "location": "New York City",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "GTM",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1940"
+        },
+        "key": "ac598516-2fa3-4a5b-a8f5-b2be07cd2663",
+        "slug": "eng1940",
+        "url": "https://hashtagweb3.com/eng1940?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Meow",
+        "title": "GTM Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "ce4b0f23-aeb0-4407-9984-d2e5a8ebfcba",
+          "title": "Senior / Staff Software Engineer, Security",
+          "company": "Flex",
+          "link": "https://jobs.ashbyhq.com/flex/ce4b0f23-aeb0-4407-9984-d2e5a8ebfcba",
+          "date": "2026-12-08T00:56:34.090+00:00",
+          "source": "Ashby: Flex [flex]",
+          "location": "Remote (USA)",
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "department": "Engineering",
+          "active": true,
+          "dateVerified": true,
+          "slug": "sec408"
+        },
+        "key": "ce4b0f23-aeb0-4407-9984-d2e5a8ebfcba",
+        "slug": "sec408",
+        "url": "https://hashtagweb3.com/sec408?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Flex",
+        "title": "Senior / Staff Software Engineer"
+      },
+      {
+        "snapshot": {
+          "id": "8502577",
+          "title": "Senior Data Scientist, Brokerage",
+          "company": "Robinhood",
+          "link": "https://boards.greenhouse.io/robinhood/jobs/8502577?t=gh_src=&gh_jid=8502577",
+          "date": "2026-12-21T13:58:15-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Robinhood [robinhood]",
+          "location": "Menlo Park, CA; New York, NY",
+          "department": "Brokerage Engineering",
+          "active": true,
+          "salary": "$187k – $220k/yr",
+          "dateVerified": true,
+          "slug": "dsb"
+        },
+        "key": "8502577",
+        "slug": "dsb",
+        "url": "https://hashtagweb3.com/dsb?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Robinhood",
+        "title": "Senior Data Scientist"
+      }
+    ],
+    "message": "- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/pm954?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Structured Products Lead</a>\n- Whop is hiring <a href=\"https://hashtagweb3.com/it17?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of IT</a>\n- Meow is hiring <a href=\"https://hashtagweb3.com/eng1940?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">GTM Engineer</a>\n- Flex is hiring <a href=\"https://hashtagweb3.com/sec408?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer, Security</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/dsb?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Data Scientist</a>",
+    "slotKey": "2027-01-02:afternoon"
   }
 }
