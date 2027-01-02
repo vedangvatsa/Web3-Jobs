@@ -15643,5 +15643,122 @@
     "slotKey": "2027-01-01:evening",
     "messageId": 157003,
     "sentAt": "2027-01-01T21:41:27.671Z"
+  },
+  "3a03fe7a-a085-49b9-a632-ccd0e6f7477b": {
+    "status": "reserved",
+    "reservedAt": "2027-01-02T03:36:42.611Z",
+    "chatId": "@hashtagweb3",
+    "jobs": [
+      {
+        "snapshot": {
+          "id": "8511562",
+          "title": "Organic Growth Marketing Manager/ SEO & AEO Manager",
+          "company": "Ripple",
+          "link": "https://ripple.com/careers/all-jobs/job/8511562?gh_jid=8511562",
+          "date": "2026-12-28T13:12:43-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Ripple [ripple]",
+          "location": "London, UK",
+          "department": "Marketing",
+          "active": true,
+          "dateVerified": true,
+          "slug": "mkt419"
+        },
+        "key": "8511562",
+        "slug": "mkt419",
+        "url": "https://hashtagweb3.com/mkt419?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ripple",
+        "title": "Organic Growth Marketing Manager/ SEO & AEO Manager"
+      },
+      {
+        "snapshot": {
+          "id": "eb1c8bd4-4de6-4ae8-bb92-139512ad762b",
+          "title": "US Indirect Tax Lead",
+          "company": "Whop",
+          "link": "https://jobs.ashbyhq.com/whop/eb1c8bd4-4de6-4ae8-bb92-139512ad762b",
+          "date": "2026-12-07T23:33:27.459+00:00",
+          "source": "Ashby: Whop [whop]",
+          "location": "Palo Alto, CA",
+          "isRemote": null,
+          "workplaceType": null,
+          "department": "Finance",
+          "active": true,
+          "dateVerified": true,
+          "slug": "it18"
+        },
+        "key": "eb1c8bd4-4de6-4ae8-bb92-139512ad762b",
+        "slug": "it18",
+        "url": "https://hashtagweb3.com/it18?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Whop",
+        "title": "US Indirect Tax Lead"
+      },
+      {
+        "snapshot": {
+          "id": "ddceca80-3bf8-42c0-84ca-39d5ad09f736",
+          "title": "Country Launcher",
+          "company": "Ramp",
+          "link": "https://jobs.ashbyhq.com/ramp/ddceca80-3bf8-42c0-84ca-39d5ad09f736",
+          "date": "2026-12-17T21:19:36.922+00:00",
+          "source": "Ashby: Ramp [ramp]",
+          "location": "London, UK",
+          "isRemote": false,
+          "workplaceType": "OnSite",
+          "department": "Business Development",
+          "active": true,
+          "dateVerified": true,
+          "slug": "cl"
+        },
+        "key": "ddceca80-3bf8-42c0-84ca-39d5ad09f736",
+        "slug": "cl",
+        "url": "https://hashtagweb3.com/cl?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Ramp",
+        "title": "Country Launcher"
+      },
+      {
+        "snapshot": {
+          "id": "8982732002",
+          "title": "Events Coordinator",
+          "company": "iCapital",
+          "link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8982732002",
+          "date": "2026-12-28T16:10:15-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: iCapital [icapitalnetwork]",
+          "location": "New York, NY",
+          "department": "Workplace",
+          "active": true,
+          "salary": "$65k – $75k/yr",
+          "dateVerified": true,
+          "slug": "ec7"
+        },
+        "key": "8982732002",
+        "slug": "ec7",
+        "url": "https://hashtagweb3.com/ec7?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "iCapital",
+        "title": "Events Coordinator"
+      },
+      {
+        "snapshot": {
+          "id": "5088015101",
+          "title": "iOS Engineer, Cloud",
+          "company": "Binance",
+          "link": "https://job-boards.eu.greenhouse.io/binance/jobs/5088015101",
+          "date": "2026-12-28T06:47:14-05:00",
+          "dateSource": "Greenhouse.first_published",
+          "source": "Greenhouse: Binance [binance]",
+          "location": "Hong Kong; Singapore; Taiwan",
+          "department": "Cloud",
+          "active": true,
+          "dateVerified": true,
+          "slug": "eng1810"
+        },
+        "key": "5088015101",
+        "slug": "eng1810",
+        "url": "https://hashtagweb3.com/eng1810?utm_source=telegram&utm_medium=social&utm_campaign=web3hiring",
+        "company": "Binance",
+        "title": "iOS Engineer"
+      }
+    ],
+    "message": "- Ripple is hiring <a href=\"https://hashtagweb3.com/mkt419?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Organic Growth Marketing Manager</a>\n- Whop is hiring <a href=\"https://hashtagweb3.com/it18?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">US Indirect Tax Lead</a>\n- Ramp is hiring <a href=\"https://hashtagweb3.com/cl?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Country Launcher</a>\n- iCapital is hiring <a href=\"https://hashtagweb3.com/ec7?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Events Coordinator</a>\n- Binance is hiring <a href=\"https://hashtagweb3.com/eng1810?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">iOS Engineer, Cloud</a>",
+    "slotKey": "2027-01-02:morning"
   }
 }
