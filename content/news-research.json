@@ -345029,11 +345029,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "2bde1514cc347d363482",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T12:20:41.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "price-chatter",
+      "note": "Cointelegraph market wrap on Bitcoin closing 2026 down 43.6% below 50,000 dollars plus a summary of economist Mohamed El-Erian's macro outlook. Price action and forecast commentary, not a concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:23:52.479Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "971f34dea671d2645799": {
       "source": "BeInCrypto",
@@ -676148,6 +676158,18 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:23:46.872Z"
+        },
+        "2bde1514cc347d363482": {
+          "status": "rejected",
+          "reason": "price-chatter",
+          "note": "Cointelegraph market wrap on Bitcoin closing 2026 down 43.6% below 50,000 dollars plus a summary of economist Mohamed El-Erian's macro outlook. Price action and forecast commentary, not a concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:23:52.479Z"
         }
       },
       "baselineSlugs": [
