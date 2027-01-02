@@ -15764,7 +15764,7 @@
     "sentAt": "2027-01-02T03:36:45.323Z"
   },
   "3ba45ad4-c4f7-4139-a1eb-a86de7384d8c": {
-    "status": "reserved",
+    "status": "sent",
     "reservedAt": "2027-01-02T14:21:05.040Z",
     "chatId": "@hashtagweb3",
     "jobs": [
@@ -15880,6 +15880,8 @@
       }
     ],
     "message": "- Hyperbolic is hiring <a href=\"https://hashtagweb3.com/pm954?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Structured Products Lead</a>\n- Whop is hiring <a href=\"https://hashtagweb3.com/it17?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Head of IT</a>\n- Meow is hiring <a href=\"https://hashtagweb3.com/eng1940?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">GTM Engineer</a>\n- Flex is hiring <a href=\"https://hashtagweb3.com/sec408?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Staff Software Engineer, Security</a>\n- Robinhood is hiring <a href=\"https://hashtagweb3.com/dsb?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=web3hiring\">Senior Data Scientist</a>",
-    "slotKey": "2027-01-02:afternoon"
+    "slotKey": "2027-01-02:afternoon",
+    "messageId": 157008,
+    "sentAt": "2027-01-02T14:21:08.147Z"
   }
 }

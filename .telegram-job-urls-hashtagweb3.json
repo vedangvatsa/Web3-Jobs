@@ -1039,6 +1039,14 @@
     "lastUrl": "https://hashtagweb3.com/eng1420",
     "updatedAt": "2026-12-25T14:37:41.504Z"
   },
+  "8502577": {
+    "slugs": [
+      "dsb"
+    ],
+    "lastSlug": "dsb",
+    "lastUrl": "https://hashtagweb3.com/dsb",
+    "updatedAt": "2027-01-02T14:21:08.147Z"
+  },
   "8508139": {
     "slugs": [
       "cetm2"
@@ -5278,5 +5286,37 @@
     "lastSlug": "eng1810",
     "lastUrl": "https://hashtagweb3.com/eng1810",
     "updatedAt": "2027-01-02T03:36:45.323Z"
+  },
+  "74771410-ec66-4236-9919-3d7308519a9b": {
+    "slugs": [
+      "pm954"
+    ],
+    "lastSlug": "pm954",
+    "lastUrl": "https://hashtagweb3.com/pm954",
+    "updatedAt": "2027-01-02T14:21:08.147Z"
+  },
+  "79acae6f-7af8-400a-a662-258f739a9d0c": {
+    "slugs": [
+      "it17"
+    ],
+    "lastSlug": "it17",
+    "lastUrl": "https://hashtagweb3.com/it17",
+    "updatedAt": "2027-01-02T14:21:08.147Z"
+  },
+  "ac598516-2fa3-4a5b-a8f5-b2be07cd2663": {
+    "slugs": [
+      "eng1940"
+    ],
+    "lastSlug": "eng1940",
+    "lastUrl": "https://hashtagweb3.com/eng1940",
+    "updatedAt": "2027-01-02T14:21:08.147Z"
+  },
+  "ce4b0f23-aeb0-4407-9984-d2e5a8ebfcba": {
+    "slugs": [
+      "sec408"
+    ],
+    "lastSlug": "sec408",
+    "lastUrl": "https://hashtagweb3.com/sec408",
+    "updatedAt": "2027-01-02T14:21:08.147Z"
   }
 }
