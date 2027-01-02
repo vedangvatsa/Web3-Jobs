@@ -345424,9 +345424,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "450be7117776d9f0c20a",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T20:21:24.000Z",
       "lastSeenAt": "2027-01-02T01:07:22.135Z",
       "articleSlug": "gamblingrules",
@@ -345444,7 +345444,29 @@
         "updatedAt": "2027-01-02T01:24:02.745Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified State Council Decree No. 852 (Articles 2, 12, 18, 19, 24, 26, 31) against the gov.cn text and read OnchainBeat, FinTax and Crypto News Today for context and scope. Both an inline primary source and independent reporting are linked; no duplicate found.",
+      "sourceChecks": [
+        {
+          "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+          "outcome": "read"
+        },
+        {
+          "url": "https://onchainbeat.com/news/2027/01/china-gambling-rules-covering-crypto-transfers-take-effect",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.fintax.tech/news/article-18-cross-border-gambling-virtual-currency",
+          "outcome": "read"
+        },
+        {
+          "url": "https://cryptonewstoday.io/news/reports/china-crypto-cross-border-gambling-bank-payment-restrictions",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:35:50.326Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "14d03554fac5b73f36b3": {
       "source": "The Defiant",
@@ -676206,6 +676228,31 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:23:52.479Z"
+        },
+        "450be7117776d9f0c20a": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified State Council Decree No. 852 (Articles 2, 12, 18, 19, 24, 26, 31) against the gov.cn text and read OnchainBeat, FinTax and Crypto News Today for context and scope. Both an inline primary source and independent reporting are linked; no duplicate found.",
+          "sourceChecks": [
+            {
+              "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+              "outcome": "read"
+            },
+            {
+              "url": "https://onchainbeat.com/news/2027/01/china-gambling-rules-covering-crypto-transfers-take-effect",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.fintax.tech/news/article-18-cross-border-gambling-virtual-currency",
+              "outcome": "read"
+            },
+            {
+              "url": "https://cryptonewstoday.io/news/reports/china-crypto-cross-border-gambling-bank-payment-restrictions",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:35:50.326Z",
+          "articleSlug": "gamblingrules"
         }
       },
       "baselineSlugs": [
