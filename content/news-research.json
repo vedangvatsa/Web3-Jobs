@@ -345622,11 +345622,23 @@
       ],
       "alsoCoveredBy": [],
       "id": "029d18f501af6cf350ae",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T17:31:00.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "duplicate",
+      "note": "Read the Unchained report on Relay's staged restoration; it covers the same Jan. 1 Relay incident and outage already reported in the ready article relayincident.",
+      "sourceChecks": [
+        {
+          "url": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:41:56.741Z",
+      "duplicateOf": "relayincident",
+      "mergedInto": "6defed79e2015f2bbb56",
+      "lastReviewedDay": "2027-01-02"
     },
     "beca760f893122066e77": {
       "source": "CoinDesk",
@@ -676391,6 +676403,20 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:41:44.007Z"
+        },
+        "029d18f501af6cf350ae": {
+          "status": "rejected",
+          "reason": "duplicate",
+          "note": "Read the Unchained report on Relay's staged restoration; it covers the same Jan. 1 Relay incident and outage already reported in the ready article relayincident.",
+          "sourceChecks": [
+            {
+              "url": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:41:56.741Z",
+          "duplicateOf": "relayincident",
+          "mergedInto": "6defed79e2015f2bbb56"
         }
       },
       "baselineSlugs": [
