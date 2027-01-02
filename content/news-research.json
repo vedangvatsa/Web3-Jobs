@@ -345686,11 +345686,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "02d7ca087fc4650a5333",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T15:08:29.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "stale",
+      "note": "The Defiant piece published Jan. 1 summarizes an OpenAI research post dated Dec. 18, 2026 ('Staying in the loop: Measuring human oversight of agent-mediated AI research'). The underlying report is two weeks old and outside the lookback window; Defiant page returned HTTP 403.",
+      "sourceChecks": [
+        {
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/ai/openai-details-an-agent-s-unreported-training-data-cut",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:43:28.046Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "6bcd36bd4f4888721145": {
       "source": "The Block",
@@ -676439,6 +676453,22 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:43:19.448Z"
+        },
+        "02d7ca087fc4650a5333": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "The Defiant piece published Jan. 1 summarizes an OpenAI research post dated Dec. 18, 2026 ('Staying in the loop: Measuring human oversight of agent-mediated AI research'). The underlying report is two weeks old and outside the lookback window; Defiant page returned HTTP 403.",
+          "sourceChecks": [
+            {
+              "url": "https://openai.com/index/human-oversight-of-ai-research/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/ai/openai-details-an-agent-s-unreported-training-data-cut",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:43:28.046Z"
         }
       },
       "baselineSlugs": [
