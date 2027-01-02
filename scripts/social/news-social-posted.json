@@ -599,6 +599,26 @@
       "slot": "morning",
       "date": "2027-01-01",
       "queuedAt": "2027-01-01T03:33:06.438Z"
+    },
+    {
+      "slug": "legacy",
+      "platform": "x",
+      "channelId": "6ab62682ea19ca0bdee284bd",
+      "postId": "6b3870d55491fab350804521",
+      "status": "queued",
+      "slot": "morning",
+      "date": "2027-01-02",
+      "queuedAt": "2027-01-02T03:36:53.716Z"
+    },
+    {
+      "slug": "legacy",
+      "platform": "linkedin",
+      "channelId": "69c5b139af47dacb695b5feb",
+      "postId": "6b3870d64ded4d9c914e3897",
+      "status": "queued",
+      "slot": "morning",
+      "date": "2027-01-02",
+      "queuedAt": "2027-01-02T03:36:53.716Z"
     }
   ]
 }
