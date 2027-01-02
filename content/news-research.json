@@ -346158,9 +346158,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "9b5eb002eb22c38c7259",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T09:42:21.000Z",
       "lastSeenAt": "2027-01-02T01:07:22.135Z",
       "articleSlug": "claudesift",
@@ -346186,7 +346186,25 @@
         "updatedAt": "2027-01-02T02:04:53.759Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified Anthropic's support disclosure against The Verge and Engadget reporting, including the affected surfaces, dates, location data, CTO Rahul Patil's comments and vendor audit. All three outbound links return HTTP 200 to the CI source checker.",
+      "sourceChecks": [
+        {
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T02:08:38.123Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "5209338f06a37cf162de": {
       "source": "The Defiant",
@@ -676917,6 +676935,27 @@
           ],
           "reviewedAt": "2027-01-02T02:04:39.481Z",
           "articleSlug": "bithumbprobe"
+        },
+        "9b5eb002eb22c38c7259": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified Anthropic's support disclosure against The Verge and Engadget reporting, including the affected surfaces, dates, location data, CTO Rahul Patil's comments and vendor audit. All three outbound links return HTTP 200 to the CI source checker.",
+          "sourceChecks": [
+            {
+              "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T02:08:38.123Z",
+          "articleSlug": "claudesift"
         }
       },
       "baselineSlugs": [
