@@ -344811,11 +344811,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "c22ba7a7869f365a681f",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T16:30:28.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "opinion",
+      "note": "CryptoSlate labels this an Analysis column built on hypothetical one-year comparisons of the Dec. 28 Form 8-K buyback; the underlying buyback is an older event and the article adds modeling rather than a new concrete development.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:23:46.872Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "504fd6038e9a490414e6": {
       "source": "Cointelegraph",
@@ -676118,6 +676132,22 @@
             }
           ],
           "reviewedAt": "2027-01-02T01:22:58.749Z"
+        },
+        "c22ba7a7869f365a681f": {
+          "status": "rejected",
+          "reason": "opinion",
+          "note": "CryptoSlate labels this an Analysis column built on hypothetical one-year comparisons of the Dec. 28 Form 8-K buyback; the underlying buyback is an older event and the article adds modeling rather than a new concrete development.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:23:46.872Z"
         }
       },
       "baselineSlugs": [
