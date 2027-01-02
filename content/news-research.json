@@ -345387,7 +345387,27 @@
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 0,
       "expiresAt": "2027-01-04T21:21:33.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "articleSlug": "plaudbreach",
+      "draftProgress": {
+        "id": "b2af04c720d1f8a53b13",
+        "day": "2027-01-02",
+        "articleSlug": "plaudbreach",
+        "note": "Read Plaud notice and Verge report; drafting.",
+        "sourceChecks": [
+          {
+            "url": "https://security.plaud.ai/notice",
+            "outcome": "read"
+          },
+          {
+            "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-02T01:27:14.821Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "450be7117776d9f0c20a": {
       "source": "The Defiant",
