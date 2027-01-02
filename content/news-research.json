@@ -345957,11 +345957,30 @@
       ],
       "alsoCoveredBy": [],
       "id": "49b1492a8db7e99d3bec",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T13:57:36.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "verified-event",
+      "note": "Verified the Jan. 1 Polymarket Developers notice, affected deposit routes and prior incidents via crypto.news and TokenPost; drafted and passed quality, formatting and source-link checks.",
+      "sourceChecks": [
+        {
+          "url": "https://crypto.news/polymarket-deposit-withdrawal-disruption-solana-tron/",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/business/85132",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/news/cefi/polymarket-reports-deposit-and-withdrawal-disruptions",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:57:35.985Z",
+      "articleSlug": "polymarketoutage",
+      "lastReviewedDay": "2027-01-02"
     },
     "23b6ee235d04708a5243": {
       "source": "Chainwire",
@@ -676728,6 +676747,27 @@
           ],
           "reviewedAt": "2027-01-02T01:55:55.429Z",
           "articleSlug": "wacompanion"
+        },
+        "49b1492a8db7e99d3bec": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified the Jan. 1 Polymarket Developers notice, affected deposit routes and prior incidents via crypto.news and TokenPost; drafted and passed quality, formatting and source-link checks.",
+          "sourceChecks": [
+            {
+              "url": "https://crypto.news/polymarket-deposit-withdrawal-disruption-solana-tron/",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.tokenpost.com/news/business/85132",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/news/cefi/polymarket-reports-deposit-and-withdrawal-disruptions",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:57:35.985Z",
+          "articleSlug": "polymarketoutage"
         }
       },
       "baselineSlugs": [
