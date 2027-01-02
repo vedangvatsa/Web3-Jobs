@@ -345819,9 +345819,9 @@
       ],
       "alsoCoveredBy": [],
       "id": "645cbe42888431bdb41a",
-      "status": "pending",
+      "status": "ready",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T14:51:11.000Z",
       "lastSeenAt": "2027-01-02T01:07:22.135Z",
       "articleSlug": "lecun",
@@ -345843,7 +345843,29 @@
         "updatedAt": "2027-01-02T01:48:07.300Z",
         "approved": false,
         "mustReview": true
-      }
+      },
+      "reason": "verified-event",
+      "note": "Verified LeCun's Jan 1 X statement via full text in Times of India and reports from TokenPost and ChainCatcher; drafted and passed quality, formatting, typecheck and link checks.",
+      "sourceChecks": [
+        {
+          "url": "https://www.tokenpost.com/news/technology/85211",
+          "outcome": "read"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/metas-former-chief-scientist-yann-lecun-makes-it-clear-that-he-did-not-leave-meta-because-a-29-year-old-was-made-his-manager-says-when-i-first-joined-facebook-i-was-/articleshow/137228625.cms",
+          "outcome": "read"
+        },
+        {
+          "url": "https://www.chaincatcher.com/en/article/2316771",
+          "outcome": "read"
+        },
+        {
+          "url": "https://thedefiant.io/frontier/ai/yann-lecun-cites-research-constraints-in-meta-exit",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:54:27.966Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "c86794a8de290d879e9d": {
       "source": "The Defiant",
@@ -676586,6 +676608,31 @@
           ],
           "reviewedAt": "2027-01-02T01:47:10.212Z",
           "articleSlug": "romania"
+        },
+        "645cbe42888431bdb41a": {
+          "status": "ready",
+          "reason": "verified-event",
+          "note": "Verified LeCun's Jan 1 X statement via full text in Times of India and reports from TokenPost and ChainCatcher; drafted and passed quality, formatting, typecheck and link checks.",
+          "sourceChecks": [
+            {
+              "url": "https://www.tokenpost.com/news/technology/85211",
+              "outcome": "read"
+            },
+            {
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/metas-former-chief-scientist-yann-lecun-makes-it-clear-that-he-did-not-leave-meta-because-a-29-year-old-was-made-his-manager-says-when-i-first-joined-facebook-i-was-/articleshow/137228625.cms",
+              "outcome": "read"
+            },
+            {
+              "url": "https://www.chaincatcher.com/en/article/2316771",
+              "outcome": "read"
+            },
+            {
+              "url": "https://thedefiant.io/frontier/ai/yann-lecun-cites-research-constraints-in-meta-exit",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:54:27.966Z",
+          "articleSlug": "lecun"
         }
       },
       "baselineSlugs": [
