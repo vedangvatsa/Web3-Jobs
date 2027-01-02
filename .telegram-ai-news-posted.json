@@ -251,6 +251,9 @@
   "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
   "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
   "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+  "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+  "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
   "Nvidia chief executive Jensen Huang resigns after personal conduct inquiry",
   "Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him",
   "Google releases Gemini 4 Hydrogen model with lower operating costs",
@@ -755,6 +758,12 @@
   "How to regain control of your feed if you’re sticking with social media",
   "Sabi Announces Nimbus-1 Non-Contact EEG Chip",
   "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+  "New state regulations require transparency for advanced AI models",
+  "Meet the new tech laws of 2027",
+  "How Distillation Attacks Copy AI Model Capabilities",
+  "What Is a Distillation Attack? How It Works and Defenses",
+  "Physical AI expanded recently despite indicators of slowing growth.",
+  "Physical AI’s big year came with warning signs of a possible slowdown",
   "fp:built|center|chief|chip|conduct|creat|current|departur|executiv|expansion",
   "fp:achiev|argon|benchmark|cost|earlier|flagship|gemini4|googl|higher|hydrogen",
   "fp:300m|automat|capital|dollar|investment|langchain|open|provider|sourc",
@@ -1006,5 +1015,8 @@
   "fp:000|after30|autonomous|challeng|competition|driv|global|human|innovation|kaist",
   "fp:automotiv|becom|business|car|ceo|cor|division|exc|expect|four",
   "fp:account|adjustment|can|content|control|delet|entirely|how|instead|manag",
-  "fp:announc|brain|but|chip|contact|eeg|gel|hair|hardwar|human"
+  "fp:announc|brain|but|chip|contact|eeg|gel|hair|hardwar|human",
+  "fp:advanc|algorithmic|content|disclos|effectiv|in2027|law|mandat|meet|minor",
+  "fp:attack|attacker|capability|copy|defens|distillation|exist|how|larg|permission",
+  "fp:alter|big|cam|despit|growth|indicator|labor|lin|manufactur|military"
 ]
