@@ -343949,11 +343949,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "127fba759fee4189f4b6",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T19:30:09.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate analysis of IRS Notice 2027-4, released Dec. 18, built on hypothetical withholding math for the Grayscale Ethereum Staking Mini ETF's Dec. 4 distribution. Not a fresh concrete event or report of a new development.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:21:04.466Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "3d9b32cdd34a8ed93bba": {
       "source": "CryptoSlate",
@@ -343970,11 +343980,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "3d9b32cdd34a8ed93bba",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T08:30:20.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "not-a-concrete-event",
+      "note": "CryptoSlate fee-cost feature for Grayscale's XRP ETF using Sept. 30 quarterly filings and hypothetical 20-year fee projections. Analysis/explainer rather than a news event.",
+      "sourceChecks": [
+        {
+          "url": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:21:04.466Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "089136c1499406019e41": {
       "source": "The Block",
@@ -343991,11 +344011,21 @@
       ],
       "alsoCoveredBy": [],
       "id": "089136c1499406019e41",
-      "status": "pending",
+      "status": "rejected",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T23:01:02.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "stale",
+      "note": "The Block status overview of South Korea's stalled Digital Asset Basic Act; latest development cited is the Dec. 3 National Policy Committee hearing and the late-November government draft, with analyst commentary looking ahead to 2027. No fresh concrete event.",
+      "sourceChecks": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+          "outcome": "read"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:21:04.467Z",
+      "lastReviewedDay": "2027-01-02"
     },
     "63d88c5cd5091bf02eb6": {
       "source": "CoinDesk",
@@ -344012,11 +344042,25 @@
       ],
       "alsoCoveredBy": [],
       "id": "63d88c5cd5091bf02eb6",
-      "status": "pending",
+      "status": "deferred",
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
-      "attempts": 0,
+      "attempts": 1,
       "expiresAt": "2027-01-04T16:13:16.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "reason": "source-blocked",
+      "note": "CoinDesk returned HTTP 429 to WebFetch and to a direct GET with the readiness User-Agent; no article body could be read. Need to determine whether this is a reported development or a speculative preview before judging.",
+      "sourceChecks": [
+        {
+          "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+          "outcome": "blocked"
+        }
+      ],
+      "reviewedAt": "2027-01-02T01:21:04.467Z",
+      "retrySearches": [
+        "Find independent coverage of Senate Banking Committee cryptocurrency jurisdiction and membership changes in January 2027, and a mirror or syndication of this CoinDesk report"
+      ],
+      "lastReviewedDay": "2027-01-02",
+      "nextReviewDate": "2027-01-03"
     },
     "25dbcb303b53ea0970dd": {
       "source": "The Defiant",
@@ -675925,6 +675969,57 @@
           ],
           "reviewedAt": "2027-01-02T01:20:09.674Z",
           "articleSlug": "psbtfix"
+        },
+        "127fba759fee4189f4b6": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate analysis of IRS Notice 2027-4, released Dec. 18, built on hypothetical withholding math for the Grayscale Ethereum Staking Mini ETF's Dec. 4 distribution. Not a fresh concrete event or report of a new development.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:21:04.466Z"
+        },
+        "3d9b32cdd34a8ed93bba": {
+          "status": "rejected",
+          "reason": "not-a-concrete-event",
+          "note": "CryptoSlate fee-cost feature for Grayscale's XRP ETF using Sept. 30 quarterly filings and hypothetical 20-year fee projections. Analysis/explainer rather than a news event.",
+          "sourceChecks": [
+            {
+              "url": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:21:04.466Z"
+        },
+        "089136c1499406019e41": {
+          "status": "rejected",
+          "reason": "stale",
+          "note": "The Block status overview of South Korea's stalled Digital Asset Basic Act; latest development cited is the Dec. 3 National Policy Committee hearing and the late-November government draft, with analyst commentary looking ahead to 2027. No fresh concrete event.",
+          "sourceChecks": [
+            {
+              "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+              "outcome": "read"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:21:04.467Z"
+        },
+        "63d88c5cd5091bf02eb6": {
+          "status": "deferred",
+          "reason": "source-blocked",
+          "note": "CoinDesk returned HTTP 429 to WebFetch and to a direct GET with the readiness User-Agent; no article body could be read. Need to determine whether this is a reported development or a speculative preview before judging.",
+          "sourceChecks": [
+            {
+              "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+              "outcome": "blocked"
+            }
+          ],
+          "reviewedAt": "2027-01-02T01:21:04.467Z",
+          "retrySearches": [
+            "Find independent coverage of Senate Banking Committee cryptocurrency jurisdiction and membership changes in January 2027, and a mirror or syndication of this CoinDesk report"
+          ]
         }
       },
       "baselineSlugs": [
@@ -676660,7 +676755,10 @@
         ],
         "total": 71,
         "checkedAt": "2027-01-02T01:07:22.135Z"
-      }
+      },
+      "validationErrors": [
+        "Source link HTTP 403: https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/"
+      ]
     }
   }
 }
