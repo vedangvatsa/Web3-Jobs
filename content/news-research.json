@@ -345823,7 +345823,27 @@
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 0,
       "expiresAt": "2027-01-04T14:51:11.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "articleSlug": "lecun",
+      "draftProgress": {
+        "id": "645cbe42888431bdb41a",
+        "day": "2027-01-02",
+        "articleSlug": "lecun",
+        "note": "Read TokenPost and Times of India reports quoting LeCun's Jan 1 X post; original Defiant blocked by Cloudflare. Drafting and image pending.",
+        "sourceChecks": [
+          {
+            "url": "https://www.tokenpost.com/news/technology/85211",
+            "outcome": "read"
+          },
+          {
+            "url": "https://timesofindia.indiatimes.com/technology/tech-news/metas-former-chief-scientist-yann-lecun-makes-it-clear-that-he-did-not-leave-meta-because-a-29-year-old-was-made-his-manager-says-when-i-first-joined-facebook-i-was-/articleshow/137228625.cms",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-02T01:48:07.300Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "c86794a8de290d879e9d": {
       "source": "The Defiant",
