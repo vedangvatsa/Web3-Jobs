@@ -345886,7 +345886,23 @@
       "firstSeenAt": "2027-01-02T01:07:22.135Z",
       "attempts": 0,
       "expiresAt": "2027-01-04T14:16:20.000Z",
-      "lastSeenAt": "2027-01-02T01:07:22.135Z"
+      "lastSeenAt": "2027-01-02T01:07:22.135Z",
+      "articleSlug": "wacompanion",
+      "draftProgress": {
+        "id": "c86794a8de290d879e9d",
+        "day": "2027-01-02",
+        "articleSlug": "wacompanion",
+        "note": "Located primary statute RCW 19.440.040 and HB 2225; Defiant blocked, searching independent coverage.",
+        "sourceChecks": [
+          {
+            "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440.040",
+            "outcome": "read"
+          }
+        ],
+        "updatedAt": "2027-01-02T01:54:40.390Z",
+        "approved": false,
+        "mustReview": true
+      }
     },
     "49b1492a8db7e99d3bec": {
       "source": "The Defiant",
