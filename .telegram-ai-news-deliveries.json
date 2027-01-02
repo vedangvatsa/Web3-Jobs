@@ -3312,5 +3312,38 @@
     "slotKey": "2027-01-01:evening",
     "messageId": 193744,
     "sentAt": "2027-01-01T21:46:49.971Z"
+  },
+  "2e95f81e-87de-4fe2-bd09-4c87b41a560c": {
+    "status": "reserved",
+    "reservedAt": "2027-01-02T03:39:15.718Z",
+    "stories": [
+      {
+        "index": 3,
+        "original_title": "[The Verge] Meet the new tech laws of 2027",
+        "headline": "New state regulations require transparency for advanced AI models",
+        "summary": "Laws effective in 2027 mandate that AI developers disclose training data and restrict algorithmic content for minors.",
+        "event_rationale": "This covers broad legislative changes across multiple states, distinct from the specific New York safety law already reported.",
+        "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "source": "The Verge",
+        "originalTitle": "Meet the new tech laws of 2027"
+      },
+      {
+        "index": 4,
+        "headline": "How Distillation Attacks Copy AI Model Capabilities",
+        "summary": "Attackers train rival models by using large volumes of responses from an existing AI system without permission.",
+        "link": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+        "source": "MarkTechPost",
+        "originalTitle": "What Is a Distillation Attack? How It Works and Defenses"
+      },
+      {
+        "index": 5,
+        "headline": "Physical AI expanded recently despite indicators of slowing growth.",
+        "summary": "Recent developments in physical AI alter labor markets, military operations, and robotics manufacturing supply lines.",
+        "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+        "source": "Ars Technica",
+        "originalTitle": "Physical AI’s big year came with warning signs of a possible slowdown"
+      }
+    ],
+    "slotKey": "2027-01-02:morning"
   }
 }
